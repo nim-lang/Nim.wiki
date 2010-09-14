@@ -7,11 +7,11 @@ h1. Using reserved words as identifiers
 * You can use the slanted quote string syntax if you need to use a reserved word as an identifier: <code>var `type`: int</code>
 
 h1. Tricks with conditional compilation
-<pre>
+<pre><code>
 const someFeature = True
 
 when someFeature:
   const someSubFeature = true
 else:
   const someSubFeature = false
-</pre>
+</code></pre>
