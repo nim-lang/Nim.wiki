@@ -10,12 +10,10 @@ h1. Using reserved words as identifiers
 
 h1. Tricks with conditional compilation
 <pre>
-<code>
 const someFeature = True
 
 when someFeature:
   const someSubFeature = true
 else:
   const someSubFeature = false
-</code>
 </pre>
