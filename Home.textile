@@ -3,4 +3,4 @@ Welcome to the Nimrod Programming Language wiki!
 This wiki holds many helpful articles to help you with Nimrod.
 To get you up and running take a look at the [[bootstrapping]] article.
 
-The Nimrod forum is also a nice place to visit for help, as well as the IRC Channel: #nimrod on freenode, the channel is quite quiet sometimes but if you stay patient we will answer your questions as quickly as we can :)
+The Nimrod [[forum|http://force7.de/heimdall/]] is also a nice place to visit for help, as well as the IRC Channel: #nimrod on freenode, the channel is quite quiet sometimes but if you stay patient we will answer your questions as quickly as we can :)
