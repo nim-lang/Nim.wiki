@@ -1,13 +1,13 @@
 h1. How can I help?
 
-For beginners I suggest to implement missing parts of the library:
+For beginners I suggest to implement missing parts of the standard library or some other more specialized libraries:
 
-* (number) formatting
 * locale support
-* conversion between character sets
 * bignums
-* FTP, SMTP or other Internet protocols
 * a lean GUI library
+* libraries for scientific computing
+* libraries that deal with mult-media
+* etc.
 
 h1. Will Nimrod have block comments?
 
