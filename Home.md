@@ -4,6 +4,7 @@ Welcome to the Nimrod Programming Language wiki!
 
 * [[Bootstrapping]]
 * [[Tutorial|http://force7.de/nimrod/tut1.html]]
+* [[Editor-support]]
 * [[Unofficial-faq]]
 
 ## Getting Help
