@@ -6,7 +6,7 @@ For beginners I suggest to implement missing parts of the standard library or so
 * bignums
 * a lean GUI library
 * libraries for scientific computing
-* libraries that deal with mult-media
+* libraries that deal with multi-media
 * etc.
 
 h1. Will Nimrod have block comments?
