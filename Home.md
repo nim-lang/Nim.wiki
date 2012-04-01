@@ -3,7 +3,7 @@ Welcome to the Nimrod Programming Language wiki!
 ## Getting Started
 
 * [[Bootstrapping]]
-* [[Tutorial|http://force7.de/nimrod/tut1.html]]
+* [[Tutorial|http://nimrod-code.org/tut1.html]]
 * [[Editor-support]]
 * [[Unofficial-faq]]
 
