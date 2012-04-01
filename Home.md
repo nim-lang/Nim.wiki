@@ -10,4 +10,3 @@ Welcome to the Nimrod Programming Language wiki!
 ## Getting Help
 
 * #nimrod on [[Freenode|http://freenode.net]]
-* [[Nimrod forum|http://force7.de/heimdall/]]
