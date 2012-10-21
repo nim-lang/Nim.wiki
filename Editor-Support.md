@@ -39,3 +39,6 @@ Basic ```~/.ctags``` rules for nimrod code (Feel free to improve and contribute)
 --regex-nimrod=/template\s+(\w+)/\1/t,template/
 --regex-nimrod=/macro\s+(\w+)/\1/m,macro
 ```
+
+### jEdit
+https://github.com/exhu/nimrod-misc/tree/master/jedit
