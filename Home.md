@@ -7,6 +7,7 @@ Welcome to the Nimrod Programming Language wiki!
 * [[Editor-support]]
 * [[Unofficial-faq]]
 * [[Feature-suggestions]]
+* [[Community-Projects]]
 
 ## Getting Help
 
