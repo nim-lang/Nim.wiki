@@ -24,3 +24,4 @@
 * https://github.com/fowlmouth/nimlibs
 * https://github.com/Schala/nimrod-modules
 * Nake https://gist.github.com/3607822
+* ANSI terminal color library for the Nimrod programming language https://github.com/eegg/nimrod-termcolor
