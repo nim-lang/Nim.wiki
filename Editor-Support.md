@@ -9,7 +9,7 @@ https://github.com/zah/nimrod.vim/
 * Syntax Highlighting
 * Auto-indent
 * Build/Jump to errors within Vim
-* Project Navigation and Jump to Definition (using the Ctags support listed below)
+* Project Navigation and Jump to Definition (using the Ctags support listed below or Nimrod's idetools command)
 
 ### Scite
 Recent versions of Scite have out-of-the-box support for Nimrod. For older versions: <br />
