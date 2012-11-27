@@ -6,7 +6,8 @@
 
 * GLFW https://github.com/rafaelvasco/nimrod-glfw
 * CSFML https://github.com/fowlmouth/nimrod-sfml
-* NimGame https://github.com/Vladar4/nimgame
+* Libtcod-nim https://github.com/Vladar4/libtcod-nim
+* Nimgame https://github.com/Vladar4/nimgame
 * OpenCL https://github.com/apriori/nimCL
 
 ## Physics
