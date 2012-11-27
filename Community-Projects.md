@@ -9,6 +9,7 @@
 * Libtcod-nim https://github.com/Vladar4/libtcod-nim
 * Nimgame https://github.com/Vladar4/nimgame
 * OpenCL https://github.com/apriori/nimCL
+* Urban Terror communication library https://github.com/dom96/nim-urbanterror
 
 ## Physics
 
