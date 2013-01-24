@@ -2,7 +2,7 @@ Welcome to the Nimrod Programming Language wiki!
 
 ## Getting Started
 
-* [[Bootstrapping]]
+* [[Bootstrapping|https://github.com/Araq/Nimrod#compiling]] (or the [[page|Bootstrapping]] on this wiki).
 * [[Tutorial|http://nimrod-code.org/tut1.html]]
 * [[Editor support|Editor-support]]
 * [[Unofficial FAQ|Unofficial-faq]]
