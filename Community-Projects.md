@@ -1,3 +1,7 @@
+## IDEs/Text Editors
+
+* Aporia https://github.com/nimrod-code/Aporia
+
 ## Networking
 
 * ENet https://github.com/fowlmouth/nimrod-enet
@@ -11,6 +15,10 @@
 * OpenCL https://github.com/apriori/nimCL
 * Urban Terror communication library https://github.com/dom96/nim-urbanterror
 
+## Package Managers
+
+* Babel https://github.com/nimrod-code/babel
+
 ## Physics
 
 * Chipmunk https://github.com/fowlmouth/nimrod-chipmunk
@@ -18,6 +26,8 @@
 ## Web
 
 * Jester https://github.com/dom96/jester
+* [Nimbuild](http://build.nimrod-code.org) https://github.com/nimrod-code/nimbuild
+* [Nimforum](http://forum.nimrod-code.org) https://github.com/nimrod-code/nimforum
 
 ## Miscellaneous
 
