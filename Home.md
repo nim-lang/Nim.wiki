@@ -12,3 +12,4 @@ Welcome to the Nimrod Programming Language wiki!
 ## Getting Help
 
 * #nimrod on [[Freenode|http://freenode.net]]
+* [Nimrod Forum](http://forum.nimrod-code.org/)
