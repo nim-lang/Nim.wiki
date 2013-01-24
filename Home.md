@@ -4,10 +4,10 @@ Welcome to the Nimrod Programming Language wiki!
 
 * [[Bootstrapping]]
 * [[Tutorial|http://nimrod-code.org/tut1.html]]
-* [[Editor-support]]
-* [[Unofficial-faq]]
-* [[Feature-suggestions]]
-* [[Community-Projects]]
+* [[Editor support|Editor-support]]
+* [[Unofficial FAQ|Unofficial-faq]]
+* [[Feature Requests|Feature-suggestions]]
+* [[Community Projects|Community-Projects]]
 
 ## Getting Help
 
