@@ -15,6 +15,6 @@ else:
   const someSubFeature = false
 ```
 
-h2. How do I echo in a ``{.noSideEffects.}`` proc?
+h2. How do I echo in a {.noSideEffects.} proc?
 
 You can use ``debugEcho`` for this.
