@@ -1,7 +1,7 @@
 The following editors have some Nimrod support:
 
 ### Emacs
-https://github.com/eegg/nimrod-mode
+https://github.com/Tass/nimrod-mode
 
 ### Vim
 https://github.com/zah/nimrod.vim/
