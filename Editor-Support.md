@@ -24,6 +24,7 @@ There is a .lang file for gedit [here](https://github.com/nimrod-code/Aporia/blo
 
 ### Ctags
 Basic ```~/.ctags``` rules for nimrod code (Feel free to improve and contribute)
+Don't use this if possible, `nimrod idetools` provides better results.
 
 ```
 --langdef=nimrod
