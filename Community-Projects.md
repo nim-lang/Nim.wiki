@@ -37,3 +37,4 @@
 * https://github.com/Schala/nimrod-modules
 * Nake https://gist.github.com/3607822
 * ANSI terminal color library for the Nimrod programming language https://github.com/eegg/nimrod-termcolor
+* Command line parsing module https://github.com/gradha/argument_parser
