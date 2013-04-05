@@ -1,3 +1,5 @@
+If you are looking for the official FAQ then you can find it "here":http://nimrod-code.org/question.html.
+
 h1. How can I help?
 
 For beginners I suggest to implement missing parts of the standard library or some other more specialized libraries:
