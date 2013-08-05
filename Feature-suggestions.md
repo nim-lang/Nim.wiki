@@ -1,12 +1,7 @@
 What features would you like to see in Nimrod or the Nimrod Ecosystem:
 
-- gem like functionality (gem install sinatra)
-
-nimrod install jester
-nimrod install aporia
-
-This would allow users to download and install addons in a 
-convenient and reproducible way.
+- <del>gem like functionality (gem install sinatra)</del>
+  - [babel](https://github.com/nimrod-code/babel)
 
 - A cookbook site similar to Python, where users can share code,
 mostly snippets. Driven by normal users rather by experts-only.
