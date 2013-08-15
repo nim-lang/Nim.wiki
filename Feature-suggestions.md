@@ -25,7 +25,8 @@ quickly).
 
 - easier sorting, that doesn't need wrestling with types.
 
-- a ternary condition - like  ?: in C, or iif() 
+- a ternary condition - like  ?: in C, or iif()
+  - You can do: ``if cond: a else: b``, IIRC the ``?:`` won't make it into Nimrod.
 
 - a simple way of indexing the last element of an array or sequence, to avoid long-hand code like arr[arr.len-1]
 
