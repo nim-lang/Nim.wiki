@@ -5,3 +5,6 @@
 # Indentation
 
 Convention is to use 2 spaces, however 4 spaces are also fine.
+
+Tabs are _not_ allowed.
+
