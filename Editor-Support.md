@@ -19,7 +19,7 @@ http://scintilla.hg.sourceforge.net/hgweb/scintilla/scite/raw-file/0d8c2122d6f8/
 
 ### Aporia
 Aporia is a Nimrod IDE written in Nimrod. <br />
-https://github.com/nimrod-code/Aporia/tree/
+https://github.com/nimrod-code/Aporia/
 
 ### Gedit/Other GtkSourceView editors
 There is a .lang file for gedit [here](https://github.com/nimrod-code/Aporia/blob/master/share/gtksourceview-2.0/language-specs/nimrod.lang)
