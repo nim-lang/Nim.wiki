@@ -48,3 +48,6 @@ Don't use this if possible, [nimrod idetools](http://build.nimrod-code.org/docs/
 
 ### jEdit
 https://github.com/exhu/nimrod-misc/tree/master/jedit
+
+### Sublime
+https://github.com/leonardoce/nimrod-sublime
