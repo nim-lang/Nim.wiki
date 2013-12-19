@@ -32,16 +32,16 @@ Note: Code examples are not exactly one-to-one, there may be subtle differences 
   <tr>
 <td>
 ```C
-9 % 8
--9 % 8
-(unsigned)(-9) % (unsigned)(8)
+9 % 8  // 1
+-9 % 8 // -1
+(unsigned)(-9) % (unsigned)(8) // 7
 ```
 </td>
 <td>
 ```Nimrod
-9 mod 8
--9 mod 8
--9 %% 8
+9 mod 8  # 1
+-9 mod 8 # -1
+-9 %% 8  # 7
 ```
 </td>
 <td><b>Modulo operator</b>. <i>%% treats its argument as unsigned numbers</i></i>
