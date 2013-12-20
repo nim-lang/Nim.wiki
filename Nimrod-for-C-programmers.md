@@ -44,7 +44,7 @@ var y2 = 2
 let z = 2
 ```
 </td>
-<td><b>Define variable</b>. y2 uses type inference. z is single-assignment.</i>
+<td><b>Define variable</b>. y2 uses type inference. z is single-assignment. In nimrod, uninitialized variables is initialized to 0/nil or similar defaults.</i>
 </td>
   </tr>
 
