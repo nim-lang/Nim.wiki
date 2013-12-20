@@ -32,6 +32,25 @@ Note: Code examples are not exactly one-to-one, there may be subtle differences 
   <tr>
 <td>
 ```C
+int x;
+int y = 2;
+```
+</td>
+<td>
+```Nimrod
+var x : int
+var y1 : int = 2
+var y2 = 2
+let z = 2
+```
+</td>
+<td><b>Define variable</b>. y2 uses type inference. z is single-assignment.</i>
+</td>
+  </tr>
+
+  <tr>
+<td>
+```C
 9 % 8  // 1
 -9 % 8 // -1
 (unsigned)(-9) % (unsigned)(8) // 7
