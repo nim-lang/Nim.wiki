@@ -7,6 +7,7 @@ Welcome to the Nimrod Programming Language wiki!
 * [[Tutorial|http://nimrod-code.org/tut1.html]]
 * [[Editor support|Editor-support]]
 * [[Unofficial FAQ|Unofficial-faq]]
+* [[Nimrod for C programmers|Nimrod-for-C-programmers]]
 
 ## More information
 
