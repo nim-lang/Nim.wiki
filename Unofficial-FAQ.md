@@ -37,4 +37,5 @@ You can find examples in the [examples/](https://github.com/Araq/Nimrod/tree/mas
 
 # Why are unsigned types discouraged?
 
-http://critical.eschertech.com/2010/04/07/danger-unsigned-types-used-here/
+* http://critical.eschertech.com/2010/04/07/danger-unsigned-types-used-here/
+* http://forum.nimrod-lang.org/t/313#1631
