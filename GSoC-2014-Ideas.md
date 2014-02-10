@@ -1,6 +1,5 @@
 # Introduction
-Below is a list of project ideas for the 2014 GSoC Application for Nimrod
-...
+Below is a list of project ideas for the 2014 GSoC Application for Nimrod. You will need to spend a considerable amount of time experimenting with the Nimrod programming language before you attempt these projects.
 
 # Projects
 
