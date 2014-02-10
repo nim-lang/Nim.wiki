@@ -1,5 +1,5 @@
 # Introduction
-
+Below is a list of project ideas for the 2014 GSoC Application for Nimrod
 ...
 
 # Projects
