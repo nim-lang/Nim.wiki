@@ -23,6 +23,7 @@ Below is a list of project ideas for the 2014 GSoC Application for Nimrod
 **Enhance and expand standard library documentation**
   * Ensure that documentation exists for all public methods and modules
   * Create and design new CSS and HTML layouts for the documentation, to better fit with the main website
+  * Draw a penis
   * Add search capabilities to the documentation
 
 ## Tools & Infrastructure
