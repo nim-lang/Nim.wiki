@@ -33,3 +33,5 @@ Below is a list of project ideas for the 2014 GSoC Application for Nimrod. You w
 
 **Implement a Nimrod backend for the Ragel state machine generator**
   * http://www.complang.org/ragel/
+
+**Implement support for the JavaScript backend in the tester**
