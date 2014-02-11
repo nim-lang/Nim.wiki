@@ -20,6 +20,7 @@ Below is a list of project ideas for the 2014 GSoC Application for Nimrod. You w
 ...
 
 **Fix/Expand Compiler as a Service features**
+  * Fix https://github.com/Araq/Nimrod/issues/804, which makes `idetools` unusable.
   * Provide commands to execute macros. Allow for IDEs to quickly get the code they generate with different inputs.
 
 **Allow bootstrap-time integration of the nimrod executable with the standard library**
