@@ -16,9 +16,15 @@ Below is a list of project ideas for [GSoC](https://www.google-melange.com/gsoc/
   * Deleting a coroutine needs to unregister the stack to the GC.
   * Builtin 'yld' must save the current stack pointer so that the GC knows which part of the stack is really in use.
 
+**Difficulty:** Hard
+
 **Mentor:** Araq ([@Araq](http://github.com/Araq))
 
 #### Add a code generator for OpenCL
+
+**Difficulty:** Hard
+
+**Mentor:** Araq ([@Araq](http://github.com/Araq))
 
 #### Fix bugs with iterators/generics
 ...
@@ -33,6 +39,8 @@ Below is a list of project ideas for [GSoC](https://www.google-melange.com/gsoc/
 
 **Bonus points:** Implement "Compiler as a Service" support to major IDEs/text editors such as Light Table, Sublime Text, or Visual Studio.
 
+**Difficulty:** Medium
+
 **Mentor:** zahary ([@zah](http://github.com/zah))
 
 #### Allow bootstrap-time integration of the Nimrod executable with the standard library
@@ -40,6 +48,8 @@ Below is a list of project ideas for [GSoC](https://www.google-melange.com/gsoc/
 
 **Description**:
   * Allow the nimrod bootstrap process to integrate the nimrod standard library source code and other associated resources into the nimrod binary, to be used by the nimrod binary when compiling source code. The included library modules should be overridable, either by a switch passed to the nimrod executable, or by placing an actual library file in a pre-determined path.
+
+**Difficulty:** Hard
 
 **Mentor:** zahary ([@zah](http://github.com/zah))
 
@@ -52,6 +62,8 @@ Below is a list of project ideas for [GSoC](https://www.google-melange.com/gsoc/
 
 The Nimrod standard library currently lacks a YAML parsing module. This task requires you to read the YAML specification and to create a module which will be able to parse YAML data into an AST. Subsequently the parser can be used to create a high-level API to access the data.
 
+**Difficulty:** Medium
+
 **Mentor:** Araq ([@Araq](http://github.com/Araq))
 
 #### Enhance the filesystem monitoring module "fsmonitor.nim"
@@ -62,13 +74,18 @@ The Nimrod standard library currently lacks a YAML parsing module. This task req
   * Revise the fsmonitor module api to decouple Unix/Linux file handle paradigms (such as using the poll method in in the sockets module) from the api, allowing easier implementations of multiple native backends.
   * Integrate the fsmonitor module's polling mechanism into the new asynchronous io modules.
 
+**Difficulty:** Easy
+
 **Mentor:** dom96 ([@dom96](http://github.com/dom96))
 
 #### Add a cross-platform stat()-like procedure to the operating system module "os.nim"
 **Skill Requirements:** Knowledge of file system api's for Linux, MacOSX, or Microsoft Windows.
 
 **Description:**
-  * Implement a procedure which uses native stat-like calls on Linux, Mac, Windows, and other operating systems to gather detailed information about specific file system objects. Allow the bypassing of symlinks and hardlinks, where possible.
+  * Implement a procedure which uses native stat-like calls on Linux, Mac, Windows, and other operating systems to gather detailed information about specific file system objects. Allow the bypassing of symlinks 
+and hardlinks, where possible.
+
+**Difficulty:** Easy
 
 **Mentor:** dom96 ([@dom96](http://github.com/dom96))
 
@@ -80,6 +97,8 @@ The Nimrod standard library currently lacks a YAML parsing module. This task req
   * Create and design new CSS and HTML layouts for the documentation, to better fit with the main website.
   * Add search capabilities to the online documentation.
 
+**Difficulty:** Medium
+
 **Mentor:** zahary ([@zah](http://github.com/zah))
 
 #### Add documentation to the nimrod compiler internals
@@ -87,6 +106,8 @@ The Nimrod standard library currently lacks a YAML parsing module. This task req
 
 **Description:**
   * Add comments to the compiler internals, documenting the various mechansisms and mechanics the compiler uses to analyze and transform nimrod code to the code of the specified backend.
+
+**Difficulty:** Medium
 
 **Mentor:** Araq ([@Araq](http://github.com/Araq))
 
@@ -97,6 +118,8 @@ The Nimrod standard library currently lacks a YAML parsing module. This task req
   * Fix limitations to do with time intervals, specifically subtracting a TTimeInterval from a TTimeInfo.
   * Provide a ``$`` for TTimeInterval. Goal is to be able to get timing info like "5 minutes ago".
 
+**Difficulty:** Easy
+
 **Mentor:** dom96 ([@dom96](http://github.com/dom96))
 
 #### Add an implementation of the ISAAC psuedorandom number generator
@@ -104,6 +127,8 @@ The Nimrod standard library currently lacks a YAML parsing module. This task req
 
 **Description:**
   * Create a pure-nimrod implementation of the [[ISAAC Random Number Generator|http://burtleburtle.net/bob/rand/isaacafa.html]] .
+
+**Difficulty:** Medium
 
 **Mentor:** Araq ([@Araq](http://github.com/Araq)), dom96 ([@dom96](http://github.com/dom96))
 
@@ -116,6 +141,8 @@ The Nimrod standard library currently lacks a YAML parsing module. This task req
 
 **Bonus points:** Write high-level bindings which provide an idiomatic Nimrod API on top of the wrapper.
 
+**Difficulty:** Medium
+
 **Mentor:** Araq ([@Araq](http://github.com/Araq))
 
 #### Wrap and test GTK3
@@ -127,6 +154,8 @@ The Nimrod standard library currently lacks a YAML parsing module. This task req
 
 **Bonus Points:** Write high-level bindings which provide an idiomatic Nimrod API on top of the wrapper.
 
+**Difficulty:** Medium
+
 **Mentor:** dom96 ([@dom96](http://github.com/dom96))
 
 ## Tools & Infrastructure
@@ -135,6 +164,8 @@ The Nimrod standard library currently lacks a YAML parsing module. This task req
 
 **Description**:
   * Reduce the number of assumptions the nimrod builder makes about its host system, in order to reduce configuration restrictions. Assumptions include location and usage of external tools, such as git.
+
+**Difficulty:** Medium
 
 **Mentor:** dom96 ([@dom96](http://github.com/dom96))
 
