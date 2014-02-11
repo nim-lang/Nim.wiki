@@ -27,7 +27,7 @@ _Skill Requirements: Command line argument parsing, minimal knowledge of compile
   * Provide commands to execute macros. Allow IDEs to quickly get the code macros generate with different inputs.
   * Allow the compiler to either track more than one project at a time, or not track any project at all.
 
-_Bonus points: Implement "Compiler as a Service" support to major IDEs/text editors such as Light Table, Sublime Text, or Visual Studio.
+_Bonus points: Implement "Compiler as a Service" support to major IDEs/text editors such as Light Table, Sublime Text, or Visual Studio._
 
 #### Allow bootstrap-time integration of the Nimrod executable with the standard library
 _Skill Requirements: Knowledge of file system api's, knowledge of compiler internals and theory_
