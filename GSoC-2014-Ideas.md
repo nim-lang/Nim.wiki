@@ -21,7 +21,8 @@ Below is a list of project ideas for [GSoC](https://www.google-melange.com/gsoc/
 **Mentor:** Araq ([@Araq](http://github.com/Araq))
 
 #### Add a code generator for OpenCL
-
+  **Skill Requirements:** Good OpenCL knowledge, knowledge of the compiler internals, basics of type theory.
+ 
 **Difficulty:** Hard
 
 **Mentor:** Araq ([@Araq](http://github.com/Araq))
