@@ -20,3 +20,7 @@ Welcome to the Nimrod Programming Language wiki!
 
 * #nimrod on [[Freenode|http://freenode.net]]
 * [Nimrod Forum](http://forum.nimrod-code.org/)
+
+## Special Events
+
+* [[GSoC 2014 Ideas|GSoC-2014-Ideas]]
