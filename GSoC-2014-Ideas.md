@@ -70,6 +70,8 @@ The Nimrod standard library currently lacks a YAML parsing module. This task req
 **Description:**
   * Implement a procedure which uses native stat-like calls on Linux, Mac, Windows, and other operating systems to gather detailed information about specific file system objects. Allow the bypassing of symlinks and hardlinks, where possible.
 
+**Mentor:** dom96 ([@dom96](http://github.com/dom96))
+
 #### Enhance and expand standard library documentation
 **Skill Requirements:** Basic writing and documentation skills, web design and infrastructure setup.
 
