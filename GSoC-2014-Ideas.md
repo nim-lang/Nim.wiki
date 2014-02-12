@@ -127,6 +127,7 @@ ___
   * Ensure that documentation exists for all public methods and modules.
   * Create and design new CSS and HTML layouts for the documentation, to better fit with the main website.
   * Add search capabilities to the online documentation.
+  * Add code examples to all modules and to a procedures (where appropriate).
 
 **Difficulty:** Medium
 
