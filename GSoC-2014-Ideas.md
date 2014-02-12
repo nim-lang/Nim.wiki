@@ -131,7 +131,7 @@ ___
 
 **Difficulty:** Medium
 
-**Mentor:** zahary ([@zah](http://github.com/zah)), dom96 ([@dom96](http://github.com/dom96))
+**Mentor:** zahary ([@zah](http://github.com/zah))
 
 ___
 #### Add documentation to the Nimrod compiler internals
@@ -165,7 +165,7 @@ ___
 
 **Difficulty:** Medium
 
-**Mentor:** Araq ([@Araq](http://github.com/Araq)), dom96 ([@dom96](http://github.com/dom96))
+**Mentor:** Araq ([@Araq](http://github.com/Araq))
 
 ___
 #### Wrap and test the Qt framework
@@ -179,8 +179,7 @@ ___
 
 **Difficulty:** Medium
 
-**Mentor:** Araq ([@Araq](http://github.com/Araq)), dom96 ([@dom96](http://github.com/dom96))
-
+**Mentor:** Araq ([@Araq](http://github.com/Araq)), zahary ([@zah](http://github.com/zah))
 ___
 #### Wrap and test GTK3
 **Skill Requirements:** Knowledge of C. Experience with the GTK+ is desirable.
