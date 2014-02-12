@@ -208,6 +208,7 @@ ___
 
 **Mentor:** dom96 ([@dom96](http://github.com/dom96))
 
+___
 #### Babel
 **Skill Requirements**: Knowledge of Git and other version control systems.
 
