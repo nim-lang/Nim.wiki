@@ -222,6 +222,8 @@ Babel is the Nimrod package manager. It is currently very basic and some importa
   * Automate the package submission process.
   * Expand the babel tester to test more dependency scenarios.
 
+**Difficulty:** Medium
+
 **Mentor:** dom96 ([@dom96](http://github.com/dom96))
 ___
 #### Implement re2nim, a lexer generator for nimrod
