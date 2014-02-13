@@ -1,7 +1,7 @@
 # Introduction
 Below is a list of project ideas for [GSoC](https://www.google-melange.com/gsoc/homepage/google/gsoc2014) 2014. All these projects require familiarity with the Nimrod programming, or at minimum, experience with similar programming languages such as C, C#, Java, Python, etc.
 
-**Note** - Any ideas to be added to this page must be placed in a relevant category, have a title, a line stating needed/preferred skills for the idea, and a summary of what the idea is.
+**Note** - If wishing to add a new project to this page please take a look at the template at the bottom of this page.
 
 # Projects
 
@@ -262,3 +262,19 @@ ___
 **Difficulty:** Medium
 
 **Mentor:** zahary ([@zah](http://github.com/zah))
+
+# Template
+
+#### Short description
+
+**Desirable skills:** list of desirable skills
+
+**Description:**
+
+Description of the tasks involved.
+
+**Difficulty:** Easy/Medium/Hard
+
+**Mentor:** Potential mentor(s)
+
+___
