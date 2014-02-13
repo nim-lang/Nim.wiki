@@ -79,6 +79,9 @@ Nimrod's Compiler as a Service feature allows IDEs to query the compiler for thi
 Tasks:
   * Fix https://github.com/Araq/Nimrod/issues/804, which makes `idetools` unusable.
   * Provide commands to execute macros. Allow IDEs to quickly get the code macros generate with different inputs.
+  * Provide a mechanism to track a dirty file without saving it to disk.
+  * Provide better diagnostic messages for invalid commands.
+  * Add commands to retrieve information about project layout and compilation settings.
 
 **Bonus points:** Implement "Compiler as a Service" support to major IDEs/text editors such as Light Table, Sublime Text, or Visual Studio.
 
