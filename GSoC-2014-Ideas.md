@@ -1,7 +1,9 @@
 # Introduction
 Below is a list of project ideas for [GSoC](https://www.google-melange.com/gsoc/homepage/google/gsoc2014) 2014. All these projects require familiarity with the Nimrod programming, or at minimum, experience with similar programming languages such as C, C#, Java, Python, etc.
 
-**Note** - If wishing to add a new project to this page please take a look at the template at the bottom of this page.
+We encourage you to join the #nimrod IRC channel on Freenode to discuss these projects with the community and our mentors. You may also join our [Forum](http://forum.nimrod-lang.org) to ask questions there.
+
+The following list of projects are just some ideas that the community and the developers have come up with. You will be contributing to a programming language so there is a lot of flexibility when it comes to the projects that you can work on, this list is certainly not comprehensive so we are happy to hear any suggestions that you may have.
 
 # Projects
 
@@ -264,6 +266,8 @@ ___
 **Mentor:** zahary ([@zah](http://github.com/zah))
 
 # Template
+
+The following is a rough template that each proposal shall use.
 
 #### Short description
 
