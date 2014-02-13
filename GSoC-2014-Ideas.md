@@ -8,7 +8,7 @@ Below is a list of project ideas for [GSoC](https://www.google-melange.com/gsoc/
 ## Nimrod Compiler
 #### Add support for full coroutines
 
-**Desirable skills:** Experience with coroutines
+**Desirable skills:** Knowledge of coroutines
 
 **Description:**
 
