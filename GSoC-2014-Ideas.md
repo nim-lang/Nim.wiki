@@ -10,7 +10,7 @@ The following list of projects are just some ideas that the community and the de
 ## Nimrod Compiler
 #### Add support for full coroutines
 
-**Desirable skills:** Knowledge of coroutines
+**Desirable skills:** Knowledge of coroutines, C and Assembler.
 
 **Description:**
 
