@@ -305,7 +305,7 @@ We also currently lack a website which tracks packages similar to Hackage or npm
 **Mentor:** dom96 ([@dom96](http://github.com/dom96))
 
 ___
-#### improve the automation of low-level C bindings
+#### Improve the automation of low-level C bindings
 
 **Desirable skills:** Knowledge of C
 
