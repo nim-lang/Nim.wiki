@@ -54,4 +54,13 @@ Don't use this if possible, [nimrod idetools](http://build.nimrod-code.org/docs/
 https://github.com/exhu/nimrod-misc/tree/master/jedit
 
 ### Sublime
-https://github.com/leonardoce/nimrod-sublime
+* https://github.com/Varriount/NimLime
+
+  **NimLime** is a Sublime Text plugin that supports:
+    * Syntax highlighting
+    * Go to definition
+    * Error checking and highlighting through the compiler
+    * Completion suggestions though the compiler
+    * Babel package manager interaction
+
+* https://github.com/leonardoce/nimrod-sublime
