@@ -29,6 +29,9 @@ https://github.com/nimrod-code/Aporia/
 ### LightTable
 https://github.com/zah/nimrod.lt/
 
+### Atom
+https://github.com/zah/nimrod.atom/
+
 ### Gedit/Other GtkSourceView editors
 There is a .lang file for gedit [here](https://github.com/nimrod-code/Aporia/blob/master/share/gtksourceview-2.0/language-specs/nimrod.lang)
 
