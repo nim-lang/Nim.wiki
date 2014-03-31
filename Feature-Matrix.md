@@ -130,7 +130,11 @@
 
 </tr>
 
-
+<tr>
+  <td>asFunc pragma</td>
+  <td>0.9.8</td>
+  <td>provides a nice bridge from 'var T' to 'returns T'; can be entirely implemented as a macro with the upcoming types API
+</tr>
 
 <tr>
   <td>prevent object branch transitions from low(selector)</td>
