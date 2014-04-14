@@ -21,3 +21,5 @@ proc `[]`[T](x: int, args: varargs[T, `$`]) =
 
 1[1, "x", 3]
 ```
+
+The `` `[]` `` should only be red.
