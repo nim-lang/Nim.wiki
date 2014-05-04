@@ -151,9 +151,9 @@ let z = 2
 <pre>
 char* s = "Hello World.";
 char s0 = s[0]; // 'H'
-char *t = s; // Pointer to s
+char *t = s; // Ptr to s
 s[11] = '!';
-// s and t both "Hello World!"
+// s, t == "Hello World!"
 </pre>
 </td>
 <td>
