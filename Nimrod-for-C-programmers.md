@@ -194,7 +194,8 @@ echo "byte ", $int(a),
 <pre>
 9 % 8  // 1
 -9 % 8 // -1
-(unsigned)(-9) % (unsigned)(8) // 7
+(unsigned)(-9) % 
+   (unsigned)(8) // 7
 </pre>
 </td>
 <td>
