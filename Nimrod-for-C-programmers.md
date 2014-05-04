@@ -218,7 +218,8 @@ int x = foobar() ? 42 : 0;
 </td>
 <td>
 <pre>
-var x = if foobar(): 42 else: 0
+var x = if foobar(): 42 
+               else: 0
 </pre>
 </td>
 <td>
