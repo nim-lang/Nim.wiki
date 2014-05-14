@@ -10,7 +10,7 @@ proposal aims to list a series of guidelines that the standard library should
 follow. Note that these are *guidelines* only. The nature of Nimrod being
 as flexible as it is, there will be parts of this style guide that don't make
 sense in certain contexts. Furthermore, just as 
-(Python's style guide)[http://legacy.python.org/dev/peps/pep-0008/] changes
+[Python's style guide](http://legacy.python.org/dev/peps/pep-0008/) changes
 over time, this style guide will too.
 
 Style Guidelines
