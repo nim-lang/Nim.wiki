@@ -124,7 +124,7 @@ General
   
   ```nimrod
   type
-    WORDBOOL*   = int16  # XXX: not a bool
+    WORDBOOL*   = int16
     CALTYPE*    = int
     CALID*      = int
     CCHAR*      = char
@@ -140,7 +140,7 @@ General
   Correct:
   ```nimrod
   type
-    WORDBOOL* = int16  # XXX: not a bool
+    WORDBOOL* = int16
     CALTYPE* = int
     CALID* = int
     CCHAR* = char
