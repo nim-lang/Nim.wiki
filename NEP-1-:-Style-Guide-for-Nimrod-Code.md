@@ -119,3 +119,36 @@ General
   necessarily because such a alignment is bad, but because of the varying
   support editors have for auto-alignment of text, and the fact that manual
   alignment and re-alignment can be quite time consuming.
+  
+  Incorrect:
+  
+  ```nimrod
+  type
+    WORDBOOL*   = int16  # XXX: not a bool
+    CALTYPE*    = int
+    CALID*      = int
+    CCHAR*      = char
+    TCOLORREF*  = COLORREF
+    WINT*       = int32
+    PINTEGER*   = ptr int32
+    PBOOL*      = ptr WINBOOL
+    LONGLONG*   = int64
+    PLONGLONG*  = ptr LONGLONG
+    LPLONGLONG* = ptr LONGLONG
+  ```
+
+  Correct:
+  ```nimrod
+  type
+    WORDBOOL* = int16  # XXX: not a bool
+    CALTYPE* = int
+    CALID* = int
+    CCHAR* = char
+    TCOLORREF* = COLORREF
+    WINT* = int32
+    PINTEGER* = ptr int32
+    PBOOL* = ptr WINBOOL
+    LONGLONG* = int64
+    PLONGLONG* = ptr LONGLONG
+    LPLONGLONG* = ptr LONGLONG
+  ```
