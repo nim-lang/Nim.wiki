@@ -84,8 +84,8 @@ General
   type declarations in order to distinguish between the heading of a
   procedure and its body.
   ```nimrod
-  proc lotsOfArguments(argOne: string, argTwo: int, argThree:float
-                       argFour: proc(), argFive:bool): int
+  proc lotsOfArguments(argOne: string, argTwo: int, argThree: float
+                       argFour: proc(), argFive: bool): int
   ```
 
 - Multi-line procedure calls should either have one argument per line 
