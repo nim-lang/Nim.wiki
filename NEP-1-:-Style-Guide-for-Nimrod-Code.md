@@ -1,7 +1,7 @@
 Nimrod Enhancement Proposal #1 - Standard Library Style Guide
 <style>
   .bottom-three {
-     margin-bottom: 3cm;
+     margin-bottom: 10cm;
   }
 </style>
 
