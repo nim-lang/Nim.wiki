@@ -21,7 +21,9 @@ Spacing and Whitespace Conventions
 - Lines should be no longer than 80 characters. Limiting the amount of
   information present on each line makes for more readable code - the reader
   has smaller chunks to process.
-<br>
+
+---------
+
 - 2 spaces should be used for indentation of blocks; tabstops are not allowed
   (the compiler enforces this). Using spaces means that the appearance of
   code is more consistant across editors. Unlike spaces, tabstop width varies
