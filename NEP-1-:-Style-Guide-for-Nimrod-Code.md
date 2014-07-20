@@ -38,7 +38,8 @@ Spacing and Whitespace Conventions
   code diffs.
 
     ```nimrod
-    # This is bad, as the next time someone comes to edit this code block, they
+    # This is bad, as the next time someone comes
+    # to edit this code block, they
     # must re-align all the assignments again:
     type
       WordBool*    = int16
