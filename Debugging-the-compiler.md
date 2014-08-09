@@ -7,5 +7,5 @@ echo symbol.name.s
 debug(symbol)
 echo renderTree(someNode, {renderIds})  # pretty prints the nimrod ast, but annotates symbol IDs
 if n.info ?? "temp.nim":  echo renderTree(n)  # only output when it comes from "temp.nim"
-if n.info ?? "temp.nim":  writeStackTrace()  # why the fuck does it process temp.nim here?
+if n.info ?? "temp.nim":  writeStackTrace()  # why does it process temp.nim here?
 ```
