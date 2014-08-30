@@ -94,6 +94,7 @@ be changed in the future.
       pcFile
       pcLinkToFile
     ```
+  Non-pure enum values should use pascalCase whereas pure enum values should use CamelCase.
 
 <br></br>
 ### Coding Conventions ###
