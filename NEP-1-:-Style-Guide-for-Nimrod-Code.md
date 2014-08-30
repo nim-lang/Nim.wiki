@@ -58,9 +58,11 @@ convention. Such style remains in place purely for legacy reasons, and will
 be changed in the future.
 
 - Type identifiers should be in CamelCase. All other identifiers should be in
-  pascalCase. 
+  pascalCase with the exception of constants which **may** use CamelCase but 
+  are not required to.
     ```nimrod
     const aConstant = 42
+    const FOO_BAR = 4.2
 
     var aVariable = "Meep"
 
