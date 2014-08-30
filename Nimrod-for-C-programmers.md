@@ -149,7 +149,7 @@ let z = 2
   <tr>
 <td>
 <pre>
-char* s = "Hello World.";
+char s[] = "Hello World.";
 char s0 = s[0]; // 'H'
 char *t = s; // Ptr to s
 s[11] = '!';
