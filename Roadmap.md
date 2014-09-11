@@ -49,7 +49,7 @@
 
 <tr>
   <td>pragmas are not supported for 'bindSym'</td>
-  <td>0.9.6</td>
+  <td>0.9.8</td>
   <td>this makes clean macros impossible to write when it comes to pragmas</td>
 </tr>
 
