@@ -13,7 +13,7 @@ Welcome to the Nimrod Programming Language wiki!
 
 * [[Feature Requests|Feature-suggestions]]
 * [[Community Projects|Community-Projects]]
-* [[Coding Guidelines|Coding Guidelines]]
+* [[Coding Guidelines|NEP 1 : Style Guide for Nimrod Code]]
 * [[Tips and Tricks|Tips-and-Tricks]]
 
 ## Getting Help
