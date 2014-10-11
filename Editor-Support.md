@@ -3,7 +3,7 @@ If you add more editor support, don't forget to add it to the [FAQ](https://gith
 The following editors have some Nimrod support:
 
 ### Emacs
-* https://github.com/Tass/nimrod-mode (requires emacs 24)
+* https://github.com/reactormonk/nimrod-mode (requires emacs 24)
 * https://github.com/eegg/nimrod-mode (works with emacs 23 too, as of 2014-02-15)
 
 ### Vim
@@ -23,7 +23,8 @@ Recent versions of Scite have out-of-the-box support for Nimrod. For older versi
 http://scintilla.hg.sourceforge.net/hgweb/scintilla/scite/raw-file/0d8c2122d6f8/src/nimrod.properties
 
 ### Aporia
-Aporia is a Nimrod IDE written in Nimrod. <br />
+Aporia is a Nimrod IDE written in Nimrod.
+
 https://github.com/nimrod-code/Aporia/
 
 ### LightTable
