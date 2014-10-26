@@ -1,6 +1,8 @@
 Official branches
 =================
 
+**The information in this document is outdated.**
+
 **This is a Work In Progress. Discuss on the IRC channel**.
 
 There are two official branches: *stable* and *devel*. The *stable* branch is
