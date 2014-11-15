@@ -1,8 +1,8 @@
-Welcome to the Nimrod Programming Language wiki!
+Welcome to the Nim Programming Language wiki!
 
 ## Getting Started
 
-* [[Getting started|Getting-Started]] with instructions for bootstrapping and installing Babel.
+* [[Getting started|Getting-Started]] with instructions for bootstrapping and installing Nimble.
 * [[Bootstrapping|https://github.com/Araq/Nimrod#compiling]]
 * [[Tutorial|http://nimrod-code.org/tut1.html]]
 * [[Editor support|Editor-support]]
