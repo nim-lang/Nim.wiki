@@ -72,3 +72,7 @@ https://github.com/exhu/nimrod-misc/tree/master/jedit
     * Babel package manager interaction
 
 * https://github.com/leonardoce/nimrod-sublime
+
+### Kate
+
+Syntax highlighting https://github.com/gmpreussner/kate-highlight-definitions
