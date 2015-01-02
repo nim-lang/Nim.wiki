@@ -3,8 +3,8 @@ Welcome to the Nim Programming Language wiki!
 ## Getting Started
 
 * [[Getting started|Getting-Started]] with instructions for bootstrapping and installing Nimble.
-* [[Bootstrapping|https://github.com/Araq/Nimrod#compiling]]
-* [[Tutorial|http://nimrod-code.org/tut1.html]]
+* [[Bootstrapping|https://github.com/Araq/Nim#compiling]]
+* [[Tutorial|http://nim-lang.org/tut1.html]]
 * [[Editor support|Editor-support]]
 * [[Unofficial FAQ|Unofficial-faq]]
 * [[Nim for C programmers|Nim-for-C-programmers]]
@@ -18,8 +18,8 @@ Welcome to the Nim Programming Language wiki!
 
 ## Getting Help
 
-* #nimrod on [[Freenode|http://freenode.net]]
-* [Nimrod Forum](http://forum.nimrod-code.org/)
+* #nim on [[Freenode|http://freenode.net]]
+* [Nimr Forum](http://forum.nim-lang.org)
 
 ## Special Events
 
