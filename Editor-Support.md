@@ -79,3 +79,7 @@ Syntax highlighting:
 
 https://github.com/PhilipWitte/NimKate  
 https://github.com/gmpreussner/kate-highlight-definitions
+
+### TextMate
+
+Available from the bundle installer in preferences ([repository](https://github.com/textmate/nim.tmbundle)).
