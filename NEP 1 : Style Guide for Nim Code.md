@@ -1,4 +1,4 @@
-#Nim Enhancement Proposal #1 - Standard Library Style Guide
+Nim Enhancement Proposal #1 - Standard Library Style Guide
 
 Abstract
 ========
