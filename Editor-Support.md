@@ -78,7 +78,6 @@ https://github.com/exhu/nimrod-misc/tree/master/jedit
 Syntax highlighting:
 
 https://github.com/PhilipWitte/NimKate  
-https://github.com/gmpreussner/kate-highlight-definitions
 
 ### TextMate
 
