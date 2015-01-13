@@ -1,3 +1,8 @@
+## Hardware
+
+* 3Dconnexion https://github.com/nimious/io-spacenav (using libspacenav)
+* Oculus VR https://github.com/nimious/io-oculus
+
 ## IDEs/Text Editors
 
 * Aporia https://github.com/nimrod-code/Aporia
