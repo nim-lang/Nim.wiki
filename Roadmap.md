@@ -7,6 +7,12 @@
 </tr>
 
 <tr>
+  <td>Automatic dereference in more contexts</td>
+  <td>implemented but needs to be activated via the .experimental switch</td>
+  <td>a.f() and f(a) are rewritten to f(a[]) if overloading resolution fails completely. This rewrite is only performed for the first argument</td>
+</tr>
+
+<tr>
   <td>Implement static[T] properly</td>
   <td>for version 1.0</td>
   <td>The implementation has lots of issues, but what's worse the spec is not nearly clear enough and seems to conflate 2 different ideas.</td>
@@ -16,12 +22,6 @@
   <td>Support overloading of the assignment operator</td>
   <td>for version 1.0</td>
   <td>like <tt class="docutils literal"><span class="pre">fields</span></tt> and destructors an assignment operator needs to be lifted</td>
-</tr>
-
-<tr>
-  <td>Automatic dereference in more contexts</td>
-  <td>might make into 1.0</td>
-  <td>important to be able to write more generic containers easily; current plan is rewrite a.f() to f(a[]) but not in further contexts</td>
 </tr>
 
 <tr>
