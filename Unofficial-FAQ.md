@@ -5,7 +5,6 @@ If you are looking for the official FAQ then you can find it [here](http://nim-l
 For beginners I suggest to implement missing parts of the standard library or some other more specialized libraries:
 
 * locale support
-* bignums
 * a lean GUI library
 * libraries for scientific computing
 * libraries that deal with multi-media
