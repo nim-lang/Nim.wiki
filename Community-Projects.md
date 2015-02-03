@@ -37,6 +37,6 @@
 * https://github.com/fowlmouth/nimlibs
 * https://github.com/Schala/nimrod-modules
 * Nake https://github.com/fowlmouth/nake
-* ANSI terminal color library for the Nimrod programming language https://github.com/eegg/nimrod-termcolor
+* ANSI terminal color library for the Nim programming language https://github.com/eegg/nimrod-termcolor
 * Command line parsing module https://github.com/gradha/argument_parser
 * https://github.com/def-/nim-unsorted
