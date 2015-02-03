@@ -86,7 +86,7 @@ with learning about Nim compiler internals.
 
 **Mentor:** def- ([@def-](http://github.com/def-)), ?
 
-## Libraries
+## Standard Library
 
 #### Enhance and expand standard library documentation
 **Desirable skills:** Basic writing and documentation skills, webdesign and infrastructure setup.
@@ -169,7 +169,7 @@ make a great language for this use.
 
 **Mentor:** def- ([@def-](http://github.com/def-))
 
-## Tooling
+## Tools & Infrastructure
 
 #### nimfmt: Automatically format Nim code
 
