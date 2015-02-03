@@ -129,7 +129,7 @@ Some research is also required in this task. Other languages should be looked at
 
 **Bonus Points**: Ensure that the times module works with the JavaScript backend.
 
-**Difficulty:** Easy
+**Difficulty:** Medium
 
 **Mentor:** def- ([@def-](http://github.com/def-))
 
