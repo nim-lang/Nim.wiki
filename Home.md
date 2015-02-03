@@ -19,7 +19,7 @@ Welcome to the Nim Programming Language wiki!
 ## Getting Help
 
 * #nim on [[Freenode|http://freenode.net]]
-* [Nimr Forum](http://forum.nim-lang.org)
+* [Nim Forum](http://forum.nim-lang.org)
 
 ## Special Events
 
