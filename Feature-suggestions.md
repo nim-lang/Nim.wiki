@@ -44,3 +44,5 @@ would initialize all elements of x to -1
 - introspection like python's dir()
 
 - scoped imports, like D, Ada, and Ocaml
+
+- Nim documentation provided as .epub (tutorials + manual)
