@@ -27,6 +27,6 @@ when isMainModule:
 * Do it when you compile: `$ nim c -d:useSomeFeature myApp`
 * Put it in the local `nim.cfg` file `define:useSomeFeature`
 
-## How do I echo in a ``{.noSideEffects.}`` proc?
+## How do I echo in a ``{.noSideEffect.}`` proc?
 
 You can use ``debugEcho`` for this.
