@@ -37,7 +37,7 @@ provides configuration for the code generator and implements the logic of the ga
 
 **Difficulty:** Medium to Hard
 
-**Mentor:** zahary ([@zah](http://github.com/zah)), ?
+**Mentor:** zahary ([@zah](http://github.com/zah))
 
 ___
 #### Add a code generator for OpenCL
@@ -84,7 +84,7 @@ with learning about Nim compiler internals.
 
 **Difficulty:** Medium
 
-**Mentor:** def- ([@def-](http://github.com/def-)), Araq ([@Araq](https://github.com/Araq))
+**Mentor:** Araq ([@Araq](https://github.com/Araq)), def- ([@def-](http://github.com/def-))
 
 ## Standard Library
 
@@ -165,7 +165,7 @@ for big projects.
 
 **Difficulty:** Medium to Hard
 
-**Mentor:** def- ([@def-](http://github.com/def-)), Araq ([@Araq](https://github.com/Araq))
+**Mentor:** Araq ([@Araq](https://github.com/Araq)), def- ([@def-](http://github.com/def-))
 
 ___
 #### c2nim: Improve the automation of low-level C bindings
@@ -193,7 +193,7 @@ or:
 
 **Difficulty:** Medium
 
-**Mentor:** def- ([@def-](http://github.com/def-)), Araq ([@Araq](https://github.com/Araq))
+**Mentor:** Araq ([@Araq](https://github.com/Araq)), def- ([@def-](http://github.com/def-))
 
 
 # Project spec
