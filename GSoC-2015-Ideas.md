@@ -42,6 +42,7 @@ TinyCC is well suited for this as it can execute C code very quickly.
 
 **Mentor:** def- ([@def-](http://github.com/def-)), Araq ([@Araq](https://github.com/Araq))
 
+___
 #### Create an online compiler for Nim
 
 **Desirable skills:**
@@ -64,8 +65,6 @@ any Nim code they want and use common libraries.
 **Difficulty:** Easy to Medium
 
 **Mentor:** def- ([@def-](http://github.com/def-))
-
-___
 
 ___
 #### Make Nim a viable research platform for Garbage Collection algorithms
