@@ -208,7 +208,7 @@ for big projects.
 
   * Write a `nimfmt` tool
 
-**Difficulty:** Medium to Hard
+**Difficulty:** Medium
 
 **Mentor:** Araq ([@Araq](https://github.com/Araq)), def- ([@def-](http://github.com/def-))
 
