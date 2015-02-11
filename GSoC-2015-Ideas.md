@@ -33,6 +33,7 @@ TinyCC is well suited for this as it can execute C code very quickly.
 
 **Tasks:**
   * Add a simple TinyCC based REPL for Nim.
+  * Ensure that global state (that is: state stored in global variables) is kept during recompilations of the generated C code. This means the C codegen needs to emit some kind of getters and setters for global variable access.
   * Make sure common Nim code works as well as importing C based libraries
   * Investigate how to reduce the overhead to improve performance
 
