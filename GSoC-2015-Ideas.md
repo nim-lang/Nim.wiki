@@ -248,7 +248,7 @@ or:
 **Mentor:** Araq ([@Araq](https://github.com/Araq)), def- ([@def-](http://github.com/def-))
 
 ___
-#### Implement re2nim, a lexer generator for nimrod
+#### Implement re2nim, a lexer generator for Nim
 
 **Description:**
 
