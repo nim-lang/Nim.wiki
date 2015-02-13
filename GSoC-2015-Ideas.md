@@ -109,6 +109,7 @@ with learning about Nim compiler internals.
 
 **Bonus points:**
   * Speed up the JavaScript backend by targetting `asm.js`
+  * Write a library for communication between client-side Nim (compiled to JavaScript) and server-side Nim (compile to C).
 
 **Difficulty:** Medium
 
