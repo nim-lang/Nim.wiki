@@ -1,6 +1,6 @@
 - Hateful or hurtful remarks are not allowed.
 - Assume good intentions - the other person isn't being deliberate obtuse, they genuinely don't understand.
-- Spamming (commercial advertisement) and trolling/flaming/baiting (posting provocative statements to irritate people or start a pointless argument) is unacceptable.
+- Spamming (commercial advertisement) and trolling/flaming/baiting (posting provocative statements to irritate people or start pointless arguments) is unacceptable.
 
 ---
 
