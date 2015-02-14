@@ -5,7 +5,7 @@
 ---
 
 - You will receive a warning. What happens next is at the op's discretion.
-- Disputes with an op's actions can be raised in a private message with that or another op.
+- Disputes with an op's actions can be raised in a private message with that or another op, not in the public channel.
 
 ---
 
