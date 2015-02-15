@@ -1,6 +1,3 @@
-GSoC 2015: Organization Application
-================================
-
 Organization administrators
   - Dennis Felsing
   - Andreas Rumpf
