@@ -27,7 +27,7 @@ Why is your organization applying to participate in Google Summer of Code 2015? 
 How many potential mentors do you have for this year's program? What criteria did you use to select them?
   3 mentors.
 
-  We picked motivated mentors with experience and a deep insight into Nim and their respective GSoC ideas. As the main mentor I have many years of experience teaching and tutoring university students in many programming and compuer science subjects.
+  We picked motivated mentors with experience and a deep insight into Nim and their respective GSoC ideas. As the main mentor I have many years of experience teaching and tutoring university students in many programming and computer science subjects.
 
 What is your plan for dealing with disappearing students?
   This should be avoided from the start by explaining to the student thoroughly and making sure that the student understands what to do.
