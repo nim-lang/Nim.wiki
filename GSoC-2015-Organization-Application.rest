@@ -44,7 +44,7 @@ What will you do to encourage your accepted students to stick with the project a
   We will propose ideas of further improving their GSoC work and other potential projects with Nim.
 
 Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
-  -
+  Shalabh Chaturvedi (Googler)
 
 Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
   -
