@@ -8,7 +8,7 @@ Organization name
 Description
   Nim is a statically typed programming language which compiles primarily to C and has an excellent performance/productivity ratio. Nim's design focuses on efficiency, expressiveness, elegance.
 
-  Nim performs well in performance benchmarks, offers powerful metaprogramming capabilities and is easy to write, leaning on Python syntactically.
+  Nim performs well in benchmarks, offers powerful metaprogramming capabilities and is easy to write, leaning on Python syntactically.
 
 Tags
   programming language, language, statically typed, high performance, compiler, metaprogramming
