@@ -36,7 +36,7 @@ The following list of projects are just some ideas that the community and the de
 
 #### Create a new REPL for Nim using TinyCC
 
-**Desirable Skills:** Experience with C and with REPLs in other languages (Python, GHCi, ...)
+**Desirable Skills:** Experience with C and with REPLs in other languages (Python, GHCi, etc.)
 
 **Description:**
 
