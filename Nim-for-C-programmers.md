@@ -41,8 +41,8 @@ Methods              | No (Yes w/C++)                    | Yes
 Multi-Methods        | No                                | Yes
 Exceptions           | No (Yes w/C++)                    | Yes
 
- *Other backends supported and/or planned  
- **See section below. Also: it's arguably possible to write OOP-style in pure C
+ \*Other backends supported and/or planned  
+ \**See section below. Also: it's arguably possible to write OOP-style in pure C
 
 ### Philosophy
 
