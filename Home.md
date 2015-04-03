@@ -8,6 +8,7 @@ Welcome to the Nim Programming Language wiki!
 * [[Editor support|Editor-support]]
 * [[Unofficial FAQ|Unofficial-faq]]
 * [[Nim for C programmers|Nim-for-C-programmers]]
+* [[Nim for Python programmers]]
 
 ## More information
 
