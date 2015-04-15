@@ -38,6 +38,7 @@ You can find examples in the [examples/](https://github.com/Araq/Nim/tree/master
 
 * http://critical.eschertech.com/2010/04/07/danger-unsigned-types-used-here/
 * http://forum.nim-lang.org/t/313#1631
+* http://forum.nim-lang.org/t/892#5303
 
 # Why are tabs forbidden?
 
