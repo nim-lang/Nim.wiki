@@ -11,9 +11,12 @@ else:
 
 ### Unit testing
 
-http://nim-lang.org/unittest.html[unittest]
+Use http://nim-lang.org/unittest.html[unittest]
 
 ### Functional and integration testing
 
+TODO
+
 ### Code coverage
 
+TODO
