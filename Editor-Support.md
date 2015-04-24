@@ -1,4 +1,4 @@
-If you add more editor support, don't forget to add it to the [FAQ](https://github.com/Araq/Nim/blob/master/web/question.txt) as well. 
+If you add more editor support, don't forget to add it to the [FAQ](https://github.com/Araq/Nim/blob/devel/web/question.txt) as well. 
 
 The following editors have some Nim support:
 
