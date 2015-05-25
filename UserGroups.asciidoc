@@ -12,3 +12,7 @@ List yourself as: <name> [email:<email_address>] [irc:<nickname@server>] [anythi
 === UK, Belfast
 
 * dom96
+
+=== US, Atlanta
+
+* flaviu
