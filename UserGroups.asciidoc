@@ -9,6 +9,6 @@ List yourself as: <name> [email:<email_address>] [irc:<nickname@server>] [anythi
 
 * federico3
 
-=== Northern Ireland, Belfast
+=== UK, Belfast
 
 * dom96
