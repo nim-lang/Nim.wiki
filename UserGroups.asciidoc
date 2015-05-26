@@ -10,6 +10,7 @@ List yourself as: <name> [email:<email_address>] [irc:<nickname@server>] [anythi
 === Ireland, Dublin
 
 * federico3
+* strcmp
 
 === UK, Belfast
 
