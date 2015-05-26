@@ -19,3 +19,7 @@ List yourself as: <name> [email:<email_address>] [irc:<nickname@server>] [anythi
 === US, Atlanta
 
 * flaviu
+
+=== Belarus, Minsk
+
+* avsej
