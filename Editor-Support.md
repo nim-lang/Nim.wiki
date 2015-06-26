@@ -87,3 +87,13 @@ https://github.com/PhilipWitte/NimKate
 ### TextMate
 
 Available from the bundle installer in preferences ([repository](https://github.com/textmate/nim.tmbundle)).
+
+### QtCreator
+https://github.com/filcuc/NimQtCreatorPlugin
+
+QtCreator plugin that supports:
+
+* Syntax highlighting
+* Indentation
+* Project management (build/run configuration)
+* Debug with gdb
