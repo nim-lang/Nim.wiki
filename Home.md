@@ -9,7 +9,6 @@ Welcome to the Nim Programming Language wiki!
 * [[Unofficial FAQ]]
 * [[Nim for C programmers]]
 * [[Nim for Python programmers]]
-* [[Code of Conduct]]
 
 ## More information
 
