@@ -15,8 +15,8 @@ The `` `[]` `` should only be red.
 ## Numerical type with suffix
 
 ```nimrod
-if foo() == 0'i32:
-  echo 'equals 0'
+proc suspend(p: Process) =
+    if kill(p.id, SIGSTOP) != 0'i32: raiseOsError(osLastError())
 ```
 
 `'i32` and after should not be red.
