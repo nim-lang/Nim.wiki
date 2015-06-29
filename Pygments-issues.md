@@ -15,7 +15,7 @@ The `` `[]` `` should only be red.
 ## Numerical type with suffix
 
 ```nimrod
-if foo == 0'i32:
+if foo() == 0'i32:
   echo 'equals 0'
 ```
 
