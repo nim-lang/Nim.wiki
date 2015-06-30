@@ -1,4 +1,5 @@
 - Hateful or hurtful remarks are not allowed. (This includes no racisms, no sexisms, no genderisms, no homophobias.)
+- Do not call people names.
 - Assume good intentions - the other person isn't being deliberate obtuse, they genuinely don't understand.
 - Spamming (commercial advertisement) and trolling/flaming/baiting (posting provocative statements to irritate people or start pointless arguments) is unacceptable.
 - Have fun!
