@@ -2,6 +2,7 @@
 - Do not call people names.
 - Assume good intentions - the other person isn't being deliberate obtuse, they genuinely don't understand.
 - Spamming (commercial advertisement) and trolling/flaming/baiting (posting provocative statements to irritate people or start pointless arguments) is unacceptable.
+- Be tolerant of those who are different than you.
 - Have fun!
 
 ---
