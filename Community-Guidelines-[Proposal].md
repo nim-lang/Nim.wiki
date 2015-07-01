@@ -6,6 +6,7 @@
 - Argue the point not the person.
 - Be tolerant of those who are different than you.
 - Show loves, not hates.
+- Think before you writes! If the writings be hurtful, backspace backspace backspace!
 - Have fun!
 
 ---
