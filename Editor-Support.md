@@ -97,18 +97,3 @@ QtCreator plugin that supports:
 * Indentation
 * Project management (build/run configuration)
 * Debug with gdb
-
-### Windows Notepad
-TODO but it probably support just editing no syntax color!
-
-### Notepad++
-TODO
-
-### pico
-TODO
-
-### nano
-TODO
-
-### ed
-TODO
