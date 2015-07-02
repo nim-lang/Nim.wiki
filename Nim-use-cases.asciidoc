@@ -4,7 +4,7 @@ This is an introductory page on use cases where you might want to use Nim.
 
 Multiarch applications:: As Nim compiles through GCC, any architecture supported by GCC can run Nim.
 
-Gaming:: Nim was designed with gaming in mind. See documentation regarding speed and GC. If you are working on a game like a baseball simulator then Nim can maybe offer the fast performances you need to simulate intensive game play, artificial intelligence, graphics, audio sound processing, and all of the other functionalities of modern gaming.
+Gaming:: Nim was designed with gaming in mind. See documentation regarding speed and GC. 
 
 Embedded systems and microcontrollers:: Nim have some of the smallest memory overhead and binary size compared to other languages.
 
@@ -21,5 +21,3 @@ Cryptography:: Nim is safer than C [also see System libraries]
 Scripts and interactive use:: Nim is a complied languages and the interactive interpreter is somewhat limited.
 
 Beginners:: as a first language, Nim is more complex than Python or Ruby
-
-You want much complexity:: Nim not as complex as Rust or C++ so if you want complexity maybe Nim not a good choice
