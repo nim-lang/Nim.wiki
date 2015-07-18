@@ -7,7 +7,7 @@ The following editors have some Nim support:
 * https://github.com/jameshfisher/nimrod-mode (works with emacs 23 too, as of 2014-02-15)
 
 ### Vim
-* https://github.com/zah/nimrod.vim/
+* https://github.com/zah/nim.vim/
 
   * Syntax Highlighting
   * Auto-indent
@@ -33,10 +33,10 @@ Aporia is a Nim IDE written in Nim.
 https://github.com/nim-lang/Aporia/
 
 ### LightTable
-https://github.com/zah/nimrod.lt/
+https://github.com/zah/nim.lt/
 
 ### Atom
-https://github.com/zah/nimrod.atom/
+https://github.com/zah/nim.atom/
 
 ### Gedit/Other GtkSourceView editors
 There is a .lang file for gedit [here](https://github.com/nim-lang/Aporia/blob/master/share/gtksourceview-2.0/language-specs/nim.lang)
