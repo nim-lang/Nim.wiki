@@ -101,10 +101,10 @@ QtCreator plugin that supports:
 ### KDevelop
 https://github.com/xyz32/KDevelop-template
 
-This is a KDevelop project and file template for the nim/nimble.
+KDevelop templates for Nim project and Nim file:
 
-* Indentation
 * Project management (build/run configuration)
-* Debug with gdb
+* New nim file
+* Debug with gdb (You will need to uncomment the debug flag in the nim.cfg file)
 
 Note that for syntax highlighting you need to install the Kate support.
