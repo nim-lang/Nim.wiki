@@ -97,3 +97,14 @@ QtCreator plugin that supports:
 * Indentation
 * Project management (build/run configuration)
 * Debug with gdb
+
+### KDevelop
+https://github.com/xyz32/KDevelop-template
+
+This is a KDevelop project and file template for the nim/nimble.
+
+* Indentation
+* Project management (build/run configuration)
+* Debug with gdb
+
+Note that for syntax highlighting you need to install the Kate support.
