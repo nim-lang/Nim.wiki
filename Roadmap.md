@@ -19,21 +19,9 @@
 </tr>
 
 <tr>
-  <td>Support overloading of the assignment operator</td>
-  <td>for version 1.0</td>
-  <td>like <tt class="docutils literal"><span class="pre">fields</span></tt> and destructors an assignment operator needs to be lifted</td>
-</tr>
-
-<tr>
   <td>asFunc pragma</td>
   <td>After 1.0</td>
   <td>provides a nice bridge from 'var T' to 'returns T'; can be entirely implemented as a macro with the upcoming types API
-</tr>
-
-<tr>
-  <td>Extended macros API</td>
-  <td>after 1.0</td>
-  <td>missing: an API for working with types; the builtin getImpl</td>
 </tr>
 
 <tr>
