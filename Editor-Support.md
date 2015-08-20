@@ -110,7 +110,7 @@ KDevelop templates for Nim project and Nim file:
 * Debug with gdb (You will need to uncomment the debug flag in the nim.cfg file)
 * Syntax Highlighting (Needs [Kate syntax highlighting](https://github.com/nim-lang/Nim/wiki/Editor-Support#kate)).
 
-Make sure you have both Nim and Nimble to be installed.
+Make sure you have both Nim and Nimble installed.
 
 ### Howl
 
