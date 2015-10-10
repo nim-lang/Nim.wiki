@@ -73,6 +73,8 @@ Don't use this if possible, [Nim idetools](http://nim-lang.org/idetools.html) pr
 --regex-nim=/macro\s+(\w+)/\1/m,macro/
 ```
 
+Alternatively, there's a native tags generator specifically for Nim: https://bitbucket.org/nimcontrib/ntags
+
 ### jEdit
 https://github.com/exhu/nimrod-misc/tree/master/jedit
 
