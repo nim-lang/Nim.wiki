@@ -3,6 +3,9 @@
 - Uncomment the list of changes in news.txt
 - write a news ticker entry
 - Update the version
+  - In system.nim
+  - In compiler.nimble
+  - In lib/stdlib.nimble (?)
 
 - Recompile koch!
 - Generate the full docs;  koch web0
