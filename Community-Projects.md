@@ -1,3 +1,9 @@
+## Nimble package collection
+
+Many packages can be found on [Nimble packages](http://nim-lang.org/docs/lib.html#nimble-unofficial-packages)
+
+(The list is generated from this [repo](https://github.com/nim-lang/packages))
+
 ## IDEs/Text Editors
 
 * Aporia https://github.com/nim-lang/Aporia
