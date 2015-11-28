@@ -1,5 +1,7 @@
 ## Building Nim projects on Travis CI
 
+Building your code on Travis CI is useful to check regressions against the master and devel branches of Nim.
+
 [source,yaml]
 ----
 language: c
