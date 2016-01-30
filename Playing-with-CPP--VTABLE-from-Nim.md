@@ -7,6 +7,7 @@ Although that external lexer we want to create must also be reside in the same d
 
 OK, so far no C++ feature we already met. But wait, that's not the real interface to Scintilla, it's only entry point for a more complicated interface.
 
+### The C++ interface
 ```C++
 class IDocument {
 public:
@@ -48,6 +49,8 @@ public:
 	virtual void * SCI_METHOD PrivateCall(int operation, void *pointer) = 0;
 };
 ```
+
+### How Nim emulate C++ VTABLE
 
 ILexer is the real interface to external lexer that we must provide from our dll. IDocument is the interface we need to communicate with Scintilla. Both of them are pure virtual functions classes. Nim not support C++ classes nor virtual functions, really? yes, no C++ equivalent class in Nim, no virtual functions in Nim. That's why this wiki is written, to overcome this kind problem.
 
@@ -106,6 +109,8 @@ proc lexFactory(): ptr ILexer {.stdcall.} =
 ```
 
 See, VTABLE is only an array of pointers to functions, Nim can handle that easily.
+
+### How to call pure virtual functions from Nim
 
 Now, we already know how to provide Ilexer implementation from our dll, but what about IDocument? IDocument implementation is provided by Scintilla, how can we call IDocument member functions from Nim?
 
