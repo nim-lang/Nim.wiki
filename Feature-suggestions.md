@@ -49,3 +49,5 @@ would initialize all elements of x to -1
 - scoped imports, like D, Ada, and Ocaml
 
 - Nim documentation provided as .epub (tutorials + manual)
+
+- Missing features from C++/D template (generics in Nim) system, eg variadic generics and generic generic parameters
