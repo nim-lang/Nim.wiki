@@ -24,5 +24,6 @@ Welcome to the Nim Programming Language wiki!
 
 ## Special Events
 
+* [[GSoC 2016 Ideas]]
 * [[GSoC 2015 Ideas]]
 * [[GSoC 2014 Ideas]]
