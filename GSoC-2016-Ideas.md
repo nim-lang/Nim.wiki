@@ -261,7 +261,7 @@ combinations of these.
 
 **Difficulty:** Easy to Medium (depending on the scope)
 
-**Mentor:** def- ([@def-](http://github.com/def-))
+**Mentor:** def- ([@def-](http://github.com/def-)), dom96 ([@dom96](https://github.com/dom96))
 
 ___
 #### High level game library
@@ -296,7 +296,7 @@ SDL2 we also ensure that porting to mobile platforms will be easier.
 
 **Difficulty:** Medium
 
-**Mentor:** def- ([@def-](http://github.com/def-))
+**Mentor:** def- ([@def-](http://github.com/def-)), dom96 ([@dom96](https://github.com/dom96))
 
 ___
 #### MPI support
