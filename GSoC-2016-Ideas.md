@@ -142,7 +142,7 @@ examples](https://github.com/def-/nim-unsorted) with the JS backend.
 
 **Difficulty:** Medium
 
-**Mentor:** Araq ([@Araq](https://github.com/Araq)), def- ([@def-](http://github.com/def-))
+**Mentor:** Araq ([@Araq](https://github.com/Araq)), def- ([@def-](http://github.com/def-)), dom96 ([@dom96](https://github.com/dom96))
 
 ___
 #### A strong theoretical foundation for Nim's parallel statement
@@ -231,7 +231,7 @@ as well.
 
 **Difficulty:** Easy to Medium (depending on the scope)
 
-**Mentor:** def- ([@def-](http://github.com/def-))
+**Mentor:** def- ([@def-](http://github.com/def-)), dom96 ([@dom96](https://github.com/dom96))
 
 ___
 #### Benchmarking library
