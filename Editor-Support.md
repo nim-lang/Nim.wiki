@@ -133,3 +133,9 @@ Make sure you have both Nim and Nimble installed.
 http://howl.io
 
 Recent versions of Howl have built-in Nim syntax highlighting.
+
+### Notepad++
+Support Nim syntax highlighting and code folding via a plugin written entirely in Nim!.
+
+* Download available [here](https://github.com/jangko/nppnim/releases)
+* Source code available [here](https://github.com/jangko/nppnim)
