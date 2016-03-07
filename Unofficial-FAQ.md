@@ -38,7 +38,7 @@ Tabs are treated differently by different tools and editors. Because indentation
 
 Nim is certainly not unique in forbidding tabs. [YAML](http://www.yaml.org/faq.html) does the same.
 
-However, if you insist on using tabs in your code, putting this at the top of your code will change the tabs into spaces when compiling `#! replace(sub = "\t", by = "  ")`
+However, if you insist on using tabs in your code, putting this at the top of your code will change the tabs into spaces when compiling `#? replace(sub = "\t", by = "  ")`
 
 # I get an error trying to compile Nim on Windows.
 
