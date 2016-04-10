@@ -1,3 +1,5 @@
+Embedded Stack Trace Profiler: http://nim-lang.org/docs/estp.html
+
 ==== Profiling Nim with Valgrind
 
 [source,bash]
