@@ -51,3 +51,7 @@ would initialize all elements of x to -1
 - Nim documentation provided as .epub (tutorials + manual)
 
 - Missing features from C++/D template (generics in Nim) system, eg variadic generics and generic generic parameters
+
+- Multidimensional arrays, with array slicing, striding, masking, etc. Something along the lines of arrays
+  in Fortran or, better yet, Numpy arrays in Python would be great. Nim has great potential for scientific
+  programming, but the lack of multidimensional arrays is a deal-breaker.
