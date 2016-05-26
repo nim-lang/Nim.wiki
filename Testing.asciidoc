@@ -11,7 +11,7 @@ else:
 
 ### Unit testing
 
-Use http://nim-lang.org/unittest.html[unittest]
+Use http://nim-lang.org/docs/unittest.html[unittest]
 
 ### Functional and integration testing
 
