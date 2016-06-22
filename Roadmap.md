@@ -103,12 +103,6 @@
 </tr>
 
 <tr>
-  <td>Deterministic code generation</td>
-  <td>after 1.0</td>
-  <td>deterministic code generation makes C code caching much more effective</td>
-</tr>
-
-<tr>
   <td>High level optimizer</td>
   <td>after 1.0</td>
   <td>use the effect system for optimizations; interacts with TR macros; 
