@@ -4,7 +4,6 @@ The following editors have some Nim support:
 
 ### Visual Studio Code aka VSCode
 
-#### Nim Extension
 * https://marketplace.visualstudio.com/items?itemName=kosz78.nim (Nim Extension)
 
  * Syntax Highlight (nim, nims, nimble, nim.cfg)
