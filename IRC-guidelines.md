@@ -12,7 +12,7 @@ The following commands can be executed by sending them via the text box that you
 
 **This is recommended when dealing with trolls**
 
-`/msg akick #nim add *!*@*ip.185.95.206.58 !T 20d`
+`/msg chanserv akick #nim add *!*@*ip.185.95.206.58 !T 20d`
 
 Replace `ip.185.95.206.58` with the webchat IP, or with whatever the user's hostname is.
 
