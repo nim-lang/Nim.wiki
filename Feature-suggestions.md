@@ -22,7 +22,9 @@ quickly).
 
 - echo automatically handle simple display of sequences (similar to repr)
 
-- vector and matrix maths  (or include a port of an existing library)
+- <del>vector and matrix maths  (or include a port of an existing library)</del>
+ - [basic2d](http://nim-lang.org/docs/basic2d.html)
+ - [basic3d](http://nim-lang.org/docs/basic3d.html)
 
 - include a do while loop (or equivalent)
 
