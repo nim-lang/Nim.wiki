@@ -36,6 +36,15 @@ After you get the ``o`` flag (``/msg chanserv op #nim``), just use the following
 
 Keep in mind that this will mute all webchat users! It is useful when trolls are connecting via different IPs using the webchat though. You can also set exemptions on certain users who you know are safe: ``/mode #nim +e <username>``.
 
+### Get in touch with Freenode staff
+
+Do highlight somebody from Freenode if the infamous troll is attacking our channel.
+
+``/stats p`` to get a list of Freenode staff members
+
+or ask in #freenode for a staff member. We also have ``Fuchs`` idling in our channel to monitor it right now.
+
+
 ## Useful links
 
 * https://freenode.net/using_the_network.shtml
