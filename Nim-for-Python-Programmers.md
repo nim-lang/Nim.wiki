@@ -99,7 +99,7 @@ type Cat = ref object of Animal
   playfulness: float
 
 # A proc that can access and *modify* the object
-proc increase_age(self: var Cat) =
+proc increase_age(self: Cat) =
   self.age.inc()
 
 var c = Cat(name: "Tom")
