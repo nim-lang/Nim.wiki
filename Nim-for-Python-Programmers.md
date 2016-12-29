@@ -168,16 +168,6 @@ Use [Nim sequences](http://nim-lang.org/docs/tut1.html#advanced-types-sequences)
 
 Nim arrays and sequences can hold only items of the same type.
 
-### Python dictionaries
-
-``` Nim
-import tables
-
-var a = {"hallo": "World", "Key2": "Value2"}.newTable
-
-for key, value in a:
-  echo key, " " ,value
-```
 
 #### List Comprehensions
 ```
@@ -190,6 +180,17 @@ let x = @[1, 2, 3, 4, 5, 8, 8, 8, 10]  # create a Nim sequence
 echo lc[ y | ( y <- x, y > 5 ), int ]
 # Can also perform operations on item, e.g. y*2 as shown here
 echo lc[ y*2 | ( y <- x ), int ]
+```
+
+### Python dictionaries
+
+``` Nim
+import tables
+
+var a = {"hallo": "World", "Key2": "Value2"}.newTable
+
+for key, value in a:
+  echo key, " " ,value
 ```
 
 ### Python sets
