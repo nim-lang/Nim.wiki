@@ -4,8 +4,6 @@
 - write a news ticker entry
 - Update the version
   - In system.nim
-  - In compiler.nimble
-  - In lib/stdlib.nimble
 
 - Recompile koch!
 - Generate the full docs;  koch web0
@@ -95,9 +93,6 @@ ask "Old version is $old_version - new version is $new_version"
 sed -i "s/^  NimMajor\*: int = [0-9]*$/  NimMajor*: int = $nim_major/" lib/system.nim
 sed -i "s/^  NimMinor\*: int = [0-9]*$/  NimMinor*: int = $nim_minor/" lib/system.nim
 sed -i "s/^  NimPatch\*: int = [0-9]*$/  NimPatch*: int = $nim_patch/" lib/system.nim
-
-sed -i "s/version = .*/version = \"$new_version\"/" compiler.nimble
-sed -i "s/version       = .*/version       = \"$new_version\"/" lib/stdlib.nimble
 
 git diff | cat -n
 
