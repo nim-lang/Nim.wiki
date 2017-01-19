@@ -3,13 +3,13 @@
 
 **Getting Started**
 
-[Install](https://github.com/nim-lang/Nim#compiling)  
-[Docs](http://nim-lang.org/documentation.html)
-[Curated Resources](https://github.com/VPashkov/awesome-nim)
-[[Editor Support]]
-[[Unofficial FAQ]]
-[[Nim for C programmers]]
-[[Nim for Python programmers]]
+* [Install](https://github.com/nim-lang/Nim#compiling)  
+* [Docs](http://nim-lang.org/documentation.html)
+* [Curated Resources](https://github.com/VPashkov/awesome-nim)
+* [[Editor Support]]
+* [[Unofficial FAQ]]
+* [[Nim for C programmers]]
+* [[Nim for Python programmers]]
 
 **Developing**
 
