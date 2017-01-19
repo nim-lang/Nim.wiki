@@ -27,5 +27,4 @@
 * [[Common Criticisms]]
 * [[Tips and Tricks]]
 * [[Community Projects]]
-* [[Community Guidelines (Proposal)]]
 * [[IRC guidelines]]
