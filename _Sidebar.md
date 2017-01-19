@@ -12,7 +12,7 @@
 
 **Developing**
 * [Build](Building-Neovim)  
-* [Contribute](https://github.com/neovim/neovim/blob/master/CONTRIBUTING.md)  
+* [Contribute](https://github.com/nim-lang/Nim#contribute)  
 * [Tips & Tools](Development-tips)  
 * [[Code style|Style Guide for Nim Code]]
 * [[Creating a release]]
