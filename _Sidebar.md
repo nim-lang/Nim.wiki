@@ -11,7 +11,7 @@
 * [[Nim for Python programmers]]
 
 **Developing**
-* [Build](Building-Neovim)  
+* [Build](https://github.com/nim-lang/Nim#compiling)  
 * [Contribute](https://github.com/nim-lang/Nim#contribute)  
 * [Tips & Tools](Development-tips)  
 * [[Code style|Style Guide for Nim Code]]
