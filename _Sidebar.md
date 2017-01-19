@@ -27,7 +27,7 @@
 * [[Common Criticisms]]
 * [[Tips and Tricks]]
 * [[Community Projects]]
-* [[Community Guidelines [Proposal]]]
+* [[Community Guidelines (Proposal)]]
 * [[IRC guidelines]]
 * [[GitHubPages]]
 * [[Playing with CPP VTABLE from Nim]]
