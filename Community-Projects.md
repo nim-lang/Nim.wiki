@@ -1,3 +1,5 @@
+TODO - move this to the awesome-nim list and delete
+
 ## Nimble package collection
 
 Many packages can be found on [Nimble packages](http://nim-lang.org/docs/lib.html#nimble-unofficial-packages)
