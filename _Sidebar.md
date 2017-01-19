@@ -2,6 +2,7 @@
 
 
 **Getting Started**
+
 [Install](https://github.com/nim-lang/Nim#compiling)  
 [Docs](http://nim-lang.org/documentation.html)
 [Curated Resources](https://github.com/VPashkov/awesome-nim)
@@ -11,6 +12,7 @@
 [[Nim for Python programmers]]
 
 **Developing**
+
 [Build](Building-Neovim)  
 [Contribute](https://github.com/neovim/neovim/blob/master/CONTRIBUTING.md)  
 [Tips & Tools](Development-tips)  
@@ -23,6 +25,7 @@
 [[GitLab CI setup]]
 
 **Misc**
+
 [[Feature suggestions]]
 [[Common Criticisms]]
 [[Tips and Tricks]]
