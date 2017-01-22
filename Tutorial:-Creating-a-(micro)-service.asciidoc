@@ -1,4 +1,4 @@
-How to create a simple HTTP service and run it under systemd.
+How to create a simple HTTP service for a SOA environment and run it under systemd.
 
 Replace myservicename and myservicedir. 
 
@@ -156,7 +156,7 @@ sudo systemctl start myservicename
 
 To enable a watchdog, add "WatchdogSec=10s" to the service file.
 
-Install https://github.com/FedericoCeratto/nim-sdnotify
+Install https://github.com/FedericoCeratto/nim-sdnotify[sdnotify client]
 
 [source,nim]
 ----
@@ -166,4 +166,11 @@ sd.notify_ready()
 # Every 5 seconds in a dedicated thread:
 sd.ping_watchdog()
 ----
+
+=== Application metrics
+
+To generate application metrics for StatsD use https://github.com/FedericoCeratto/nim-statsd-client[StatsD client]
+
+
+
 
