@@ -20,3 +20,5 @@ Under Test Commands >> Test Commands >> Test Commands:
 nimble build -y
 nim c -r <mytest.nim>
 ----
+
+Be aware that the available .deb packages will change over time.
