@@ -61,6 +61,10 @@ Aporia is a Nim IDE written in Nim.
 
 https://github.com/nim-lang/Aporia/
 
+### Visual Studio
+
+https://github.com/Gravityzwell/NimStudio
+
 ### LightTable
 https://github.com/zah/nim.lt/
 
