@@ -159,6 +159,12 @@ http://howl.io
 
 Recent versions of Howl have built-in Nim syntax highlighting.
 
+### Micro
+
+https://github.com/zyedidia/micro
+
+Has built-in Nim syntax highlighting
+
 ### Notepad++
 Support Nim syntax highlighting and code folding via a plugin written entirely in Nim!.
 
