@@ -30,3 +30,9 @@ when isMainModule:
 ## How do I echo in a ``{.noSideEffect.}`` proc?
 
 You can use ``debugEcho`` for this.
+
+## Language details
+
+#### Shallow vs. DeepCopy
+
+* https://forum.nim-lang.org/t/2665#16487
