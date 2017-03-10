@@ -356,7 +356,7 @@ proc foobar(a: ref TPerson) =
 double d = 3.1415926;
 int i = (int) d;
 d = (double) i;
-printf(%d, %g\n", i, d);
+printf("%d, %g\n", i, d);
 </pre>
 <pre>
 int x = 42;
