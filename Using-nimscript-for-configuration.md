@@ -29,6 +29,7 @@ task newtask, "My new task":
 And `zzz.nims` looks like this:
 ```nim
 echo "In zzz.nims"
+echo gorge("git rev-parse HEAD")
 ```
 You *could* run your nimscript like this: `nim e foo.nims`, but that will not make your tasks available.
 
