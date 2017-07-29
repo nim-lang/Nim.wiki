@@ -43,6 +43,11 @@ The following editors have some Nim support:
 
   Instructions to map Vim's ``K`` letter to look up documentation under MacOSX using [Dash](http://forum.nim-lang.org/t/330).
 
+### Textadept
+* https://github.com/xomachine/textadept-nim
+
+  A very new plugin for [Textadept](https://foicica.com/textadept/)
+
 ### LiClipse
 * http://www.liclipse.com
 
