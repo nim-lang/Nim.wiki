@@ -44,6 +44,9 @@ Do highlight somebody from Freenode if the infamous troll is attacking our chann
 
 or ask in #freenode for a staff member. We also have ``Fuchs`` idling in our channel to monitor it right now.
 
+### Redirect webchat users to #nim-web
+
+Set a ban on ``*!*@gateway/web/freenode*$#nim-web``
 
 ## Useful links
 
