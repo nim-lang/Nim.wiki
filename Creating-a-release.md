@@ -37,3 +37,12 @@ PATH=$PATH:$(pwd)/bin
 ./koch csource -d:release
 ./koch xz -d:release
 ```
+
+## Website
+
+- Create a new blog post in `_drafts`
+- When ready to release:
+  - move the blog post into `_posts`
+  - modify config.yml's `version` key to the new version
+  - `git commit`
+  - `git push live master` (the `live` remote is a strict secret)
