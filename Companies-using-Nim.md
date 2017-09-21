@@ -1,0 +1,7 @@
+Nim is still evolving quickly in the lead up to v1.0. This page lists the brave companies, organisations and individuals that are using it nonetheless. Are you using Nim at your company or for your project? Please add yourself in alphabetical order to the list under the corresponding industry!
+
+Feel free to add your industry if it's missing as well.
+
+# Gaming
+
+[Onset Game](https://onsetgame.com/) - Creators of Reel Valley.
