@@ -5,3 +5,6 @@ Feel free to add your industry if it's missing as well.
 ### Gaming
 
 [Onset Game](https://onsetgame.com/) - Creators of Reel Valley.
+
+### Misc
+[SnapCube](http://snapcube.de) - Uploading photos in real-time 
