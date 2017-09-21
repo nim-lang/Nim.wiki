@@ -23,6 +23,7 @@
 * [[GitLab CI setup]]
 
 **Misc**
+* [[Companies using Nim]]
 * [[Feature suggestions]]
 * [[Common Criticisms]]
 * [[Tips and Tricks]]
