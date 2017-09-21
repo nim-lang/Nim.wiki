@@ -2,11 +2,16 @@ Nim is still evolving quickly in the lead up to v1.0. This page lists the brave 
 
 Feel free to add your industry if it's missing as well.
 
+### Logistics
+
+[MakeSpace](https://makespace.com) - On-demand storage service operating in New York, New Jersey, Los Angeles, Chicago and Washington, DC.
+
 ### Gaming
 
 [Onset Game](https://onsetgame.com/) - Creators of Reel Valley.
 
 ### Misc
+
 [SnapCube](http://snapcube.de) - Uploading photos in real-time
 
 [mal (make-a-lisp)](https://github.com/kanaka/mal) - A Lisp implementing in many languages including Nim.
