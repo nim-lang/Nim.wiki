@@ -2,6 +2,6 @@ Nim is still evolving quickly in the lead up to v1.0. This page lists the brave 
 
 Feel free to add your industry if it's missing as well.
 
-# Gaming
+### Gaming
 
 [Onset Game](https://onsetgame.com/) - Creators of Reel Valley.
