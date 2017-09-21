@@ -7,4 +7,6 @@ Feel free to add your industry if it's missing as well.
 [Onset Game](https://onsetgame.com/) - Creators of Reel Valley.
 
 ### Misc
-[SnapCube](http://snapcube.de) - Uploading photos in real-time 
+[SnapCube](http://snapcube.de) - Uploading photos in real-time
+
+[mal (make-a-lisp)](https://github.com/kanaka/mal) - A Lisp implementing in many languages including Nim.
