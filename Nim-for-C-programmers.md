@@ -116,7 +116,7 @@ See [Foreign Function Interface](http://nim-lang.org/docs/manual.html#foreign-fu
 
 ### Converting C code to Nim
 
-See [c2nim](https://github.com/nim-lang/c2nim)
+See [c2nim](https://github.com/nim-lang/c2nim/blob/master/doc/c2nim.rst)
 
 ### Cheat Sheet
 Note: Code examples are not exactly one-to-one, there may be subtle differences in the semantics. See comments.
