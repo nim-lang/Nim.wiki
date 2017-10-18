@@ -14,6 +14,10 @@ Feel free to add your industry if it's missing as well.
 
 [Onset Game](https://onsetgame.com/) - Creators of Reel Valley.
 
+### Healthcare
+
+[PharmOutcomes](http://pharmoutcomes.org) - Applications deployed on machines at pharmacies to inform them of various things that are of interest to them very promptly. For example some referrals to them from hospitals.
+
 ### Logistics
 
 [MakeSpace](https://makespace.com) - On-demand storage service operating in New York, New Jersey, Los Angeles, Chicago and Washington, DC.
