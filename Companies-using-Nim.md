@@ -10,6 +10,10 @@ Feel free to add your industry if it's missing as well.
 
 [Onset Game](https://onsetgame.com/) - Creators of Reel Valley.
 
+### Blockchain
+
+[Everledger](https://www.everledger.io/) - Supply-chain and asset provenance company, London & Australia
+
 ### Misc
 
 [SnapCube](http://snapcube.de) - Uploading photos in real-time
