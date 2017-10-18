@@ -1,22 +1,22 @@
-Nim is still evolving quickly in the lead up to v1.0. This page lists the brave companies, organisations and individuals that are using it nonetheless. Are you using Nim at your company or for your project? Please add yourself in alphabetical order to the list under the corresponding industry!
+Nim is growing fast in the lead up to v1.0. This page lists the companies, organisations and individuals that are already using it or actively engaged with Nim projects. Are you using Nim at your company or for your project? Please add yourself in alphabetical order to the list under the corresponding industry!
 
 Feel free to add your industry if it's missing as well.
 
-### Logistics
+### Blockchain
 
-[MakeSpace](https://makespace.com) - On-demand storage service operating in New York, New Jersey, Los Angeles, Chicago and Washington, DC.
+[Everledger](https://www.everledger.io/) - Supply-chain and asset provenance company, London & Australia
 
-### Cloud Security
+### Cloud
 
-[Userify](https://userify.com) - SSH key management and user management system for the Cloud and on-premise.
+[Userify](https://userify.com) - SSH key management and user management software for the Cloud (esp EC2, GCP, and Azure) and on-premise.
 
 ### Gaming
 
 [Onset Game](https://onsetgame.com/) - Creators of Reel Valley.
 
-### Blockchain
+### Logistics
 
-[Everledger](https://www.everledger.io/) - Supply-chain and asset provenance company, London & Australia
+[MakeSpace](https://makespace.com) - On-demand storage service operating in New York, New Jersey, Los Angeles, Chicago and Washington, DC.
 
 ### Misc
 
