@@ -39,6 +39,8 @@ Many packages can be found on [Nimble packages](http://nim-lang.org/docs/lib.htm
 * [Nimforum](http://forum.nim-lang.org) https://github.com/nim-lang/nimforum
 
 ## Websites
+
+* Awesome Nim frameworks, libraries, and software: https://github.com/VPashkov/awesome-nim
 * Nimble package directory https://nimble.directory
 * Nim Programming Cookbook http://nim-cookbook.btbytes.com
 
