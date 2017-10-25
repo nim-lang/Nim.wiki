@@ -38,6 +38,10 @@ Many packages can be found on [Nimble packages](http://nim-lang.org/docs/lib.htm
 * [Nimbuild](http://build.nim-lang.org) https://github.com/nim-lang/nimbuild
 * [Nimforum](http://forum.nim-lang.org) https://github.com/nim-lang/nimforum
 
+## Websites
+* Nimble package directory https://nimble.directory
+* Nim Programming Cookbook http://nim-cookbook.btbytes.com
+
 ## Miscellaneous
 
 * https://github.com/AdrianV/nimrod-tools
