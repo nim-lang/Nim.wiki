@@ -8,8 +8,9 @@ What features would you like to see in Nim or the Nim Ecosystem:
 - <del>gem like functionality (gem install sinatra)</del>
   - [nimble](https://github.com/nim-lang/nimble)
 
-- A cookbook site similar to Python, where users can share code,
-mostly snippets. Driven by normal users rather by experts-only.
+- <del>A cookbook site similar to Python, where users can share code,
+mostly snippets. Driven by normal users rather by experts-only.</del>
+  - [Nim Programming Cookbook](http://nim-cookbook.btbytes.com/)
 
 - A wiki functionality for parts of the documentation so that
 users could update the documentation in a simple way (and Araq
