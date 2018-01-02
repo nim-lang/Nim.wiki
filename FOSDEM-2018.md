@@ -28,6 +28,7 @@ For the first time ever, Nim will have a stand at FOSDEM.
 | Dominik Picheta  |                 |           |
 | Andreas Rumpf    |                 |           |
 | Zahary Karadjov  |                 |           |
+| Federico Ceratto  |                 |           |
 
 ## Hardware
 
