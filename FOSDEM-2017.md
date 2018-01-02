@@ -1,0 +1,36 @@
+For the first time ever, Nim will have a stand at FOSDEM.
+
+## Details
+
+**Location:** [Université libre de Bruxelles, Campus du Solbosch, Avenue Franklin D. Roosevelt 50, 1050 Bruxelles, Belgium](http://maps.google.com/?q=50.812375%204.38073)
+
+**Starts:** Sat February 4, 2017; space opens 9:00, visitors expected to arrive at about 10:00
+**Ends:** Sun February 5, 2017; stand closes at 17:00
+
+**Main website:** [https://fosdem.org](https://fosdem.org)
+
+**Main coordinator:** [Dominik Picheta](https://github.com/dom96)
+
+## Tasks
+
+- [x] Booth application
+- [ ] Banner ordered
+- [ ] Books ordered
+- [ ] Design and print flyers?
+- [ ] T-shirts ordered
+- [ ] Pin buttons ordered
+- [x] Stickers ordered
+
+## Booth presence
+
+| Name             | Unavailability  | Comments  |
+| ---------------- | --------------- | --------- |
+| Dominik Picheta  |                 |           |
+| Andreas Rumpf    |                 |           |
+
+## Hardware
+
+- Chromebook brought by Dominik
+- Laptop brought by Andreas
+
+
