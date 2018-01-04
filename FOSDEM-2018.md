@@ -15,7 +15,7 @@ For the first time ever, Nim will have a stand at FOSDEM.
 
 - [x] Booth application
 - [ ] Banner ordered
-- [x] Books ordered
+- [x] Books ordered - $1073 (Still need to pay)
 - [ ] Design and print flyers?
 - [ ] T-shirts ordered
 - [x] Pin buttons ordered - £38 (Paid using PayPal donations)
