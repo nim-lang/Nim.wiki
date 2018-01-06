@@ -22,6 +22,10 @@ Feel free to add your industry if it's missing as well.
 
 [MakeSpace](https://makespace.com) - On-demand storage service operating in New York, New Jersey, Los Angeles, Chicago and Washington, DC.
 
+### Search Engine
+
+[finddit](https://finddit.com) - A personal search engine, deployed anywhere on any device.
+
 ### Misc
 
 [SnapCube](http://snapcube.de) - Uploading photos in real-time
