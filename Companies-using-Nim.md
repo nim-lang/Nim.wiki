@@ -6,6 +6,8 @@ Feel free to add your industry if it's missing as well.
 
 [Everledger](https://www.everledger.io/) - Supply-chain and asset provenance company, London & Australia
 
+[Status.im](https://status.im/) ([Reference](https://status.im/open-positions.html?gh_jid=952000))
+
 ### Cloud
 
 [Userify](https://userify.com) - SSH key management and user management software for the Cloud (esp EC2, GCP, and Azure) and on-premise.
