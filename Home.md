@@ -2,7 +2,6 @@ Welcome to the Nim Programming Language wiki!
 
 ## Getting Started
 
-* [[Getting started]] with instructions for bootstrapping and installing Nimble.
 * [[Bootstrapping|https://github.com/Araq/Nim#compiling]]
 * [[Tutorial|http://nim-lang.org/docs/tut1.html]]
 * [[Editor support]]
