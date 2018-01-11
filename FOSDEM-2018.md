@@ -20,6 +20,7 @@ For the first time ever, Nim will have a stand at FOSDEM.
 - [ ] T-shirts ordered
   - Special requests:
     - yglukhov: Premium - Black - L
+    - Araq: Normal - Navy Blue - M
 - [x] Pin buttons ordered - £38 (Paid using PayPal donations)
 - [x] Stickers ordered
 
