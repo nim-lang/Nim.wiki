@@ -18,6 +18,8 @@ For the first time ever, Nim will have a stand at FOSDEM.
 - [x] Books ordered - $1073 ([Given as bounty to @dom96](https://github.com/nim-lang/Nim/issues/7028), still needs to be paid)
 - [ ] Design and print flyers?
 - [ ] T-shirts ordered
+  - Special requests:
+    - yglukhov: Premium - Black - L
 - [x] Pin buttons ordered - £38 (Paid using PayPal donations)
 - [x] Stickers ordered
 
