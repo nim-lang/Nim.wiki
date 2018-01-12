@@ -23,6 +23,7 @@ For the first time ever, Nim will have a stand at FOSDEM.
     - Araq: Normal - Navy Blue - M
     - zahary: Normal - Navy Blue - L
     - federico: Premium - Black - L
+    - dom96: Premium - Gray - M
 - [x] Pin buttons ordered - £38 (Paid using PayPal donations)
 - [x] Stickers ordered
 
