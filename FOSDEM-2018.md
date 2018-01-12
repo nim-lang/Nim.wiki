@@ -17,7 +17,7 @@ For the first time ever, Nim will have a stand at FOSDEM.
 - [x] Banner ordered - £45.74 (Paid using PayPal donations)
 - [x] Books ordered - $1073 ([Given as bounty to @dom96](https://github.com/nim-lang/Nim/issues/7028), still needs to be paid)
 - [ ] Design and print flyers?
-- [ ] T-shirts ordered
+- [x] T-shirts ordered - £632.05 (Paid by @dom96)
   - Special requests:
     - yglukhov: Premium - Black - L
     - Araq: Normal - Navy Blue - M
