@@ -42,4 +42,7 @@ For the first time ever, Nim will have a stand at FOSDEM.
 - Chromebook brought by Dominik
 - Laptop brought by Andreas
 
+## Other things
 
+- [ ] Extension cord (Araq)
+- [ ] Coins (Araq)
