@@ -46,3 +46,4 @@ For the first time ever, Nim will have a stand at FOSDEM.
 
 - [ ] Extension cord (Araq)
 - [ ] Coins (Araq)
+- [ ] Scissors?
