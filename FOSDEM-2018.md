@@ -11,6 +11,8 @@ For the first time ever, Nim will have a stand at FOSDEM.
 
 **Main coordinator:** [Dominik Picheta](https://github.com/dom96)
 
+**Inventory:** https://docs.google.com/spreadsheets/d/1laptdlJq3ZHh0E6ew5aSRqW6vO3rTPVrxt79qEsa0C8/edit#gid=0
+
 ## Tasks
 
 - [x] Booth application
