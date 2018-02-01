@@ -4,6 +4,8 @@ For the first time ever, Nim will have a stand at FOSDEM.
 
 **Location:** [Université libre de Bruxelles, Campus du Solbosch, Avenue Franklin D. Roosevelt 50, 1050 Bruxelles, Belgium](http://maps.google.com/?q=50.812375%204.38073)
 
+**Stand location:** [Building K (Level 2)](https://fosdem.org/2018/stands/)
+
 **Starts:** Sat February 4, 2018; space opens 9:00, visitors expected to arrive at about 10:00
 **Ends:** Sun February 5, 2018; stand closes at 17:00
 
