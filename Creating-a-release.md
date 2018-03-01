@@ -13,6 +13,7 @@
 - Push the tag: ```git push origin [tagname]```
 
 - Run ``tools/winrelease`` 
+  For this you need to close VSCode so that 'nimsuggest' can be overwritten!
 - Upload the produced .zips.
 
 - Merge devel into master
