@@ -48,6 +48,10 @@ or ask in #freenode for a staff member. We also have ``Fuchs`` idling in our cha
 
 Set a ban on ``*!*@gateway/web/freenode*$#nim-web``
 
+### Reduced moderation
+
+The ``+z`` channel mode allows operators to see messages sent by quietened users. See here for reference: https://freenode.net/kb/answer/channelmodes
+
 ## Useful links
 
 * https://freenode.net/using_the_network.shtml
