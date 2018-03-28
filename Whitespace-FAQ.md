@@ -19,7 +19,7 @@ someReallyLongProc(withMany, commands,
                    that, may, be, broken,
                    in many, lines)
 
-var c = long().method.()chains().
+var c = long().method().chains().
   ofFunctionsWithlooongNames()
 
 var x = 2 +
