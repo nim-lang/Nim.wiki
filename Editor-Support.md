@@ -140,14 +140,11 @@ https://github.com/PhilipWitte/NimKate
 Available from the bundle installer in preferences ([repository](https://github.com/textmate/nim.tmbundle)).
 
 ### QtCreator
-https://github.com/filcuc/NimQtCreatorPlugin
-
-QtCreator plugin that supports:
-
-* Syntax highlighting
-* Indentation
-* Project management (build/run configuration)
-* Debug with gdb
+Enable the experimental plugin 'Nim' from the menu Help -> About Plugin..
+Support
+* Syntax Highlighting
+* Debugging
+* Simple project handling
 
 ### KDevelop
 https://github.com/xyz32/KDevelop-template
