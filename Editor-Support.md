@@ -177,3 +177,6 @@ Support Nim syntax highlighting and code folding via a plugin written entirely i
 
 * Download available [here](https://github.com/jangko/nppnim/releases)
 * Source code available [here](https://github.com/jangko/nppnim)
+
+### Code::Blocks
+[Pull request](https://sourceforge.net/p/codeblocks/tickets/657/) with the description of how to apply the attached settings locally to enable the Nim syntax highlighting.
