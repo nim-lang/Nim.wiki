@@ -65,3 +65,5 @@ would initialize all elements of x to -1
   in Fortran or, better yet, Numpy arrays in Python would be great. Nim has great potential for scientific
   programming, but the lack of multidimensional arrays is a deal-breaker.</del>
   - [Arraymancer](https://github.com/mratsim/Arraymancer)
+
+- Either a stable 1.0 release or a stable subset with a guarantee of no breaking changes.
