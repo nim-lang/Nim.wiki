@@ -180,3 +180,9 @@ Support Nim syntax highlighting and code folding via a plugin written entirely i
 
 ### Code::Blocks
 [Pull request](https://sourceforge.net/p/codeblocks/tickets/657/) with the description of how to apply the attached settings locally to enable the Nim syntax highlighting.
+
+### Kakoune
+
+http://kakoune.org/
+
+Has built-in Nim syntax highlighting
