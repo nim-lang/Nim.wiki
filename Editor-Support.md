@@ -185,4 +185,4 @@ Support Nim syntax highlighting and code folding via a plugin written entirely i
 
 http://kakoune.org/
 
-Has built-in Nim syntax highlighting
+Has built-in Nim syntax highlighting and external linting support using Nim check with this [hook](https://gist.github.com/Clyybber/8861110a55f63ef1c255b26dbabfec1c)
