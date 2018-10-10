@@ -7,7 +7,7 @@ Choose a target platform:
 Note: Instructions for cross compilation are here.
 (only these combinations work: ...)
 
-2) Set up your environment, our recommendation. Please choose a platform: 
+2) Set up your environment, our recommendation. Please choose the OS you develop on: 
 ...
 
 3) Interacting with the compiler, basic instructions.
