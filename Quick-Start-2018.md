@@ -24,7 +24,8 @@ Please choose the kind of program you're developing:
 - A Web application or website
 - An android mobile app
 - An iPhone mobile app
-- a library
+- A cross platform library
+- Embedded usage: call nim from your c/c++ code.
 - Other? leave feedback to let us know what we're missing.
 
 5.5) Recommended workflows, ways to avoid complexity, and general advice for efficient development process from veteran Nim users. (IDEAL!)
