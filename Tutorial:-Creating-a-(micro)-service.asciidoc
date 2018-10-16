@@ -56,7 +56,7 @@ when isMainModule:
 
 === Example templates
 
-Simple HTML templates. Create /var/lib/myservicename/temaplates/base.tmpl
+Simple HTML templates. Create /var/lib/myservicename/templates/base.tmpl
 [source,nim]
 ----
 #? stdtmpl | standard
