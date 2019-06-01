@@ -2,9 +2,6 @@
 Nim Destructors and Move Semantics
 ==================================
 
-:Authors: Andreas Rumpf
-:Version: |nimversion|
-
 .. contents::
 
 
