@@ -10,7 +10,7 @@
 - Recompile koch!
 - Generate the full docs;  `koch doc0` (*not* `koch doc`)
 
-- Merge 0-19 branch into master
+- ~~Merge 0-19 branch into master~~
 - Update csources via ``koch pushcsources``
 
 ## Website
