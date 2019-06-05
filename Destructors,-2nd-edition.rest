@@ -317,7 +317,7 @@ not destroyed at the scope exit, but at the proc exit.
 ::
 
   var x: T; stmts
-  ---------------             (var)
+  ---------------             (destroy-var)
   var x: T; try stmts
   finally: `=destroy`(x)
 
