@@ -65,3 +65,7 @@ Update the ``stable`` channel:
 
 - Update ``/var/www/nim-lang.org/channels`` using your favourite editor
   - ``vim /var/www/nim-lang.org/channels/stable``
+
+### Need to fix mistakes?
+
+- **Notifying people about problems in release notes:** https://github.com/nim-lang/website/commit/9dcf1e2de155c197f7aa680e71d3c0ee6ae9b890
