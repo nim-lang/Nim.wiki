@@ -1,7 +1,8 @@
 What features would you like to see in Nim 
 
 (Use [needed-libraries repository](https://github.com/nim-lang/needed-libraries) for asking for libraries in the Nim Ecosystem.)
--Multi-line strings just like Python.
+
+- Multi-line strings just like Python.
  `"Just like",
   "this"
 
