@@ -49,6 +49,8 @@ The following editors have some Nim support:
   * Section movements
   * Auto-indent
   * Code folding
+  * Find references
+  * File outline
 
 * http://gradha.github.io/articles/2014/02/invoking-dash-from-the-command-line-vim.html
 
