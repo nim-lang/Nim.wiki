@@ -1,7 +1,12 @@
-## Building Nim projects on Circle CI
+## Building Nim projects on commercial CI systems
 
-Building your code on Circle CI is useful to check regressions against the master and devel branches of Nim.
+Building your code on CI is useful to check regressions against the master and devel branches of Nim.
 Same for your code documentation.
+
+There are 3 most common ways to install Nim:
+* Pulling the Debian packages: fastest; requires keeping the .deb file URL up to date
+* Using a Docker image: slower but requires little maintenance
+* Using choosenim: slow when compiling Nim from sources
 
 The Nim docker image contains the latest version.
 
