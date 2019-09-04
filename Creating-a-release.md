@@ -12,7 +12,7 @@
   not from docs/html! Otherwise the GA code would be missing!
 
 - ~~Merge 0-19 branch into master~~
-- Update csources via ``koch pushcsources``
+- DO NOT Update csources anymore, it's frozen forever.
 
 ## Website
 
