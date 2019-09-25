@@ -14,6 +14,8 @@ Feel free to add your industry if it's missing as well.
 
 ### Gaming
 
+[Beamdog](https://www.beamdog.com) - nim is used for prototyping/testing, dev tools, data pipeline/CI tooling, and all multiplayer services of Neverwinter Nights: Enhanced Edition.
+
 [Onset Game](https://onsetgame.com/) - Creators of Reel Valley.
 
 ### Healthcare
