@@ -104,7 +104,7 @@ https://github.com/zah/nim.lt/
 There is a .lang file for gedit [here](https://github.com/nim-lang/Aporia/blob/master/share/gtksourceview-2.0/language-specs/nim.lang)
 
 ### Geany
-There is a [pull request](https://github.com/geany/geany/pull/193) to provide Nim support in [Geany](http://www.geany.org).
+[Geany](http://www.geany.org) is a lightweight GUI text editor using Scintilla and GTK+, including basic IDE features. It supports syntax highlighting for Nim since [Geany 1.36](https://github.com/geany/geany/releases/tag/1.36.0).
 
 ### Ctags
 Basic ```~/.ctags``` rules for Nim code (Feel free to improve and contribute)
