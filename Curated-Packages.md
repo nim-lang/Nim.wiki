@@ -220,6 +220,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Message Queues, pipes
     - beanstalk: https://github.com/tormaroe/beanstalkd.nim
   * Globbing
+	- glob: https://github.com/citycide/glob
   * IO
     - serial: https://github.com/euantorano/serial.nim
     - nimbluez: https://github.com/Electric-Blue/NimBluez
