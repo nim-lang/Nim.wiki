@@ -1,0 +1,440 @@
+# A curated list of Nimble packages
+
+A common problem with Nim is finding packages as the search feature in Nimble is limited and package authors don't always make their package descriptors easily searchable. Here is a classified list of packages. The taxonomy can be improved: you can use it to find packages in some categories, but also to find categories without packages. This list favours *pure* Nim packages. Bindings and wrappers for external libraries or services could be added in another page eventually. Another limitation is that is does not specify with which version of Nim these packages can be used.
+
+### Algorithms & data structures
+  * Cryptography
+    - nimcrypto: https://github.com/cheatfate/nimcrypto
+    - RollingHash: https://marcazar.github.io/RollingHash
+    - bslcurve: https://github.com/status-im/nim-blscurve
+    - fletcher: https://github.com/Akito13/nim-fletcher
+    - sphincs: https://github.com/ehmry/nim-sphincs
+    - xxtea: https://github.com/xxtea/xxtea-nim
+    - des: https://github.com/LucaWolf/des.nim
+    - ed25519: https://github.com/niv/ed25519.nim
+    - murmurhash: https://github.com/cwpearson/nim-murmurhash
+    - NiMPC: https://github.com/markspanbroek/nimpc
+    - shimsham: https://github.com/apense/shimsham
+  * Random
+    - drand: https://github.com/JeffersonLab/drand48
+    - random: https://github.com/oprypin/nim-random
+    - sysrandom: https://github.com/euantorano/sysrandom.nim
+  * Maths
+    * Numerical methods
+      - numericalnim: https://github.com/HugoGranstrom/numericalnim/
+    * Tensors, matrix
+      - neo: https://unicredit.github.io/neo/
+    * Statistics
+      - alea: https://github.com/unicredit/alea
+    * Sets
+      - isl: https://github.com/mratsim/nim-isl
+    * Miscellaneous
+      - stint: https://github.com/status-im/nim-stint
+      - seqmath: https://github.com/jlp765/seqmath
+      - sequtils: http://htmlpreview.github.io/?https://github.com/Michedev/sequtils2/blob/master/sequtils2.html
+      - spills: https://github.com/andreaferretti/spills
+  * Compression
+    * Zip
+    * Tar
+  * Data structures
+    - rbtree: https://github.com/Nycto/RBTreeNim
+    - BipBuffer: https://marcazar.github.io/BipBuffer
+    - BitVector: https://marcazar.github.io/BitVector
+    - bloom: https://www.github.com/boydgreenfield/nimrod-bloom
+    - binaryheap: https://github.com/bluenote10/nim-heap
+    - faststack: https://github.com/Vladar4/FastStack
+    - minmaxheap: https://github.com/stefansalewski/minmaxheap
+    - quadtree: https://github.com/Nycto/QuadtreeNim
+  * Collections
+  * Sorts
+  * Regular expressions
+    - npeg: https://github.com/zevv/npeg
+    - regex: https://github.com/nitely/nim-regex
+  * Search and comparison
+    - astar: https://github.com/Nycto/AStarNim
+    - lapper: https://github.com/brentp/nim-lapper
+    - negamax: https://github.com/JohnAD/negamax
+    - syphus: https://github.com/makingspace/syphus-nim
+    - ulid: https://github.com/adelq/ulid
+  * Patterns
+    - citadino: https://github.com/makingspace/cittadino
+    - nimobserver: https://github.com/Tangdongle/nimobserver
+  * Graphics algorithms
+    - delaunay: https://github.com/Nycto/DelaunayNim
+    - ract_packer: https://github.com/yglukhov/rect_packer
+    - cdt: https://github.com/StefanSalewski/cdt
+    - RTree: https://github.com/StefanSalewski/RTree
+
+
+### Text
+  * Text algorithms
+    - cello: https://unicredit.github.io/cello/
+    - porter: https://github.com/iourinski/porter
+    - strslice: https://github.com/PMunch/strslice
+    - alignment: https://github.com/jiro4989/alignment
+  * Enhanced Unicode support
+    - unicodedb: https://github.com/nitely/nim-unicodedb
+    - unicodeplus: https://github.com/nitely/nim-unicodeplus
+    - strunicode: https://github.com/nitely/nim-strunicode
+  * Calendar, date, time
+    - systimes: https://github.com/GULPF/systimes
+    - timezones: https://github.com/GULPF/timezones
+    - chrono: https://github.com/treeform/chrono
+  * Internationalization
+  * Rich text
+    - hastyscribe: https://h3rald.com/hastyscribe
+    - markdown: https://github.com/soasme/nim-markdown
+  * Typography
+    - typography: https://github.com/treeform/typography
+
+
+### Language
+  * Regular Expression
+    - regex: https://github.com/nitely/nim-regex
+  * Pattern matching
+    - ast_pattern_match: https://github.com/krux02/ast-pattern-matching
+  * With context
+    - subfield: https://github.com/jyapayne/subfield
+    - tuples: https://github.com/MasonMcGill/tuples
+    - with: https://github.com/zevv/with
+  * Contracts
+    - contracts: https://github.com/Udiknedormin/NimContracts
+    - contra: https://github.com/juancarlospaco/nim-contra
+  * Functional programming
+    - zero-functional: https://github.com/zero-functional/zero-functional
+    - cascade: https://github.com/citycide/cascade
+  * Formatter
+    - strfmt: https://lyro.bitbucket.org/strfmt
+  * Memory management
+  * Optimization
+    - memo: https://github.com/andreaferretti/memo
+  * Error handling
+    - optionsutils: https://github.com/PMunch/nim-optionsutils
+    - ur: https://github.com/JohnAD/ur
+  * Control structures
+    - itertools: https://github.com/narimiran/itertools
+    - loopfusion: https://github.com/numforge/loopfusion
+  * Metaprogramming
+    - nesm: https://xomachine.gitlab.io/NESM/
+  * Object orientation
+    - classy: https://github.com/nigredo-tori/classy
+  * Toy languages
+    - MiNiM: https://h3rald.com/minim
+    - spry: https://github.com/gokr/spry
+    - spryvm: https://github.com/gokr/spryvm
+    - ad: https://github.com/subsetpark/ad
+    - awk: https://github.com/greencardamom/awk
+    - brainfuck: https://github.com/def-/nim-brainfuck
+  * Miscellaneous
+    - pykot: https://github.com/jabbalaci/nimpykot
+    - pylib: https://github.com/Yardanico/nimpylib
+  
+### Development
+  * Parser:
+    - lilt: https://github.com/quelklef/lilt
+    - binaryparse: https://github.com/PMunch/binaryparse
+    - argparse: https://github.com/iffy/nim-argparse
+  * Lex, Yacc:
+    - nimly: https://github.com/loloiccl/nimly
+  * AST tools
+  * Serializer
+    - serialization: https://github.com/status-im/nim-serialization
+    - protobuf: https://github.com/PMunch/protobuf-nim
+    - yaml: http://flyx.github.io/NimYAML/
+    - samson: https://github.com/GULPF/samson
+    - unpack: https://github.com/technicallyagd/unpack
+    - cbor: https://github.com/ehmry/nim-cbor
+    - nimpb: https://github.com/oswjk/nimpb
+    - packedjson: https://github.com/Araq/packedjson
+    - tnetstring: http://bitbucket.org/mahlon/nim-tnetstring
+    - nimjson: https://github.com/jiro4989/nimjson
+  * Command line
+    * Arguments parser
+      - docopt: https://github.com/docopt/docopt.nim
+      - cligen: https://github.com/c-blake/cligen
+    * Text entry
+  * Config parser
+    - confutils: https://github.com/status-im/nim-confutils
+    - dotenv: https://github.com/euantorano/dotenv.nim
+    - parseini: https://github.com/lihf8515/parseini
+    - parsetoml: https://github.com/NimParsers/parsetoml
+  * Useful Macros
+  * Documentation
+    - ntangle: https://github.com/OrgTangle/ntangle
+  * Tests
+    - einheit: https://github.com/jyapayne/einheit
+  * Installer
+  * Resource bundler
+  * Build system
+    - c2nim: https://github.com/nim-lang/c2nim
+    - nake: https://github.com/fowlmouth/nake
+  * Package management
+    - nifty: https://github.com/h3rald/nifty
+    - plz: https://github.com/juancarlospaco/nim-pypi
+  * Continuous integration
+  * DSL
+  * Version control
+    - p4ztag_to_json: https://github.com/kaushalmodi/p4ztag_to_json
+    - semver: https://github.com/euantorano/semver.nim
+    - spdx_licenses: https://github.com/euantorano/spdx_licenses.nim
+  * Input validation
+    - validateip: https://github.com/Akito13/nim-validateip
+  * Code analysis
+    - coco: https://github.com/samuelroy/coco
+  * Editor, IDE & plugins
+    - nimlsp: https://github.com/PMunch/nimlsp
+  * REPL, scripting
+    - nimr: https://github.com/Jeff-Ciesielski/nimr
+    - nimcr: https://github.com/PMunch/nimcr
+    - INim: https://github.com/AndreiRegiani/INim
+  * Benchmarking
+    - criterion: https://github.com/LemonBoy/criterion.nim
+    - nimbench: https://github.com/ivankoster/nimbench
+    - stopwatch: https://gitlab.com/define-private-public/stopwatch
+    - timespec_get: https://github.com/Matceporial/nim-timespec_get
+  * External libraries integration
+    - nimgen: https://github.com/genotrance/nimgen
+
+### System
+  * Platform
+    - psutil: https://github.com/johnscillieri/psutil-nim
+  * Logs & syslog
+    - morelogging
+    - chronicles: https://github.com/status-im/nim-chronicles
+  * Concurrent
+    - chronos: https://github.com/status-im/nim-chronos
+    * Threading
+      - shared: https://github.com/genotrance/shared
+      - timerpool: https://github.com/mikra01/timerpool
+    * Process
+    * Multiplexing
+    * Routines
+    * Scheduler
+    * Message passing
+  * Publisher/Consummer
+    - cittadino: https://github.com/makingspace/cittadino
+  * Message Queues, pipes
+    - beanstalk: https://github.com/tormaroe/beanstalkd.nim
+  * Globbing
+  * IO
+    - serial: https://github.com/euantorano/serial.nim
+    - nimbluez: https://github.com/Electric-Blue/NimBluez
+    * Async
+      - asyncpythonfile: https://github.com/fallingduck/asyncpythonfile-nim
+    * Sync
+  * Networking
+    - stomp: http://bitbucket.org/mahlon/nim-stomp
+  * Debugging
+  * Profiler, benchmarks
+  * Users, groups and passwords management
+  * RPC
+  * Containers
+    - asyncdocker: http://tulayang.github.io/asyncdocker.html
+  * Miscellaneous
+    - stew: https://github.com/status-im/nim-stew
+    - tempdir: https://github.com/euantorano/tempdir.nim
+
+### Database
+  * JSON parser, generator
+  * CSV parser
+    - csvtools: https://github.com/unicredit/csvtools
+  * SQL parser
+  * Drivers
+    * SQLite
+    * MySQL
+      - asyncmysql: https://github.com/tulayang/asyncmysql
+    * PostgreSQL
+    * Others
+      - db_clickhouse: https://github.com/leonardoce/nim-clickhouse
+  * XML parser, generator
+  * ORM
+    - norm: https://github.com/moigagoo/norm
+  * NoSQL
+    - litestore: https://h3rald.com/litestore
+    - nimongo: https://github.com/SSPkrolik/nimongo
+    - redis: https://github.com/nim-lang/redis
+  * Search
+    - sonic: https://github.com/xmonader/nim-sonic-client
+
+
+### Multimedia
+  * Magic file detection
+  * Audio and music
+    * Files/stream formats
+    * Midi
+  * Image
+    * Colors
+    * Formats: BMP, GIF, JPEG, PNG
+      - pnm: https://github.com/jiro4989/pnm
+      - nimPNG: https://github.com/jangko/nimPNG
+    * Filters and effects
+      - perlin: https://github.com/Nycto/PerlinNim
+      - blurhash: https://github.com/SolitudeSF/blurhash
+  * Video
+    - srt: https://github.com/achesak/nim-srt
+    - subviewer: https://github.com/achesak/nim-subviewer
+  * 3D, VR
+    - @see: Algorithms > Graphics algorithms
+  * EBook
+    - biblioteca_guarrilla: https://github.com/juancarlospaco/biblioteca-guarrilla
+
+
+### Web
+  * Single page applications
+    - react: https://github.com/andreaferretti/react.nim
+    - karax: https://github.com/pragmagic/karax
+  * HTML and CSS helpers
+    - random_font_color: https://github.com/juancarlospaco/nim-random-font-color
+    * Parsing
+      - nimquery: https://github.com/GULPF/nimquery
+    * Generating
+      - rosencrantz: https://github.com/andreaferretti/rosencrantz
+  * HTTP tools: Request, Response, Encodings, Authentication, Status, Cookies
+    - httpauth: https://github.com/FedericoCeratto/nim-httpauth
+    - biscuits: https://github.com/achesak/nim-biscuits
+    * Websockets
+      - websocket: https://github.com/niv/websocket.nim
+      - ws: https://github.com/treeform/ws
+  * Standalone Web Server
+    - nimwc: https://nimwc.org/
+  * Templating
+    - emerald: https://flyx.github.io/emerald/
+    - moustachu: https://github.com/fenekku/moustachu
+    - templates: https://github.com/onionhammer/nim-templates
+  * CGI?
+  * Frameworks
+    - jester: https://github.com/dom96/jester
+
+
+### Internet
+  * URI, URL
+  * MIME
+  * Email
+  * SMTP
+    - easymail: https://github.com/coocheenin/easymail
+  * IMAP
+  * IRC
+  * SSL
+  * Telnet
+  * Authentication, OAuth
+  * Bot building
+    - telebot: https://github.com/ba0f3/telebot.nim
+  * Web services
+
+
+### Specific targets
+  * JavaScript
+    * Websockets
+
+
+### IoT
+  * Hardware
+    - boneIO: https://github.com/xyz32/boneIO
+
+
+### Cloud
+  * Distributed systems
+  * Map, reduce
+  * Streams
+    - mangle: https://github.com/baabelfish/mangle
+  * HyperLogLog and family
+
+
+### GUI
+  - nimx: https://github.com/yglukhov/nimx
+  - wnim: https://github.com/khchen/wNim
+  - winim: https://github.com/khchen/winim
+  - nigui: https://github.com/trustable-code/NiGui
+  - gintro: https://github.com/StefanSalewski/gintro
+  * Console/Terminal
+    - progress: https://github.com/euantorano/progress.nim
+    * Curses
+  * Forms
+  * Reports
+    - foliant: https://github.com/foliant-docs/foliant-nim
+    - nimtomd: https://github.com/ThomasTJdev/nimtomd
+    - pager: https://git.sr.ht/~reesmichael1/nim-pager
+    * Tabular
+      - terminaltables: https://github.com/xmonader/nim-terminaltables
+    * Plots
+      - nimgraphviz: https://github.com/QuinnFreedman/nimgraphviz
+      - ggplotnim: https://github.com/Vindaar/ggplotnim
+      - nim-plotly: https://github.com/brentp/nim-plotly
+      - matplotnim: https://github.com/ruivieira/matplotnim
+      - gnuplotnim: https://github.com/dvolk/gnuplot.nim
+      - graph: https://github.com/stisa/graph
+    * Formats: PDF, Tex, RST, ePub...
+  * Editor
+    - NEd: https://github.com/StefanSalewski/NEd
+
+
+### Games
+  * Games development
+    - turn_based_game: https://github.com/JohnAD/turn_based_game/wiki
+    * Game engine
+      - nimgame2: https://github.com/Vladar4/nimgame2
+      - nimgl: https://github.com/lmariscal/nimgl
+      - rapid: https://github.com/liquid600pgm/rapid
+      - tinamou: https://github.com/Double-oxygeN/tinamou
+    * Framework
+      - c4: https://github.com/c0ntribut0r/cat-400
+    * Games
+      - nim-chess4: https://github.com/StefanSalewski/nim-chess4
+    * Emulation
+      - nimes: https://github.com/def-/nimes
+    * Miscellaneous games
+      - nasher: https://github.com/squattingmonk/nasher.nim
+      - neverwinter: https://github.com/niv/neverwinter.nim
+
+### Science
+  * Science
+    - @see: Algorithms > Graphics algorithms
+    - units: https://github.com/Udiknedormin/NimUnits
+  * Astronomy
+    - orbits: https://github.com/treeform/orbits
+  * Mathematics
+    - ski: https://github.com/jiro4989/ski
+    - chebyshev: https://github.com/jxy/chebyshev
+  * Biology
+    - falas: https://brentp.github.io/falas/falas.html
+    - nimna: https://github.com/mjendrusch/nimna
+    - polypbren: https://github.com/guibar64/polypbren
+    * Genomic
+      - nim-hts: https://github.com/brentp/hts-nim
+      - nim-hts-tools: https://github.com/brentp/hts-nim-tools
+  * Data science
+    - @see GUI > Reports > Plots
+    - arraymancer: https://mratsim.github.io/Arraymancer/
+    - NimData: https://github.com/bluenote10/NimData
+    - laser: https://github.com/numforge/laser
+    - nimhdf5: https://github.com/Vindaar/nimhdf5
+    - pipelines: https://github.com/calebwin/pipelines
+    - mentat: https://github.com/ruivieira/nim-mentat
+    - mpfit: https://github.com/Vindaar/nim-mpfit
+    - teafiles: https://github.com/unicredit/nim-teafiles
+  * Machine Learning
+    - arraymancer_vision: https://github.com/edubart/arraymancer-vision
+    - nlopt: https://github.com/Vindaar/nimnlopt
+    - torch: https://github.com/fragcolor-xyz/nimtorch
+    - nimfastText: https://github.com/genotrance/nimfastText
+    - lda: https://github.com/unicredit/lda
+    - libsvm: https://github.com/genotrance/libsvm
+    - opencv: https://github.com/dom96/nim-opencv
+
+
+### Vertical domains
+  * Blockchain
+    - eth: https://github.com/status-im/nim-eth
+    - nimbus: https://github.com/status-im/nimbus
+  * Geographic
+  * Office applications
+  * Natural language processing
+  * Security
+  * Platform specific
+    * Linux & *nix
+    * Windows
+    * OS X
+  * Tools
+  * Servers
+  * Intelligent Home
+    - nimha: https://github.com/ThomasTJdev/nim_homeassistant
