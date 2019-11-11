@@ -49,6 +49,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - faststack: https://github.com/Vladar4/FastStack
     - minmaxheap: https://github.com/stefansalewski/minmaxheap
     - quadtree: https://github.com/Nycto/QuadtreeNim
+    - RTree: https://github.com/StefanSalewski/RTree
   * Collections
   * Sorts
   * Regular expressions
@@ -67,7 +68,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - delaunay: https://github.com/Nycto/DelaunayNim
     - ract_packer: https://github.com/yglukhov/rect_packer
     - cdt: https://github.com/StefanSalewski/cdt
-    - RTree: https://github.com/StefanSalewski/RTree
 
 
 ### Text
