@@ -397,6 +397,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Astronomy
     - orbits: https://github.com/treeform/orbits
   * Mathematics
+    - @see Algorithms & data structures > Maths
     - ski: https://github.com/jiro4989/ski
     - chebyshev: https://github.com/jxy/chebyshev
   * Biology
