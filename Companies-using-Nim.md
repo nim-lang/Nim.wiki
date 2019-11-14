@@ -2,6 +2,10 @@ Nim is growing fast in the lead up to v1.0. This page lists the companies, organ
 
 Feel free to add your industry if it's missing as well.
 
+### Electronics / hardware
+
+[Ingchips](http://www.ingchips.com/) - Wireless chips fab
+
 ### Blockchain
 
 [Everledger](https://www.everledger.io/) - Supply-chain and asset provenance company, London & Australia
