@@ -46,6 +46,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - BitVector: https://marcazar.github.io/BitVector
     - bloom: https://www.github.com/boydgreenfield/nimrod-bloom
     - binaryheap: https://github.com/bluenote10/nim-heap
+    - cdt: https://github.com/StefanSalewski/cdt
     - faststack: https://github.com/Vladar4/FastStack
     - minmaxheap: https://github.com/stefansalewski/minmaxheap
     - quadtree: https://github.com/Nycto/QuadtreeNim
@@ -67,8 +68,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Graphics algorithms
     - delaunay: https://github.com/Nycto/DelaunayNim
     - ract_packer: https://github.com/yglukhov/rect_packer
-    - cdt: https://github.com/StefanSalewski/cdt
-
 
 ### Text
   * Text algorithms
