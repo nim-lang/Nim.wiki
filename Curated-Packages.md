@@ -198,6 +198,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - criterion: https://github.com/LemonBoy/criterion.nim
     - nimbench: https://github.com/ivankoster/nimbench
     - stopwatch: https://gitlab.com/define-private-public/stopwatch
+    - timeit: https://github.com/xflywind/timeit
     - timespec_get: https://github.com/Matceporial/nim-timespec_get
     - golden: https://github.com/disruptek/golden
   * External libraries integration
