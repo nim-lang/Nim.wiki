@@ -275,7 +275,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     * Files/stream formats
     * Midi
   * Image
-    * Colors
+    * Colors:
+      - chroma: https://github.com/treeform/chroma
     * Formats: BMP, GIF, JPEG, PNG, SVG
       - nimBMP: https://github.com/jangko/nimBMP
       - nimSvg: https://github.com/bluenote10/NimSvg
