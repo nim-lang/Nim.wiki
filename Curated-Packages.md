@@ -151,6 +151,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - packedjson: https://github.com/Araq/packedjson
     - tnetstring: http://bitbucket.org/mahlon/nim-tnetstring
     - nimjson: https://github.com/jiro4989/nimjson
+    - msgpack4nim: https://github.com/jangko/msgpack4nim
   * Command line
     * Arguments parser
       - docopt: https://github.com/docopt/docopt.nim
@@ -195,6 +196,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - nimbench: https://github.com/ivankoster/nimbench
     - stopwatch: https://gitlab.com/define-private-public/stopwatch
     - timespec_get: https://github.com/Matceporial/nim-timespec_get
+    - golden: https://github.com/disruptek/golden
   * External libraries integration
     - nimgen: https://github.com/genotrance/nimgen
 
@@ -350,8 +352,13 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   - winim: https://github.com/khchen/winim
   - nigui: https://github.com/trustable-code/NiGui
   - gintro: https://github.com/StefanSalewski/gintro
+  - imgui: https://github.com/nimgl/imgui
+  - fidget: https://github.com/treeform/fidget
+  
   * Console/Terminal
     - progress: https://github.com/euantorano/progress.nim
+    - NimCx: https://github.com/qqtop/NimCx
+    - dashing: https://github.com/FedericoCeratto/nim-dashing
     * Curses
   * Forms
   * Reports
@@ -367,6 +374,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - matplotnim: https://github.com/ruivieira/matplotnim
       - gnuplotnim: https://github.com/dvolk/gnuplot.nim
       - graph: https://github.com/stisa/graph
+      - nimetry: https://github.com/benjif/nimetry
     * Formats: PDF, Tex, RST, ePub...
   * Editor
     - NEd: https://github.com/StefanSalewski/NEd
@@ -384,6 +392,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - c4: https://github.com/c0ntribut0r/cat-400
     * Games
       - nim-chess4: https://github.com/StefanSalewski/nim-chess4
+      - tetris: https://github.com/Joco223/Tetris-In-Nim
     * Emulation
       - nimes: https://github.com/def-/nimes
     * Miscellaneous games
@@ -394,6 +403,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Science
     - @see: Algorithms > Graphics algorithms
     - units: https://github.com/Udiknedormin/NimUnits
+    - metric: https://github.com/mjendrusch/metric
   * Astronomy
     - orbits: https://github.com/treeform/orbits
   * Mathematics
@@ -411,6 +421,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - @see GUI > Reports > Plots
     - arraymancer: https://mratsim.github.io/Arraymancer/
     - NimData: https://github.com/bluenote10/NimData
+    - nimdataframe: https://github.com/qqtop/nimdataframe
     - laser: https://github.com/numforge/laser
     - nimhdf5: https://github.com/Vindaar/nimhdf5
     - pipelines: https://github.com/calebwin/pipelines
