@@ -51,6 +51,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - minmaxheap: https://github.com/stefansalewski/minmaxheap
     - quadtree: https://github.com/Nycto/QuadtreeNim
     - RTree: https://github.com/StefanSalewski/RTree
+    - sorta: https://github.com/narimiran/sorta
   * Collections
   * Sorts
   * Regular expressions
@@ -96,6 +97,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - regex: https://github.com/nitely/nim-regex
   * Pattern matching
     - ast_pattern_match: https://github.com/krux02/ast-pattern-matching
+    - patty: https://github.com/andreaferretti/patty
   * With context
     - subfield: https://github.com/jyapayne/subfield
     - tuples: https://github.com/MasonMcGill/tuples
@@ -104,6 +106,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - contracts: https://github.com/Udiknedormin/NimContracts
     - contra: https://github.com/juancarlospaco/nim-contra
   * Functional programming
+    - nimfp: https://github.com/vegansk/nimfp
     - zero-functional: https://github.com/zero-functional/zero-functional
     - cascade: https://github.com/citycide/cascade
   * Formatter
@@ -215,8 +218,9 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     * Multiplexing
     * Routines
     * Scheduler
+      - nim-schedules: https://github.com/soasme/nim-schedules
     * Message passing
-  * Publisher/Consummer
+  * Publisher/Consumer
     - cittadino: https://github.com/makingspace/cittadino
   * Message Queues, pipes
     - beanstalk: https://github.com/tormaroe/beanstalkd.nim
@@ -253,6 +257,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     * Others
       - db_clickhouse: https://github.com/leonardoce/nim-clickhouse
   * XML parser, generator
+    - xmltools: https://github.com/vegansk/xmltools
+    - xml.nim: https://github.com/ba0f3/xml.nim
   * ORM
     - norm: https://github.com/moigagoo/norm
   * NoSQL
@@ -270,9 +276,11 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     * Midi
   * Image
     * Colors
-    * Formats: BMP, GIF, JPEG, PNG
-      - pnm: https://github.com/jiro4989/pnm
+    * Formats: BMP, GIF, JPEG, PNG, SVG
+      - nimBMP: https://github.com/jangko/nimBMP
+      - nimSvg: https://github.com/bluenote10/NimSvg
       - nimPNG: https://github.com/jangko/nimPNG
+      - pnm: https://github.com/jiro4989/pnm
     * Filters and effects
       - perlin: https://github.com/Nycto/PerlinNim
       - blurhash: https://github.com/SolitudeSF/blurhash
@@ -354,7 +362,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   - gintro: https://github.com/StefanSalewski/gintro
   - imgui: https://github.com/nimgl/imgui
   - fidget: https://github.com/treeform/fidget
-  
   * Console/Terminal
     - progress: https://github.com/euantorano/progress.nim
     - NimCx: https://github.com/qqtop/NimCx
@@ -376,6 +383,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - graph: https://github.com/stisa/graph
       - nimetry: https://github.com/benjif/nimetry
     * Formats: PDF, Tex, RST, ePub...
+      - nimPDF: https://github.com/jangko/nimpdf
   * Editor
     - NEd: https://github.com/StefanSalewski/NEd
 
@@ -388,6 +396,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - nimgl: https://github.com/lmariscal/nimgl
       - rapid: https://github.com/liquid600pgm/rapid
       - tinamou: https://github.com/Double-oxygeN/tinamou
+      - rod: https://github.com/yglukhov/rod
     * Framework
       - c4: https://github.com/c0ntribut0r/cat-400
     * Games
