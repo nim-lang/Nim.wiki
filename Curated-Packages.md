@@ -430,6 +430,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     * Genomic
       - nim-hts: https://github.com/brentp/hts-nim
       - nim-hts-tools: https://github.com/brentp/hts-nim-tools
+      - slivar: https://github.com/brentp/slivar
   * Data science
     - @see GUI > Reports > Plots
     - arraymancer: https://mratsim.github.io/Arraymancer/
