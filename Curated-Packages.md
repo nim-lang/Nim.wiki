@@ -208,7 +208,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Platform
     - psutil: https://github.com/johnscillieri/psutil-nim
   * Logs & syslog
-    - morelogging
     - chronicles: https://github.com/status-im/nim-chronicles
   * Concurrent
     - chronos: https://github.com/status-im/nim-chronos
@@ -226,7 +225,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Message Queues, pipes
     - beanstalk: https://github.com/tormaroe/beanstalkd.nim
   * Globbing
-	- glob: https://github.com/citycide/glob
+    - glob: https://github.com/citycide/glob
   * IO
     - serial: https://github.com/euantorano/serial.nim
     - nimbluez: https://github.com/Electric-Blue/NimBluez
@@ -272,6 +271,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
 
 ### Multimedia
   * Magic file detection
+    - imghdr: https://github.com/achesak/nim-imghdr/blob/master/imghdr.nim
   * Audio and music
     * Files/stream formats
     * Midi
@@ -284,6 +284,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - nimPNG: https://github.com/jangko/nimPNG
       - pnm: https://github.com/jiro4989/pnm
     * Filters and effects
+      - imageman: https://github.com/SolitudeSF/imageman
       - perlin: https://github.com/Nycto/PerlinNim
       - blurhash: https://github.com/SolitudeSF/blurhash
   * Video
@@ -421,6 +422,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - @see Algorithms & data structures > Maths
     - ski: https://github.com/jiro4989/ski
     - chebyshev: https://github.com/jxy/chebyshev
+    - mathexpr: https://github.com/Yardanico/nim-mathexpr
   * Biology
     - falas: https://brentp.github.io/falas/falas.html
     - nimna: https://github.com/mjendrusch/nimna
