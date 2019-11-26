@@ -304,6 +304,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - random_font_color: https://github.com/juancarlospaco/nim-random-font-color
     * Parsing
       - nimquery: https://github.com/GULPF/nimquery
+    * Generator
+      - Gen: https://github.com/Adeohluwa/gen
     * Generating
       - rosencrantz: https://github.com/andreaferretti/rosencrantz
   * HTTP tools: Request, Response, Encodings, Authentication, Status, Cookies
