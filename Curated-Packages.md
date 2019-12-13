@@ -39,6 +39,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - spills: https://github.com/andreaferretti/spills
   * Compression
     * Zip
+      - zip: https://github.com/nim-lang/zip
     * Tar
   * Data structures
     - rbtree: https://github.com/Nycto/RBTreeNim
