@@ -54,6 +54,13 @@ Contrarily to Python, most Nim code can be executed at compile time to perform m
 You can do a lot of the DSLs possible with Python decorators / metaprogramming with Nim macros and pragmas.
 (And some stuff that you can't!). Of course this requires some different patterns and more type safety.
 
+### Imports
+
+In Nim, ``import math`` imports all the symbols from the math module (``sin()``, ``cos()``, etc) so that they can be used unqualified. The Python equivalent is ``from math import *``.
+
+If you prefer not to import all the symbols, and instead to use qualified names, the Nim code is ``from math import nil``. Then you can call ``math.sin()`` etc. The Python equivalent is ``import math``.
+
+The reasons that it is generally safe to import all names in Nim are that the compiler will not actually include any unused functions (so there's no overhead), and because Nim is statically typed it can usually distinguish between two imported functions with the same names based on the types of the arguments they are called with. And in the rare cases where the types are the same, you can still fully qualify the name to disambiguate.
 
 ### Arrays
 
