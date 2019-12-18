@@ -23,6 +23,7 @@ Similarities and differences.
 Feature              | Python                               | Nim
 ---------------------|--------------------------------------|-----------------------------------------
 Execution model      | Virtual Machine, JIT (Interpreter)   | Machine code via C/C++* (Compiler)
+Written using        | C                                    | Nim
 Meta-programming     | Yes (metaclasses/eval)    | Yes (const/when/template/macro)
 Memory Management    | Garbage-collected                    | Garbage-collected or manual
 Typing               | Dynamic                              | Static
