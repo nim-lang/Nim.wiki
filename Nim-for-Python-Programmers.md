@@ -20,26 +20,34 @@ http://nim-lang.org/docs/manual.html
 
 Similarities and differences.
 
-Feature              | Python                                 | Nim
----------------------|-----------------------------------|-----------------------------------------
-Execution model          | Virtual Machine, JIT                   | Machine code via C*
-Meta-programming     | Python (decorators/metaclasses/eval)   | Nim (const/when/template/macro)
-Memory Management    | Garbage-collected | Garbage-collected and manual
-Types                | Dynamic                            | Static
-Dependent types      | -                                | Partial support
-Generics             | Duck typing             | Yes
-int8/16/32/64 types  | No                   | Yes
-Bigints (arbitrary size) | Yes (transparently)                  | Yes (via nimble package)
-Arrays               | Yes                               | Yes
-Bounds-checking      | Yes                                | Yes
-Type inference       | Duck typing               | Yes (extensive support)
-Closures             | Yes        | Yes
-Operator Overloading | Yes                   | Yes (on any type)
-Custom Operators     | No                                | Yes
-Object-Oriented      | Yes           | Minimalistic**
-Methods              | Yes                    | Yes
-Multi-Methods        | No                                | Yes
-Exceptions           | Yes                  | Yes
+Feature              | Python                               | Nim
+---------------------|--------------------------------------|-----------------------------------------
+Execution model      | Virtual Machine, JIT (Interpreter)   | Machine code via C/C++* (Compiler)
+Meta-programming     | Python (decorators/metaclasses/eval) | Nim (const/when/template/macro)
+Memory Management    | Garbage-collected                    | Garbage-collected and manual
+Types                | Dynamic                              | Static
+Dependent types      | -                                    | Partial support
+Generics             | Duck typing                          | Yes
+int8/16/32/64 types  | No                                   | Yes
+float32/float64 types | No                                  | Yes
+Char types           | No                                   | Yes
+Subrange types       | No                                   | Yes
+Bigints (arbitrary size) | Yes (transparently)              | Yes (via nimble package)
+Arrays               | Yes                                  | Yes
+Bounds-checking      | Yes                                  | Yes
+Type inference       | Duck typing                          | Yes (extensive support)
+Closures             | Yes                                  | Yes
+Operator Overloading | Yes                                  | Yes (on any type)
+Custom Operators     | No                                   | Yes
+Object-Oriented      | Yes                                  | Minimalistic**
+Methods              | Yes                                  | Yes
+Multi-Methods        | No                                   | Yes
+Exceptions           | Yes                                  | Yes
+Anonymous Functions  | Yes (single-line only)               | Yes (multi-line too)
+Immutability         | Limited (frozenset, tuple, etc)      | Yes
+Formatted String Literals | Yes, F-Strings                  | Yes, strformat
+Package Manager      | Yes, PIP                             | Yes, Nimble
+Code AutoFormatter   | Yes (via PIP packages)               | Yes, Nimpretty
 
  \*Other backends supported and/or planned  
  \**See section below.
