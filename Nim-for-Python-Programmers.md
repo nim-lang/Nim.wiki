@@ -48,6 +48,8 @@ Arrow Functions      | No                                   | Yes, sugar
 Immutability         | Limited (frozenset, tuple, etc)      | Yes
 Formatted String Literals | Yes, F-Strings                  | Yes, strformat
 FFI                  | Yes, CTypes (C only)                 | Yes, C/C++/JS
+Async                | Yes                                  | Yes
+Threads              | Yes (Global Interpreter Lock)        | Yes
 Regex                | Yes (Custom, not Perl-compatible)    | Yes (Perl Compatible Regular Expressions)
 Self-Documentation comments | Yes, plain-text multi-line strings       | Yes, ReStructuredText/Markdown
 Package Manager      | Yes, PIP                             | Yes, Nimble
