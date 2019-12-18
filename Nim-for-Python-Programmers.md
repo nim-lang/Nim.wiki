@@ -25,6 +25,7 @@ Feature              | Python                               | Nim
 Execution model      | Virtual Machine, JIT (Interpreter)   | Machine code via C/C++* (Compiler)
 Written using        | C                                    | Nim
 License              | Python Software Foundation License   | MIT
+File extensions      | .py, .pyi, .pyc, .pyd, .pyo, .pyw, .pyz, .pyx | .nim, .nims
 Meta-programming     | Yes (metaclasses/eval)    | Yes (const/when/template/macro)
 Memory Management    | Garbage-collected                    | Garbage-collected or manual
 Typing               | Dynamic                              | Static
