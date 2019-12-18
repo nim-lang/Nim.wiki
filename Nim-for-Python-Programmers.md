@@ -25,7 +25,7 @@ Feature              | Python                               | Nim
 Execution model      | Virtual Machine, JIT (Interpreter)   | Machine code via C/C++* (Compiler)
 Meta-programming     | Yes (metaclasses/eval)    | Yes (const/when/template/macro)
 Memory Management    | Garbage-collected                    | Garbage-collected or manual
-Types                | Dynamic                              | Static
+Typing               | Dynamic                              | Static
 Dependent types      | -                                    | Partial support
 Generics             | Duck typing                          | Yes
 int8/16/32/64 types  | No                                   | Yes
