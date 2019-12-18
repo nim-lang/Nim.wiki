@@ -46,6 +46,7 @@ Exceptions           | Yes                                  | Yes
 Anonymous Functions  | Yes (single-line only)               | Yes (multi-line too)
 Immutability         | Limited (frozenset, tuple, etc)      | Yes
 Formatted String Literals | Yes, F-Strings                  | Yes, strformat
+FFI                  | Yes, CTypes (C only)                 | Yes, C/C++/JS
 Package Manager      | Yes, PIP                             | Yes, Nimble
 Code AutoFormatter   | Yes (via PIP packages)               | Yes, Nimpretty
 
