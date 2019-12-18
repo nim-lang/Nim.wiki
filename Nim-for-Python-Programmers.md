@@ -47,6 +47,7 @@ Anonymous Functions  | Yes (single-line only)               | Yes (multi-line to
 Immutability         | Limited (frozenset, tuple, etc)      | Yes
 Formatted String Literals | Yes, F-Strings                  | Yes, strformat
 FFI                  | Yes, CTypes (C only)                 | Yes, C/C++/JS
+Regex                | Yes (Custom, not Perl-compatible)    | Yes (Perl Compatible Regular Expressions)
 Package Manager      | Yes, PIP                             | Yes, Nimble
 Code AutoFormatter   | Yes (via PIP packages)               | Yes, Nimpretty
 
