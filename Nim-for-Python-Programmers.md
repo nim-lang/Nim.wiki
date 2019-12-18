@@ -44,6 +44,7 @@ Methods              | Yes                                  | Yes
 Multi-Methods        | No                                   | Yes
 Exceptions           | Yes                                  | Yes
 Anonymous Functions  | Yes (single-line only)               | Yes (multi-line too)
+Arrow Functions      | No                                   | Yes, sugar
 Immutability         | Limited (frozenset, tuple, etc)      | Yes
 Formatted String Literals | Yes, F-Strings                  | Yes, strformat
 FFI                  | Yes, CTypes (C only)                 | Yes, C/C++/JS
