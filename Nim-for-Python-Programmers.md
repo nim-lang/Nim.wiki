@@ -38,24 +38,22 @@ Subrange types       | No                                   | Yes
 Enum types           | Yes                                  | Yes
 Bigints (arbitrary size) | Yes (transparently)              | Yes (via nimble package)
 Arrays               | Yes                                  | Yes
-Bounds-checking      | Yes                                  | Yes
 Type inference       | Duck typing                          | Yes (extensive support)
 Closures             | Yes                                  | Yes
 Operator Overloading | Yes                                  | Yes (on any type)
 Custom Operators     | No                                   | Yes
 Object-Oriented      | Yes                                  | Minimalistic**
 Methods              | Yes                                  | Yes
-Multi-Methods        | No                                   | Yes
 Exceptions           | Yes                                  | Yes
-Anonymous Functions  | Yes (single-line only)               | Yes (multi-line too)
-Arrow Functions      | No                                   | Yes, sugar
+Anonymous Functions  | Yes (single-line only)               | Yes (multi-line)
+List Comprehensions  | Yes                                  | No
 Immutability         | Limited (frozenset, tuple, etc)      | Yes
 Formatted String Literals | Yes, F-Strings                  | Yes, strformat
 FFI                  | Yes, CTypes (C only)                 | Yes, C/C++/JS
 Async                | Yes                                  | Yes
 Threads              | Yes (Global Interpreter Lock)        | Yes
-Regex                | Yes (Custom, not Perl-compatible)    | Yes (Perl Compatible Regular Expressions)
-Self-Documentation comments | Yes, plain-text multi-line strings       | Yes, ReStructuredText/Markdown
+Regex                | Yes (not Perl-compatible)            | Yes (Perl Compatible Regular Expressions)
+Self-Documentation comments | Yes, plain-text multi-line strings | Yes, ReStructuredText/Markdown
 Package Publishing   | Yes, not built-in, requires Twine    | Yes, built-in, Nimble
 Package Manager      | Yes, PIP                             | Yes, Nimble
 Code AutoFormatter   | Yes (via PIP packages)               | Yes, Nimpretty
