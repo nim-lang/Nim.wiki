@@ -13,7 +13,7 @@ The general tutorials can be found here:
 http://nim-lang.org/docs/tut1.html  
 http://nim-lang.org/docs/tut2.html
 
-The manual provides a more or less complete overview of the language:
+The manual provides an overview of the language:
 http://nim-lang.org/docs/manual.html  
 
 ### At a glance
