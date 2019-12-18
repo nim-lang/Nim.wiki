@@ -52,6 +52,7 @@ Async                | Yes                                  | Yes
 Threads              | Yes (Global Interpreter Lock)        | Yes
 Regex                | Yes (Custom, not Perl-compatible)    | Yes (Perl Compatible Regular Expressions)
 Self-Documentation comments | Yes, plain-text multi-line strings       | Yes, ReStructuredText/Markdown
+Package Publishing   | Yes, not built-in, requires Twine    | Yes, built-in, Nimble
 Package Manager      | Yes, PIP                             | Yes, Nimble
 Code AutoFormatter   | Yes (via PIP packages)               | Yes, Nimpretty
 
