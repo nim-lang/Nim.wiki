@@ -33,6 +33,7 @@ int8/16/32/64 types  | No                                   | Yes
 float32/float64 types | No                                  | Yes
 Char types           | No                                   | Yes
 Subrange types       | No                                   | Yes
+Enum types           | Yes                                  | Yes
 Bigints (arbitrary size) | Yes (transparently)              | Yes (via nimble package)
 Arrays               | Yes                                  | Yes
 Bounds-checking      | Yes                                  | Yes
