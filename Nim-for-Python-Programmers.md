@@ -126,6 +126,8 @@ import
 
 ```
 
+If you are just starting from scratch, you can use imports like Python while learning, it will not produce an error for doing so, until you learn more.
+
 For better understanding, is recommended to read:
 https://narimiran.github.io/2019/07/01/nim-import.html
 
