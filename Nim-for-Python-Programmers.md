@@ -125,14 +125,17 @@ In Nim  you are strongly discouraged from using pointers, and you can accomplish
 
 ### Object-Orientation
 
-Objects in Nim behave quite differently from classes in Python. Objects support inheritance (not multiple inheritance).
-Python-like object methods do not exist: procs are not bound to objects (however, you can use them in ways very similar to Python, see the example below)
+Objects in Nim behave quite differently from classes in Python. 
+Objects support inheritance (not multiple inheritance).
+Python-like object methods do not exist: 
+functions are not bound to objects (however, you can use them in ways very similar to Python, see the example below).
 
-You can call a proc on objects with the ```anObject.foobar()```, but you can do that on any type (e.g. ints and arrays) as well. You can have methods on object, but you can have methods on any types, and for all the arguments, not just the first (in C++, implicit) one.
+You can call a function on objects with the ```anObject.foobar()```, but you can do that on any type (e.g. ints and arrays) as well. 
+You can have methods on object, but you can have methods on any types, and for all the arguments, not just the first (in C++, implicit) one.
 
 Nim does not have an implicit `self` nor `this`.
 
-It is possible to implement object-orientation features through libraries, thanks to the extensive meta-programming features of Nim. These are at the moment mostly work-in-progress.
+It is possible to implement object-orientation features through libraries, thanks to the extensive meta-programming features of Nim.
 
 Python-like object orientation example:
 
@@ -152,7 +155,8 @@ var c = Cat(name: "Tom")
 c.increase_age()
 echo c.name, " ", c.age
 ```
-Tip: use objects by reference 
+Tip: use objects by reference.
+
 
 ### Inheritance
 
