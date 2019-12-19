@@ -16,7 +16,7 @@ http://nim-lang.org/docs/tut2.html
 The manual provides an overview of the language:
 http://nim-lang.org/docs/manual.html  
 
-### Comparison
+## Comparison
 
 - At a glance: Similarities and differences.
 
@@ -61,7 +61,7 @@ Code AutoFormatter   | Yes (via PIP packages)               | Yes, Nimpretty
  \*Other backends supported and/or planned  
  \**See section below.
 
-### Philosophy
+## Philosophy
 
 The key to understanding Nim is that Nim was designed to be as fast as C, but to be much safer. Many of the design-decisions are based on making it harder to shoot yourself in the foot.
 In Python there are no pointers (everything is treated as a reference).
@@ -72,7 +72,7 @@ You can do a lot of the DSLs possible with Python decorators / metaprogramming w
 (And some stuff that you can't!). Of course this requires some different patterns and more type safety.
 
 
-### Variables
+## Variables
 
 Creating a new variable uses `var` or `let` or `const`.
 Nim has immutability and compile-time function execution.
@@ -87,7 +87,7 @@ You can assign functions to variables.
 If you are just starting from scratch, you can use `var` while learning, it will not produce an error for doing so, until you learn more.
 
 
-### Imports
+## Imports
 
 In Nim, ``import math`` imports all the symbols from the math module (``sin()``, ``cos()``, etc) so that they can be used unqualified. The Python equivalent is ``from math import *``.
 
@@ -98,7 +98,7 @@ The reasons that it is generally safe to import all names in Nim are that the co
 For better understanding, is recommended to read:
 https://narimiran.github.io/2019/07/01/nim-import.html
 
-### Arrays
+## Arrays
 
 In Nim, arrays are much more strict. They are pass-by-value (meaning they're copied at assignment). When passing an array to a proc in Nim, the argument is a read-only reference, meaning it can't be assigned to. Take the following example:
 
@@ -123,7 +123,7 @@ Nim arrays can also be indexed from any number. That is, ``z: array[1..4, int]``
 In Nim  you are strongly discouraged from using pointers, and you can accomplish almost everything you'd otherwise use pointers for with normal arguments, "var" arguments, variables, and "ref".
 
 
-### Object-Orientation
+## Object-Orientation
 
 Objects in Nim behave quite differently from classes in Python. 
 Objects support inheritance (not multiple inheritance).
@@ -175,7 +175,7 @@ echo c.name, " ", c.age
 Tip: use objects by reference.
 
 
-### Inheritance
+## Inheritance
 
 A Python programmer when first trying Nim can try to write something like this:
 
@@ -195,7 +195,7 @@ So, when using inheritance, be sure to inherit using refs, unless you know what 
 
 ## From Python to Nim
 
-### Ranges
+## Ranges
 
 In Python, simple integer for loops use the `range` generator function. For the 1- and 2- argument forms of this function, nim's [`..` iterator](https://nim-lang.org/docs/system.html#...i%2CT%2CT) works almost the same way:
 
@@ -221,7 +221,7 @@ for i in countup(1, 10, 2):
   echo i  # Prints 1, 3, 5, 7, 9
 ```
 
-### Python slices
+## Python slices
 
 The syntax for slice ranges is different. a[x:y] becomes a[x..<y].
 Also, a[x..y] is inclusive.
@@ -233,7 +233,7 @@ a[0..<2] # returns @[1, 2]
 a[0..3]  # returns @[1, 2, 3, 4]
 ```
 
-### Python strings
+## Python strings
 
 Use double quotes: "foo" or """foo""", not 'foo'. Triple quotes is a multi-line string.
 
@@ -253,7 +253,7 @@ echo(r"my string here \n") # This
 
 A [very detailed comparison](https://scripter.co/notes/string-functions-nim-vs-python/)
 
-### Python tuples
+## Python tuples
 
 Nim Tuples are a lot like Python NamedTuple in that the tuple members must have names in the type specification. 
 
@@ -277,14 +277,14 @@ In some cases where you might have used a tuple in Python, Nim Arrays can be use
 
 However, unlike tuples, arrays can only have one element type:
 
-``` Nim
+```nim
 var a = ["hi", "there"]
 var b = [1, 2, 3]
 echo b[1]  # 2
 var c = ["hi", 1]  # Error: type mismatch (no mixed types allowed in arrays)
 ```
 
-### Python lists
+## Python lists
 
 Use [Nim sequences](http://nim-lang.org/docs/tut1.html#advanced-types-sequences) 
 
@@ -303,14 +303,14 @@ echo lc[ y | ( y <- x, y > 5 ), int ]
 echo lc[ y*2 | ( y <- x ), int ]
 ```
 
-### Python sets
+## Python sets
 
 Python sets are not like [Nim set type](http://nim-lang.org/docs/manual.html#types-set-type).
 If the values that will go in the set are known beforehand and finite, you can create an Enum for them.
 Otherwise you can emulate a Python set using a [HashSet](http://nim-lang.org/docs/sets.html).
 The Nim set type is faster and memory-efficient. In fact, set is implemented with a bit vector, whereas HashSet is implemented as a dictionary. For simple flag types and small mathematical sets, use set.
 
-### Dictionaries
+## Dictionaries
 
 Use [Tables](http://nim-lang.org/docs/tables.html) for Python dicts,
 OrderedTable for Python ordered dicts, and CountTable for Python's Counter.
@@ -326,7 +326,7 @@ for key, value in a:
   echo key, " " ,value
 ```
 
-### ABC
+## ABC
 
 See [this](http://rosettacode.org/wiki/Abstract_type#Nim)
 
@@ -336,16 +336,19 @@ See [this](http://rosettacode.org/wiki/Abstract_type#Nim)
 var is_happy = if has_cat(): "quite" else: "not much"
 ```
 
-### Reading files line by line
-``` Nim
+## Reading files line by line
+
+```nim
 for line in lines("yourfile.txt"):
   echo line
 ```
 
-### map and lambda
-``` Nim
+## map and lambda
+
+```nim
 import sequtils  # for map
 let temperatures = map(locations, getTemperature)
 let temperatures = map(locations, proc (loc: Location): float = getTemperature(loc, scale=C))
 ```
+
 See [manual](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs)
