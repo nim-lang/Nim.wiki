@@ -71,6 +71,22 @@ Contrarily to Python, most Nim code can be executed at compile time to perform m
 You can do a lot of the DSLs possible with Python decorators / metaprogramming with Nim macros and pragmas.
 (And some stuff that you can't!). Of course this requires some different patterns and more type safety.
 
+
+### Variables
+
+Creating a new variable uses `var` or `let` or `const`.
+Nim has immutability and compile-time function execution.
+You can assign functions to variables.
+
+| Declaration | Compile-Time | Run-Time | Immutable | Requires Assignment | Examples |
+|-------------|--------------|----------|-----------|---------------------|----------|
+`var`         | :negative_squared_cross_mark: | :heavy_check_mark: | :negative_squared_cross_mark: |  :negative_squared_cross_mark: | `var example: int` |
+`let`         | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | `let example = 42` |
+`const`       | :heavy_check_mark: | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | `const example = 42` |
+
+If you are just starting from scratch, you can use `var` while learning, it will not produce an error for doing so, until you learn more.
+
+
 ### Imports
 
 In Nim, ``import math`` imports all the symbols from the math module (``sin()``, ``cos()``, etc) so that they can be used unqualified. The Python equivalent is ``from math import *``.
