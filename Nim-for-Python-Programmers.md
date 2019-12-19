@@ -277,12 +277,9 @@ var a = "hello"
 echo a[0..1]  # returns "he": ranges are inclusive! See the "Ranges" paragraph
 ```
 
-On functions that take string as argument, you can call raw literal without parens, like:
+On functions that take string as argument, you can call raw literal without parens:
 
-```nim
-echo"my string here   \n"  # It is similar to
-echo(r"my string here \n") # This
-```
+`echo"my string here \n"` is similar to `echo(r"my string here \n")`.
 
 A [very detailed comparison](https://scripter.co/notes/string-functions-nim-vs-python/)
 
