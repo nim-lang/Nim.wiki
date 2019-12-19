@@ -20,7 +20,7 @@ http://nim-lang.org/docs/manual.html
 
 - At a glance: Similarities and differences.
 
-Feature              | Python                               | Nim
+Feature              | :snake: Python                       | :crown: Nim
 ---------------------|--------------------------------------|-----------------------------------------
 Execution model      | Virtual Machine, JIT (Interpreter)   | Machine code via C/C++* (Compiler)
 Written using        | C                                    | Nim
