@@ -233,7 +233,7 @@ So, when using inheritance, be sure to inherit using refs, unless you know what 
 In Python, simple integer for loops use the `range` generator function. For the 1- and 2- argument forms of this function, nim's [`..` iterator](https://nim-lang.org/docs/system.html#...i%2CT%2CT) works almost the same way:
 
 ``` Nim
-for i in ..10:
+for i in 0..10:
   echo i  # Prints 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
 
 for i in 5..10:
