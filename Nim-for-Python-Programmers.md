@@ -16,9 +16,9 @@ http://nim-lang.org/docs/tut2.html
 The manual provides an overview of the language:
 http://nim-lang.org/docs/manual.html  
 
-### At a glance
+### Comparison
 
-Similarities and differences.
+- At a glance: Similarities and differences.
 
 Feature              | Python                               | Nim
 ---------------------|--------------------------------------|-----------------------------------------
