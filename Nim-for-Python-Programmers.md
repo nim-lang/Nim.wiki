@@ -137,6 +137,23 @@ Nim does not have an implicit `self` nor `this`.
 
 It is possible to implement object-orientation features through libraries, thanks to the extensive meta-programming features of Nim.
 
+From Python to Nim *as minimum as possible* example:
+
+```python
+class Kitten(object):
+
+    def purr(self):
+        print("Purr Purr")
+
+Kitten().purr()
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+type Kitten = object
+proc purr(self: Kitten) = echo "Purr Purr"
+Kitten().purr()
+```
+
 Python-like object orientation example:
 
 ``` Nim
