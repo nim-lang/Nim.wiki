@@ -365,16 +365,33 @@ See [this](http://rosettacode.org/wiki/Abstract_type#Nim)
 
 ### Ternary operator
 
-``` Nim
-var is_happy = if has_cat(): "quite" else: "not much"
+```python
+"result0" if conditional else "result1"
 ```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+if conditional: "result0" else: "result1"
+```
+
+You probably notice that the *Ternary Operator* is basically just an `if..else` inline, so nothing new to learn.
+
 
 ## Reading files line by line
 
+```python
+with open("yourfile.txt", "r") as f:
+    for line in f:
+        print(line)
+
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
 for line in lines("yourfile.txt"):
   echo line
 ```
+
+- `lines()` Documentation https://nim-lang.org/docs/io.html#lines.i%2Cstring
+
 
 ## map and lambda
 
