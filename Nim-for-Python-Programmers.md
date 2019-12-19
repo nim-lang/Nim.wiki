@@ -198,20 +198,31 @@ a[0..3]  # returns @[1, 2, 3, 4]
 
 ### Python strings
 
-Use double quotes: "foo" or """foo""", not 'foo'
+Use double quotes: "foo" or """foo""", not 'foo'. Triple quotes is a multi-line string.
 
-Strings are always unicode. Remember to use runes() to iterate over unicode characters instead of bytes.
+Strings are always Unicode. Remember to use `runes()` to iterate over Unicode characters instead of bytes.
 
 ``` Nim
 var a = "hello"
 echo a[0..1]  # returns "he": ranges are inclusive! See the "Ranges" paragraph
 ```
 
+On functions that take string as argument, you can call raw literal without parens, like:
+
+```nim
+echo"my string here   \n"  # It is similar to
+echo(r"my string here \n") # This
+```
+
 A [very detailed comparison](https://scripter.co/notes/string-functions-nim-vs-python/)
 
 ### Python tuples
 
-Nim Tuples are a lot like Python namedtuples in that the tuple members must have names in the type specification. However, they can be constructed and destructured without naming the fields. Also, you can have anonymous tuple types. See [manual](http://nim-lang.org/docs/manual.html#types-tuples-and-object-types) for a more in depth look at tuples.
+Nim Tuples are a lot like Python NamedTuple in that the tuple members must have names in the type specification. 
+
+However, they can be constructed and destructured without naming the fields. 
+
+Also, you can have anonymous tuple types. See [manual](http://nim-lang.org/docs/manual.html#types-tuples-and-object-types) for a more in depth look at tuples.
 
 ```Nim
 var a = ("hi", "there")
@@ -225,7 +236,9 @@ echo swap((1, 3.14))  # (c: 3.14, d:1)
 let c, d = swap(8, 4.2)
 ```
 
-In some cases where you might have used a tuple in Python, Nim Arrays can be used if you don't care what the fields are named. However, unlike tuples, arrays can only have one element type:
+In some cases where you might have used a tuple in Python, Nim Arrays can be used if you don't care what the fields are named. 
+
+However, unlike tuples, arrays can only have one element type:
 
 ``` Nim
 var a = ["hi", "there"]
