@@ -79,6 +79,9 @@ If you prefer not to import all the symbols, and instead to use qualified names,
 
 The reasons that it is generally safe to import all names in Nim are that the compiler will not actually include any unused functions (so there's no overhead), and because Nim is statically typed it can usually distinguish between two imported functions with the same names based on the types of the arguments they are called with. And in the rare cases where the types are the same, you can still fully qualify the name to disambiguate.
 
+For better understanding, is recommended to read:
+https://narimiran.github.io/2019/07/01/nim-import.html
+
 ### Arrays
 
 In Nim, arrays are much more strict. They are pass-by-value (meaning they're copied at assignment). When passing an array to a proc in Nim, the argument is a read-only reference, meaning it can't be assigned to. Take the following example:
