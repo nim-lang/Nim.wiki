@@ -345,8 +345,12 @@ The Nim set type is faster and memory-efficient. In fact, set is implemented wit
 
 ## Dictionaries
 
-Use [Tables](http://nim-lang.org/docs/tables.html) for Python dicts,
-OrderedTable for Python ordered dicts, and CountTable for Python's Counter.
+Use [Tables](http://nim-lang.org/docs/tables.html) for Python dicts.
+
+| Lang                      | Dictionary | Ordered Dictionary          | Counter        | Imports              | 
+|---------------------------|------------|-----------------------------|----------------|----------------------|
+:snake: Python              | `dict()`   | `OrderedDict()`             | `Counter()`    | `import collections` | 
+:crown: Nim                 | [`Table()`](https://nim-lang.org/docs/tables.html#basic-usage-table) |  [`OrderedTable()`](https://nim-lang.org/docs/tables.html#basic-usage-orderedtable) | [`CountTable()`](https://nim-lang.org/docs/tables.html#basic-usage-counttable) | `import tables`      |   
 
 ``` Nim
 import tables
