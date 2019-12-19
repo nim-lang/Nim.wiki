@@ -352,6 +352,43 @@ Use [Tables](http://nim-lang.org/docs/tables.html) for Python dicts.
 :snake: Python              | `dict()`   | `OrderedDict()`             | `Counter()`    | `import collections` | 
 :crown: Nim                 | [`Table()`](https://nim-lang.org/docs/tables.html#basic-usage-table) |  [`OrderedTable()`](https://nim-lang.org/docs/tables.html#basic-usage-orderedtable) | [`CountTable()`](https://nim-lang.org/docs/tables.html#basic-usage-counttable) | `import tables`      |   
 
+**Constructors:**
+```python
+dict(key="value", other="things")
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+to_table({"key": "value", "other": "things"})
+```
+
+**Ordered Dicts:**
+```python
+collections.OrderedDict([(8, "hp"), (4, "laser"), (9, "engine")])
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+toOrderedTable({8: "hp", 4: "laser", 9: "engine"})
+```
+
+**Counters:**
+```python
+collections.Counter(["a", "b", "c", "a", "b", "b"])
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+toCountTable("abcabb")
+```
+
+**Empty Literals:**
+```python
+{}
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+{:}
+```
+
+**Complete examples:**
 ``` Nim
 import tables
 
@@ -362,6 +399,7 @@ assert a.hasKey("hi")
 for key, value in a:
   echo key, " " ,value
 ```
+
 
 ## ABC
 
