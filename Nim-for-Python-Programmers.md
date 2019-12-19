@@ -80,9 +80,9 @@ You can assign functions to variables.
 
 | Declaration | Compile-Time | Run-Time | Immutable | Requires Assignment | Examples |
 |-------------|--------------|----------|-----------|---------------------|----------|
-`var`         | :negative_squared_cross_mark: | :heavy_check_mark: | :negative_squared_cross_mark: |  :negative_squared_cross_mark: | `var example: int` |
-`let`         | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | `let example = 42` |
-`const`       | :heavy_check_mark: | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | `const example = 42` |
+`var`         | :negative_squared_cross_mark: | :heavy_check_mark: | :negative_squared_cross_mark: |  :negative_squared_cross_mark: | `var foo: int` |
+`let`         | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | `let foo = 42` |
+`const`       | :heavy_check_mark: | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | `const foo = 42` |
 
 If you are just starting from scratch, you can use `var` while learning, it will not produce an error for doing so, until you learn more.
 
