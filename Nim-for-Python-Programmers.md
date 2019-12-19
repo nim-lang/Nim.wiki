@@ -319,9 +319,16 @@ var c = ["hi", 1]  # Error: type mismatch (no mixed types allowed in arrays)
 
 ## Python lists
 
-Use [Nim sequences](http://nim-lang.org/docs/tut1.html#advanced-types-sequences) 
+Use [Nim sequences](http://nim-lang.org/docs/tut1.html#advanced-types-sequences). Nim Sequences can hold only items of the same type.
 
-Nim arrays and sequences can hold only items of the same type.
+```python
+["foo", "bar", "baz"]
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+@["foo", "bar", "baz"]
+```
+
 
 #### List Comprehensions
 ```Nim
