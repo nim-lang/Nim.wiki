@@ -301,12 +301,8 @@ a[0..3]  # returns @[1, 2, 3, 4]
 | Parse Int | `int("42")` | `parseInt("42")` |
 | Parse Float | `float("3.14")` | `parseFloat("3.14")` |
 
-- Nim string operations requires `import strutils`.
+- **Nim string operations requires [`import strutils`.](https://nim-lang.org/docs/strutils.html)**
 - Use `runes()` to iterate over Unicode characters instead of bytes.
-
-On functions that take string as argument, you can call raw literal string without parens:
-
-`echo"my string here \n"` equals to `echo(r"my string here \n")`.
 
 A [very detailed comparison](https://scripter.co/notes/string-functions-nim-vs-python/)
 
