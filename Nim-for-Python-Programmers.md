@@ -460,7 +460,7 @@ See [this](http://rosettacode.org/wiki/Abstract_type#Nim)
 if conditional: "result0" else: "result1"
 ```
 
-You probably notice that the *Ternary Operator* is basically just an `if..else` inline, so nothing new to learn.
+You probably notice that the *Ternary Operator* is just an `if..else` inline.
 
 
 ## Reading files line by line
