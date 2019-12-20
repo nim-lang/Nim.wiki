@@ -1,20 +1,24 @@
 ****
 
-**DISCLAIMER!**  
+<details>
+  <summary>DISCLAIMER!</summary>
+
 Unofficial, work in progress! This is still a stub. Please help extending it.
 There may be inaccuracies in this guide. 
-
-***
-
 This is a guide for people with experience in Python or a similar language.
 The guide assumes some intermediate knowledge. 
+
 
 The general tutorials can be found here:  
 http://nim-lang.org/docs/tut1.html  
 http://nim-lang.org/docs/tut2.html
 
+
 The manual provides an overview of the language:
 http://nim-lang.org/docs/manual.html  
+
+</details>
+
 
 ## Comparison
 
@@ -378,7 +382,7 @@ Use [Tables](http://nim-lang.org/docs/tables.html) for Python dicts.
 :snake: Python              | `dict()`   | `OrderedDict()`             | `Counter()`    | `import collections` | 
 :crown: Nim                 | [`Table()`](https://nim-lang.org/docs/tables.html#basic-usage-table) |  [`OrderedTable()`](https://nim-lang.org/docs/tables.html#basic-usage-orderedtable) | [`CountTable()`](https://nim-lang.org/docs/tables.html#basic-usage-counttable) | `import tables`      |   
 
-**Constructors:**
+#### Table Constructors
 ```python
 dict(key="value", other="things")
 ```
@@ -387,7 +391,7 @@ dict(key="value", other="things")
 to_table({"key": "value", "other": "things"})
 ```
 
-**Ordered Dicts:**
+#### Ordered Dictionary
 ```python
 collections.OrderedDict([(8, "hp"), (4, "laser"), (9, "engine")])
 ```
@@ -396,7 +400,7 @@ collections.OrderedDict([(8, "hp"), (4, "laser"), (9, "engine")])
 toOrderedTable({8: "hp", 4: "laser", 9: "engine"})
 ```
 
-**Counters:**
+#### Counters
 ```python
 collections.Counter(["a", "b", "c", "a", "b", "b"])
 ```
@@ -405,7 +409,7 @@ collections.Counter(["a", "b", "c", "a", "b", "b"])
 toCountTable("abcabb")
 ```
 
-**Empty Literals:**
+#### Dictionary Empty Literals
 ```python
 {}
 ```
