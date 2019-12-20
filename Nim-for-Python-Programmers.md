@@ -408,7 +408,7 @@ variable = [item for item in (-9, 1, 42, 0, -1, 9)]
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
 let variable = collect(newSeq):
-  for item in (-9, 1, 42, 0, -1, 9): item
+  for item in @[-9, 1, 42, 0, -1, 9]: item
 ```
 
 - `collect()` requires [`import sugar`.](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped)
@@ -421,8 +421,8 @@ variable = {key: value for key, value in enumerate((-9, 1, 42, 0, -1, 9))}
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-let variable = collect(initTable(6)):
-  for key, value in (-9, 1, 42, 0, -1, 9): {key: value}
+let variable = collect(initTable(4)):
+  for key, value in @[-9, 1, 42, 0, -1, 9]: {key: value}
 ```
 
 - `collect()` requires [`import sugar`.](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped)
@@ -436,7 +436,7 @@ variable = {item for item in (-9, 1, 42, 0, -1, 9)}
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
 let variable = collect(initHashSet):
-  for item in (-9, 1, 42, 0, -1, 9): {item}
+  for item in @[-9, 1, 42, 0, -1, 9]: {item}
 ```
 
 - `collect()` requires [`import sugar`.](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped)
