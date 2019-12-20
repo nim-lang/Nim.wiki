@@ -20,6 +20,7 @@
 - [Lambdas](#Lambdas)
 - [JSON](#JSON)
 - [Self-Execution of Main Module](#Self-Execution-of-Main-Module)
+- [Abstract Base Classes](#ABC)
 - [Philosophy](#philosophy)
 
 
@@ -520,7 +521,8 @@ variable: typing.Callable[[int, int], int] = lambda var1, var2: var1 + var2
 var variable = (proc (var1, var2: int): int = var1 + var2)
 ```
 
-Anonymous Functions on Nim are basically a function without a name and surrounded by parens. See [manual](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs)
+[Anonymous Functions on Nim](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs) are basically a function without a name and surrounded by parens.
+
 
 ## JSON
 
