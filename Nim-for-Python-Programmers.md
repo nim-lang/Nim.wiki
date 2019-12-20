@@ -289,11 +289,11 @@ a[0..3]  # returns @[1, 2, 3, 4]
 | Split | `"a,b,c".split(",")` | `"a,b,c".split(",")` |
 | Concatenation | `"a" + "b"` | `"a" & "b"` |
 | Find     | `"abcd".find("c")` | `"abcd".find("c")` |
+| Starts With | `"abc".startswith("ab")` | `"abc".startswith("ab")` |
+| Ends With | `"abc".endswith("ab")` | `"abc".endswith("ab")` |
 | Split Lines | `"1\n2\n3".splitlines()` | `"1\n2\n3".splitlines()` |
 | Normalize | [`unicodedata.normalize("NFC", "Foo")`](https://docs.python.org/3/library/unicodedata.html#unicodedata.normalize "str().lower() is not the recommended way") | `"Foo".normalize()`
 | Count Lines | `len("1\n2\n3".splitlines())` | `"1\n2\n3".countLines()` |
-| Starts With | `"abc".startswith("ab")` | `"abc".startswith("ab")` |
-| Ends With | `"abc".endswith("ab")` | `"abc".endswith("ab")` |
 | Repeat | `"foo" * 9` | `"foo".repeat(9)` |
 | Indent | `textwrap.indent("foo", " " * 9)` | `"a".indent(9)` |
 | Unindent | [`textwrap.dedent("foo")`](https://docs.python.org/3/library/textwrap.html#textwrap.dedent "textwrap.dedent() Removes ALL indentation!") :question: | `"foo".unindent(9)` | 
