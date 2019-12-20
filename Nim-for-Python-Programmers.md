@@ -270,7 +270,7 @@ a[0..3]  # returns @[1, 2, 3, 4]
 
 | Lang                      | String  | Multi-line string | Raw String  | Multi-line Raw string |  Always Unicode | Quotes
 |---------------------------|---------|-------------------|-------------|-----------------------|-----------------|------------
-:snake: Python              | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          |    :negative_squared_cross_mark: | `"` or `'`
+:snake: Python              | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          |    :negative_squared_cross_mark: | `"`, `'`
 :crown: Nim                 | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | :heavy_check_mark: | `"` 
 
 #### String Slicing
