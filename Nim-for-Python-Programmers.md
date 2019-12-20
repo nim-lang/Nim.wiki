@@ -168,6 +168,7 @@ From Python to Nim *as minimum as possible* example:
 
 ```python
 class Kitten(object):
+    """ Documentation Here """
 
     def purr(self):
         print("Purr Purr")
@@ -176,7 +177,7 @@ Kitten().purr()
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-type Kitten = object
+type Kitten = object  ## Documentation Here
 proc purr(self: Kitten) = echo "Purr Purr"
 Kitten().purr()
 ```
