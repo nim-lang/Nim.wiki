@@ -87,6 +87,7 @@ Code AutoFormatter   | :heavy_check_mark: via PIP           | :heavy_check_mark:
 - [Lambdas](#Lambdas)
 - [JSON](#JSON)
 - [Self-Execution of Main Module](#Self-Execution-of-Main-Module)
+- [Philosophy](#philosophy)
 
 
 ## Variables
