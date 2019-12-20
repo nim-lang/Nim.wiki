@@ -27,6 +27,7 @@
 - [Optional Indentation](#Optional-Indentation)
 - [Silent Compilation](#Silent-Compilation)
 - [Compiler Help](#Compiler-Help)
+- [Build Modes](#Build-Modes)
 - [Abstract Base Classes](#ABC)
 - [Philosophy](#philosophy)
 
@@ -645,6 +646,17 @@ you can add to the compile command ` --hints:off --verbosity:0 `.
 
 The Compiler help is long, to make it more user friendly only the most frequent commands are shown with `--help`,
 if you want to see the full help you can use `--fullhelp`.
+
+
+## Build Modes
+
+When your code is ready for production you should use a Release build,
+you can add to the compile command ` -d:release `.
+
+Build   | Speed | Compilation | File Size | Optimized | Tracebacks | Assertive | `assert` | [`doAssert`](https://nim-lang.org/docs/assertions.html#doAssert.t%2Cuntyped%2Cstring) |
+--------|-------|-------------|-----------|-----------|------------|-----------|----------|------------|
+Release | Fast  | Slow        | Small     | :heavy_check_mark:            | :negative_squared_cross_mark: | :negative_squared_cross_mark: | :negative_squared_cross_mark: | :heavy_check_mark: 
+Debug   | Slow  | Fast        | Big       | :negative_squared_cross_mark: | :heavy_check_mark:            | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
 
 
 #### ABC
