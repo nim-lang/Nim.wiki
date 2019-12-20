@@ -579,19 +579,22 @@ var variable = (proc (var1, var2: int): int = var1 + var2)
 
 ```python
 import json
-variable = json.loads("""{
-  "key": "value",
-  "other": true
+
+variable = {
+    "key": "value",
+    "other": True
 }
-""")
+print(json.dumps(variable))
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
 import json
+
 var variable = %*{
   "key": "value",
   "other": true
 }
+echo variable
 ```
 
 
