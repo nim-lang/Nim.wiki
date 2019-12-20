@@ -65,6 +65,28 @@ Code AutoFormatter   | :heavy_check_mark: via PIP           | :heavy_check_mark:
  \*Other backends supported and/or planned  
  \**See section below.
 
+# Table Of Contents
+
+- [Comparison](#Comparison)
+- [Variables](#Variables)
+- [Imports](#Imports)
+- [Arrays](#Arrays)
+- [Objects](#Objects)
+- [Inheritance](#Inheritance)
+- [Ranges](#Ranges)
+- [Slices](#Slices)
+- [Strings](#Strings)
+- [Tuples](#Tuples)
+- [Lists](#Lists)
+- [Sets](#Sets)
+- [Dictionaries](#Dictionaries)
+- [Ternary operators](#Ternary-operators)
+- [Reading files line by line](#Reading-files-line-by-line)
+- [Map & Filter](#Map-&-Filter)
+- [Lambdas](#Lambdas)
+- [JSON](#JSON)
+- [Self-Execution of Main Module](#Self-Execution-of-Main-Module)
+
 
 ## Variables
 
@@ -150,7 +172,7 @@ Nim arrays can also be indexed from any number. That is, ``z: array[1..4, int]``
 In Nim  you are strongly discouraged from using pointers, and you can accomplish almost everything you'd otherwise use pointers for with normal arguments, "var" arguments, variables, and "ref".
 
 
-## Object Oriented
+## Objects
 
 Objects in Nim behave quite differently from classes in Python. 
 Objects support inheritance (not multiple inheritance).
@@ -368,20 +390,6 @@ Use [Nim sequences](http://nim-lang.org/docs/tut1.html#advanced-types-sequences)
 ```
 
 
-#### List Comprehensions
-```Nim
-import future  # required for the list comprehension syntactical sugar
-
-let x = @[1, 2, 3, 4, 5, 8, 8, 8, 10]  # create a Nim sequence
-
-# syntax: lc[ item | ( item <- seq, (optional condition) ), type ]
-# equivalent to python [ y for y in x if y > 5 ]
-echo lc[ y | ( y <- x, y > 5 ), int ]
-# Can also perform operations on item, e.g. y*2 as shown here
-echo lc[ y*2 | ( y <- x ), int ]
-```
-
-
 ## Sets
 
 Python sets are not like [Nim set type](http://nim-lang.org/docs/manual.html#types-set-type).
@@ -448,7 +456,7 @@ for key, value in a:
 ```
 
 
-### Ternary operator
+### Ternary operators
 
 ```python
 "result0" if conditional else "result1"
@@ -499,7 +507,7 @@ echo filter([1, 2,-3, 5, -9], isPositive)
 - Map and Filter operations requires [`import sequtils`.](https://nim-lang.org/docs/sequtils.html)
 
 
-## Lambda
+## Lambdas
 
 ```python
 variable: typing.Callable[[int, int], int] = lambda var1, var2: var1 + var2
