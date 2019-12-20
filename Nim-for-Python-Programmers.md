@@ -13,6 +13,8 @@
 - [Tuples](#Tuples)
 - [Named Tuples](#named-tuple-1)
 - [Lists](#Lists)
+- [List Comprehensions](#List-Comprehensions)
+- [Dict Comprehensions](#Dict-Comprehensions)
 - [Sets](#Sets)
 - [Dictionaries](#Dictionaries)
 - [Ternary operators](#Ternary-operators)
@@ -75,7 +77,8 @@ Object-Oriented      | :heavy_check_mark:                   | :heavy_check_mark:
 Methods              | :heavy_check_mark:                   | :heavy_check_mark:
 Exceptions           | :heavy_check_mark:                   | :heavy_check_mark:
 Anonymous Functions  | :heavy_check_mark: single-line only  | :heavy_check_mark: multi-line
-List Comprehensions  | :heavy_check_mark:                   | :negative_squared_cross_mark:
+List Comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
+Dict Comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
 Immutability         | Limited (frozenset, tuple, etc)      | :heavy_check_mark:
 Formatted String Literals | :heavy_check_mark: F-Strings    | :heavy_check_mark: strformat
 FFI                  | :heavy_check_mark: CTypes (C only)   | :heavy_check_mark: C/C++/JS
@@ -393,6 +396,34 @@ Use [Nim sequences](http://nim-lang.org/docs/tut1.html#advanced-types-sequences)
 ```nim
 @["foo", "bar", "baz"]
 ```
+
+
+## List Comprehensions
+
+```python
+variable = [item for item in (-9, 1, 42, 0, -1, 9)]
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+let variable = collect(newSeq):
+  for item in (-9, 1, 42, 0, -1, 9): item
+```
+
+- `collect()` requires [`import sugar`.](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped)
+
+
+## Dict Comprehensions
+
+```python
+variable = {key: value for key, value in enumerate((-9, 1, 42, 0, -1, 9))}
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+let variable = collect(initTable(2)):
+  for key, value in (-9, 1, 42, 0, -1, 9): {key: value}
+```
+
+- `collect()` requires [`import sugar`.](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped)
 
 
 ## Sets
