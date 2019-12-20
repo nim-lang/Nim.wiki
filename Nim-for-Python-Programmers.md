@@ -83,7 +83,7 @@ Code AutoFormatter   | :heavy_check_mark: via PIP           | :heavy_check_mark:
 - [Dictionaries](#Dictionaries)
 - [Ternary operators](#Ternary-operators)
 - [Reading files line by line](#Reading-files-line-by-line)
-- [Map & Filter](#Map-&-Filter)
+- [Map & Filter](#map--filter)
 - [Lambdas](#Lambdas)
 - [JSON](#JSON)
 - [Self-Execution of Main Module](#Self-Execution-of-Main-Module)
