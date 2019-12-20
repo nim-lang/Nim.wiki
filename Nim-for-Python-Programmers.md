@@ -1,4 +1,27 @@
-****
+# Table Of Contents
+
+- [Comparison](#Comparison)
+- [Variables](#Variables)
+- [Imports](#Imports)
+- [Arrays](#Arrays)
+- [Objects](#Objects)
+- [Inheritance](#Inheritance)
+- [Ranges](#Ranges)
+- [Slices](#Slices)
+- [Strings](#Strings)
+- [Tuples](#Tuples)
+- [Named Tuples](#named-tuple-1)
+- [Lists](#Lists)
+- [Sets](#Sets)
+- [Dictionaries](#Dictionaries)
+- [Ternary operators](#Ternary-operators)
+- [Reading files line by line](#Reading-files-line-by-line)
+- [Map & Filter](#map--filter)
+- [Lambdas](#Lambdas)
+- [JSON](#JSON)
+- [Self-Execution of Main Module](#Self-Execution-of-Main-Module)
+- [Philosophy](#philosophy)
+
 
 <details>
   <summary>DISCLAIMER!</summary>
@@ -64,30 +87,6 @@ Code AutoFormatter   | :heavy_check_mark: via PIP           | :heavy_check_mark:
 
  \*Other backends supported and/or planned  
  \**See section below.
-
-# Table Of Contents
-
-- [Comparison](#Comparison)
-- [Variables](#Variables)
-- [Imports](#Imports)
-- [Arrays](#Arrays)
-- [Objects](#Objects)
-- [Inheritance](#Inheritance)
-- [Ranges](#Ranges)
-- [Slices](#Slices)
-- [Strings](#Strings)
-- [Tuples](#Tuples)
-- [Named Tuples](#named-tuple-1)
-- [Lists](#Lists)
-- [Sets](#Sets)
-- [Dictionaries](#Dictionaries)
-- [Ternary operators](#Ternary-operators)
-- [Reading files line by line](#Reading-files-line-by-line)
-- [Map & Filter](#map--filter)
-- [Lambdas](#Lambdas)
-- [JSON](#JSON)
-- [Self-Execution of Main Module](#Self-Execution-of-Main-Module)
-- [Philosophy](#philosophy)
 
 
 ## Variables
