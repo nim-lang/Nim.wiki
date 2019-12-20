@@ -35,10 +35,6 @@ The following editors have some Nim support:
   * Build/Jump to errors within Vim
   * Project Navigation and Jump to Definition (using the Ctags support listed below or [Nim's idetools](https://nim-lang.org/docs/idetools.html) command)
 
-* https://github.com/baabelfish/nvim-nim
-
-  A very new plugin for Vim and Neovim, still in heavy development.
-
 * https://github.com/alaviss/nim.nvim
 
   An experimental plugin targeting Neovim (no Vim support) featuring:
@@ -61,10 +57,14 @@ The following editors have some Nim support:
   * Supports running `nim check` on save by default
   * Only works with Vim8 and neovim since it uses async features
 
+* https://github.com/baabelfish/nvim-nim
+
+  A plugin for Vim and Neovim, not updated in a few years.
+
 ### Textadept
 * https://github.com/xomachine/textadept-nim
 
-  A very new plugin for [Textadept](https://foicica.com/textadept/)
+  A plugin for [Textadept](https://foicica.com/textadept/)
 
 ### LiClipse
 * http://www.liclipse.com
@@ -199,3 +199,9 @@ Support Nim syntax highlighting and code folding via a plugin written entirely i
 http://kakoune.org/
 
 Has built-in Nim syntax highlighting and external linting support using Nim check with this [hook](https://gist.github.com/Clyybber/8861110a55f63ef1c255b26dbabfec1c)
+
+### Language Server Protocol (LSP)
+
+https://github.com/PMunch/nimlsp
+
+Partial implementation including completion and definitions. Will require separate syntax and indenting plugin.
