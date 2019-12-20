@@ -30,37 +30,37 @@ Execution model      | Virtual Machine, JIT (Interpreter)   | Machine code via C
 Written using        | C                                    | Nim
 License              | Python Software Foundation License   | MIT
 File extensions      | .py, .pyi, .pyc, .pyd, .pyo, .pyw, .pyz, .pyx | .nim, .nims
-Meta-programming     | Yes (metaclasses/eval)    | Yes (const/when/template/macro)
+Meta-programming     | :heavy_check_mark: metaclass, eval   | :heavy_check_mark: template, macro
 Memory Management    | Garbage-collected                    | Garbage-collected or manual
 Typing               | Dynamic                              | Static
-Dependent types      | -                                    | Partial support
-Generics             | Duck typing                          | Yes
-int8/16/32/64 types  | No                                   | Yes
-float32/float64 types | No                                  | Yes
-Char types           | No                                   | Yes
-Subrange types       | No                                   | Yes
-Enum types           | Yes                                  | Yes
-Bigints (arbitrary size) | Yes (transparently)              | Yes (via nimble package)
-Arrays               | Yes                                  | Yes
-Type inference       | Duck typing                          | Yes (extensive support)
-Closures             | Yes                                  | Yes
-Operator Overloading | Yes                                  | Yes (on any type)
-Custom Operators     | No                                   | Yes
-Object-Oriented      | Yes                                  | Minimalistic**
-Methods              | Yes                                  | Yes
-Exceptions           | Yes                                  | Yes
-Anonymous Functions  | Yes (single-line only)               | Yes (multi-line)
-List Comprehensions  | Yes                                  | No
-Immutability         | Limited (frozenset, tuple, etc)      | Yes
-Formatted String Literals | Yes, F-Strings                  | Yes, strformat
-FFI                  | Yes, CTypes (C only)                 | Yes, C/C++/JS
-Async                | Yes                                  | Yes
-Threads              | Yes (Global Interpreter Lock)        | Yes
-Regex                | Yes (not Perl-compatible)            | Yes (Perl Compatible Regular Expressions)
-Self-Documentation comments | Yes, plain-text multi-line strings | Yes, ReStructuredText/Markdown
-Package Publishing   | Yes, not built-in, requires Twine    | Yes, built-in, Nimble
-Package Manager      | Yes, PIP                             | Yes, Nimble
-Code AutoFormatter   | Yes (via PIP packages)               | Yes, Nimpretty
+Dependent types      | :negative_squared_cross_mark:        | Partial support
+Generics             | Duck typing                          | :heavy_check_mark:
+int8/16/32/64 types  | :negative_squared_cross_mark:        | :heavy_check_mark:
+float32/float64 types | :negative_squared_cross_mark:       | :heavy_check_mark:
+Char types           | :negative_squared_cross_mark:        | :heavy_check_mark:
+Subrange types       | :negative_squared_cross_mark:        | :heavy_check_mark:
+Enum types           | :heavy_check_mark:                   | :heavy_check_mark:
+Bigints (arbitrary size) | :heavy_check_mark:               | :heavy_check_mark: via Nimble
+Arrays               | :heavy_check_mark:                   | :heavy_check_mark:
+Type inference       | Duck typing                          | :heavy_check_mark: 
+Closures             | :heavy_check_mark:                   | :heavy_check_mark:
+Operator Overloading | :heavy_check_mark:                   | :heavy_check_mark: on any type
+Custom Operators     | :negative_squared_cross_mark:        | :heavy_check_mark:
+Object-Oriented      | :heavy_check_mark:                   | :heavy_check_mark: Minimalistic**
+Methods              | :heavy_check_mark:                   | :heavy_check_mark:
+Exceptions           | :heavy_check_mark:                   | :heavy_check_mark:
+Anonymous Functions  | :heavy_check_mark: single-line only  | :heavy_check_mark: multi-line
+List Comprehensions  | :heavy_check_mark:                   | :negative_squared_cross_mark:
+Immutability         | Limited (frozenset, tuple, etc)      | :heavy_check_mark:
+Formatted String Literals | :heavy_check_mark: F-Strings    | :heavy_check_mark: strformat
+FFI                  | :heavy_check_mark: CTypes (C only)   | :heavy_check_mark: C/C++/JS
+Async                | :heavy_check_mark:                   | :heavy_check_mark:
+Threads              | :heavy_check_mark: (Global Interpreter Lock) | :heavy_check_mark:
+Regex                | :heavy_check_mark: Not Perl-compatible | :heavy_check_mark: Perl Compatible Regular Expressions
+Self-Documentation comments | :heavy_check_mark: plain-text multi-line strings | :heavy_check_mark: ReStructuredText/Markdown
+Package Publishing   | :heavy_check_mark: not built-in, requires Twine | :heavy_check_mark: built-in, Nimble
+Package Manager      | :heavy_check_mark: PIP               | :heavy_check_mark: Nimble
+Code AutoFormatter   | :heavy_check_mark: via PIP           | :heavy_check_mark: Nimpretty
 
  \*Other backends supported and/or planned  
  \**See section below.
