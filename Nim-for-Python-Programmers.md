@@ -301,12 +301,44 @@ A [very detailed comparison](https://scripter.co/notes/string-functions-nim-vs-p
 
 ## Python tuples
 
-Nim Tuples are a lot like Python NamedTuple in that the tuple members must have names in the type specification. 
+#### Anonymous Tuple
 
-However, they can be constructed and destructured without naming the fields. 
+```python
+(1, 2, 3)
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+(1, 2, 3)
+```
 
-Also, you can have anonymous tuple types. See [manual](http://nim-lang.org/docs/manual.html#types-tuples-and-object-types) for a more in depth look at tuples.
+#### Named Tuple
 
+- Keys named, no Tuple name. Python NamedTuple requires `import collections`.
+
+```python
+collections.namedtuple("_", "key0 key1")("foo", 42)
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+(key0: "foo", key1: 42)
+```
+
+#### Named Tuple
+
+- Keys named, Tuple named. Python NamedTuple requires `import collections`.
+
+```python
+collections.namedtuple("NameHere", "key0 key1")("foo", 42)
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+type NameHere = tuple[key0: string, key1: int]
+var variable: Named = (key0: "foo", key1: 42)
+```
+
+Nim Tuples are a lot like Python NamedTuple in that the tuple members have names. Nim Tuples can have mixed types.
+
+**Example:**
 ```Nim
 var a = ("hi", "there")
 echo a[0]  # hi
@@ -319,16 +351,8 @@ echo swap((1, 3.14))  # (c: 3.14, d:1)
 let c, d = swap(8, 4.2)
 ```
 
-In some cases where you might have used a tuple in Python, Nim Arrays can be used if you don't care what the fields are named. 
+See [manual](http://nim-lang.org/docs/manual.html#types-tuples-and-object-types) for a more in depth look at tuples.
 
-However, unlike tuples, arrays can only have one element type:
-
-```nim
-var a = ["hi", "there"]
-var b = [1, 2, 3]
-echo b[1]  # 2
-var c = ["hi", 1]  # Error: type mismatch (no mixed types allowed in arrays)
-```
 
 ## Python lists
 
