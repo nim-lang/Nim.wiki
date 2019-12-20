@@ -569,4 +569,4 @@ You can do a lot of the DSLs possible with Python decorators / metaprogramming w
 (And some stuff that you can't!). Of course this requires some different patterns and more type safety.
 
 
-[ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#Comparison "Go to top")
+[ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#table-of-contents "Go to top")
