@@ -273,13 +273,6 @@ a[0..3]  # returns @[1, 2, 3, 4]
 :snake: Python              | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `"` `'`  |  :negative_squared_cross_mark: | 
 :crown: Nim                 | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `"` | :heavy_check_mark: | 
 
-#### String Slicing
-
-| Lang                      | Slicing         | Slicing 1 char | Reverse Slicing  |
-|---------------------------|-----------------|----------------|------------------|
-:snake: Python              | `"abcd"[0:2]`   | `"abcd"[2]`    | `"abcd"[-1]`    
-:crown: Nim                 | `"abcd"[0..<2]` | `"abcd"[2]`    | `"abcd"[^1]`  
-
 #### String Ops
 
 | Ops   | :snake: Python   | :crown: Nim             |
@@ -292,6 +285,9 @@ a[0..3]  # returns @[1, 2, 3, 4]
 | Starts With | `"abc".startswith("ab")` | `"abc".startswith("ab")` |
 | Ends With | `"abc".endswith("ab")` | `"abc".endswith("ab")` |
 | Split Lines | `"1\n2\n3".splitlines()` | `"1\n2\n3".splitlines()` |
+| Slicing | `"abcd"[0:2]` | `"abcd"[0..<2]` |
+| Slicing 1 char | `"abcd"[2]` | `"abcd"[2]`  |
+| Reverse Slicing | `"abcd"[-1]` |  `"abcd"[^1]` |
 | Normalize | [`unicodedata.normalize("NFC", "Foo")`](https://docs.python.org/3/library/unicodedata.html#unicodedata.normalize "str().lower() is not the recommended way") | `"Foo".normalize()`
 | Count Lines | `len("1\n2\n3".splitlines())` | `"1\n2\n3".countLines()` |
 | Repeat | `"foo" * 9` | `"foo".repeat(9)` |
