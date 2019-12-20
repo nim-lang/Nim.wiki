@@ -150,7 +150,7 @@ Nim arrays can also be indexed from any number. That is, ``z: array[1..4, int]``
 In Nim  you are strongly discouraged from using pointers, and you can accomplish almost everything you'd otherwise use pointers for with normal arguments, "var" arguments, variables, and "ref".
 
 
-## Object-Orientation
+## Object Oriented
 
 Objects in Nim behave quite differently from classes in Python. 
 Objects support inheritance (not multiple inheritance).
@@ -221,7 +221,6 @@ That will return a compilation error, because the objects have different sizes. 
 
 So, when using inheritance, be sure to inherit using refs, unless you know what you are doing. Also, check out Nim's generic programming capabilities as an alternative to OOP and inheritance.
 
-## From Python to Nim
 
 ## Ranges
 
@@ -249,7 +248,7 @@ for i in countup(1, 10, 2):
   echo i  # Prints 1, 3, 5, 7, 9
 ```
 
-## Python slices
+## Slices
 
 The syntax for slice ranges is different. a[x:y] becomes a[x..<y].
 Also, a[x..y] is inclusive.
@@ -261,7 +260,8 @@ a[0..<2] # returns @[1, 2]
 a[0..3]  # returns @[1, 2, 3, 4]
 ```
 
-## Python strings
+
+## Strings
 
 | Lang                      | String  | Multi-line string | Raw String  | Multi-line Raw string | Quote         |  Always Unicode |
 |---------------------------|---------|-------------------|-------------|-----------------------|-----------------|------------
@@ -300,7 +300,7 @@ a[0..3]  # returns @[1, 2, 3, 4]
 A [very detailed comparison](https://scripter.co/notes/string-functions-nim-vs-python/)
 
 
-## Python tuples
+## Tuples
 
 #### Anonymous Tuple
 
@@ -355,7 +355,7 @@ let c, d = swap(8, 4.2)
 See [manual](http://nim-lang.org/docs/manual.html#types-tuples-and-object-types) for a more in depth look at tuples.
 
 
-## Python lists
+## Lists
 
 Use [Nim sequences](http://nim-lang.org/docs/tut1.html#advanced-types-sequences). Nim Sequences can hold only items of the same type.
 
@@ -381,12 +381,14 @@ echo lc[ y | ( y <- x, y > 5 ), int ]
 echo lc[ y*2 | ( y <- x ), int ]
 ```
 
-## Python sets
+
+## Sets
 
 Python sets are not like [Nim set type](http://nim-lang.org/docs/manual.html#types-set-type).
 If the values that will go in the set are known beforehand and finite, you can create an Enum for them.
 Otherwise you can emulate a Python set using a [HashSet](http://nim-lang.org/docs/sets.html).
 The Nim set type is faster and memory-efficient. In fact, set is implemented with a bit vector, whereas HashSet is implemented as a dictionary. For simple flag types and small mathematical sets, use set.
+
 
 ## Dictionaries
 
@@ -433,7 +435,7 @@ toCountTable("abcabb")
 {:}
 ```
 
-**Complete examples:**
+**Examples:**
 ``` Nim
 import tables
 
@@ -500,7 +502,7 @@ echo filter([1, 2,-3, 5, -9], isPositive)
 ## Lambda
 
 ```python
-variable = lambda var1, var2: var1 + var2
+variable: typing.Callable[[int, int], int] = lambda var1, var2: var1 + var2
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
@@ -526,6 +528,19 @@ var variable = %*{
   "key": "value",
   "other": true
 }
+```
+
+
+## Self-Execution of Main Module
+
+```python
+if __name__ == "__main__":
+  main()
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+when is_main_module:
+  main()
 ```
 
 
