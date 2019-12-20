@@ -54,7 +54,7 @@ Written using        | C                                    | Nim
 License              | Python Software Foundation License   | MIT
 Version (Mayor)      | `3.x`                                | `1.x`
 Meta-programming     | :heavy_check_mark: metaclass, eval   | :heavy_check_mark: template, macro
-Memory Management    | Garbage-collected                    | Garbage-collected or manual
+Memory Management    | Garbage collector                    | Garbage collector or manual
 Typing               | Dynamic                              | Static
 Dependent types      | :negative_squared_cross_mark:        | :heavy_check_mark: Partial support
 Generics             | Duck typing                          | :heavy_check_mark:
