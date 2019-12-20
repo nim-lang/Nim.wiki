@@ -84,6 +84,7 @@ Self-Documentation comments | :heavy_check_mark: plain-text multi-line strings |
 Package Publishing   | :heavy_check_mark: not built-in, requires Twine | :heavy_check_mark: built-in, Nimble
 Package Manager      | :heavy_check_mark: PIP               | :heavy_check_mark: Nimble
 Code AutoFormatter   | :heavy_check_mark: via PIP           | :heavy_check_mark: Nimpretty
+Uses SheBang on files | :heavy_check_mark:                  | :negative_squared_cross_mark:
 
  \*Other backends supported and/or planned  
  \**See section below.
