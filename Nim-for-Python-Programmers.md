@@ -314,7 +314,7 @@ a[0..3]  # returns @[1, 2, 3, 4]
 | Repeat | `"foo" * 9` | `"foo".repeat(9)` |
 | Indent | `textwrap.indent("foo", " " * 9)` | `"a".indent(9)` |
 | Unindent | [`textwrap.dedent("foo")`](https://docs.python.org/3/library/textwrap.html#textwrap.dedent "textwrap.dedent() Removes ALL indentation!") :question: | `"foo".unindent(9)` | 
-| Parse Bool | [`"fALse".lower() == "true"`](https://stackoverflow.com/q/715417 "bool('fALse') == True") :question: | `parseBool("fALse")` |
+| Parse Bool | [`distutils.util.strtobool("fALse")`](https://stackoverflow.com/q/715417 "bool('fALse') == True") :question: | `parseBool("fALse")` |
 | Parse Int | `int("42")` | `parseInt("42")` |
 | Parse Float | `float("3.14")` | `parseFloat("3.14")` |
 | Formatted String Literals | `f"foo {1 + 2} bar {variable}"` | [`fmt"foo {1 + 2} bar {variable}"`](https://nim-lang.org/docs/strformat.html) |
