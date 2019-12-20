@@ -268,20 +268,48 @@ a[0..3]  # returns @[1, 2, 3, 4]
 
 ## Python strings
 
-Use double quotes: "foo" or """foo""", not 'foo'. Triple quotes is a multi-line string.
+| Lang                      | String  | Multi-line string | Raw String  | Multi-line Raw string |  Always Unicode | Quotes
+|---------------------------|---------|-------------------|-------------|-----------------------|-----------------|------------
+:snake: Python              | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          |    :negative_squared_cross_mark: | `"` or `'`
+:crown: Nim                 | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | :heavy_check_mark: | `"` 
 
-Strings are always Unicode. Remember to use `runes()` to iterate over Unicode characters instead of bytes.
+#### String Slicing
 
-``` Nim
-var a = "hello"
-echo a[0..1]  # returns "he": ranges are inclusive! See the "Ranges" paragraph
-```
+| Lang                      | Slicing         | Slicing 1 char | Reverse Slicing  |
+|---------------------------|-----------------|----------------|------------------|
+:snake: Python              | `"abcd"[0:2]`   | `"abcd"[2]`    | `"abcd"[-1]`    
+:crown: Nim                 | `"abcd"[0..<2]` | `"abcd"[2]`    | `"abcd"[^1]`  
 
-On functions that take string as argument, you can call raw literal without parens:
+#### String Ops
 
-`echo"my string here \n"` is similar to `echo(r"my string here \n")`.
+| Ops   | :snake: Python   | :crown: Nim             |
+|-------|------------------|-------------------------|
+| Lower | `"ABCD".lower()` | `"ABCD".toLowerAscii()` |       
+| Strip | `" ab ".strip()` | `" ab ".strip()`        |
+| Split | `"a,b,c".split(",")` | `"a,b,c".split(",")` |
+| Concatenation | `"a" + "b"` | `"a" & "b"` |
+| Find     | `"abcd".find("c")` | `"abcd".find("c")` |
+| Split Lines | `"1\n2\n3".splitlines()` | `"1\n2\n3".splitlines()` |
+| Normalize | [`unicodedata.normalize("NFC", "Foo")`](https://docs.python.org/3/library/unicodedata.html#unicodedata.normalize "str().lower() is not the recommended way") | `"Foo".normalize()`
+| Count Lines | `len("1\n2\n3".splitlines())` | `"1\n2\n3".countLines()` |
+| Starts With | `"abc".startswith("ab")` | `"abc".startswith("ab")` |
+| Ends With | `"abc".endswith("ab")` | `"abc".endswith("ab")` |
+| Repeat | `"foo" * 9` | `"foo".repeat(9)` |
+| Indent | `textwrap.indent("foo", " " * 9)` | `"a".indent(9)` |
+| Unindent | [`textwrap.dedent("foo")`](https://docs.python.org/3/library/textwrap.html#textwrap.dedent "textwrap.dedent() Removes ALL indentation!") :question: | `"foo".unindent(9)` | 
+| Parse Bool | [`"fALse".lower() == "true"`](https://stackoverflow.com/q/715417 "bool('fALse') == True") :question: | `parseBool("fALse")` |
+| Parse Int | `int("42")` | `parseInt("42")` |
+| Parse Float | `float("3.14")` | `parseFloat("3.14")` |
+
+- Nim string operations requires `import strutils`.
+- Use `runes()` to iterate over Unicode characters instead of bytes.
+
+On functions that take string as argument, you can call raw literal string without parens:
+
+`echo"my string here \n"` equals to `echo(r"my string here \n")`.
 
 A [very detailed comparison](https://scripter.co/notes/string-functions-nim-vs-python/)
+
 
 ## Python tuples
 
