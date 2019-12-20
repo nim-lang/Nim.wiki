@@ -52,6 +52,7 @@ Feature              | :snake: Python                       | :crown: Nim
 Execution model      | Virtual Machine, JIT (Interpreter)   | Machine code via C/C++* (Compiler)
 Written using        | C                                    | Nim
 License              | Python Software Foundation License   | MIT
+Version (Mayor)      | `3.x`                                | `1.x`
 Meta-programming     | :heavy_check_mark: metaclass, eval   | :heavy_check_mark: template, macro
 Memory Management    | Garbage-collected                    | Garbage-collected or manual
 Typing               | Dynamic                              | Static
