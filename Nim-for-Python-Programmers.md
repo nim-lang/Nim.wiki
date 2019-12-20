@@ -26,6 +26,7 @@
 - [Self-Execution of Main Module](#Self-Execution-of-Main-Module)
 - [Optional Indentation](#Optional-Indentation)
 - [Silent Compilation](#Silent-Compilation)
+- [Compiler Help](#Compiler-Help)
 - [Abstract Base Classes](#ABC)
 - [Philosophy](#philosophy)
 
@@ -638,6 +639,12 @@ when is_main_module: echo 42
 
 If you want the compilation to be completely silent (you may miss important warnings and hints), 
 you can add to the compile command ` --hints:off --verbosity:0 `.
+
+
+## Compiler Help
+
+The Compiler help is long, to make it more user friendly only the most frequent commands are shown with `--help`,
+if you want to see the full help you can use `--fullhelp`.
 
 
 #### ABC
