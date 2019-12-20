@@ -33,7 +33,7 @@ File extensions      | .py, .pyi, .pyc, .pyd, .pyo, .pyw, .pyz, .pyx | .nim, .ni
 Meta-programming     | :heavy_check_mark: metaclass, eval   | :heavy_check_mark: template, macro
 Memory Management    | Garbage-collected                    | Garbage-collected or manual
 Typing               | Dynamic                              | Static
-Dependent types      | :negative_squared_cross_mark:        | Partial support
+Dependent types      | :negative_squared_cross_mark:        | :heavy_check_mark: Partial support
 Generics             | Duck typing                          | :heavy_check_mark:
 int8/16/32/64 types  | :negative_squared_cross_mark:        | :heavy_check_mark:
 float32/float64 types | :negative_squared_cross_mark:       | :heavy_check_mark:
