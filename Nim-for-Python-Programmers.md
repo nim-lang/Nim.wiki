@@ -81,7 +81,7 @@ Anonymous Functions  | :heavy_check_mark: single-line only  | :heavy_check_mark:
 List Comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
 Dict Comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
 Set Comprehensions   | :heavy_check_mark:                   | :heavy_check_mark:
-Custom Type Comprehensions | :negative_squared_cross_mark:  | :heavy_check_mark:
+Custom Object Comprehensions | :negative_squared_cross_mark:  | :heavy_check_mark:
 Immutability         | Limited (frozenset, tuple, etc)      | :heavy_check_mark:
 Formatted String Literals | :heavy_check_mark: F-Strings    | :heavy_check_mark: strformat
 FFI                  | :heavy_check_mark: CTypes (C only)   | :heavy_check_mark: C/C++/JS
