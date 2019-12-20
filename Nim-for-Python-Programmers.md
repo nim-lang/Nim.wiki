@@ -65,16 +65,6 @@ Code AutoFormatter   | Yes (via PIP packages)               | Yes, Nimpretty
  \*Other backends supported and/or planned  
  \**See section below.
 
-## Philosophy
-
-The key to understanding Nim is that Nim was designed to be as fast as C, but to be much safer. Many of the design-decisions are based on making it harder to shoot yourself in the foot.
-In Python there are no pointers (everything is treated as a reference).
-While Nim does give you pointers, Nim gives you other, safer tools for your everyday needs, while pointers are mostly reserved for interfacing with C and doing low-level system programming.
-
-Contrarily to Python, most Nim code can be executed at compile time to perform meta-programming.
-You can do a lot of the DSLs possible with Python decorators / metaprogramming with Nim macros and pragmas.
-(And some stuff that you can't!). Of course this requires some different patterns and more type safety.
-
 
 ## Variables
 
@@ -474,3 +464,17 @@ let temperatures = map(locations, proc (loc: Location): float = getTemperature(l
 ```
 
 See [manual](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs)
+
+
+## Philosophy
+
+The key to understanding Nim is that Nim was designed to be as fast as C, but to be much safer. Many of the design-decisions are based on making it harder to shoot yourself in the foot.
+In Python there are no pointers (everything is treated as a reference).
+While Nim does give you pointers, Nim gives you other, safer tools for your everyday needs, while pointers are mostly reserved for interfacing with C and doing low-level system programming.
+
+Contrarily to Python, most Nim code can be executed at compile time to perform meta-programming.
+You can do a lot of the DSLs possible with Python decorators / metaprogramming with Nim macros and pragmas.
+(And some stuff that you can't!). Of course this requires some different patterns and more type safety.
+
+
+[ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#Comparison "Go to top")
