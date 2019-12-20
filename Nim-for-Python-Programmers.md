@@ -97,7 +97,7 @@ Package Publishing   | :heavy_check_mark: not built-in, requires Twine | :heavy_
 Package Manager      | :heavy_check_mark: PIP               | :heavy_check_mark: Nimble
 Code AutoFormatter   | :heavy_check_mark: via PIP           | :heavy_check_mark: Nimpretty
 File extensions      | .py, .pyi, .pyd, .pyo, .pyw, .pyz, .pyx | .nim, .nims
-Temporary Intermediate Representation | `.pyc` | `.c`
+Temporary Intermediate Representation format | `.pyc` | `.c`
 Uses SheBang on files | :heavy_check_mark:                  | :negative_squared_cross_mark:
 
 
