@@ -52,7 +52,6 @@ Feature              | :snake: Python                       | :crown: Nim
 Execution model      | Virtual Machine, JIT (Interpreter)   | Machine code via C/C++* (Compiler)
 Written using        | C                                    | Nim
 License              | Python Software Foundation License   | MIT
-File extensions      | .py, .pyi, .pyc, .pyd, .pyo, .pyw, .pyz, .pyx | .nim, .nims
 Meta-programming     | :heavy_check_mark: metaclass, eval   | :heavy_check_mark: template, macro
 Memory Management    | Garbage-collected                    | Garbage-collected or manual
 Typing               | Dynamic                              | Static
@@ -84,6 +83,7 @@ Self-Documentation comments | :heavy_check_mark: plain-text multi-line strings |
 Package Publishing   | :heavy_check_mark: not built-in, requires Twine | :heavy_check_mark: built-in, Nimble
 Package Manager      | :heavy_check_mark: PIP               | :heavy_check_mark: Nimble
 Code AutoFormatter   | :heavy_check_mark: via PIP           | :heavy_check_mark: Nimpretty
+File extensions      | .py, .pyi, .pyc, .pyd, .pyo, .pyw, .pyz, .pyx | .nim, .nims
 Uses SheBang on files | :heavy_check_mark:                  | :negative_squared_cross_mark:
 
  \*Other backends supported and/or planned  
