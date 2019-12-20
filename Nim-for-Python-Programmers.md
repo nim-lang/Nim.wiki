@@ -479,7 +479,7 @@ for line in lines("yourfile.txt"):
 - `lines()` Documentation https://nim-lang.org/docs/io.html#lines.i%2Cstring
 
 
-## map and lambda
+## map
 
 ```nim
 import sequtils  # for map
@@ -487,7 +487,19 @@ let temperatures = map(locations, getTemperature)
 let temperatures = map(locations, proc (loc: Location): float = getTemperature(loc, scale=C))
 ```
 
-See [manual](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs)
+
+#### Lambda
+
+```python
+import typing
+variable: typing.Callable[[int, int], int] = lambda var1, var2: var1 + var2
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+var variable = (proc (var1, var2: int): int = var1 + var2)
+```
+
+- See [manual](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs)
 
 
 ## Philosophy
