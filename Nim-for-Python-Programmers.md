@@ -268,10 +268,10 @@ a[0..3]  # returns @[1, 2, 3, 4]
 
 ## Python strings
 
-| Lang                      | String  | Multi-line string | Raw String  | Multi-line Raw string |  Always Unicode | Quote
+| Lang                      | String  | Multi-line string | Raw String  | Multi-line Raw string | Quote         |  Always Unicode |
 |---------------------------|---------|-------------------|-------------|-----------------------|-----------------|------------
-:snake: Python              | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          |    :negative_squared_cross_mark: | `"` `'`
-:crown: Nim                 | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | :heavy_check_mark: | `"` 
+:snake: Python              | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `"` `'`  |  :negative_squared_cross_mark: | 
+:crown: Nim                 | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `"` | :heavy_check_mark: | 
 
 #### String Slicing
 
