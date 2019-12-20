@@ -58,7 +58,7 @@ http://nim-lang.org/docs/manual.html
 
 Feature              | :snake: Python                       | :crown: Nim
 ---------------------|--------------------------------------|-----------------------------------------
-Execution model      | Virtual Machine, JIT (Interpreter)   | Machine code via C/C++* (Compiler)
+Execution model      | Virtual Machine, JIT (Interpreter)   | Machine code via C/C++ (Compiler)
 Written using        | C                                    | Nim
 License              | Python Software Foundation License   | MIT
 Version (Mayor)      | `3.x`                                | `1.x`
@@ -78,7 +78,7 @@ Type inference       | Duck typing                          | :heavy_check_mark:
 Closures             | :heavy_check_mark:                   | :heavy_check_mark:
 Operator Overloading | :heavy_check_mark:                   | :heavy_check_mark: on any type
 Custom Operators     | :negative_squared_cross_mark:        | :heavy_check_mark:
-Object-Oriented      | :heavy_check_mark:                   | :heavy_check_mark: Minimalistic**
+Object-Oriented      | :heavy_check_mark:                   | :heavy_check_mark:
 Methods              | :heavy_check_mark:                   | :heavy_check_mark:
 Exceptions           | :heavy_check_mark:                   | :heavy_check_mark:
 Anonymous Functions  | :heavy_check_mark: single-line only  | :heavy_check_mark: multi-line
@@ -98,9 +98,6 @@ Package Manager      | :heavy_check_mark: PIP               | :heavy_check_mark:
 Code AutoFormatter   | :heavy_check_mark: via PIP           | :heavy_check_mark: Nimpretty
 File extensions      | .py, .pyi, .pyc, .pyd, .pyo, .pyw, .pyz, .pyx | .nim, .nims
 Uses SheBang on files | :heavy_check_mark:                  | :negative_squared_cross_mark:
-
- \*Other backends supported and/or planned  
- \**See section below.
 
 
 ## Variables
