@@ -653,10 +653,16 @@ if you want to see the full help you can use `--fullhelp`.
 When your code is ready for production you should use a Release build,
 you can add to the compile command ` -d:release `.
 
-Build   | Speed | Compilation | File Size | Optimized | Tracebacks | Assertive | `assert` | [`doAssert`](https://nim-lang.org/docs/assertions.html#doAssert.t%2Cuntyped%2Cstring) |
---------|-------|-------------|-----------|-----------|------------|-----------|----------|------------|
-Release | Fast  | Slow        | Small     | :heavy_check_mark:            | :negative_squared_cross_mark: | :negative_squared_cross_mark: | :negative_squared_cross_mark: | :heavy_check_mark: 
-Debug   | Slow  | Fast        | Big       | :negative_squared_cross_mark: | :heavy_check_mark:            | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
+Feature    | Release Build                 | Debug Build                   |
+-----------|-------------------------------|-------------------------------|
+Speed      | Fast                          | Slow                          
+File Size  | Small                         | Big                           
+Optimized  | :heavy_check_mark:            | :negative_squared_cross_mark: 
+Tracebacks | :negative_squared_cross_mark: | :heavy_check_mark: 
+Run-time checks | :negative_squared_cross_mark: | :heavy_check_mark: 
+Compile-time checks | :heavy_check_mark:  | :heavy_check_mark: 
+`assert`   | :negative_squared_cross_mark: | :heavy_check_mark: 
+[`doAssert`](https://nim-lang.org/docs/assertions.html#doAssert.t%2Cuntyped%2Cstring) | :heavy_check_mark:  | :heavy_check_mark: 
 
 
 #### ABC
