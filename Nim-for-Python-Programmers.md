@@ -446,10 +446,6 @@ for key, value in a:
 ```
 
 
-## ABC
-
-See [this](http://rosettacode.org/wiki/Abstract_type#Nim)
-
 ### Ternary operator
 
 ```python
@@ -480,13 +476,25 @@ for line in lines("yourfile.txt"):
 - `lines()` Documentation https://nim-lang.org/docs/io.html#lines.i%2Cstring
 
 
-## map
+## Map & Filter
 
-```nim
-import sequtils  # for map
-let temperatures = map(locations, getTemperature)
-let temperatures = map(locations, proc (loc: Location): float = getTemperature(loc, scale=C))
+```python
+def isPositive(arg: int) -> bool: 
+  return arg > 0
+
+map(isPositive, [1, 2,-3, 5, -9])
+filter(isPositive, [1, 2,-3, 5, -9])
 ```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+proc isPositive(arg: int): bool = 
+  return arg > 0 
+
+echo map([1, 2,-3, 5, -9], isPositive)
+echo filter([1, 2,-3, 5, -9], isPositive)
+```
+
+- Map and Filter operations requires [`import sequtils`.](https://nim-lang.org/docs/sequtils.html)
 
 
 ## Lambda
@@ -519,6 +527,11 @@ var variable = %*{
   "other": true
 }
 ```
+
+
+#### ABC
+
+See [this](http://rosettacode.org/wiki/Abstract_type#Nim)
 
 
 ## Philosophy
