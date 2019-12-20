@@ -489,11 +489,10 @@ let temperatures = map(locations, proc (loc: Location): float = getTemperature(l
 ```
 
 
-#### Lambda
+## Lambda
 
 ```python
-import typing
-variable: typing.Callable[[int, int], int] = lambda var1, var2: var1 + var2
+variable = lambda var1, var2: var1 + var2
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
@@ -501,6 +500,25 @@ var variable = (proc (var1, var2: int): int = var1 + var2)
 ```
 
 Anonymous Functions on Nim are basically a function without a name and surrounded by parens. See [manual](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs)
+
+## JSON
+
+```python
+import json
+variable = json.loads("""{
+  "key": "value",
+  "other": true
+}
+""")
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+import json
+var variable = %*{
+  "key": "value",
+  "other": true
+}
+```
 
 
 ## Philosophy
