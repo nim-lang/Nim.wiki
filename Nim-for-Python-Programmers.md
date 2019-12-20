@@ -196,8 +196,8 @@ You can call a function on objects with the ```anObject.foobar()```, but you can
 You can have methods on object, but you can have methods on any types, and for all the arguments, not just the first (in C++, implicit) one.
 
 Nim does not have an implicit `self` nor `this`.
-
-It is possible to implement object-orientation features through libraries, thanks to the extensive meta-programming features of Nim.
+Imagine it like functions get "glued" to the objects at compile-time,
+then you can use it at run-time as if it was Python class and methods.
 
 From Python to Nim *as minimum as possible* example:
 
