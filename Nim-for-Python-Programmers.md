@@ -77,6 +77,7 @@ Code AutoFormatter   | :heavy_check_mark: via PIP           | :heavy_check_mark:
 - [Slices](#Slices)
 - [Strings](#Strings)
 - [Tuples](#Tuples)
+- [Named Tuples](#named-tuple-1)
 - [Lists](#Lists)
 - [Sets](#Sets)
 - [Dictionaries](#Dictionaries)
