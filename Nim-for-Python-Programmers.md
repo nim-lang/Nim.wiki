@@ -24,6 +24,7 @@
 - [Lambdas](#Lambdas)
 - [JSON](#JSON)
 - [Self-Execution of Main Module](#Self-Execution-of-Main-Module)
+- [Optional Indentation](#Optional-Indentation)
 - [Abstract Base Classes](#ABC)
 - [Philosophy](#philosophy)
 
@@ -605,6 +606,31 @@ when is_main_module:
   main()
 ```
 
+
+## Optional Indentation
+
+For short lines you can write the code on a single line, inline constructs without errors or warnings.
+
+```nim
+let a = try: 1 + 2 except: 42 finally: echo "Inline Try"
+
+let b = if true: 2 / 4 elif false: 4 * 2 else: 0
+
+for i in 0..9: echo i
+
+proc foo() = echo "Function"
+
+(proc   () = echo "Anonimous Function")()
+
+template bar() = echo "Template"
+
+macro baz() = echo "Macro"
+
+var i = 0
+while i < 9: i += 1
+
+when is_main_module: echo 42
+```
 
 #### ABC
 
