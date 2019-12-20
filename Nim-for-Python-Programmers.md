@@ -25,6 +25,7 @@
 - [JSON](#JSON)
 - [Self-Execution of Main Module](#Self-Execution-of-Main-Module)
 - [Optional Indentation](#Optional-Indentation)
+- [Silent Compilation](#Silent-Compilation)
 - [Abstract Base Classes](#ABC)
 - [Philosophy](#philosophy)
 
@@ -631,6 +632,13 @@ while i < 9: i += 1
 
 when is_main_module: echo 42
 ```
+
+
+## Silent Compilation
+
+If you want the compilation to be completely silent (you may miss important warnings and hints), 
+you can add to the compile command ` --hints:off --verbosity:0 `.
+
 
 #### ABC
 
