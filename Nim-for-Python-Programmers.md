@@ -499,7 +499,7 @@ variable: typing.Callable[[int, int], int] = lambda var1, var2: var1 + var2
 var variable = (proc (var1, var2: int): int = var1 + var2)
 ```
 
-- See [manual](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs)
+Anonymous Functions on Nim are basically a function without a name and surrounded by parens. See [manual](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs)
 
 
 ## Philosophy
