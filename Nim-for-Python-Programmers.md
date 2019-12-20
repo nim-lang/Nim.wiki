@@ -9,6 +9,7 @@
 - [Ranges](#Ranges)
 - [Slices](#Slices)
 - [Strings](#Strings)
+- [Strings Operations](#string-ops)
 - [Tuples](#Tuples)
 - [Named Tuples](#named-tuple-1)
 - [Lists](#Lists)
