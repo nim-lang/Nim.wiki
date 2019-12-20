@@ -300,6 +300,8 @@ a[0..3]  # returns @[1, 2, 3, 4]
 | Parse Bool | [`"fALse".lower() == "true"`](https://stackoverflow.com/q/715417 "bool('fALse') == True") :question: | `parseBool("fALse")` |
 | Parse Int | `int("42")` | `parseInt("42")` |
 | Parse Float | `float("3.14")` | `parseFloat("3.14")` |
+| Formatted String Literals | `f"foo {1 + 2} bar {variable}"` | [`fmt"foo {1 + 2} bar {variable}"`](https://nim-lang.org/docs/strformat.html) |
+| Levenshtein distance | :negative_squared_cross_mark: | [`editDistance("Kitten", "Bitten")`](https://nim-lang.org/docs/editdistance.html) |
 
 - **Nim string operations requires [`import strutils`.](https://nim-lang.org/docs/strutils.html)**
 - Use `runes()` to iterate over Unicode characters instead of bytes.
