@@ -419,7 +419,7 @@ variable = {key: value for key, value in enumerate((-9, 1, 42, 0, -1, 9))}
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-let variable = collect(initTable(2)):
+let variable = collect(initTable(6)):
   for key, value in (-9, 1, 42, 0, -1, 9): {key: value}
 ```
 
