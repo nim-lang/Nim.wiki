@@ -607,7 +607,8 @@ echo function_with_decorator()
 - Why Nim wont use `@decorator` syntax?.
 
 Nim uses `{.` and `.}` because it can have several decorators together.
-Also Nim one works on variables and types, while Python one does not.
+
+Also Nim one works on variables and types:
 
 ```nim
 func function_with_decorator(): int {.discardable, inline, compiletime.} =
