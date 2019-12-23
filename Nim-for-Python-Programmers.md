@@ -73,7 +73,7 @@ float32/float64 types | :negative_squared_cross_mark:       | :heavy_check_mark:
 Char types           | :negative_squared_cross_mark:        | :heavy_check_mark:
 Subrange types       | :negative_squared_cross_mark:        | :heavy_check_mark:
 Enum types           | :heavy_check_mark:                   | :heavy_check_mark:
-Bigints (arbitrary size) | :heavy_check_mark:               | :heavy_check_mark: via Nimble
+Bigints (arbitrary size) | :heavy_check_mark:               | :heavy_check_mark: via Nimble, `uint64` std lib
 Arrays               | :heavy_check_mark:                   | :heavy_check_mark:
 Type inference       | Duck typing                          | :heavy_check_mark: 
 Closures             | :heavy_check_mark:                   | :heavy_check_mark:
