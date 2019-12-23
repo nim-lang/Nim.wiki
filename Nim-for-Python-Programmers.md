@@ -615,6 +615,8 @@ func function_with_decorator(): int {.discardable, inline, compiletime.} =
   return 42
 
 let variable {.compiletime.} = 1000 / 2
+
+type Colors {.pure.} = enum Red, Green, Blue
 ```
 
 
