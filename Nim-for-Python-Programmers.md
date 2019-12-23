@@ -22,6 +22,7 @@
 - [Reading files line by line](#Reading-files-line-by-line)
 - [Map & Filter](#map--filter)
 - [Lambdas](#Lambdas)
+- [Decorators](#Decorators)
 - [JSON](#JSON)
 - [Self-Execution of Main Module](#Self-Execution-of-Main-Module)
 - [Optional Indentation](#Optional-Indentation)
@@ -573,6 +574,35 @@ var variable = (proc (var1, var2: int): int = var1 + var2)
 ```
 
 [Anonymous Functions on Nim](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs) are basically a function without a name and surrounded by parens.
+
+
+## Decorators
+
+- Templates and Macros can be used similar to Python Decorators.
+
+```python
+def decorator(argument):
+  print("This is a Decorator") 
+  return argument
+
+@decorator
+def function_with_decorator() -> int:
+  return 42
+
+print(function_with_decorator())
+
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+template decorator(argument: untyped) =
+  echo "This mimics a Decorator"
+  argument
+
+func function_with_decorator(): int {.decorator.} =
+  return 42
+
+echo function_with_decorator()
+```
 
 
 ## JSON
