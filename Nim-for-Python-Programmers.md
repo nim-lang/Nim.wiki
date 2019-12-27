@@ -101,6 +101,7 @@ Code AutoFormatter   | :heavy_check_mark: via PIP           | :heavy_check_mark:
 File extensions      | .py, .pyi, .pyd, .pyo, .pyw, .pyz, .pyx | .nim, .nims
 Temporary Intermediate Representation format | .pyc | C
 Uses SheBang on files | :heavy_check_mark:                  | :negative_squared_cross_mark:
+Indentation          | Tabs and Spaces                      | Spaces
 
 
 ## Variables
@@ -371,7 +372,7 @@ collections.namedtuple("NameHere", "key0 key1")("foo", 42)
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
 type NameHere = tuple[key0: string, key1: int]
-var variable: Named = (key0: "foo", key1: 42)
+var variable: NameHere = (key0: "foo", key1: 42)
 ```
 
 Nim Tuples are a lot like Python NamedTuple in that the tuple members have names. Nim Tuples can have mixed types.
