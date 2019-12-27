@@ -89,7 +89,7 @@ Dict Comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
 Set Comprehensions   | :heavy_check_mark:                   | :heavy_check_mark:
 Custom Object Comprehensions | :negative_squared_cross_mark:  | :heavy_check_mark:
 Immutability         | Limited (frozenset, tuple, etc)      | :heavy_check_mark:
-Function Arguments   | Mutable                              | Immutable
+Function Arguments Immutability | Mutable                              | Immutable
 Formatted String Literals | :heavy_check_mark: F-Strings    | :heavy_check_mark: strformat
 FFI                  | :heavy_check_mark: CTypes (C only)   | :heavy_check_mark: C/C++/JS
 Async                | :heavy_check_mark:                   | :heavy_check_mark:
