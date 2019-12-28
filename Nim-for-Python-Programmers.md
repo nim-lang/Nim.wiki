@@ -55,8 +55,6 @@ http://nim-lang.org/docs/manual.html
 
 ## Comparison
 
-- At a glance: Similarities and differences.
-
 Feature              | :snake: Python                       | :crown: Nim
 ---------------------|--------------------------------------|-----------------------------------------
 Execution model      | Virtual Machine, JIT (Interpreter)   | Machine code via C/C++ (Compiler)
