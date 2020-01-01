@@ -1,11 +1,7 @@
-****
+<details>
+  <summary>DISCLAIMER!</summary>
 
-**DISCLAIMER:**  
-Unofficial, work in progress!  
-There may be inaccuracies in this guide. 
-
-***
-
+Unofficial, work in progress. There may be inaccuracies in this guide. 
 
 This is a guide for people with experience in C or a similar language. The guide assumes some intermediate knowledge, for instance of how stacks and heaps works. 
 
@@ -16,9 +12,10 @@ http://nim-lang.org/docs/tut2.html
 The manual provides a more or less complete overview of the language:
 http://nim-lang.org/docs/manual.html  
 
-### At a glance
+</details>
 
-Similarities and differences.
+
+### Comparison
 
 Feature              | C                                 | Nim
 ---------------------|-----------------------------------|-----------------------------------------
@@ -43,12 +40,6 @@ Exceptions           | No (Yes w/C++)                    | Yes
 
  \*Other backends supported and/or planned.  
  \**See section below. Also, it's arguably possible to write OOP-style in pure C.
-
-### Philosophy
-
-The key to understanding Nim is that Nim was designed to be as fast as C, but to be much safer. Many of the design-decisions are based on making it harder to shoot yourself in the foot. For example, in C you are required to use a pointer for most of your everyday programming needs. While Nim does give you pointers, Nim gives you other, safer tools for your everyday needs, while pointers are mostly reserved for interfacing with C and doing low-level system programming. In other words, C gives you a combined hammer and gun, while Nim gives you a separate gun and hammer.
-
-The other important thing to know is that while C uses a separate language to do meta-programming (the preprocessor), Nim meta-programming is done with the Nim language itself. That means that most Nim code can be executed at compile time, and Nim's ability to generate Nim code at compile time is much more sophisticated.
 
 ### Arrays
 
@@ -387,3 +378,10 @@ cast is NOT for numeric type conversion.
   </tr>
 
 </table>
+
+
+### Philosophy
+
+The key to understanding Nim is that Nim was designed to be as fast as C, but to be much safer. Many of the design-decisions are based on making it harder to shoot yourself in the foot. For example, in C you are required to use a pointer for most of your everyday programming needs. While Nim does give you pointers, Nim gives you other, safer tools for your everyday needs, while pointers are mostly reserved for interfacing with C and doing low-level system programming. In other words, C gives you a combined hammer and gun, while Nim gives you a separate gun and hammer.
+
+The other important thing to know is that while C uses a separate language to do meta-programming (the preprocessor), Nim meta-programming is done with the Nim language itself. That means that most Nim code can be executed at compile time, and Nim's ability to generate Nim code at compile time is much more sophisticated.
