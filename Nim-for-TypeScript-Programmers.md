@@ -113,9 +113,9 @@ Compile-time FFI is also possible. Most code that works at compile-time and NimS
 Example: [Compile-time recursive file system walk module.](https://nim-lang.github.io/Nim/oswalkdir.html)
 
 
-### Svelte
+## Svelte
 
-Nim has some similarities with Svelte for Frontend, but at the time of writing Svelte won't fully supports TypeScript.
+Nim has some similarities with Svelte for Frontend, but at the time of writing Svelte does not fully supports TypeScript.
 
 
 ## Silent Compilation
