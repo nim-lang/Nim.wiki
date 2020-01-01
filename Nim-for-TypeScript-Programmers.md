@@ -115,6 +115,7 @@ Example: [Compile-time recursive file system walk module.](https://nim-lang.gith
 ## Svelte
 
 Nim has some similarities with Svelte for Frontend, but at the time of writing Svelte does not fully supports TypeScript.
+Svelte can not do Backend (is not designed to).
 
 
 ## Silent Compilation
@@ -146,4 +147,4 @@ Compile-time checks | :heavy_check_mark:  | :heavy_check_mark:
 [`doAssert`](https://nim-lang.org/docs/assertions.html#doAssert.t%2Cuntyped%2Cstring) | :heavy_check_mark:  | :heavy_check_mark: 
 
 
-[ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#table-of-contents "Go to top")
+[ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#Comparison "Go to top")
