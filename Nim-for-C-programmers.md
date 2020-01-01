@@ -19,24 +19,31 @@ http://nim-lang.org/docs/manual.html
 
 Feature              | C                                 | Nim
 ---------------------|-----------------------------------|-----------------------------------------
-Compilation          | Machine code                      | Machine code via C*
-Meta-programming     | C Preprocessor                    | Nim (const/when/template/macro)
-Memory Management    | Manual (GC w/ libraries or obj-C) | Garbage-collected and manual
+Compilation          | Machine code (Compiler)           | Machine code via C* (Compiler)
+Meta-programming     | C Preprocessor                    | Yes, template, macro
+Memory Management    | Manual (GC w/ libraries or obj-C) | Garbage collector or manual
 Types                | Static                            | Static
 Dependent types      | No                                | Partial support
 Generics             | No (Templates w/ C++)             | Yes
 int8/16/32/64 types  | Yes                               | Yes
-Unsigned ints        | Yes                               | Yes
+Unsigned integers    | Yes                               | Yes
 Arrays               | Yes                               | Yes
+Char types           | Yes                               | Yes
+Enum types           | Yes                               | Yes
+Closures             | No                                | Yes
+Anonymous Functions  | No                                | Yes
+Immutability         | Yes                               | Yes
 Bounds-checking      | No                                | Yes
-Type inference       | No (some w/ C++11)                | Yes (extensive support)
+Type inference       | No (some w/ C++11)                | Yes 
 Closures             | No (Yes w/ obj-C or C++11)        | Yes
-Operator Overloading | No (Yes w/ C++)                   | Yes (on any types)
+Operator Overloading | No (Yes w/ C++)                   | Yes, on any types
 Custom Operators     | No                                | Yes
 Object-Oriented      | No (Yes w/C++ or obj-C)           | Minimalistic**
 Methods              | No (Yes w/C++)                    | Yes
 Multi-Methods        | No                                | Yes
 Exceptions           | No (Yes w/C++)                    | Yes
+Package Manager      | No                                | Yes, Nimble
+File extensions      | .c, .h                            | .nim, .nims
 
  \*Other backends supported and/or planned.  
  \**See section below. Also, it's arguably possible to write OOP-style in pure C.
@@ -385,3 +392,5 @@ cast is NOT for numeric type conversion.
 The key to understanding Nim is that Nim was designed to be as fast as C, but to be much safer. Many of the design-decisions are based on making it harder to shoot yourself in the foot. For example, in C you are required to use a pointer for most of your everyday programming needs. While Nim does give you pointers, Nim gives you other, safer tools for your everyday needs, while pointers are mostly reserved for interfacing with C and doing low-level system programming. In other words, C gives you a combined hammer and gun, while Nim gives you a separate gun and hammer.
 
 The other important thing to know is that while C uses a separate language to do meta-programming (the preprocessor), Nim meta-programming is done with the Nim language itself. That means that most Nim code can be executed at compile time, and Nim's ability to generate Nim code at compile time is much more sophisticated.
+
+[ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#Comparison "Go to top")
