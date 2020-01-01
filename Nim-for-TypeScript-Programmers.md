@@ -51,7 +51,7 @@ Anonymous Functions  | :heavy_check_mark:                   | :heavy_check_mark:
 Arrow Functions      | :heavy_check_mark:                   | :heavy_check_mark:
 Array Comprehensions  | :heavy_check_mark:                  | :heavy_check_mark:
 Formatted String Literals | :heavy_check_mark:              | :heavy_check_mark: 
-FFI                  | :heavy_check_mark: (JS only)         | :heavy_check_mark: C/C++/JS
+FFI                  | :heavy_check_mark: JS only           | :heavy_check_mark: C/C++/JS
 Async                | :heavy_check_mark:                   | :heavy_check_mark:
 Regex                | :heavy_check_mark:                   | :heavy_check_mark:
 Self-Documentation comments | :heavy_check_mark:            | :heavy_check_mark: 
@@ -113,7 +113,7 @@ Compile-time FFI is also possible. Most code that works at compile-time and NimS
 Example: [Compile-time recursive file system walk module.](https://nim-lang.github.io/Nim/oswalkdir.html)
 
 
-#### Svelte
+### Svelte
 
 Nim has some similarities with Svelte for Frontend, but at the time of writing Svelte won't fully supports TypeScript.
 
