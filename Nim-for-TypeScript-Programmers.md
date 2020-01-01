@@ -41,6 +41,7 @@ Enum types           | :heavy_check_mark:                   | :heavy_check_mark:
 Immutability         | Limited, `readonly` keyword          | :heavy_check_mark:
 Function Arguments Immutability | Mutable                   | Immutable
 Full DOM API         | :heavy_check_mark:                   | :heavy_check_mark:
+NodeJS integration   | :heavy_check_mark:                   | :heavy_check_mark:
 Generics             | :heavy_check_mark:                   | :heavy_check_mark:
 Type inference       | :heavy_check_mark:                   | :heavy_check_mark: 
 Closures             | :heavy_check_mark:                   | :heavy_check_mark:
