@@ -41,7 +41,6 @@ Enum types           | :heavy_check_mark:                   | :heavy_check_mark:
 Immutability         | Limited, `readonly` keyword          | :heavy_check_mark:
 Function Arguments Immutability | Mutable                   | Immutable
 Generics             | :heavy_check_mark:                   | :heavy_check_mark:
-Arrays               | :heavy_check_mark:                   | :heavy_check_mark:
 Type inference       | :heavy_check_mark:                   | :heavy_check_mark: 
 Closures             | :heavy_check_mark:                   | :heavy_check_mark:
 Object-Oriented      | :heavy_check_mark:                   | :heavy_check_mark:
