@@ -118,18 +118,6 @@ Nim has some similarities with Svelte for Frontend, but at the time of writing S
 Svelte can not do Backend (is not designed to).
 
 
-## Silent Compilation
-
-If you want the compilation to be completely silent (you may miss important warnings and hints), 
-you can add to the compile command ` --hints:off --verbosity:0 `.
-
-
-## Compiler Help
-
-The Compiler help is long, to make it more user friendly only the most frequent commands are shown with `--help`,
-if you want to see the full help you can use `--fullhelp`.
-
-
 ## Build Modes
 
 When your code is ready for production you should use a Release build,
