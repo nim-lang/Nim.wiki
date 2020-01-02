@@ -106,6 +106,18 @@ var variable = (proc (var1, var2: int): int = var1 + var2)
 [Anonymous Functions on Nim](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs) are basically a function without a name and surrounded by parens.
 
 
+## This
+
+`this` on Nim does not have a fixed or hardcoded naming, so you may see some code using `self`, 
+Nim only cares about it being the first argument. `this` or `self` is immutable by default.
+
+```nim
+type Kitten = object
+proc purr(this: Kitten) = echo "Purr Purr" # this
+proc meow(self: Kitten) = echo "Meow Meow" # self
+```
+
+
 ## Compile-Time Function Execution
 
 Nim has Compile-Time Function Execution that allows you to run *Backend-like* code at compile-time and use it on Frontend at run-time.
