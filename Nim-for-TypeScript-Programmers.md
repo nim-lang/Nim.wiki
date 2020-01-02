@@ -12,6 +12,7 @@
 - [Svelte](#Svelte)
 - [Parcel](#Parcel)
 - [CommonJS](#CommonJS)
+- [WebGL GUI](#WebGL-GUI)
 - [Build Modes](#Build-Modes)
 - [Minification](#Minification)
 - [Obfuscation](#Obfuscation)
@@ -211,6 +212,13 @@ https://github.com/nepeckman/parcel-plugin-nim#parcel-plugin-nim
 Theres a Nim module for CommonJS support: 
 
 https://github.com/nepeckman/jsExport.nim#jsexportnim
+
+
+## WebGL GUI
+
+Cross-platform GUI framework with WebGL target, compiles your GUI to WebGL:
+
+https://github.com/yglukhov/nimx#nimx--
 
 
 ## Build Modes
