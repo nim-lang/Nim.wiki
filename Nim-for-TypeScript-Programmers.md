@@ -250,10 +250,13 @@ Compile-time checks | :heavy_check_mark:  | :heavy_check_mark:
 
 Nim does *not* Minify the compiled JavaScript by default.
 
-Nim typically compiles to very small file sizes when builds for release,
+Nim typically compiles to very small file sizes when builds for release, 
 thanks to Dead Code Elimination only the used symbols of each Nim module gets compiled and is present on the output file,
 if you import a module and is unused it will not exist on the output file 
 (and a Hint shows on the terminal about unused import).
+
+Nim uses spaces as indentation.
+Basically you are good to go with the JavaScript file that Nim compiles.
 
 Alternatively you can use any other minifier software to do that kind of post-processing of JavaScript.
 
