@@ -13,6 +13,7 @@
 - [Parcel](#Parcel)
 - [CommonJS](#CommonJS)
 - [WebGL GUI](#WebGL-GUI)
+- [React](#React)
 - [Build Modes](#Build-Modes)
 - [Minification](#Minification)
 - [Obfuscation](#Obfuscation)
@@ -219,6 +220,13 @@ https://github.com/nepeckman/jsExport.nim#jsexportnim
 Cross-platform GUI framework with WebGL target, compiles your GUI to WebGL:
 
 https://github.com/yglukhov/nimx#nimx--
+
+
+## React 
+
+ReactJS for Nim:
+
+https://github.com/andreaferretti/react.nim#reactnim
 
 
 ## Build Modes
