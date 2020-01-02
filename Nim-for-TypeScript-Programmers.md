@@ -1,3 +1,19 @@
+# Table Of Contents
+
+- [Comparison](#Comparison)
+- [Variables](#Variables)
+- [Ternary operators](#Ternary-operators)
+- [Anonymous Functions](#Anonymous-Functions)
+- [Arrow Functions](#Arrow-Functions)
+- [This](#this)
+- [Server-Side Render](#Server-Side-Render)
+- [Client-Side Render](#Client-Side-Render)
+- [Compile-Time Function Execution](#Compile-Time-Function-Execution)
+- [Svelte](#Svelte)
+- [Build Modes](#Build-Modes)
+- [Obfuscation](#Obfuscation)
+
+
 <details>
   <summary>DISCLAIMER!</summary>
 
@@ -137,6 +153,36 @@ let purr = () => echo "Purr Purr" # No arguments
 - Using Arrow Functions requires `import sugar`, on Nim syntax sugar is on the `sugar` module.
 
 
+## Server-Side Render
+
+Nim Source Code Filters NimF does server-side rendering of templates, 
+a powerful templating engine on standard library.
+
+Nim Source Code Filters use a header like a SheBang `#?stdtmpl` and the file extension `*.nimf`,
+then everything inside is just normal Nim code with the prefix `#`,
+they are usually functions that return a string,
+functions can use normal string operations and formatting,
+they get compiled into normal Nim code, providing excellent performance.
+
+```nim
+#?stdtmpl
+#func generateXML(name, age: string): string =
+<xml>
+  <name> $name </name>
+  <age>  $age  </age>
+</xml>
+```
+
+
+## Client-Side Render
+
+[Karax](https://github.com/pragmagic/karax) does Client-Side Render on Nim, it can do Server-Side render too, among other really cool things.
+
+![Karax Clien Side Render](https://raw.githubusercontent.com/juancarlospaco/nim-presentation-slides/master/karax.png)
+
+- https://github.com/pragmagic/karax
+
+
 ## Compile-Time Function Execution
 
 Nim has Compile-Time Function Execution that allows you to run *Backend-like* code at compile-time and use it on Frontend at run-time.
@@ -169,4 +215,32 @@ Compile-time checks | :heavy_check_mark:  | :heavy_check_mark:
 [`doAssert`](https://nim-lang.org/docs/assertions.html#doAssert.t%2Cuntyped%2Cstring) | :heavy_check_mark:  | :heavy_check_mark: 
 
 
-[ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#Comparison "Go to top")
+## Obfuscation
+
+Nim does *not* obfuscate the compiled JavaScript by default.
+
+If you want to obfuscate the compiled JavaScript, you can control the name mangling, 
+among other more useful features using `{.exportc.}` pragma, to use the mangling as obfuscator.
+
+```nim
+var variable {.exportc: "lkfnjmgkw3du4905r3q2ep8n4urfp34w2efltgvepotik132qm0".} = false
+proc funct() {.exportc: "kl34jgo9liw35e4atr8i30q2rk1fipkpfrsdofir93o2qujfoks".} = echo 42
+```
+
+Compiles to:
+```javascript
+var lkfnjmgkw3du4905r3q2ep8n4urfp34w2efltgvepotik132qm0 = false;
+
+function kl34jgo9liw35e4atr8i30q2rk1fipkpfrsdofir93o2qujfoks() {
+  rawEcho("42");
+}
+```
+
+You use the human friendly names `variable` and `funct`, while the code compiles to the obfuscated names.
+
+Nim will not lose track of the names, you can generate the obfuscated names with any random algo of your own.
+
+Alternatively you can use any other obfuscator software to do that kind of post-processing of JavaScript.
+
+
+[ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#Table-Of-Contents "Go to top")
