@@ -117,6 +117,7 @@ Example: [Compile-time recursive file system walk module.](https://nim-lang.gith
 ## Svelte
 
 Nim has some similarities with Svelte for Frontend, but at the time of writing Svelte does not fully supports TypeScript.
+You can think of Nim like a Svelte but with TypeScript like static typing and a whole Backend ecosystem.
 Svelte can not do Backend (is not designed to).
 
 
