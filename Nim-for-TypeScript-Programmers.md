@@ -120,7 +120,8 @@ proc meow(self: Kitten) = echo "Meow Meow" # self
 
 ## Arrow Functions
 
-Nim has Arrow Functions, lets convert the Kitten example to use Arrow Functions.
+Nim has Arrow Functions, they are syntax sugar for normal functions,
+lets convert the Kitten example to use Arrow Functions.
 
 ```nim
 type Kitten = object
@@ -133,7 +134,7 @@ If you dont need to pass any argument, just dont pass anything.
 let purr = () => echo "Purr Purr" # No arguments
 ```
 
-- Using Arrow Functions requires `import sugar`.
+- Using Arrow Functions requires `import sugar`, on Nim syntax sugar is on the `sugar` module.
 
 
 ## Compile-Time Function Execution
