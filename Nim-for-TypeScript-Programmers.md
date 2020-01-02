@@ -11,6 +11,7 @@
 - [Compile-Time Function Execution](#Compile-Time-Function-Execution)
 - [Svelte](#Svelte)
 - [Build Modes](#Build-Modes)
+- [Minification](#Minification)
 - [Obfuscation](#Obfuscation)
 
 
@@ -213,6 +214,18 @@ Run-time checks | :negative_squared_cross_mark: | :heavy_check_mark:
 Compile-time checks | :heavy_check_mark:  | :heavy_check_mark: 
 `assert`   | :negative_squared_cross_mark: | :heavy_check_mark: 
 [`doAssert`](https://nim-lang.org/docs/assertions.html#doAssert.t%2Cuntyped%2Cstring) | :heavy_check_mark:  | :heavy_check_mark: 
+
+
+## Minification
+
+Nim does *not* Minify the compiled JavaScript by default.
+
+Nim typically compiles to very small file sizes when builds for release,
+thanks to Dead Code Elimination only the used symbols of each Nim module gets compiled and is present on the output file,
+if you import a module and is unused it will not exist on the output file 
+(and a Hint shows on the terminal about unused import).
+
+Alternatively you can use any other minifier software to do that kind of post-processing of JavaScript.
 
 
 ## Obfuscation
