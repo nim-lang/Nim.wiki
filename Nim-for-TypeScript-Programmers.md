@@ -150,7 +150,7 @@ let purr = (this: Kitten) => echo "Purr Purr" # this
 let meow = (self: Kitten) => echo "Meow Meow" # self
 ```
 
-If you dont need to pass any argument, just dont pass anything.
+If you do not need to pass any argument, just do not pass anything.
 ```nim
 let purr = () => echo "Purr Purr" # No arguments
 ```
