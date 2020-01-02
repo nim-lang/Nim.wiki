@@ -118,6 +118,24 @@ proc meow(self: Kitten) = echo "Meow Meow" # self
 ```
 
 
+## Arrow Functions
+
+Nim has Arrow Functions, lets convert the Kitten example to use Arrow Functions.
+
+```nim
+type Kitten = object
+let purr = (this: Kitten) => echo "Purr Purr" # this
+let meow = (self: Kitten) => echo "Meow Meow" # self
+```
+
+If you dont need to pass any argument, just dont pass anything.
+```nim
+let purr = () => echo "Purr Purr" # No arguments
+```
+
+- Using Arrow Functions requires `import sugar`.
+
+
 ## Compile-Time Function Execution
 
 Nim has Compile-Time Function Execution that allows you to run *Backend-like* code at compile-time and use it on Frontend at run-time.
