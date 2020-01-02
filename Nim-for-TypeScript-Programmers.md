@@ -10,6 +10,8 @@
 - [Client-Side Render](#Client-Side-Render)
 - [Compile-Time Function Execution](#Compile-Time-Function-Execution)
 - [Svelte](#Svelte)
+- [Parcel](#Parcel)
+- [CommonJS](#CommonJS)
 - [Build Modes](#Build-Modes)
 - [Minification](#Minification)
 - [Obfuscation](#Obfuscation)
@@ -197,6 +199,18 @@ Example: [Compile-time recursive file system walk module.](https://nim-lang.gith
 Nim has some similarities with Svelte for Frontend, but at the time of writing Svelte does not fully supports TypeScript.
 You can think of Nim like a Svelte but with TypeScript like static typing and a whole Backend ecosystem.
 Svelte can not do Backend (is not designed to).
+
+## Parcel
+
+Theres a Nim module for ParcelJS support: 
+
+https://github.com/nepeckman/parcel-plugin-nim#parcel-plugin-nim
+
+## CommonJS
+
+Theres a Nim module for CommonJS support: 
+
+https://github.com/nepeckman/jsExport.nim#jsexportnim
 
 
 ## Build Modes
