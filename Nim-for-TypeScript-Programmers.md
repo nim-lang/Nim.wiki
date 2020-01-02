@@ -241,7 +241,7 @@ For compiling your project to WebAssembly see:
 ## Build Modes
 
 When your code is ready for production you should use a Release build,
-you can add to the compile command ` -d:release `.
+you can add to the compile command ` -d:release -d:danger `.
 
 Feature    | Release Build                 | Debug Build                   |
 -----------|-------------------------------|-------------------------------|
