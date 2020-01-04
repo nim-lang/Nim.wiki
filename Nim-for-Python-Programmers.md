@@ -26,6 +26,7 @@
 - [JSON](#JSON)
 - [Self-Execution of Main Module](#Self-Execution-of-Main-Module)
 - [Optional Indentation](#Optional-Indentation)
+- [CamelCase](#CamelCase)
 - [Silent Compilation](#Silent-Compilation)
 - [Compiler Help](#Compiler-Help)
 - [Build Modes](#Build-Modes)
@@ -681,6 +682,31 @@ while i < 9: i += 1
 
 when is_main_module: echo 42
 ```
+
+
+## CamelCase
+
+- Why Nim is CamelCase instead of snake_case?.
+
+It really isn't, Nim is Style Agnostic.
+
+```nim
+let camelCase = 42      # Declaring as camelCase 
+assert camel_case == 42 # Using as snake_case
+
+let snake_case = 1      # Declaring as snake_case
+assert snakeCase == 1   # Using as snakeCase
+```
+
+**This feature allows Nim to seamlessly interoperate with a lot of programming languages with different styles.**
+
+For more homogeneous code a default is chosen, and can even be enforced if you want,
+to enforce the default code style you can add to the compile command `--styleCheck:hint`,
+Nim will *style check* your code before compilation, similar to `pycodestyle` on Python,
+if you want even more strict style you can use `--styleCheck:error`.
+
+If you are just starting from scratch, you can use Python like names while learning,
+it will not produce an error for doing so, until you learn more.
 
 
 ## Silent Compilation
