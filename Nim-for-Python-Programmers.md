@@ -705,6 +705,9 @@ to enforce the default code style you can add to the compile command `--styleChe
 Nim will *style check* your code before compilation, similar to `pycodestyle` on Python,
 if you want even more strict style you can use `--styleCheck:error`.
 
+A lot of programming languages have some kind of Case Insensitivity, such as:
+ABAP, Ada, Visual Basic, VB.NET, Fortran, SQL, Pascal, PHP, Forth, Cobol, Lisp, Scheme, Red, Rebol, Assembly.
+
 If you are just starting from scratch, you can use Python like names while learning,
 it will not produce an error for doing so, until you learn more.
 
