@@ -27,6 +27,9 @@
 - [Self-Execution of Main Module](#Self-Execution-of-Main-Module)
 - [Optional Indentation](#Optional-Indentation)
 - [CamelCase](#CamelCase)
+- [Import Nim files on Python](#Import-Nim-files-on-Python)
+- [Python Syntax for Nim](#Python-Syntax-for-Nim)
+- [Publish to PYPI](#Publish-to-PYPI)
 - [Silent Compilation](#Silent-Compilation)
 - [Compiler Help](#Compiler-Help)
 - [Build Modes](#Build-Modes)
@@ -710,6 +713,21 @@ ABAP, Ada, Visual Basic, VB.NET, Fortran, SQL, Pascal, PHP, Forth, Cobol, Lisp, 
 
 If you are just starting from scratch, you can use Python like names while learning,
 it will not produce an error for doing so, until you learn more.
+
+
+## Import Nim files on Python
+
+- https://github.com/Pebaz/nimporter#nimporter
+
+
+## Python Syntax for Nim
+
+- https://github.com/Yardanico/nimpylib#nimpylib
+
+
+## Publish to PYPI
+
+- https://github.com/yglukhov/nimpy/wiki#publish-to-pypi
 
 
 ## Silent Compilation
