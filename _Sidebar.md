@@ -10,7 +10,7 @@
 * [[Unofficial FAQ]]
 * [[Nim for C programmers]]
 * [[Nim for Python programmers]]
-* [Nim for TypeScript programmers](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#comparison)
+* [Nim for TypeScript programmers](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents)
 
 **Developing**
 * [Build](https://github.com/nim-lang/Nim#compiling)  
