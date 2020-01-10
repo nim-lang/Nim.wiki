@@ -13,6 +13,7 @@
 - [Parcel](#Parcel)
 - [CommonJS](#CommonJS)
 - [WebGL GUI](#WebGL-GUI)
+- [Electron](#Electron)
 - [React](#React)
 - [WebAssembly](#WebAssembly)
 - [Build Modes](#Build-Modes)
@@ -221,6 +222,17 @@ https://github.com/nepeckman/jsExport.nim#jsexportnim
 Cross-platform GUI framework with WebGL target, compiles your GUI to WebGL:
 
 https://github.com/yglukhov/nimx#nimx--
+
+
+## Electron
+
+You can run Nim inside Electron.
+
+You can also use cross-platform tiny (1 `.h` file) and fast (C code) WebView:
+https://github.com/oskca/webview#webview-for-nim
+
+WIISH also provides a similar cross-platform WebView, with other targets too:
+https://github.com/iffy/wiish#features
 
 
 ## React 
