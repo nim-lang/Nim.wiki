@@ -234,6 +234,19 @@ https://github.com/oskca/webview#webview-for-nim
 WIISH also provides a similar cross-platform WebView, with other targets too:
 https://github.com/iffy/wiish#features
 
+If it is not mandatory to be a JavaScript-only GUI, 
+and you just need a GUI that works on Windows/Linux/Mac,
+then you have even more alternatives to try:
+- https://github.com/yglukhov/nimx#nimx--
+- https://github.com/filcuc/nimqml#nimqml
+- https://github.com/ba0f3/uibuilder.nim#uibuildernim
+- https://github.com/khchen/wNim#wnim
+- https://github.com/trustable-code/NiGui#nigui
+- https://github.com/johnnovak/illwill#main-features
+- https://github.com/stefansalewski/gintro
+- https://github.com/nim-lang/ui#ui
+- https://github.com/zacharycarter/nimgui#nimgui
+
 
 ## React 
 
