@@ -226,19 +226,20 @@ Python-like object orientation example:
 
 ``` Nim
 type Animal = ref object of RootObj ## Animal base object.
-  age: int
-  name: string
+  age: int                          
+  name: string                      ## Attributes of base object.
 
 type Cat = ref object of Animal     ## Cat inherited object.
-  playfulness: float
+  playfulness: float                ## Attributes of inherited object.
 
 func increase_age(self: Cat) =
-  ## Function that can access and *modify* the object.
-  self.age.inc()
+  self.age.inc()                    # Cat object function can access and *modify* the object.
 
 var kitten = Cat(name: "Tom")       # Cat object instance.
-kitten.increase_age()
-echo kitten.name, kitten.age
+kitten.increase_age()               # Cat object function used.
+
+assert kitten.name == "Tom"         # Assert on Cat object.
+assert kitten.age == 1
 ```
 
 
