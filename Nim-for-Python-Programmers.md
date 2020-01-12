@@ -277,27 +277,31 @@ for i in 5..10:
 Note that the `..` operator includes the end of the range, whereas Python's `range(a, b)` does not include `b`. If you prefer this behavior, use the [`..<` iterator](https://nim-lang.org/docs/system.html#..%3C.i%2CT%2CT) instead:
 
 ``` Nim
-for i in ..<10:
+for i in 0..<10:
   echo i  # Prints 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
 ```
 
-Python's `range()` also has an optional third parameter, which is the value to increment by each step, which can be positive or negative. If you need this behavior, use the [`countup`](https://nim-lang.org/docs/system.html#countup.i%2CT%2CT%2CPositive) or [`countdown`](https://nim-lang.org/docs/system.html#countdown.i%2CT%2CT%2CPositive) iterators:
+Python `range()` also has an optional third parameter, 
+which is the value to increment by each step, which can be positive or negative. 
+If you need this behavior, use the [`countup`](https://nim-lang.org/docs/system.html#countup.i%2CT%2CT%2CPositive) or
+[`countdown`](https://nim-lang.org/docs/system.html#countdown.i%2CT%2CT%2CPositive) iterators:
 
 ``` Nim
 for i in countup(1, 10, 2):
   echo i  # Prints 1, 3, 5, 7, 9
 ```
 
+
 ## Slices
 
-The syntax for slice ranges is different. a[x:y] becomes a[x..<y].
-Also, a[x..y] is inclusive.
+The syntax for slice ranges is different. `a[x:y]` is `a[x..<y]`, also `a[x..y]` is inclusive.
+
 ``` Nim
-let a = @[1,2,3,4]
-a[0..0]  # returns @[1]
-a[0..1]  # returns @[1, 2]
-a[0..<2] # returns @[1, 2]
-a[0..3]  # returns @[1, 2, 3, 4]
+let variable = [1, 2, 3, 4]
+assert variable[0..0] == @[1]
+assert variable[0..1] == @[1, 2]
+assert variable[0..<2] == @[1, 2]
+assert variable[0..3] == @[1, 2, 3, 4]
 ```
 
 
