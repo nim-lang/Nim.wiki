@@ -676,7 +676,7 @@ class TestName(unittest.TestCase):
         pass
 
     def tearDown(self):
-        """Setup: Run once after each test."""
+        """Teardown: Run once after each test."""
         pass
 
     def test_example(self):
