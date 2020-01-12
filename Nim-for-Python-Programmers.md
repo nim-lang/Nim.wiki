@@ -393,7 +393,7 @@ See [manual](http://nim-lang.org/docs/manual.html#types-tuples-and-object-types)
 
 ## Lists
 
-Use [Nim sequences](http://nim-lang.org/docs/tut1.html#advanced-types-sequences). Nim Sequences can hold only items of the same type.
+[Nim sequences](http://nim-lang.org/docs/tut1.html#advanced-types-sequences) are *not* fixed size, can grow and shrink, start at index `0` and can contain elements of the same type.
 
 ```python
 ["foo", "bar", "baz"]
