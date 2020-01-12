@@ -319,9 +319,7 @@ assert variable[0..3] == @[1, 2, 3, 4]
 | Levenshtein distance | :negative_squared_cross_mark: | [`editDistance("Kitten", "Bitten")`](https://nim-lang.org/docs/editdistance.html) |
 
 - **Nim string operations requires [`import strutils`.](https://nim-lang.org/docs/strutils.html)**
-- Use `runes()` to iterate over Unicode characters instead of bytes.
-
-A [very detailed comparison](https://scripter.co/notes/string-functions-nim-vs-python/)
+- A [very detailed comparison.](https://scripter.co/notes/string-functions-nim-vs-python/)
 
 
 ## Tuples
