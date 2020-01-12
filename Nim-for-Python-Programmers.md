@@ -233,7 +233,7 @@ type Cat = ref object of Animal     ## Cat inherited object.
   playfulness: float                ## Attributes of inherited object.
 
 func increase_age(self: Cat) =
-  self.age.inc()                    # Cat object function can access and *modify* the object.
+  self.age.inc()                    # Cat object function, access and *modify* object.
 
 var kitten = Cat(name: "Tom")       # Cat object instance.
 kitten.increase_age()               # Cat object function used.
