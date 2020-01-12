@@ -689,7 +689,7 @@ if __name__ == "__main__":
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-import unittests
+import unittest
 
 suite "Test Name":
 
@@ -706,6 +706,11 @@ suite "Test Name":
 
   echo "Teardown: Run once after all tests."
 ```
+
+- [Unittest documentation.](https://nim-lang.org/docs/unittest.html)
+- [Nimble the package manager can also run Unittests.](https://github.com/nim-lang/nimble#nimble-tasks)
+- [NimScript can also run Unittests.](https://nim-lang.org/docs/nims.html)
+- Testament is a more advanced Unittests runner.
 
 
 ## Optional Indentation
