@@ -166,29 +166,33 @@ If you are just starting from scratch, you can use imports like Python while lea
 For better understanding, is recommended to read:
 https://narimiran.github.io/2019/07/01/nim-import.html
 
+
 ## Arrays
 
-In Nim, arrays are much more strict. They are pass-by-value (meaning they're copied at assignment). When passing an array to a proc in Nim, the argument is a read-only reference, meaning it can't be assigned to. Take the following example:
+Arrays are fixed size, start at index `0` and can contain elements of the same type.
 
-**Nim:**
+They are pass-by-value (meaning they're copied at assignment). 
+When passing an array to a function in Nim, the argument is a read-only reference, 
+meaning it can't be assigned to. Take the following example:
 
-``` Nim
-proc foobar(z: array[0..3, int]) = 
-  z[5] = 5  # Error: Cannot assign to z
-  echo z[5] # Error: Index out of bounds.
+```nim
+func wontcompile(argument: array[0..3, int]) = 
+  argument[5] = 5  # Error: Cannot assign to z
+  echo argument[5] # Error: Index out of bounds.
 
-var x = [1, 2, 3, 4]
+var variable = [1, 2, 3, 4]
 
-foobar(x)
+wontcompile(variable)
 ```
 
-The Nim code will not compile. If you mean to change the array that was passed to the procedure, you can change the the signature of the procedure to ```proc foobar(z: var array[0..3, int])```. Now you will only get index out of bounds error. If you change the index in both lines to 1, the code will compile. If the index is a variable, Nim will include run-time checks on the bounds of the array.
+The Nim code will not compile. 
+If you mean to change the array that was passed to the procedure, 
+you can change the the signature of the procedure to `func wontcompile(argument: var array[0..3, int])`. 
+Now you will only get index out of bounds error. 
+If you change the index in both lines to 1, the code will compile. 
+If the index is a variable, Nim will include run-time checks on the bounds of the array.
 
-In C, you can pass an ``int[3]`` to the foobar function, and the compiler will not complain. In this case Nim would not compile. You can use an openarray to accept an array of any size, and you can use low(z) and high(z) to query the bounds of the array.
-
-Nim arrays can also be indexed from any number. That is, ``z: array[1..4, int]`` is an array of int indexed from 1 to 4. Trying to access ``z[0]`` would throw an index out of bounds error.
-
-In Nim  you are strongly discouraged from using pointers, and you can accomplish almost everything you'd otherwise use pointers for with normal arguments, "var" arguments, variables, and "ref".
+You can use an `openarray` to accept an array of any size, and you can use low(z) and high(z) to query the bounds of the array.
 
 
 ## Objects
