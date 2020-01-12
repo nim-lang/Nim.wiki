@@ -710,6 +710,7 @@ suite "Test Name":
 - [Unittest documentation.](https://nim-lang.org/docs/unittest.html)
 - [Nimble the package manager can also run Unittests.](https://github.com/nim-lang/nimble#nimble-tasks)
 - [NimScript can also run Unittests.](https://nim-lang.org/docs/nims.html)
+- [You can run documentation as Unittests with `runnableExamples`](https://nim-lang.org/docs/system.html#runnableExamples%2Cuntyped).
 - Testament is a more advanced Unittests runner.
 
 
