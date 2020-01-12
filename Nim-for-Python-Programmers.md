@@ -5,6 +5,7 @@
 - [Imports](#Imports)
 - [Arrays](#Arrays)
 - [Objects](#Objects)
+- [`self.__init__()`](#self__init__)
 - [Ranges](#Ranges)
 - [Slices](#Slices)
 - [Strings](#Strings)
@@ -240,6 +241,30 @@ kitten.increase_age()               # Cat object function used.
 assert kitten.name == "Tom"         # Assert on Cat object.
 assert kitten.age == 1
 ```
+
+
+## `self.__init__()`
+
+After the Cat example probably you are wondering how you do `def __init__(self, arg):`.
+
+Python `__init__()` is Nim `newObject()`, lets make an `__init__()` for the Cat:
+
+```nim
+type Cat = object                # Cat object.
+  age: int                          
+  name: string                   # Attributes of inherited object.
+
+func newCat(age = 2): Cat =      # Cat.__init__(self, age=2)                    
+  result.age = age               # self.age = age         
+  result.name = "adopt_me"       # self.name = "adopt_me" 
+
+var kitten = newCat()            # Cat object instance.
+
+assert kitten.name == "adopt_me" # Assert on Cat object.
+assert kitten.age == 2
+```
+
+As you may notice `newCat` is just a function that returns a `Cat`.
 
 
 ## Ranges
