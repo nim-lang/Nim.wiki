@@ -478,7 +478,7 @@ collections.OrderedDict([(8, "hp"), (4, "laser"), (9, "engine")])
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-toOrderedTable({8: "hp", 4: "laser", 9: "engine"})
+to_ordered_table({8: "hp", 4: "laser", 9: "engine"})
 ```
 
 #### Counters
@@ -487,7 +487,7 @@ collections.Counter(["a", "b", "c", "a", "b", "b"])
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-toCountTable("abcabb")
+to_count_table("abcabb")
 ```
 
 **Examples:**
@@ -495,9 +495,11 @@ toCountTable("abcabb")
 import tables
 
 var dictionary = to_table({"hi": 1, "there": 2})
+
 assert dictionary["hi"] == 1
 dictionary["hi"] = 42
 assert dictionary["hi"] == 42
+
 assert len(dictionary) == 2
 assert dictionary.has_key("hi")
 
