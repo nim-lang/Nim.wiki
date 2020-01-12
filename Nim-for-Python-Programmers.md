@@ -171,9 +171,8 @@ https://narimiran.github.io/2019/07/01/nim-import.html
 
 Arrays are fixed size, start at index `0` and can contain elements of the same type.
 
-They are pass-by-value (meaning they're copied at assignment). 
 When passing an array to a function in Nim, the argument is a read-only reference, 
-meaning it can't be assigned to. Take the following example:
+meaning it ca not be assigned to. Example:
 
 ```nim
 func wontcompile(argument: array[0..3, int]) = 
