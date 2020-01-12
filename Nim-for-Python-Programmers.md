@@ -196,12 +196,9 @@ In Nim  you are strongly discouraged from using pointers, and you can accomplish
 Objects in Nim behave quite differently from classes in Python.
 Objects support inheritance and OOP. Classes are named Types on Nim.
 Functions are free floating functions, not bound to objects 
-(however, you can use them in a very similar way to Python).
-
-You can call a function on objects with the `Object.function()`, 
+(however, you can use them in a very similar way to Python),
+you can call a function on objects with the `Object.function()`, 
 but you can do that on any type (e.g. `int` and `array`) as well.
-You can have methods on object, but you can have methods on any type, 
-and for all the arguments, not just the first (in C++, implicit) one.
 
 Nim does not have an implicit `self` nor `this`.
 Imagine it like **functions get "glued" to the objects at compile-time**,
