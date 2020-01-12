@@ -19,7 +19,7 @@
 - [Sets](#Sets)
 - [Dictionaries](#Dictionaries)
 - [Ternary operators](#Ternary-operators)
-- [Reading files line by line](#Reading-files-line-by-line)
+- [Reading and writing files](#Reading-and-writing-files)
 - [Map & Filter](#map--filter)
 - [Lambdas](#Lambdas)
 - [Decorators](#Decorators)
@@ -522,8 +522,9 @@ if conditional: "result0" else: "result1"
 You probably notice that the *Ternary Operator* is just an `if..else` inline.
 
 
-## Reading files line by line
+## Reading and writing files
 
+**Reading files line by line**
 ```python
 with open("yourfile.txt", "r") as f:
     for line in f:
@@ -537,6 +538,18 @@ for line in lines("yourfile.txt"):
 ```
 
 - `lines()` Documentation https://nim-lang.org/docs/io.html#lines.i%2Cstring
+
+**Read and write files:**
+
+```nim
+write_file("yourfile.txt", "this string simulates data")
+assert read_file("yourfile.txt") == "this string simulates data"
+```
+
+**Read files at compile-time:**
+```nim
+echo static_read("yourfile.txt")  # Returns a string
+```
 
 
 ## Map & Filter
