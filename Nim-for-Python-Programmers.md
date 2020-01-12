@@ -388,19 +388,6 @@ var variable: NameHere = (key0: "foo", key1: 42)
 
 Nim Tuples are a lot like Python NamedTuple in that the tuple members have names. Nim Tuples can have mixed types.
 
-**Example:**
-```Nim
-var a = ("hi", "there")
-echo a[0]  # hi
-
-proc swap(tup: tuple[a: int, b: float]): tuple[c: float, d: int] =
-  (tup.b, tup.a)
-
-echo swap((1, 3.14))  # (c: 3.14, d:1)
-
-let c, d = swap(8, 4.2)
-```
-
 See [manual](http://nim-lang.org/docs/manual.html#types-tuples-and-object-types) for a more in depth look at tuples.
 
 
