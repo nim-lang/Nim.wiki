@@ -476,25 +476,19 @@ collections.Counter(["a", "b", "c", "a", "b", "b"])
 toCountTable("abcabb")
 ```
 
-#### Dictionary Empty Literals
-```python
-{}
-```
-:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
-```nim
-{:}
-```
-
 **Examples:**
 ``` Nim
 import tables
 
-var a = {"hi": 1, "there": 2}.toTable
-echo a["hi"], " ", a.len
-assert a.hasKey("hi")
+var dictionary = to_table({"hi": 1, "there": 2})
+assert dictionary["hi"] == 1
+dictionary["hi"] = 42
+assert dictionary["hi"] == 42
+assert len(dictionary) == 2
+assert dictionary.has_key("hi")
 
-for key, value in a:
-  echo key, " " ,value
+for key, value in dictionary:
+  echo key, value
 ```
 
 
