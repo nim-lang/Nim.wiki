@@ -199,8 +199,8 @@ Functions are free floating functions, not bound to objects
 (however, you can use them in a very similar way to Python),
 you can call a function on objects with the `Object.function()`, 
 but you can do that on any type (e.g. `int` and `array`) as well.
-
 Nim does not have an implicit `self` nor `this`.
+
 Imagine it like **functions get "glued" to the objects at compile-time**,
 then you can use it at run-time as if it was Python class and methods.
 
