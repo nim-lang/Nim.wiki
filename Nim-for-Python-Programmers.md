@@ -294,7 +294,7 @@ for i in countup(1, 10, 2):
 
 ## Slices
 
-The syntax for slice ranges is different. `a[x:y]` is `a[x..<y]`, also `a[x..y]` is inclusive.
+The syntax for slice ranges is different. Python `a[x:y]` is Nim `a[x..<y]`.
 
 ``` Nim
 let variable = [1, 2, 3, 4]
