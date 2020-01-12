@@ -25,6 +25,7 @@
 - [Decorators](#Decorators)
 - [JSON](#JSON)
 - [Self-Execution of Main Module](#Self-Execution-of-Main-Module)
+- [Unittests](#Unittests)
 - [Optional Indentation](#Optional-Indentation)
 - [CamelCase](#CamelCase)
 - [Import Nim files on Python](#Import-Nim-files-on-Python)
@@ -649,6 +650,61 @@ if __name__ == "__main__":
 ```nim
 when is_main_module:
   main()
+```
+
+
+## Unittests
+
+```python
+import unittest
+
+def setUpModule():
+    """Setup: Run once before all tests."""
+    pass
+
+def tearDownModule():
+    """Teardown: Run once after all tests."""
+    pass
+
+
+class TestName(unittest.TestCase):
+
+    """Test Name"""
+
+    def setUp(self):
+        """Setup: Run once before each tests."""
+        pass
+
+    def tearDown(self):
+        """Setup: Run once after each test."""
+        pass
+
+    def test_example(self):
+        self.assertEqual(42, 42)
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+import unittests
+
+suite "Test Name":
+
+  echo "Setup: Run once before all tests."
+
+  setup:
+    echo "Setup: Run once before each test."
+
+  teardown:
+    echo "Teardown: Run once after each test."
+
+  test "example":
+    assert 42 == 42
+
+  echo "Teardown: Run once after all tests."
 ```
 
 
