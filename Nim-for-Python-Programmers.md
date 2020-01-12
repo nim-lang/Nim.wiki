@@ -193,16 +193,18 @@ In Nim  you are strongly discouraged from using pointers, and you can accomplish
 
 ## Objects
 
-Objects in Nim behave quite differently from classes in Python. 
-Objects support inheritance (not multiple inheritance).
-Python-like object methods do not exist: 
-functions are not bound to objects (however, you can use them in ways very similar to Python, see the example below).
+Objects in Nim behave quite differently from classes in Python.
+Objects support inheritance and OOP. Classes are named Types on Nim.
+Functions are free floating functions, not bound to objects 
+(however, you can use them in a very similar way to Python).
 
-You can call a function on objects with the ```anObject.foobar()```, but you can do that on any type (e.g. ints and arrays) as well. 
-You can have methods on object, but you can have methods on any types, and for all the arguments, not just the first (in C++, implicit) one.
+You can call a function on objects with the `Object.function()`, 
+but you can do that on any type (e.g. `int` and `array`) as well.
+You can have methods on object, but you can have methods on any type, 
+and for all the arguments, not just the first (in C++, implicit) one.
 
 Nim does not have an implicit `self` nor `this`.
-Imagine it like functions get "glued" to the objects at compile-time,
+Imagine it like **functions get "glued" to the objects at compile-time**,
 then you can use it at run-time as if it was Python class and methods.
 
 From Python to Nim *as minimum as possible* example:
@@ -226,22 +228,21 @@ Kitten().purr()
 Python-like object orientation example:
 
 ``` Nim
-type Animal = ref object of RootObj
+type Animal = ref object of RootObj ## Animal base object.
   age: int
   name: string
 
-type Cat = ref object of Animal
+type Cat = ref object of Animal     ## Cat inherited object.
   playfulness: float
 
-# A proc that can access and *modify* the object
-proc increase_age(self: Cat) =
+func increase_age(self: Cat) =
+  ## Function that can access and *modify* the object.
   self.age.inc()
 
-var c = Cat(name: "Tom")
-c.increase_age()
-echo c.name, " ", c.age
+var kitten = Cat(name: "Tom")       # Cat object instance.
+kitten.increase_age()
+echo kitten.name, kitten.age
 ```
-Tip: use objects by reference.
 
 
 ## Inheritance
