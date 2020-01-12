@@ -251,7 +251,7 @@ Python `__init__()` is Nim `newObject()`, lets make an `__init__()` for the Cat:
 ```nim
 type Cat = object                # Cat object.
   age: int                          
-  name: string                   # Attributes of inherited object.
+  name: string                   # Attributes of Cat object.
 
 func newCat(age = 2): Cat =      # Cat.__init__(self, age=2)                    
   result.age = age               # self.age = age         
