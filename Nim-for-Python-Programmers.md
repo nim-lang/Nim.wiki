@@ -177,11 +177,10 @@ meaning it can't be assigned to. Take the following example:
 
 ```nim
 func wontcompile(argument: array[0..3, int]) = 
-  argument[5] = 5  # Error: Cannot assign to z
-  echo argument[5] # Error: Index out of bounds.
+  argument[5] = 5   # Error: Cannot assign to z.
+  echo argument[5]  # Error: Index out of bounds.
 
 var variable = [1, 2, 3, 4]
-
 wontcompile(variable)
 ```
 
@@ -190,9 +189,9 @@ If you mean to change the array that was passed to the procedure,
 you can change the the signature of the procedure to `func wontcompile(argument: var array[0..3, int])`. 
 Now you will only get index out of bounds error. 
 If you change the index in both lines to 1, the code will compile. 
-If the index is a variable, Nim will include run-time checks on the bounds of the array.
+Nim will include run-time checks on the bounds of the array.
 
-You can use an `openarray` to accept an array of any size, and you can use low(z) and high(z) to query the bounds of the array.
+You can use an `openarray` to accept an array of any size, and you can use `low(z)` and `high(z)` to query the bounds of the array.
 
 
 ## Objects
