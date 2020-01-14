@@ -735,8 +735,6 @@ notice ReSTructuredText and MarkDown can be mixed together if you want.
 
 Nim can generate HTML, Latex (PDF) and JSON documentation from the source code files with `nim doc file.nim`.
 
-Nim self-documentation comments are part of the Abstract Syntax Tree of the language.
-
 Nim can generate a dependency graph DOT `.dot` file with `nim genDepend file.nim`.
 
 [You can run documentation as Unittests with `runnableExamples`](https://nim-lang.org/docs/system.html#runnableExamples%2Cuntyped).
