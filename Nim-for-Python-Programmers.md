@@ -127,6 +127,13 @@ If you are just starting from scratch, you can use `var` while learning, it will
 
 ## Imports
 
+Import                                | :snake: Python                | :crown: Nim
+--------------------------------------|-------------------------------|-----------------------------
+Only 1 symbol, use unqualified        | `from math import sin`        | `from math import sin`
+All symbols, use unqualified          | `from math import *`          | **`import math` (default)**
+All symbols, use fully qualified      | **`import math` (default)**       | `from math import nil`
+All symbols except 1, use unqualified | :negative_squared_cross_mark: | `import math except sin`
+
 In Nim, ``import math`` imports all the symbols from the math module (``sin()``, ``cos()``, etc) so that they can be used unqualified. The Python equivalent is ``from math import *``.
 
 If you prefer not to import all the symbols, and instead to use qualified names, the Nim code is ``from math import nil``. Then you can call ``math.sin()`` etc. The Python equivalent is ``import math``.
