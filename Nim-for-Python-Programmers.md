@@ -828,6 +828,12 @@ Uses `func` for [Functional Programming](https://en.wikipedia.org/wiki/Functiona
 
 [Nim has side-effects tracking.](https://nim-lang.github.io/Nim/manual.html#procedures-func)
 
+- Why Nim wont use `async def`?.
+
+Async is just a `macro` on Nim, no need to change the syntax of the language, is like a Decorator on Python.
+
+Also on Nim the same function can be Async *and* Sync at the same time, with the same code, with the same name.
+
 If you are just starting from scratch, you can use `proc` for all the functions while learning,
 it will not produce an error for doing so, until you learn more.
 
