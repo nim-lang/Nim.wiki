@@ -625,6 +625,7 @@ echo variable
 If the JSON is not valid JSON the code will not compile.
 `JsonNode` can be useful on Nim because is a type that can have mixed types and grow/shrink.
 You can read JSON at compile-time, and store it on a constant as string.
+To parse JSON from string you can use `parseJson("{}")`, to parse from a file `parseFile("file.json")`.
 
 
 ## Self-Execution of Main Module
