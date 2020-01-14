@@ -127,12 +127,12 @@ If you are just starting from scratch, you can use `var` while learning, it will
 
 ## Imports
 
-Import                                | :snake: Python                | :crown: Nim
---------------------------------------|-------------------------------|-----------------------------
-Only 1 symbol, use unqualified        | `from math import sin`        | `from math import sin`
-All symbols, use unqualified          | `from math import *`          | **`import math` (default)**
-All symbols, use fully qualified      | **`import math` (default)**       | `from math import nil`
-All symbols except 1, use unqualified | :negative_squared_cross_mark: | `import math except sin`
+Import                                | :snake: Python                  | :crown: Nim
+--------------------------------------|---------------------------------|-----------------------------
+Only 1 symbol, use unqualified        | `from math import sin`          | `from math import sin`
+All symbols, use unqualified          | `from math import *`            | **`import math` (recommended)**
+All symbols, use fully qualified      | **`import math` (recommended)** | `from math import nil`
+All symbols except 1, use unqualified | :negative_squared_cross_mark:   | `import math except sin`
 
 In Nim, ``import math`` imports all the symbols from the math module (``sin()``, ``cos()``, etc) so that they can be used unqualified. The Python equivalent is ``from math import *``.
 
