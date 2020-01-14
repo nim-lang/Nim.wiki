@@ -600,14 +600,16 @@ type Colors {.pure.} = enum Red, Green, Blue
 
 ## JSON
 
+Python uses multi-line strings with JSON inside, Nim uses literal JSON directly on the code.
+
 ```python
 import json
 
-variable = {
+variable = """{
     "key": "value",
-    "other": True
-}
-print(json.dumps(variable))
+    "other": true
+}"""
+print(json.loads(variable))
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
@@ -619,6 +621,10 @@ var variable = %*{
 }
 echo variable
 ```
+`%*` converts everything inside the braces to JSON, JSON has a type `JsonNode`.
+If the JSON is not valid JSON the code will not compile.
+`JsonNode` can be useful on Nim because is a type that can have mixed types and grow/shrink.
+You can read JSON at compile-time, and store it on a constant as string.
 
 
 ## Self-Execution of Main Module
