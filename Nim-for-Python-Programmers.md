@@ -29,6 +29,7 @@
 - [DocStrings](#DocStrings)
 - [Optional Indentation](#Optional-Indentation)
 - [CamelCase](#CamelCase)
+- [def Vs proc](#def-Vs-proc)
 - [Import Nim files on Python](#Import-Nim-files-on-Python)
 - [Python Syntax for Nim](#Python-Syntax-for-Nim)
 - [Publish to PYPI](#Publish-to-PYPI)
@@ -814,6 +815,20 @@ A lot of programming languages have some kind of Case Insensitivity, such as:
 ABAP, Ada, Visual Basic, VB.NET, Fortran, SQL, Pascal, PHP, Forth, Cobol, Lisp, Scheme, Red, Rebol, Assembly.
 
 If you are just starting from scratch, you can use Python like names while learning,
+it will not produce an error for doing so, until you learn more.
+
+
+## def Vs proc
+
+- Why Nim wont use `def` instead of `proc`?.
+
+Nim is uses `proc` for normal functions from "Procedure" naming.
+
+Uses `func` for [Functional Programming](https://en.wikipedia.org/wiki/Functional_programming) [side-effect free](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) functions like from "mathematical functions".
+
+[Nim has side-effects tracking.](https://nim-lang.github.io/Nim/manual.html#procedures-func)
+
+If you are just starting from scratch, you can use `proc` for all the functions while learning,
 it will not produce an error for doing so, until you learn more.
 
 
