@@ -26,6 +26,7 @@
 - [JSON](#JSON)
 - [Self-Execution of Main Module](#Self-Execution-of-Main-Module)
 - [Unittests](#Unittests)
+- [DocStrings](#DocStrings)
 - [Optional Indentation](#Optional-Indentation)
 - [CamelCase](#CamelCase)
 - [Import Nim files on Python](#Import-Nim-files-on-Python)
@@ -725,6 +726,43 @@ suite "Test Name":
 - [NimScript can also run Unittests.](https://nim-lang.org/docs/nims.html)
 - [You can run documentation as Unittests with `runnableExamples`](https://nim-lang.org/docs/system.html#runnableExamples%2Cuntyped).
 - Testament is a more advanced Unittests runner.
+
+
+## DocStrings
+
+DocStrings on Nim are ReSTructuredText *and* MarkDown comments starting with `##`,
+notice ReSTructuredText and MarkDown can be mixed together if you want.
+
+Nim can generate HTML, Latex (PDF) and JSON documentation from the source code files with `nim doc file.nim`.
+
+Nim self-documentation comments are part of the Abstract Syntax Tree of the language.
+
+Nim can generate a dependency graph DOT `.dot` file with `nim genDepend file.nim`.
+
+[You can run documentation as Unittests with `runnableExamples`](https://nim-lang.org/docs/system.html#runnableExamples%2Cuntyped).
+
+```python
+""" Documentation of Module """
+
+class Kitten(object):
+    """ Documentation of Class """
+    age: int
+
+    def purr(self):
+        """ Documentation of function """
+        print("Purr Purr")
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+## Documentation of Module *ReSTructuredText* and **MarkDown**
+
+type Kitten = object ## Documentation of Type *ReSTructuredText* and **MarkDown**
+  age: int  ## Documentation of Attribute *ReSTructuredText* and **MarkDown**
+
+proc purr(self: Kitten) =
+  ## Documentation of Function *ReSTructuredText* and **MarkDown**
+  echo "Purr Purr"
+```
 
 
 ## Optional Indentation
