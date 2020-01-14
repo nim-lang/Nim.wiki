@@ -622,6 +622,7 @@ var variable = %*{
 echo variable
 ```
 `%*` converts everything inside the braces to JSON, JSON has a type `JsonNode`.
+`%*` can have variables and literals inside the braces.
 If the JSON is not valid JSON the code will not compile.
 `JsonNode` can be useful on Nim because is a type that can have mixed types and grow/shrink.
 You can read JSON at compile-time, and store it on a constant as string.
