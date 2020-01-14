@@ -733,7 +733,7 @@ suite "Test Name":
 DocStrings on Nim are ReSTructuredText *and* MarkDown comments starting with `##`,
 notice ReSTructuredText and MarkDown can be mixed together if you want.
 
-Nim can generate HTML, Latex (PDF) and JSON documentation from the source code files with `nim doc file.nim`.
+Generate HTML, Latex (PDF) and JSON documentation from source code with `nim doc file.nim`.
 
 Nim can generate a dependency graph DOT `.dot` file with `nim genDepend file.nim`.
 
