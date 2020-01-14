@@ -174,26 +174,11 @@ https://narimiran.github.io/2019/07/01/nim-import.html
 
 Arrays are fixed size, start at index `0` and can contain elements of the same type.
 
-When passing an array to a function in Nim, the argument is a read-only reference, 
-meaning it can not be assigned to. Example:
+When passing an array to a function in Nim, the argument is an immutable reference.
+Nim will include run-time checks on the bounds of the arrays.
 
-```nim
-func wontcompile(argument: array[0..3, int]) = 
-  argument[5] = 5   # Error: Cannot assign to z.
-  echo argument[5]  # Error: Index out of bounds.
-
-var variable = [1, 2, 3, 4]
-wontcompile(variable)
-```
-
-The Nim code will not compile. 
-If you mean to change the array that was passed to the procedure, 
-you can change the the signature of the procedure to `func wontcompile(argument: var array[0..3, int])`. 
-Now you will only get index out of bounds error. 
-If you change the index in both lines to 1, the code will compile. 
-Nim will include run-time checks on the bounds of the array.
-
-You can use an `openarray` to accept an array of any size, and you can use `low(z)` and `high(z)` to query the bounds of the array.
+You can use an `openarray` to accept an array of any size on the function arguments,
+and you can use `low(your_array)` and `high(your_array)` to query the bounds of the array.
 
 
 ## Objects
