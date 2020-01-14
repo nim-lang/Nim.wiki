@@ -609,7 +609,8 @@ variable = """{
     "key": "value",
     "other": true
 }"""
-print(json.loads(variable))
+variable = json.loads(variable)
+print(variable)
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
