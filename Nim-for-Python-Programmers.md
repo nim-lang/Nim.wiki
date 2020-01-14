@@ -1,43 +1,17 @@
 # Table Of Contents
 
-- [Comparison](#Comparison)
-- [Variables](#Variables)
-- [Imports](#Imports)
-- [Arrays](#Arrays)
-- [Objects](#Objects)
-- [`self.__init__()`](#self__init__)
-- [Ranges](#Ranges)
-- [Slices](#Slices)
-- [Strings](#Strings)
-- [Strings Operations](#string-ops)
-- [Tuples](#Tuples)
-- [Named Tuples](#named-tuple-1)
-- [Lists](#Lists)
-- [List Comprehensions](#List-Comprehensions)
-- [Dict Comprehensions](#Dict-Comprehensions)
-- [Set Comprehensions](#Set-Comprehensions)
-- [Sets](#Sets)
-- [Dictionaries](#Dictionaries)
-- [Ternary operators](#Ternary-operators)
-- [Reading and writing files](#Reading-and-writing-files)
-- [Map & Filter](#map--filter)
-- [Lambdas](#Lambdas)
-- [Decorators](#Decorators)
-- [JSON](#JSON)
-- [Self-Execution of Main Module](#Self-Execution-of-Main-Module)
-- [Unittests](#Unittests)
-- [DocStrings](#DocStrings)
-- [Optional Indentation](#Optional-Indentation)
-- [CamelCase](#CamelCase)
-- [def Vs proc / func](#def-vs-procfunc)
-- [Import Nim files on Python](#Import-Nim-files-on-Python)
-- [Python Syntax for Nim](#Python-Syntax-for-Nim)
-- [Publish to PYPI](#Publish-to-PYPI)
-- [Silent Compilation](#Silent-Compilation)
-- [Compiler Help](#Compiler-Help)
-- [Build Modes](#Build-Modes)
-- [Abstract Base Classes](#ABC)
-- [Philosophy](#philosophy)
+|                                           |                                                         |                                  |                                               |
+|:-----------------------------------------:|:-------------------------------------------------------:|:--------------------------------:|:---------------------------------------------:|
+| [Comparison](#Comparison)                 | [Objects](#Objects)                                     | [Slices](#Slices)                | [Named Tuples](#named-tuple-1)                |
+| [Variables](#Variables)                   | [`self.__init__()`](#self__init__)                      | [Strings](#Strings)              | [Lists](#Lists)                               |
+| [Imports](#Imports)                       | [Ranges](#Ranges)                                       | [String Operations](#string-ops) | [List Comprehensions](#List-Comprehensions)   |
+| [Arrays](#Arrays)                         | [Slices](#Slices)                                       | [Tuples](#Tuples)                | [Dict Comprehensions](#Dict-Comprehensions)   |
+| [Set Comprehensions](#Set-Comprehensions) | [Reading and writing files](#Reading-and-writing-files) | [Decorators](#Decorators)        | [Lambdas](#Lambdas)                           |
+| [Sets](#Sets)                             | [JSON](#JSON)                                           | [Map & Filter](#map--filter)     | [Optional Indentation](#Optional-Indentation) |
+| [Dictionaries](#Dictionaries)             | [CamelCase](#CamelCase)                                 | [DocStrings](#DocStrings)        | [Import Nim files on Python](#Import-Nim-files-on-Python) |
+| [Ternary operators](#Ternary-operators)   | [Unittests](#Unittests)                                 | [def Vs proc / func](#def-vs-procfunc)    | [Self-Execution of Main Module](#Self-Execution-of-Main-Module) |
+| [Python Syntax for Nim](#Python-Syntax-for-Nim) | [Publish to PYPI](#Publish-to-PYPI)               | [Silent Compilation](#Silent-Compilation) | [Compiler Help](#Compiler-Help)      |
+| [Build Modes](#Build-Modes)               | [Abstract Base Classes](#ABC)                           | [Decorators](#Decorators)        | [Philosophy](#philosophy)                     |
 
 
 <details>
