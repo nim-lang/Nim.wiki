@@ -384,8 +384,9 @@ let variable = collect(newSeq):
   for item in @[-9, 1, 42, 0, -1, 9]: item
 ```
 
-- `collect()` requires [`import sugar`.](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped)
+- Why `collect()`?.
 
+`collect()` takes as argument whatever your returning type uses as constructor, it makes possible to have custom object comprehensions.
 
 ## Dict Comprehensions
 
