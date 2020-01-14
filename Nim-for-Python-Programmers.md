@@ -29,7 +29,7 @@
 - [DocStrings](#DocStrings)
 - [Optional Indentation](#Optional-Indentation)
 - [CamelCase](#CamelCase)
-- [def Vs proc](#def-Vs-proc)
+- [def Vs proc / func](#def-vs-procfunc)
 - [Import Nim files on Python](#Import-Nim-files-on-Python)
 - [Python Syntax for Nim](#Python-Syntax-for-Nim)
 - [Publish to PYPI](#Publish-to-PYPI)
@@ -818,7 +818,7 @@ If you are just starting from scratch, you can use Python like names while learn
 it will not produce an error for doing so, until you learn more.
 
 
-## def Vs proc
+## def Vs proc/func
 
 - Why Nim wont use `def` instead of `proc`?.
 
