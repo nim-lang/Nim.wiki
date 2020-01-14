@@ -535,7 +535,7 @@ assert read_file("yourfile.txt") == "this string simulates data"
 
 **Read files at compile-time:**
 ```nim
-echo static_read("yourfile.txt")  # Returns a string
+const constant = static_read("yourfile.txt")  # Returns a string at compile-time
 ```
 
 
