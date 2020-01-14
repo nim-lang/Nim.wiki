@@ -384,10 +384,9 @@ let variable = collect(newSeq):
   for item in @[-9, 1, 42, 0, -1, 9]: item
 ```
 
-- Whats `collect()`, Why `collect()`?.
+- Whats `collect()`?.
 
-`collect()` takes as argument whatever your returning type uses as constructor, 
-it makes possible to have custom object comprehensions.
+`collect()` takes as argument whatever your returning type uses as constructor.
 
 ## Dict Comprehensions
 
