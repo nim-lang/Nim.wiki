@@ -12,7 +12,7 @@
 | [Ternary operators](#Ternary-operators)   | [Unittests](#Unittests)                                 | [def Vs proc / func](#def-vs-procfunc)    | [Self-Execution of Main Module](#Self-Execution-of-Main-Module) |
 | [Python Syntax for Nim](#Python-Syntax-for-Nim) | [Publish to PYPI](#Publish-to-PYPI)               | [Silent Compilation](#Silent-Compilation) | [Compiler Help](#Compiler-Help)      |
 | [Build Modes](#Build-Modes)               | [Abstract Base Classes](#ABC)                           | [Decorators](#Decorators)        | [Philosophy](#philosophy)                     |
-
+| [Templates](#Templates) | | | |
 
 <details>
   <summary>DISCLAIMER!</summary>
@@ -816,6 +816,39 @@ Also on Nim the same function can be Async *and* Sync at the same time, with the
 
 If you are just starting from scratch, you can use `proc` for all the functions while learning,
 it will not produce an error for doing so, until you learn more.
+
+
+## Templates
+
+Templates replace its invocation with its content body at compile-time.
+
+Imagine it like **the compiler will copy&paste a chunk of code for you**.
+
+Template allows to have a function-like constructs without any overheads,
+allows you to split huge functions into smaller constructs.
+
+Too much function names may pollute and saturate the namespace,
+variables inside templates do not exist outside of its template,
+templates do not exist on the namespace at run-time (if you do not export it),
+templates may optimize certain values if they are known at compile-time.
+
+Python `with open("file.txt", mode = "r") as file:` implemented using a template:
+
+[![Template explanation animation](https://raw.githubusercontent.com/juancarlospaco/nim-presentation-slides/master/templates.gif "Template explanation animation")](https://github.com/juancarlospaco/nim-presentation-slides/blob/master/templates.xcf)
+
+Not perfect, but a lazy approximation!, exercise for the reader to try to improve it ;P
+
+```nim
+template with_open(name: string, mode: char, body: untyped) =
+  let flag = if mode == 'w': fmWrite else: fmRead  # "flag" dont exist outside of this template
+  let file {.inject.} = open(name, flag)   # Create and inject "file" variable, "file" variable exists outside of this template because {.inject.}
+  body                                     # "body" is code passed as argument
+  file.close()                             # Code after code passed as argument
+
+with_open("testin.nim", 'r'): # Mimic Python with open("file", mode='r') as file
+  echo "Hello Templates"      # Code inside the template, this 2 lines are "body" argument on the template
+  echo file.read_all()        # This line uses "file" variable
+```
 
 
 ## Import Nim files on Python
