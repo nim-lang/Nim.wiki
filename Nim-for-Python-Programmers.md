@@ -836,7 +836,9 @@ Python `with open("file.txt", mode = "r") as file:` implemented using 1 template
 
 [![Template explanation animation](https://raw.githubusercontent.com/juancarlospaco/nim-presentation-slides/master/templates.gif "Template explanation animation")](https://github.com/juancarlospaco/nim-presentation-slides/blob/master/templates.xcf)
 
-GIF is not perfect, but a lazy simplified approximation!. This is not the way to read files on Nim, just an exercise.
+GIF is not perfect, but a lazy simplified approximation!. 
+
+This is not the way to read files on Nim, just an exercise.
 
 Template is not perfect, but a lazy approximation!, exercise for the reader to try to improve it ;P
 
