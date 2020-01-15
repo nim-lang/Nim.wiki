@@ -832,7 +832,7 @@ variables inside templates do not exist outside of its template,
 templates do not exist on the namespace at run-time (if you do not export it),
 templates may optimize certain values if they are known at compile-time.
 
-Python `with open("file.txt", mode = "r") as file:` implemented using a template:
+Python `with open("file.txt", mode = "r") as file:` implemented using 1 template:
 
 [![Template explanation animation](https://raw.githubusercontent.com/juancarlospaco/nim-presentation-slides/master/templates.gif "Template explanation animation")](https://github.com/juancarlospaco/nim-presentation-slides/blob/master/templates.xcf)
 
