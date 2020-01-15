@@ -836,7 +836,8 @@ Python `with open("file.txt", mode = "r") as file:` implemented using a template
 
 [![Template explanation animation](https://raw.githubusercontent.com/juancarlospaco/nim-presentation-slides/master/templates.gif "Template explanation animation")](https://github.com/juancarlospaco/nim-presentation-slides/blob/master/templates.xcf)
 
-Not perfect, but a lazy approximation!, exercise for the reader to try to improve it ;P
+GIF is not perfect, but a lazy simplified approximation!.
+Template is not perfect, but a lazy approximation!, exercise for the reader to try to improve it ;P
 
 ```nim
 template with_open(name: string, mode: char, body: untyped) =
