@@ -852,6 +852,8 @@ with_open("testin.nim", 'r'): # Mimic Python with open("file", mode='r') as file
   echo file.read_all()        # This line uses "file" variable
 ```
 
+If you are just starting from scratch, do not worry, you can use Functions for everything while learning.
+
 
 ## Import Nim files on Python
 
