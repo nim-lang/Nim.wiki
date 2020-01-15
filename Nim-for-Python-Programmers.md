@@ -827,7 +827,7 @@ Imagine it like **the compiler will copy&paste a chunk of code for you**.
 Template allows to have a function-like constructs without any overheads,
 allows you to split huge functions into smaller constructs.
 
-Too much function names may pollute and saturate the namespace,
+Too much function names and variable names may pollute and saturate the local namespace,
 variables inside templates do not exist outside of its template,
 templates do not exist on the namespace at run-time (if you do not export it),
 templates may optimize certain values if they are known at compile-time.
