@@ -353,7 +353,7 @@ Parse command line arguments | argparse         | [parseopt](https://nim-lang.or
 SMTP                         | smtplib          | [smtp](https://nim-lang.org/docs/smtp.html)
 HTTP Cookies                 | http.cookies     | [cookies](https://nim-lang.org/docs/cookies.html)
 Statistics                   | statistics       | [stats](https://nim-lang.org/docs/stats.html)
-Text wrapping                | textwrap         | [std/wordwrap](https://nim-lang.org/docs/wordwrap.html)
+Text wrapping                | textwrap         | [wordwrap](https://nim-lang.org/docs/wordwrap.html)
 Windows Registry             | winreg           | [registry](https://nim-lang.org/docs/registry.html)
 POSIX                        | posix            | [posix](https://nim-lang.org/docs/posix.html), [posix_utils](https://nim-lang.org/docs/posix_utils.html)
 SSL                          | ssl              | [openssl](https://nim-lang.org/docs/openssl.html)
