@@ -12,7 +12,7 @@
 | [Ternary operators](#Ternary-operators)   | [Unittests](#Unittests)                                 | [def Vs proc / func](#def-vs-procfunc)    | [Self-Execution of Main Module](#Self-Execution-of-Main-Module) |
 | [Python Syntax for Nim](#Python-Syntax-for-Nim) | [Publish to PYPI](#Publish-to-PYPI)               | [Silent Compilation](#Silent-Compilation) | [Compiler Help](#Compiler-Help)      |
 | [Build Modes](#Build-Modes)               | [Abstract Base Classes](#ABC)                           | [Decorators](#Decorators)        | [Philosophy](#philosophy)                     |
-| [Templates](#Templates) | [Nim running Interpreted](https://nim-lang.org/docs/nims.html) | [Nim on the browser](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | |
+| [Templates](#Templates) | [Nim running Interpreted](https://nim-lang.org/docs/nims.html) | [Nim on the browser](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | [Standard Library Equivalents](#Standard-Library-Equivalents) |
 
 <details>
   <summary>DISCLAIMER!</summary>
@@ -316,6 +316,60 @@ assert variable[0..3] == @[1, 2, 3, 4]
 
 - **Nim string operations requires [`import strutils`.](https://nim-lang.org/docs/strutils.html)**
 - A [very detailed comparison.](https://scripter.co/notes/string-functions-nim-vs-python/)
+
+
+## Standard Library Equivalents
+
+Use                          | :snake: Python   | :crown: Nim
+-----------------------------|------------------|------------------------------
+Operating System             | os               | [os](https://nim-lang.org/docs/os.html)
+String operations            | string           | [strutils](https://nim-lang.org/docs/strutils.html)
+Date & time                  | datetime         | [times](https://nim-lang.org/docs/times.html)
+Random                       | random           | [random](https://nim-lang.org/docs/random.html)
+Regular expressions          | re               | [re](https://nim-lang.org/docs/re.html)
+HTTP                         | urllib           | [httpclient](https://nim-lang.org/docs/httpclient.html)
+Logging                      | logging          | [logging](https://nim-lang.org/docs/logging.html)
+Run external commands        | subprocess       | [osproc](https://nim-lang.org/docs/osproc.html)
+Path manipulation            | pathlib, os.path | [os](https://nim-lang.org/docs/os.html)
+Mathematic                   | math, cmath      | [math](https://nim-lang.org/docs/math.html)
+MIME Types                   | mimetypes        | [mimetypes](https://nim-lang.org/docs/mimetypes.html)
+SQLite SQL                   | sqlite3          | [db_sqlite](https://nim-lang.org/docs/db_sqlite.html)
+Postgres SQL                 | :negative_squared_cross_mark: | [db_postgres](https://nim-lang.org/docs/db_postgres.html)
+Serialization                | pickle           | [json](https://nim-lang.org/docs/json.html), [marshal](https://nim-lang.org/docs/marshal.html)
+Base64                       | base64           | [base64](https://nim-lang.org/docs/base64.html)
+Open web browser URL         | webbrowser       | [browsers](https://nim-lang.org/docs/browsers.html)
+Async                        | asyncio          | [asyncdispatch](https://nim-lang.org/docs/asyncdispatch.html), [asyncfile](https://nim-lang.org/docs/asyncfile.html), [asyncnet](https://nim-lang.org/docs/asyncnet.html), [asyncstreams](https://nim-lang.org/docs/asyncstreams.html)
+Unittests                    | unittests        | [unittest](https://nim-lang.org/docs/unittest.html)
+Diff                         | difflib          | [diff](https://nim-lang.org/docs/diff.html)
+Colors                       | colorsys         | [colors](https://nim-lang.org/docs/colors.html)
+MD5                          | hashlib.md5      | [md5](https://nim-lang.org/docs/md5.html)
+SHA1                         | hashlib.sha1     | [sha1](https://nim-lang.org/docs/sha1.html)
+HTTP Server                  | http.server      | [asynchttpserver](https://nim-lang.org/docs/asynchttpserver.html)
+Lexer                        | shlex            | [lexbase](https://nim-lang.org/docs/lexbase.html)
+Multi-Threading              | threading        | [threadpool](https://nim-lang.org/docs/threadpool.html)
+URL & URI                    | urllib.parse     | [uri](https://nim-lang.org/docs/uri.html)
+CSV                          | csv              | [parsecsv](https://nim-lang.org/docs/parsecsv.html)
+Parse command line arguments | argparse         | [parseopt](https://nim-lang.org/docs/parseopt.html)
+SMTP                         | smtplib          | [smtp](https://nim-lang.org/docs/smtp.html)
+HTTP Cookies                 | http.cookies     | [cookies](https://nim-lang.org/docs/cookies.html)
+Statistics                   | statistics       | [stats](https://nim-lang.org/docs/stats.html)
+Text wrapping                | textwrap         | [std/wordwrap](https://nim-lang.org/docs/wordwrap.html)
+Windows Registry             | winreg           | [registry](https://nim-lang.org/docs/registry.html)
+POSIX                        | posix            | [posix](https://nim-lang.org/docs/posix.html), [posix_utils](https://nim-lang.org/docs/posix_utils.html)
+SSL                          | ssl              | [openssl](https://nim-lang.org/docs/openssl.html)
+CGI                          | cgi              | [cgi](https://nim-lang.org/docs/cgi.html)
+Parse JSON                   | json             | [parsejson](https://nim-lang.org/docs/parsejson.html), [json](https://nim-lang.org/docs/json.html)
+Parse INI                    | configparser     | [parsecfg](https://nim-lang.org/docs/parsecfg.html)
+Parse XML                    | xml              | [parsexml](https://nim-lang.org/docs/parsexml.html), [xmltree](https://nim-lang.org/docs/xmltree.html)
+Parse HTML                   | html.parser      | [htmlparser](https://nim-lang.org/docs/htmlparser.html)
+Parse SQL                    | :negative_squared_cross_mark: | [parsesql](https://nim-lang.org/docs/parsesql.html)
+Colors on the Terminal       | :negative_squared_cross_mark: | [terminal](https://nim-lang.org/docs/terminal.html)
+Linux Distro Detection       | :negative_squared_cross_mark: | [distros](https://nim-lang.org/docs/distros.html)
+HTML Generator               | :negative_squared_cross_mark: | [htmlgen](https://nim-lang.org/docs/htmlgen.html)
+Syntax Sugar                 | :negative_squared_cross_mark: | [sugar](https://nim-lang.org/docs/sugar.html)
+JavaScript & Frontend        | :negative_squared_cross_mark: | [dom](https://nim-lang.org/docs/dom.html), [asyncjs](https://nim-lang.org/docs/asyncjs.html), [jscore](https://nim-lang.org/docs/jscore.html), [jsffi](https://nim-lang.org/docs/jsffi.html)
+
+- Not complete just a quick overview. For more info see https://nim-lang.org/docs/lib.html
 
 
 ## Tuples
