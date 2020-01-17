@@ -56,11 +56,11 @@ Char types           | :negative_squared_cross_mark:        | :heavy_check_mark:
 Subrange types       | :negative_squared_cross_mark: [#issue-225324972](https://github.com/microsoft/TypeScript/issues/15480#issue-225324972) | :heavy_check_mark:
 JSON types           | :negative_squared_cross_mark: [#issue-56296923](https://github.com/microsoft/TypeScript/issues/1897#issue-56296923) | :heavy_check_mark:
 Regex types          | :negative_squared_cross_mark: [#issue-128264906](https://github.com/Microsoft/TypeScript/issues/6579#issue-128264906) | :heavy_check_mark:
-Run-time Checks      | :negative_squared_cross_mark:        | :heavy_check_mark:
 Option types         | :negative_squared_cross_mark:        | :heavy_check_mark:
 Dependent types      | :negative_squared_cross_mark:        | :heavy_check_mark:
 Operator Overloading | :negative_squared_cross_mark:        | :heavy_check_mark:
 Custom Operators     | :negative_squared_cross_mark:        | :heavy_check_mark:
+Run-time Checks      | :negative_squared_cross_mark:        | :heavy_check_mark:
 Enum types           | :heavy_check_mark:                   | :heavy_check_mark:
 Immutability         | Limited, `readonly` keyword          | :heavy_check_mark:
 Function Arguments Immutability | Mutable                   | Immutable
