@@ -75,9 +75,9 @@ Async                | :heavy_check_mark:                   | :heavy_check_mark:
 Threads              | :heavy_check_mark: (Global Interpreter Lock) | :heavy_check_mark:
 Regex                | :heavy_check_mark: Not Perl-compatible | :heavy_check_mark: Perl Compatible Regular Expressions
 Self-Documentation comments | :heavy_check_mark: plain-text multi-line strings | :heavy_check_mark: ReStructuredText/Markdown
-Package Publishing   | :heavy_check_mark: not built-in, requires Twine | :heavy_check_mark: built-in, Nimble
-Package Manager      | :heavy_check_mark: PIP               | :heavy_check_mark: Nimble
-Code AutoFormatter   | :heavy_check_mark: via PIP           | :heavy_check_mark: Nimpretty
+Package Publishing   | :heavy_check_mark: not built-in, requires `twine` | :heavy_check_mark: built-in, `nimble`
+Package Manager      | :heavy_check_mark: `pip`             | :heavy_check_mark: `nimble`
+Code AutoFormatter   | :heavy_check_mark: `black` via PIP   | :heavy_check_mark: `nimpretty` built-in
 File extensions      | .py, .pyi, .pyd, .pyo, .pyw, .pyz, .pyx | .nim, .nims
 Temporary Intermediate Representation format | .pyc | C
 Uses SheBang on files | :heavy_check_mark:                  | :negative_squared_cross_mark:
