@@ -23,6 +23,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - drand: https://github.com/JeffersonLab/drand48
     - random: https://github.com/oprypin/nim-random
     - sysrandom: https://github.com/euantorano/sysrandom.nim
+    - gimei: https://github.com/mkanenobu/nim-gimei
+    - faker: https://github.com/jiro4989/faker
   * Maths
     * Numerical methods
       - numericalnim: https://github.com/HugoGranstrom/numericalnim/
@@ -166,6 +168,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - dotenv: https://github.com/euantorano/dotenv.nim
     - parseini: https://github.com/lihf8515/parseini
     - parsetoml: https://github.com/NimParsers/parsetoml
+    - envconfig: https://github.com/jiro4989/envconfig
   * Useful Macros
   * Documentation
     - ntangle: https://github.com/OrgTangle/ntangle
@@ -262,6 +265,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - xml.nim: https://github.com/ba0f3/xml.nim
   * ORM
     - norm: https://github.com/moigagoo/norm
+    - allographer: https://github.com/itsumura-h/nim-allographer
   * NoSQL
     - litestore: https://h3rald.com/litestore
     - nimongo: https://github.com/SSPkrolik/nimongo
@@ -276,6 +280,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Audio and music
     * Files/stream formats
     * Midi
+    * WAV:
+      - wave: https://github.com/jiro4989/wave
   * Image
     * Colors:
       - chroma: https://github.com/treeform/chroma
@@ -324,7 +330,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * CGI?
   * Frameworks
     - jester: https://github.com/dom96/jester
-
 
 ### Internet
   * URI, URL
