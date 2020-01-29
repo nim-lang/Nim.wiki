@@ -276,8 +276,8 @@ Speed      | Fast                          | Slow
 File Size  | Small                         | Big                           
 Optimized  | :heavy_check_mark:            | :negative_squared_cross_mark: 
 Tracebacks | :negative_squared_cross_mark: | :heavy_check_mark: 
-Run-time checks | :negative_squared_cross_mark: | :heavy_check_mark: 
-Compile-time checks | :heavy_check_mark:  | :heavy_check_mark: 
+Run-time checks | :heavy_check_mark:       | :heavy_check_mark: 
+Compile-time checks | :heavy_check_mark:   | :heavy_check_mark: 
 `assert`   | :negative_squared_cross_mark: | :heavy_check_mark: 
 [`doAssert`](https://nim-lang.org/docs/assertions.html#doAssert.t%2Cuntyped%2Cstring) | :heavy_check_mark:  | :heavy_check_mark: 
 
