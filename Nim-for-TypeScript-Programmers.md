@@ -61,6 +61,7 @@ Dependent types      | :negative_squared_cross_mark:        | :heavy_check_mark:
 Operator Overloading | :negative_squared_cross_mark:        | :heavy_check_mark:
 Custom Operators     | :negative_squared_cross_mark:        | :heavy_check_mark:
 Run-time Checks      | :negative_squared_cross_mark:        | :heavy_check_mark:
+Side Effects Tracking | :negative_squared_cross_mark:       | :heavy_check_mark:
 Enum types           | :heavy_check_mark:                   | :heavy_check_mark:
 Immutability         | Limited, `readonly` keyword          | :heavy_check_mark:
 Function Arguments Immutability | Mutable                   | Immutable
