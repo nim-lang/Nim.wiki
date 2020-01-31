@@ -101,6 +101,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Pattern matching
     - ast_pattern_match: https://github.com/krux02/ast-pattern-matching
     - patty: https://github.com/andreaferretti/patty
+    - gara: https://github.com/alehander92/gara
   * With context
     - subfield: https://github.com/jyapayne/subfield
     - tuples: https://github.com/MasonMcGill/tuples
