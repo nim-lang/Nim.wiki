@@ -13,6 +13,7 @@
 | [Python Syntax for Nim](#Python-Syntax-for-Nim) | [Publish to PYPI](#Publish-to-PYPI)               | [Silent Compilation](#Silent-Compilation) | [Compiler Help](#Compiler-Help)      |
 | [Build Modes](#Build-Modes)               | [Abstract Base Classes](#ABC)                           | [Decorators](#Decorators)        | [Philosophy](#philosophy)                     |
 | [Templates](#Templates) | [Nim running Interpreted](https://nim-lang.org/docs/nims.html) | [Nim on the browser](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | [Standard Library Equivalents](#Standard-Library-Equivalents) |
+| [MicroPython / CircuitPython](#MicroPython)                 | | | |
 
 <details>
   <summary>DISCLAIMER!</summary>
@@ -963,6 +964,23 @@ Run-time checks | :heavy_check_mark:       | :heavy_check_mark:
 Compile-time checks | :heavy_check_mark:   | :heavy_check_mark: 
 `assert`   | :negative_squared_cross_mark: | :heavy_check_mark: 
 [`doAssert`](https://nim-lang.org/docs/assertions.html#doAssert.t%2Cuntyped%2Cstring) | :heavy_check_mark:  | :heavy_check_mark: 
+
+
+# MicroPython
+
+Nim compiles to C, so it can run on Arduino and similar hardware.
+
+Has several memory management strategies to fit your needs, including full manual memory management.
+Nim binaries are small when built for Release and it can fit the hardware tiny storage.
+
+Nim has no hard limitations on what you can do (compared to MicroPython vs CPython),
+if its achievable with C then it should be achievable with Nim, some skills with said hardware are required.
+
+- https://github.com/zevv/nim-arduino
+- https://gitlab.com/endes123321/nimcdl/tree/master#nimcdl-nim-circuit-design-language
+- https://github.com/cfvescovo/Arduino-Nim#arduino-nim
+- https://gitlab.com/nimbed/nimbed#nimbed
+- https://gitlab.com/endes123321/led-controller-frontend#led-controller-frontend
 
 
 #### ABC
