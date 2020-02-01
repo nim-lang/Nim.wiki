@@ -263,6 +263,7 @@ For compiling your project to WebAssembly see:
 
 - https://github.com/arnetheduck/nlvm#introduction
 - https://github.com/2vg/nim-wasm-example
+- https://github.com/yglukhov/nimwasmrt#wasmrt-
 
 
 ## Build Modes
