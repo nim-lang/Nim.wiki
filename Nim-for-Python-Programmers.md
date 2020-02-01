@@ -13,7 +13,7 @@
 | [Python Syntax for Nim](#Python-Syntax-for-Nim) | [Publish to PYPI](#Publish-to-PYPI)               | [Silent Compilation](#Silent-Compilation) | [Compiler Help](#Compiler-Help)      |
 | [Build Modes](#Build-Modes)               | [Abstract Base Classes](#ABC)                           | [Decorators](#Decorators)        | [Philosophy](#philosophy)                     |
 | [Templates](#Templates) | [Nim running Interpreted](https://nim-lang.org/docs/nims.html) | [Nim on the browser](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | [Standard Library Equivalents](#Standard-Library-Equivalents) |
-| [Arduino, MicroPython, CircuitPython](#MicroPython) | [LiveCoding, FoxDot, SuperCollider](#SuperCollider) | | |
+| [Arduino, MicroPython, CircuitPython](#MicroPython) | [LiveCoding, FoxDot, SuperCollider](#SuperCollider) | [How to share variables between functions?](#How-to-share-variables-between-functions) | |
 
 <details>
   <summary>DISCLAIMER!</summary>
@@ -920,6 +920,87 @@ with_open("testin.nim", 'r'): # Mimic Python with open("file", mode='r') as file
 ```
 
 If you are just starting from scratch, do not worry, you can use Functions for everything while learning.
+
+
+## How to share variables between functions?
+
+Sharing variables between functions is similar to Python.
+
+**Global variable:**
+
+```python
+global_variable = ""
+
+def function0():
+    global_variable = "cat"
+
+def function1():
+    global_variable = "dog"
+
+function0()
+assert global_variable == "cat"
+function1()
+assert global_variable == "dog"
+function0()
+assert global_variable == "cat"
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+var global_variable = ""
+
+proc function0() =
+  global_variable = "cat"
+
+proc function1() =
+  global_variable = "dog"
+
+function0()
+assert global_variable == "cat"
+function1()
+assert global_variable == "dog"
+function0()
+assert global_variable == "cat"
+```
+
+**Object Attribute:**
+
+```python
+class IceCream(object):
+  object_attribute: int
+
+def functiona(food: IceCream):
+    food.object_attribute = 9
+
+def functionb(food: IceCream):
+    food.object_attribute = 5
+
+food = IceCream()
+functiona(food)
+assert food.object_attribute == 9
+functionb(food)
+assert food.object_attribute == 5
+functiona(food)
+assert food.object_attribute == 9
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+type IceCream = object
+  object_attribute: int
+
+proc functiona(food: var IceCream) =
+  food.object_attribute = 9
+
+proc functionb(food: var IceCream) =
+  food.object_attribute = 5
+
+var food = IceCream()
+functiona(food)
+assert food.object_attribute == 9
+functionb(food)
+assert food.object_attribute == 5
+functiona(food)
+assert food.object_attribute == 9
+```
 
 
 ## Import Nim files on Python
