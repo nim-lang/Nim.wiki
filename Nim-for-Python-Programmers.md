@@ -13,7 +13,7 @@
 | [Python Syntax for Nim](#Python-Syntax-for-Nim) | [Publish to PYPI](#Publish-to-PYPI)               | [Silent Compilation](#Silent-Compilation) | [Compiler Help](#Compiler-Help)      |
 | [Build Modes](#Build-Modes)               | [Abstract Base Classes](#ABC)                           | [Decorators](#Decorators)        | [Philosophy](#philosophy)                     |
 | [Templates](#Templates) | [Nim running Interpreted](https://nim-lang.org/docs/nims.html) | [Nim on the browser](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | [Standard Library Equivalents](#Standard-Library-Equivalents) |
-| [MicroPython / CircuitPython](#MicroPython)                 | | | |
+| [MicroPython / CircuitPython](#MicroPython) | [SuperCollider / FoxDot](#SuperCollider) | | |
 
 <details>
   <summary>DISCLAIMER!</summary>
@@ -981,6 +981,19 @@ if its achievable with C then it should be achievable with Nim, some skills with
 - https://github.com/cfvescovo/Arduino-Nim#arduino-nim
 - https://gitlab.com/nimbed/nimbed#nimbed
 - https://gitlab.com/endes123321/led-controller-frontend#led-controller-frontend
+
+
+# SuperCollider
+
+SuperCollider is C++ so it can be re-utilized using Nim.
+
+Theoretically, Nim SuperCollider plugins should be just as fast as C code.
+Nim metaprogramming allows to build LiveCoding friendly DSLs.
+
+Some projects for Nim LiveCoding:
+
+- https://github.com/vitreo12/omni#omni
+- https://github.com/capocasa/scnim#scnim---writing-supercollider-ugens-using-nim
 
 
 #### ABC
