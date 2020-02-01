@@ -2,7 +2,7 @@
 
 |                                           |                                                         |                                  |                                               |
 |:-----------------------------------------:|:-------------------------------------------------------:|:--------------------------------:|:---------------------------------------------:|
-| [Comparison](#Comparison)                 | [Objects](#Objects)                                     | [Slices](#Slices)                | [Named Tuples](#named-tuple-1)                |
+| [Comparison](#Comparison)                 | [Objects](#Objects)                                     | [Do I have to know C?](#do-i-have-to-know-c)                | [Named Tuples](#named-tuple-1)                |
 | [Variables](#Variables)                   | [`self.__init__()`](#self__init__)                      | [Strings](#Strings)              | [Lists](#Lists)                               |
 | [Imports](#Imports)                       | [Ranges](#Ranges)                                       | [String Operations](#string-ops) | [List Comprehensions](#List-Comprehensions)   |
 | [Arrays](#Arrays)                         | [Slices](#Slices)                                       | [Tuples](#Tuples)                | [Dict Comprehensions](#Dict-Comprehensions)   |
@@ -870,6 +870,13 @@ Also on Nim the same function can be Async *and* Sync at the same time, with the
 
 If you are just starting from scratch, you can use `proc` for all the functions while learning,
 it will not produce an error for doing so, until you learn more.
+
+
+# Do I have to know C?
+
+You never have to actually manually edit C, the same way on Python you never manually edit the PYC files.
+
+On Nim you code by writing Nim, the same way on Python you code writing Python.
 
 
 ## Templates
