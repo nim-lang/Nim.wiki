@@ -974,7 +974,7 @@ Has several memory management strategies to fit your needs, including full manua
 Nim binaries are small when built for Release and it can fit the hardware tiny storage.
 
 Nim has no hard limitations on what you can do (compared to MicroPython vs CPython),
-if its achievable with C then it should be achievable with Nim, some skills with said hardware are required.
+if it is achievable with C then it should be achievable with Nim, some skills with said hardware are required.
 
 - https://github.com/zevv/nim-arduino
 - https://gitlab.com/endes123321/nimcdl/tree/master#nimcdl-nim-circuit-design-language
