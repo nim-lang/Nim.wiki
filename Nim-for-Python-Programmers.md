@@ -218,7 +218,7 @@ assert kitten.age == 1
 
 After the Cat example probably you are wondering how to do `def __init__(self, arg):`.
 
-Python `__init__()` is Nim `newObject()`, lets make an `__init__()` for the Cat:
+Python `__init__()` is Nim `newObject()` or `initObject()`, lets make an `__init__()` for the Cat:
 
 ```nim
 type Cat = object                # Cat object.
