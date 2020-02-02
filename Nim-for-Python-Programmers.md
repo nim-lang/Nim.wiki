@@ -238,7 +238,7 @@ assert kitten.age == 2
 Naming is a convention and best practice, when you want init for `Foo` just make `newFoo()`.
 As you may notice `newCat` is just a function that returns a `Cat`.
 
-`Theres documentation for Naming things following conventions and best practices. <https://nim-lang.org/docs/apis.html>`_
+[Theres documentation for Naming things following conventions and best practices.](https://nim-lang.org/docs/apis.html)
 
 
 ## Ranges
