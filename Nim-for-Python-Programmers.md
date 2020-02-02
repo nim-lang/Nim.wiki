@@ -1004,6 +1004,8 @@ functiona(food)
 assert food.object_attribute == 9
 ```
 
+You can pass functions as argument of functions like in Python too.
+
 
 ## Import Nim files on Python
 
