@@ -916,6 +916,10 @@ Async is just a `macro` on Nim, no need to change the syntax of the language, is
 
 Also on Nim the same function can be Async *and* Sync at the same time, with the same code, with the same name.
 
+On Python when you have a library lets say *"foo"*, then maybe you have `foo` (Sync) and `aiofoo` (Async),
+usually completely different projects, repos, developers and APIs,
+this is not needed on Nim, or rarely seen, thanks to said feature.
+
 See also [asyncfile](https://nim-lang.org/docs/asyncfile.html), 
 [asyncnet](https://nim-lang.org/docs/asyncnet.html), 
 [asyncstreams](https://nim-lang.org/docs/asyncstreams.html), 
