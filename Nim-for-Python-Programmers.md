@@ -903,6 +903,13 @@ Internally Async is implemented using metaprogramming (Macros, Templates, Pragma
 
 `{.async.}` can not be used on `template`, nor `macro`, nor `iterator`, nor `func`.
 
+| Description                      | [asyncCheck](https://nim-lang.org/docs/asyncfutures.html#asyncCheck%2CFuture%5BT%5D) | [waitFor](https://nim-lang.org/docs/asyncdispatch.html#waitFor%2CFuture%5BT%5D) | [await](https://nim-lang.org/docs/asyncdispatch.html#await%2CT) |
+|----------------------------------|------------|---------|-------|
+| Waits for the Future to complete | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Ignores the Future               | :heavy_check_mark: | :negative_squared_cross_mark: | :negative_squared_cross_mark:  |
+| Returns result inside Future     | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Only available inside async      | :negative_squared_cross_mark: | :negative_squared_cross_mark: | :heavy_check_mark: |
+
 - Why Nim wont use `async def`?.
 
 Async is just a `macro` on Nim, no need to change the syntax of the language, is like a Decorator on Python.
@@ -912,7 +919,8 @@ Also on Nim the same function can be Async *and* Sync at the same time, with the
 See also [asyncfile](https://nim-lang.org/docs/asyncfile.html), 
 [asyncnet](https://nim-lang.org/docs/asyncnet.html), 
 [asyncstreams](https://nim-lang.org/docs/asyncstreams.html), 
-[asyncftpclient](https://nim-lang.org/docs/asyncftpclient.html).
+[asyncftpclient](https://nim-lang.org/docs/asyncftpclient.html),
+[asyncfutures](https://nim-lang.org/docs/asyncfutures.html).
 
 
 # Do I have to know C?
