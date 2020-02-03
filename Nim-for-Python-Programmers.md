@@ -13,7 +13,7 @@
 | [Python Syntax for Nim](#Python-Syntax-for-Nim) | [Publish to PYPI](#Publish-to-PYPI)               | [Silent Compilation](#Silent-Compilation) | [Compiler Help](#Compiler-Help)      |
 | [Build Modes](#Build-Modes)               | [Abstract Base Classes](#ABC)                           | [Decorators](#Decorators)        | [Philosophy](#philosophy)                     |
 | [Templates](#Templates) | [Nim running Interpreted](https://nim-lang.org/docs/nims.html) | [Nim on the browser](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | [Standard Library Equivalents](#Standard-Library-Equivalents) |
-| [Arduino, MicroPython, CircuitPython](#MicroPython) | [LiveCoding, FoxDot, SuperCollider](#SuperCollider) | [How to share variables between functions?](#How-to-share-variables-between-functions) | |
+| [Arduino, MicroPython, CircuitPython](#MicroPython) | [LiveCoding, FoxDot, SuperCollider](#SuperCollider) | [How to share variables between functions?](#How-to-share-variables-between-functions) | [Async](#Async) |
 
 <details>
   <summary>DISCLAIMER!</summary>
@@ -865,14 +865,54 @@ Uses `func` for [Functional Programming](https://en.wikipedia.org/wiki/Functiona
 
 [Nim has side-effects tracking.](https://nim-lang.github.io/Nim/manual.html#procedures-func)
 
+If you are just starting from scratch, you can use `proc` for all the functions while learning,
+it will not produce an error for doing so, until you learn more.
+
+
+# Async
+
+Nim has Async built-in since a long time ago, and works as you may expect with `async`, `await`, `Future`, etc.
+
+[asyncdispatch](https://nim-lang.org/docs/asyncdispatch.html) is a module to write concurrent code using the `async`/`await` syntax.
+
+`Future` is a Type (like a Future in Python, like a Promise on JavaScript).
+
+`{.async.}` is a Pragma that converts functions to Async (like `async def` on Python).
+
+Lets convert the official Python Asyncio *Hello World* to Nim:
+
+```python
+async def main():
+    print("Hello ...")
+    await asyncio.sleep(1)
+    print("... World!")
+
+asyncio.run(main())
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+proc main() {.async.} =
+  echo("Hello ...")
+  await sleep_async(1)
+  echo("... World!")
+
+wait_for main()
+```
+
+Internally Async is implemented using metaprogramming (Macros, Templates, Pragmas, etc).
+
+`{.async.}` can not be used on `template`, nor `macro`, nor `iterator`, nor `func`.
+
 - Why Nim wont use `async def`?.
 
 Async is just a `macro` on Nim, no need to change the syntax of the language, is like a Decorator on Python.
 
 Also on Nim the same function can be Async *and* Sync at the same time, with the same code, with the same name.
 
-If you are just starting from scratch, you can use `proc` for all the functions while learning,
-it will not produce an error for doing so, until you learn more.
+See also [asyncfile](https://nim-lang.org/docs/asyncfile.html), 
+[asyncnet](https://nim-lang.org/docs/asyncnet.html), 
+[asyncstreams](https://nim-lang.org/docs/asyncstreams.html), 
+[asyncftpclient](https://nim-lang.org/docs/asyncftpclient.html).
 
 
 # Do I have to know C?
