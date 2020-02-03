@@ -871,7 +871,7 @@ it will not produce an error for doing so, until you learn more.
 
 # Async
 
-Nim has Async built-in since a long time ago, and works as you may expect with `async`, `await`, `Future`, etc.
+Nim has Async built-in since a long time ago, works as you may expect with `async`, `await`, `Future`, etc.
 
 [asyncdispatch](https://nim-lang.org/docs/asyncdispatch.html) is a module to write concurrent code using the `async`/`await` syntax.
 
