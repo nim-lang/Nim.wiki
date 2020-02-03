@@ -901,8 +901,6 @@ wait_for main()
 
 Internally Async is implemented using metaprogramming (Macros, Templates, Pragmas, etc).
 
-`{.async.}` can not be used on `template`, nor `macro`, nor `iterator`, nor `func`.
-
 | Description                      | [asyncCheck](https://nim-lang.org/docs/asyncfutures.html#asyncCheck%2CFuture%5BT%5D) | [waitFor](https://nim-lang.org/docs/asyncdispatch.html#waitFor%2CFuture%5BT%5D) | [await](https://nim-lang.org/docs/asyncdispatch.html#await%2CT) |
 |----------------------------------|------------|---------|-------|
 | Waits for the Future to complete | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: |
