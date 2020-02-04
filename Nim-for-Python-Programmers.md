@@ -1113,6 +1113,7 @@ Nim binaries are small when built for Release and it can fit the hardware tiny s
 - https://github.com/cfvescovo/Arduino-Nim#arduino-nim
 - https://gitlab.com/nimbed/nimbed#nimbed
 - https://gitlab.com/endes123321/led-controller-frontend#led-controller-frontend
+- https://ftp.heanet.ie/mirrors/fosdem-video/2020/AW1.125/nimoneverything.mp4
 
 
 # SuperCollider
