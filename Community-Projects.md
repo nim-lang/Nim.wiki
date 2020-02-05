@@ -27,6 +27,7 @@ Many packages can be found on [Nimble packages](http://nim-lang.org/docs/lib.htm
 ## Package Managers
 
 * Nimble  https://github.com/nim-lang/nimble
+* Nimph  https://github.com/disruptek/nimph
 
 ## Physics
 
