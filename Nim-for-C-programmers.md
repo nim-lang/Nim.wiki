@@ -41,7 +41,7 @@ Object-Oriented      | No (Yes w/C++ or obj-C)           | Minimalistic**
 Methods              | No (Yes w/C++)                    | Yes
 Multi-Methods        | No                                | Yes
 Exceptions           | No (Yes w/C++)                    | Yes
-Package Manager      | No                                | Yes, Nimble
+Package Manager      | No (unofficially yes)             | Yes, Nimble
 File extensions      | .c, .h                            | .nim, .nims
 
  \*Other backends supported and/or planned.  
