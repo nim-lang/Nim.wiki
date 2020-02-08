@@ -30,8 +30,7 @@ Unsigned integers    | Yes                               | Yes
 Arrays               | Yes                               | Yes
 Char types           | Yes                               | Yes
 Enum types           | Yes                               | Yes
-Closures             | No                                | Yes
-Anonymous Functions  | No                                | Yes
+Anonymous Functions  | No (Yes w/ C++11)                 | Yes
 Immutability         | Yes                               | Yes
 Bounds-checking      | No                                | Yes
 Type inference       | No (some w/ C++11)                | Yes 
