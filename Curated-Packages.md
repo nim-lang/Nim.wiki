@@ -331,6 +331,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * CGI?
   * Frameworks
     - jester: https://github.com/dom96/jester
+    - prologue: https://github.com/planety/prologue
 
 ### Internet
   * URI, URL
