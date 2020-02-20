@@ -443,7 +443,7 @@ let variable = collect(newSeq):
 
 - Whats `collect()`?.
 
-`collect()` takes as argument whatever your returning type uses as constructor.
+`collect()` takes as argument whatever your returning type uses as the constructor.
 
 ## Dict Comprehensions
 
@@ -477,8 +477,8 @@ let variable = collect(initHashSet):
 
 Python sets are not like [Nim set type](http://nim-lang.org/docs/manual.html#types-set-type).
 If the values that will go in the set are known beforehand and finite, you can create an Enum for them.
-Otherwise you can emulate a Python set using a [HashSet](http://nim-lang.org/docs/sets.html).
-The Nim set type is faster and memory-efficient. In fact, set is implemented with a bit vector, whereas HashSet is implemented as a dictionary. For simple flag types and small mathematical sets, use set.
+Otherwise, you can emulate a Python set using a [HashSet](http://nim-lang.org/docs/sets.html).
+The Nim set type is faster and memory-efficient. In fact, the set is implemented with a bit vector, whereas HashSet is implemented as a dictionary. For simple flag types and small mathematical sets, use set.
 
 
 ## Dictionaries
@@ -609,7 +609,7 @@ variable: typing.Callable[[int, int], int] = lambda var1, var2: var1 + var2
 var variable = (proc (var1, var2: int): int = var1 + var2)
 ```
 
-[Anonymous Functions on Nim](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs) are basically a function without a name and surrounded by parens.
+[Anonymous Functions on Nim](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs) is basically a function without a name and surrounded by parents.
 
 
 ## Decorators
@@ -640,7 +640,7 @@ func function_with_decorator(): int {.decorator.} =
 echo function_with_decorator()
 ```
 
-- Why Nim wont use `@decorator` syntax?.
+- Why Nim won't use `@decorator` syntax?.
 
 Nim uses `{.` and `.}` because it can have several decorators together.
 
@@ -686,7 +686,7 @@ echo variable
 - JSON can have comments inside the braces of `%*`, Nim kind of comments.
 - If the JSON is not valid JSON the code will not compile.
 - `JsonNode` can be useful on Nim because is a type that can have mixed types and grow/shrink.
-- You can read JSON at compile-time, and store it on a constant as string.
+- You can read JSON at compile-time, and store it on a constant as a string.
 - To parse JSON from string you can use `parseJson("{}")`.
 - To parse JSON from a file `parseFile("file.json")`.
 - [JSON documentation](https://nim-lang.org/docs/json.html)
@@ -803,7 +803,7 @@ proc purr(self: Kitten) =
 
 ## Optional Indentation
 
-For short lines you can write the code on a single line, inline constructs without errors or warnings.
+For short lines, you can write the code on a single line, inline constructs without errors or warnings.
 
 ```nim
 let a = try: 1 + 2 except: 42 finally: echo "Inline Try"
@@ -843,7 +843,7 @@ assert snakeCase == 1   # Using as camelCase
 
 **This feature allows Nim to seamlessly interoperate with a lot of programming languages with different styles.**
 
-For more homogeneous code a default is chosen, and can even be enforced if you want,
+For more homogeneous code default is chosen, and can even be enforced if you want,
 to enforce the default code style you can add to the compile command `--styleCheck:hint`,
 Nim will *style check* your code before compilation, similar to `pycodestyle` on Python,
 if you want even more strict style you can use `--styleCheck:error`.
@@ -851,15 +851,15 @@ if you want even more strict style you can use `--styleCheck:error`.
 A lot of programming languages have some kind of Case Insensitivity, such as:
 PowerShell, SQL, PHP, Lisp, Assembly, Batch, ABAP, Ada, Visual Basic, VB.NET, Fortran, Pascal, Forth, Cobol, Scheme, Red, Rebol.
 
-If you are just starting from scratch, you can use Python like names while learning,
-it will not produce an error for doing so, until you learn more.
+If you are just starting from scratch, you can use Python-like names while learning,
+it will not produce an error for doing so until you learn more.
 
 
 ## def Vs proc/func
 
-- Why Nim wont use `def` instead of `proc`?.
+- Why Nim won't use `def` instead of `proc`?.
 
-Nim is uses `proc` for normal functions from "Procedure" naming.
+Nim is using `proc` for normal functions from "Procedure" naming.
 
 Uses `func` for [Functional Programming](https://en.wikipedia.org/wiki/Functional_programming) [side-effect free](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) functions like from "mathematical functions".
 
@@ -879,7 +879,7 @@ Nim has Async built-in since a long time ago, works as you may expect with `asyn
 
 `{.async.}` is a Pragma that converts functions to Async (like `async def` on Python).
 
-Lets convert the official Python Asyncio *Hello World* to Nim:
+Let's convert the official Python Asyncio *Hello World* to Nim:
 
 ```python
 async def main():
@@ -908,7 +908,7 @@ Internally Async is implemented using metaprogramming (Macros, Templates, Pragma
 | Returns result inside Future     | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | Only available inside async      | :negative_squared_cross_mark: | :negative_squared_cross_mark: | :heavy_check_mark: |
 
-- Why Nim wont use `async def`?.
+- Why Nim won't use `async def`?.
 
 Async is just a `macro` on Nim, no need to change the syntax of the language, is like a Decorator on Python.
 
@@ -1136,13 +1136,13 @@ See [this](http://rosettacode.org/wiki/Abstract_type#Nim)
 
 ## Philosophy
 
-The key to understanding Nim is that Nim was designed to be as fast as C, but to be much safer. Many of the design-decisions are based on making it harder to shoot yourself in the foot.
-In Python there are no pointers (everything is treated as a reference).
+The key to understanding Nim is that Nim was designed to be as fast as C, but to be much safer. Many of the design decisions are based on making it harder to shoot yourself in the foot.
+In Python, there are no pointers (everything is treated as a reference).
 While Nim does give you pointers, Nim gives you other, safer tools for your everyday needs, while pointers are mostly reserved for interfacing with C and doing low-level system programming.
 
 Contrarily to Python, most Nim code can be executed at compile time to perform meta-programming.
-You can do a lot of the DSLs possible with Python decorators / metaprogramming with Nim macros and pragmas.
-(And some stuff that you can't!). Of course this requires some different patterns and more type safety.
+You can do a lot of the DSLs possible with Python decorators/metaprogramming with Nim macros and pragmas.
+(And some stuff that you can't!). Of course, this requires some different patterns and more type safety.
 
 
 [ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#table-of-contents "Go to top")
