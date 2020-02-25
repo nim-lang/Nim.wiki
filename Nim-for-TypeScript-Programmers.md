@@ -6,8 +6,8 @@
 | [Arrow Functions](#Arrow-Functions) | [This](#this)                | [Server-Side Render](#Server-Side-Render) | [Client-Side Render](#Client-Side-Render)   |
 | [Svelte](#Svelte)                   | [Parcel](#Parcel)            | [CommonJS](#CommonJS)                     | [WebGL GUI](#WebGL-GUI)                     |
 | [Electron](#Electron)               | [React](#React)              | [WebAssembly](#WebAssembly)               | [Build Modes](#Build-Modes)                 |
-| [Minification](#Minification)       | [Obfuscation](#Obfuscation)  | [Compile-Time Function Execution](#Compile-Time-Function-Execution) |                   |
-
+| [Minification](#Minification)       | [Obfuscation](#Obfuscation)  | [Compile-Time Function Execution](#Compile-Time-Function-Execution) | [JavaScript Interoperability](#JavaScript-Interoperability) |
+| [Interoperability Template](#Interoperability-Template) | | | |
 
 <details>
   <summary>DISCLAIMER!</summary>
@@ -312,6 +312,99 @@ You use the human friendly names `variable` and `funct`, while the code compiles
 Nim will not lose track of the names, you can generate the obfuscated names with any random algo of your own.
 
 Alternatively you can use any other obfuscator software to do that kind of post-processing of JavaScript.
+
+
+# JavaScript Interoperability
+
+Nim can directly interoperate with JavaScript, here is how you can create your own libs and wrappers for existing libs.
+
+As minimal as possible example, not too useful but explains the minimum needed to interoperate with JavaScript:
+
+```nim
+func functionName(argument: SomeNumber) {.importjs: """ console.log(#) """.}
+```
+
+- `#` is replaced by arguments by index, starting at index 0.
+- `@` is replaced by all remaining arguments, if any, separated by comma.
+- `$$` to escape dollar on string or Regex.
+- Argument and return types are Nim types.
+- `importcpp` is sometimes used as `importjs`.
+- Print to console using `console.log()` and similar.
+- Ensure that DOM is ready using `(function(){  })()`.
+- Enforce Strict JavaScript using `"use strict";`.
+
+Lets compile this tiny example to JavaScript target:
+
+```nim
+func functionName(argument: SomeNumber) {.importjs: """ console.log(#) """.}
+
+functionName(42)
+```
+:arrow_up: Nim :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: JavaScript :arrow_down:
+```javascript
+console.log(42);
+```
+
+If you need to use *named* arguments you can use `{.emit.}` pragma:
+
+```nim
+func functionName(namedArgument: int): string = {.emit: """
+  console.log( `namedArgument` );
+""".}
+
+```
+
+- ``` `namedArgument` ``` is replaced by arguments *by name*.
+- Ensure that DOM is ready using `(function(){  })()`.
+- You can use `"use strict"` if you want, but it may not have effect.
+- The rest is similar to `importjs`.
+
+Lets compile this tiny example to JavaScript target:
+
+```nim
+
+func functionName(namedArgument: int) = {.emit: """
+  console.log( `namedArgument` );
+""".}
+
+functionName(42)
+```
+:arrow_up: Nim :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: JavaScript :arrow_down:
+```javascript
+function function_name(named_argument) {
+  console.log( named_argument );
+}
+
+function_name(42);
+```
+
+
+# Interoperability Template
+
+- Nim "code template" that you can *Edit* to create your own JavaScript libs:
+
+```nim
+
+func functionName(argument: SomeNumber | string | bool): SomeNumber {.importjs: """
+(function () {
+  "use strict";
+
+  console.log("CODE HERE");
+  console.log(#);
+  return 42;
+
+})(); """.}
+
+
+func functionName2(namedArgument: SomeNumber | string | bool): SomeNumber = {.emit: """
+
+  console.log("CODE HERE");
+  console.log( `namedArgument` );
+  return 42;
+
+""".}
+
+```
 
 
 [ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#Table-Of-Contents "Go to top")
