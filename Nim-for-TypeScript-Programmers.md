@@ -327,7 +327,7 @@ func functionName(argument: SomeNumber) {.importjs: """ console.log(#) """.}
 - `#` is replaced by arguments by index, starting at index 0, if any.
 - `@` is replaced by all remaining arguments, if any, separated by comma.
 - `$$` to escape a single `$` on string or Regex.
-- Argument types and return types are Nim types.
+- Argument types and return types are Nim types, from std lib or your own custom types.
 - `importcpp` is sometimes used as `importjs`.
 - Print to console using vanilla JavaScript `console.log()` and similar.
 - [Ensure that DOM is ready](https://developer.mozilla.org/en-US/docs/Web/API/Document/readyState#Examples) using vanilla JavaScript `(function(){  ...  })();`.
@@ -353,7 +353,7 @@ func functionName(namedArgument: int) = {.emit: """ console.log( `namedArgument`
 ```
 
 - ``` `namedArgument` ``` is replaced by arguments *by name*.
-- Argument types and return types are Nim types.
+- Argument types and return types are Nim types, from std lib or your own custom types.
 - Print to console using `console.log()` and similar.
 - [Ensure that DOM is ready](https://developer.mozilla.org/en-US/docs/Web/API/Document/readyState#Examples) using vanilla JavaScript `(function(){  ...  })();`.
 - You can use `"use strict"` if you want, but it may not have effect.
