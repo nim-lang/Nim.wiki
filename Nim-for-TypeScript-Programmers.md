@@ -318,6 +318,8 @@ Alternatively you can use any other obfuscator software to do that kind of post-
 
 Nim can directly interoperate with JavaScript, here is how you can create your own libs.
 
+There is no additional performance cost, the compiler will just emit the code you want.
+
 As minimal as possible example, not too useful but explains as simple as possible:
 
 ```nim
