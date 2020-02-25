@@ -352,7 +352,9 @@ func functionName(namedArgument: int): string = {.emit: """ console.log( `namedA
 ```
 
 - ``` `namedArgument` ``` is replaced by arguments *by name*.
-- Ensure that DOM is ready using `(function(){  })()`.
+- Argument types and return types are Nim types.
+- Print to console using `console.log()` and similar.
+- Ensure that DOM is ready using vanilla JavaScript `(function(){  ...  })();`.
 - You can use `"use strict"` if you want, but it may not have effect.
 - The rest is similar to `importjs`.
 
