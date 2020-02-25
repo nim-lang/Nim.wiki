@@ -336,22 +336,19 @@ func functionName(argument: SomeNumber) {.importjs: """ console.log(#) """.}
 Lets compile this tiny example to JavaScript target:
 
 ```nim
-func functionName(argument: SomeNumber) {.importjs: """ console.log(#) """.}
+func functionName(argument0, argument1: SomeNumber) {.importjs: """ console.log(#, #) """.}
 
-functionName(42)
+functionName(42, 9)
 ```
 :arrow_up: Nim :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: JavaScript :arrow_down:
 ```javascript
-console.log(42);
+console.log(42, 9);
 ```
 
 If you need to use *named* arguments you can use `{.emit.}` pragma:
 
 ```nim
-func functionName(namedArgument: int): string = {.emit: """
-  console.log( `namedArgument` );
-""".}
-
+func functionName(namedArgument: int): string = {.emit: """ console.log( `namedArgument` ); """.}
 ```
 
 - ``` `namedArgument` ``` is replaced by arguments *by name*.
@@ -363,19 +360,19 @@ Lets compile this tiny example to JavaScript target:
 
 ```nim
 
-func functionName(namedArgument: int) = {.emit: """
-  console.log( `namedArgument` );
+func functionName(namedArgument, otherArgument: int) = {.emit: """
+  console.log( `namedArgument`, `otherArgument` );
 """.}
 
-functionName(42)
+functionName(42, 99)
 ```
 :arrow_up: Nim :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: JavaScript :arrow_down:
 ```javascript
-function function_name(named_argument) {
-  console.log( named_argument );
+function function_name(named_argument, other_argument) {
+  console.log( named_argument, other_argument );
 }
 
-function_name(42);
+function_name(42, 99);
 ```
 
 
@@ -393,7 +390,7 @@ func functionName(argument: SomeNumber | string | bool): SomeNumber {.importjs: 
   console.log(#);
   return 42;
 
-})(); """.}
+})(); """, exportc: "functionName".}
 
 
 func functionName2(namedArgument: SomeNumber | string | bool): SomeNumber = {.emit: """
@@ -402,7 +399,7 @@ func functionName2(namedArgument: SomeNumber | string | bool): SomeNumber = {.em
   console.log( `namedArgument` );
   return 42;
 
-""".}
+""", exportc: "functionName2".}
 
 ```
 
