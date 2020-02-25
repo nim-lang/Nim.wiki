@@ -326,7 +326,7 @@ func functionName(argument: SomeNumber) {.importjs: """ console.log(#) """.}
 
 - `#` is replaced by arguments by index, starting at index 0.
 - `@` is replaced by all remaining arguments, if any, separated by comma.
-- `$$` to escape dollar on string or Regex.
+- `$$` to escape a single `$` on string or Regex.
 - Argument types and return types are Nim types.
 - `importcpp` is sometimes used as `importjs`.
 - Print to console using `console.log()` and similar.
