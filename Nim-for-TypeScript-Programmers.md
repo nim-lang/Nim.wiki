@@ -316,9 +316,9 @@ Alternatively you can use any other obfuscator software to do that kind of post-
 
 # JavaScript Interoperability
 
-Nim can directly interoperate with JavaScript, here is how you can create your own libs and wrappers for existing libs.
+Nim can directly interoperate with JavaScript, here is how you can create your own libs.
 
-As minimal as possible example, not too useful but explains the minimum needed to interoperate with JavaScript:
+As minimal as possible example, not too useful but explains as simple as possible:
 
 ```nim
 func functionName(argument: SomeNumber) {.importjs: """ console.log(#) """.}
