@@ -349,7 +349,7 @@ console.log(42, 9);
 If you need to use *named* arguments you can use `{.emit.}` pragma:
 
 ```nim
-func functionName(namedArgument: int): string = {.emit: """ console.log( `namedArgument` ); """.}
+func functionName(namedArgument: int) = {.emit: """ console.log( `namedArgument` ); """.}
 ```
 
 - ``` `namedArgument` ``` is replaced by arguments *by name*.
