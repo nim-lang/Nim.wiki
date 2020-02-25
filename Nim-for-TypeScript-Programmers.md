@@ -324,12 +324,12 @@ As minimal as possible example, not too useful but explains as simple as possibl
 func functionName(argument: SomeNumber) {.importjs: """ console.log(#) """.}
 ```
 
-- `#` is replaced by arguments by index, starting at index 0.
+- `#` is replaced by arguments by index, starting at index 0, if any.
 - `@` is replaced by all remaining arguments, if any, separated by comma.
 - `$$` to escape a single `$` on string or Regex.
 - Argument types and return types are Nim types.
 - `importcpp` is sometimes used as `importjs`.
-- Print to console using `console.log()` and similar.
+- Print to console using vanilla JavaScript `console.log()` and similar.
 - [Ensure that DOM is ready](https://developer.mozilla.org/en-US/docs/Web/API/Document/readyState#Examples) using vanilla JavaScript `(function(){  ...  })();`.
 - [Enforce Strict Mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode) using vanilla JavaScript `"use strict";`.
 - https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-importjs-pragma
