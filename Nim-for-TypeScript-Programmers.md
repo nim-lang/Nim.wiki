@@ -379,6 +379,22 @@ function function_name(named_argument, other_argument) {
 function_name(42, 99);
 ```
 
+More Examples:
+
+```nim
+
+func example0(argument0, argument1, argument2: SomeNumber | string) {.importjs: """
+(function () {
+  "use strict";
+  console.log('Argument0 = ' + #, 'Argument1 = ' + #, 'Argument2 = ' + #);
+})(); """.}
+
+func example1(foo, bar, baz: SomeNumber) = {.emit: """
+  console.log('foo = ' + `foo`, 'bar = ' + `bar`, 'baz = ' + `baz`);
+""".}
+
+```
+
 
 # Interoperability Template
 
