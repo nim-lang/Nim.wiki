@@ -327,11 +327,11 @@ func functionName(argument: SomeNumber) {.importjs: """ console.log(#) """.}
 - `#` is replaced by arguments by index, starting at index 0.
 - `@` is replaced by all remaining arguments, if any, separated by comma.
 - `$$` to escape dollar on string or Regex.
-- Argument and return types are Nim types.
+- Argument types and return types are Nim types.
 - `importcpp` is sometimes used as `importjs`.
 - Print to console using `console.log()` and similar.
-- Ensure that DOM is ready using `(function(){  })()`.
-- Enforce Strict JavaScript using `"use strict";`.
+- Ensure that DOM is ready using vanilla JavaScript `(function(){  ...  })();`.
+- Enforce Strict Mode using vanilla JavaScript `"use strict";`.
 
 Lets compile this tiny example to JavaScript target:
 
