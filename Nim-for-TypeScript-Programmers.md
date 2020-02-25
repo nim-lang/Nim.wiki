@@ -1,24 +1,12 @@
 # Table Of Contents
 
-- [Comparison](#Comparison)
-- [Variables](#Variables)
-- [Ternary operators](#Ternary-operators)
-- [Anonymous Functions](#Anonymous-Functions)
-- [Arrow Functions](#Arrow-Functions)
-- [This](#this)
-- [Server-Side Render](#Server-Side-Render)
-- [Client-Side Render](#Client-Side-Render)
-- [Compile-Time Function Execution](#Compile-Time-Function-Execution)
-- [Svelte](#Svelte)
-- [Parcel](#Parcel)
-- [CommonJS](#CommonJS)
-- [WebGL GUI](#WebGL-GUI)
-- [Electron](#Electron)
-- [React](#React)
-- [WebAssembly](#WebAssembly)
-- [Build Modes](#Build-Modes)
-- [Minification](#Minification)
-- [Obfuscation](#Obfuscation)
+|                                     |                              |                                           |                                             |      
+|:-----------------------------------:|:----------------------------:|:-----------------------------------------:|:-------------------------------------------:|
+| [Comparison](#Comparison)           | [Variables](#Variables)      | [Ternary operators](#Ternary-operators)   | [Anonymous Functions](#Anonymous-Functions) |
+| [Arrow Functions](#Arrow-Functions) | [This](#this)                | [Server-Side Render](#Server-Side-Render) | [Client-Side Render](#Client-Side-Render)   |
+| [Svelte](#Svelte)                   | [Parcel](#Parcel)            | [CommonJS](#CommonJS)                     | [WebGL GUI](#WebGL-GUI)                     |
+| [Electron](#Electron)               | [React](#React)              | [WebAssembly](#WebAssembly)               | [Build Modes](#Build-Modes)                 |
+| [Minification](#Minification)       | [Obfuscation](#Obfuscation)  | [Compile-Time Function Execution](#Compile-Time-Function-Execution) |                   |
 
 
 <details>
