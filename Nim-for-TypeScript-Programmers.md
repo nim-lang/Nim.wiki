@@ -394,7 +394,7 @@ func functionName(argument: SomeNumber | string | bool): SomeNumber {.importjs: 
   console.log(#);
   return 42;
 
-})(); """, exportc: "functionName".}
+})(); """, exportc: "functionName".}  ## Documentation Comment.
 
 
 func functionName2(namedArgument: SomeNumber | string | bool): SomeNumber = {.emit: """
@@ -403,7 +403,8 @@ func functionName2(namedArgument: SomeNumber | string | bool): SomeNumber = {.em
   console.log( `namedArgument` );
   return 42;
 
-""", exportc: "functionName2".}
+""", exportc: "functionName2".}  ## Documentation Comment.
+
 
 ```
 
