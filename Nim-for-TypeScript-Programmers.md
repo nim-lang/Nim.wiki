@@ -357,7 +357,7 @@ func functionName(namedArgument: int) = {.emit: """ console.log( `namedArgument`
 - Print to console using `console.log()` and similar.
 - [Ensure that DOM is ready](https://developer.mozilla.org/en-US/docs/Web/API/Document/readyState#Examples) using vanilla JavaScript `(function(){  ...  })();`.
 - You can use `"use strict"` if you want, but it may not have effect.
-- The rest is similar to `importjs`.
+- The rest is similar to `importjs`, as explained above.
 - https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-emit-pragma
 
 Lets compile this tiny example to JavaScript target:
