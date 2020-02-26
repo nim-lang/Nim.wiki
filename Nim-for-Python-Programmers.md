@@ -1070,7 +1070,8 @@ You can pass functions as argument of functions like in Python too.
 ## Publish to PYPI
 
 - https://github.com/yglukhov/nimpy/wiki#publish-to-pypi
-
+- https://github.com/sstadick/ponim/blob/master/README.md#nim--python--poetry--
+- https://github.com/sstadick/nython#nython
 
 ## Silent Compilation
 
