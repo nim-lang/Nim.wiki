@@ -946,6 +946,10 @@ variables inside templates do not exist outside of its template,
 templates do not exist on the namespace at run-time (if you do not export it),
 templates may optimize certain values if they are known at compile-time.
 
+Templates can *not* do `import` nor `export` of libraries automatically implicitly,
+if you use any imported library on the body of a template,
+you must import that library when invoking that template.
+
 Templates allows you to implement a very high-level beautiful API for everyday usage,
 while keeping the low-level optimized stuff out of your head and [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
 
