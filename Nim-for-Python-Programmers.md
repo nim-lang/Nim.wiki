@@ -947,6 +947,7 @@ templates do not exist on the namespace at run-time (if you do not export it),
 templates may optimize certain values if they are known at compile-time.
 
 Templates can *not* do `import` nor `export` of libraries automatically implicitly,
+templates do *not* "auto-import" symbols used inside itself,
 if you use any imported library on the body of a template,
 you must import that library when invoking that template.
 
