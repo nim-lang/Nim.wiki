@@ -14,8 +14,9 @@ There are 3 most common ways to install Nim:
 For building a nimble application with an executable named `hello_world`.  The built executable will be available in the `release` artifact.  See https://github.com/hiteshjasani/nim-hello-world[nim-hello-world] for an example project.
 
 ### Github Actions using a container
-----
+
 [source,yaml]
+----
 name: Build
 on: [push]
 jobs:
