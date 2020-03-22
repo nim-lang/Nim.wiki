@@ -348,8 +348,7 @@ example.nim(1, 18) Error: index 9 not in 0..2 [0, 1, 2][9]
 $
 ```
 
-Nim checks at compile-time that there is no index 9 on `[0, 1, 2]`,
-wont compile nor run.
+Nim checks at compile-time that there is no index 9 on `[0, 1, 2]`, wont compile nor run.
 
 This also works with Subrange, lets say you have a integer variable that **must be positive**:
 
@@ -367,10 +366,11 @@ example.nim(1, 34) Error: conversion from int literal -9 to Positive is invalid.
 $
 ```
 
-Nim checks at compile-time that `must_be_positive` is not `Positive` because `1 > -9`,
-wont compile nor run.
+Nim checks at compile-time that `must_be_positive` is not `Positive` because `1 > -9`, wont compile nor run.
 
 You can control this with `--staticBoundChecks:on` or `--staticBoundChecks:off`.
+
+With `--staticBoundChecks:off` it may crash at run-time like Python.
 
 
 ## Strings
