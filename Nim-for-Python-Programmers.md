@@ -16,24 +16,8 @@
 | [Templates](#Templates) | [Nim running Interpreted](https://nim-lang.org/docs/nims.html) | [Nim on the browser](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | [Standard Library Equivalents](#Standard-Library-Equivalents) |
 | [Arduino, MicroPython, CircuitPython](#MicroPython) | [LiveCoding, FoxDot, SuperCollider](#SuperCollider) | [How to share variables between functions?](#How-to-share-variables-between-functions) | [Async](#Async) |
 
-<details>
-  <summary>DISCLAIMER!</summary>
-
-Unofficial, work in progress! This is still a stub. Please help extending it.
-There may be inaccuracies in this guide. 
-This is a guide for people with experience in Python or a similar language.
-The guide assumes some intermediate knowledge. 
-
-
-The general tutorials can be found here:  
-http://nim-lang.org/docs/tut1.html  
-http://nim-lang.org/docs/tut2.html
-
-
-The manual provides an overview of the language:
-http://nim-lang.org/docs/manual.html  
-
-</details>
+* [English Version](https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers#table-of-contents)
+* [Spanish Version](https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers-ES#tabla-de-contenidos)
 
 
 ## Comparison
