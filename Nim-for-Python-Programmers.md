@@ -5,7 +5,7 @@
 | [Comparison](#Comparison)                 | [Objects](#Objects)                                     | [Do I have to know C?](#do-i-have-to-know-c)                | [Named Tuples](#named-tuple-1)                |
 | [Variables](#Variables)                   | [`self.__init__()`](#self__init__)                      | [Strings](#Strings)              | [Lists](#Lists)                               |
 | [Imports](#Imports)                       | [Ranges](#Ranges)                                       | [String Operations](#string-ops) | [List Comprehensions](#List-Comprehensions)   |
-| [try: import](#try-import) | [Static Bounds Checks](#static-bounds-check) | | |
+| [try: import](#try-import) | [Static Bounds Checks](#static-bounds-check) | [Null Coalescing](#null-coalescing) | |
 | [Arrays](#Arrays)                         | [Slices](#Slices)                                       | [Tuples](#Tuples)                | [Dict Comprehensions](#Dict-Comprehensions)   |
 | [Set Comprehensions](#Set-Comprehensions) | [Reading and writing files](#Reading-and-writing-files) | [Decorators](#Decorators)        | [Lambdas](#Lambdas)                           |
 | [Sets](#Sets)                             | [JSON](#JSON)                                           | [Map & Filter](#map--filter)     | [Optional Indentation](#Optional-Indentation) |
@@ -372,6 +372,26 @@ Nim checks at compile-time that `must_be_positive` is not `Positive` because `1 
 You can control this with `--staticBoundChecks:on` or `--staticBoundChecks:off`.
 
 With `--staticBoundChecks:off` it may raise error at run-time like Python.
+
+
+# Null Coalescing
+
+Python do not have a Null Coalescing Operator, there is a [draft](https://www.python.org/dev/peps/pep-0505) (as of year ~2020).
+
+Python uses this kind of constructs:
+
+```python
+other = s if s is not None else "default value"
+```
+
+Nim has [wrapnils module](https://nim-lang.github.io/Nim/wrapnils.html) with `?.` Null Coalescing Operator,
+that simplifies code by reducing need for `if..elif...else` branches around intermediate values that maybe be Null.
+
+```nim
+assert ?.foo.bar.baz == ""
+```
+
+See https://nim-lang.github.io/Nim/wrapnils.html
 
 
 ## Strings
