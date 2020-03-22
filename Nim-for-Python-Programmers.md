@@ -157,14 +157,14 @@ Sometimes on Python you see this kind of constructs:
 ```python
 try:
   import module
-except:
-  pass  # Crash at run-time
+except:  # ImportError
+  pass   # Crash at run-time (?)
 
 try:
   import module
-except:
+except:  # ImportError
   def somefunc(): 
-    return somevalue  # Last resource "Emergency" definition (code duplication)
+    return somevalue  # Last resource "emergency" definition (code duplication)
 ```
 
 Nim resolves all imports at compile-time, there is no `ImportError` at run-time.
