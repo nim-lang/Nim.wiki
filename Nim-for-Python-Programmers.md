@@ -370,6 +370,8 @@ $
 Nim checks at compile-time that `must_be_positive` is not `Positive` because `1 > -9`,
 wont compile nor run.
 
+You can control this with `--staticBoundChecks:on` or `--staticBoundChecks:off`.
+
 
 ## Strings
 
