@@ -1042,10 +1042,10 @@ templates do *not* "auto-import" symbols used inside itself,
 if you use any imported library on the body of a template,
 you must import that library when invoking that template.
 
+Inside templates you can not use `return` because is not a function.
+
 Templates allows you to implement a very high-level beautiful API for everyday usage,
 while keeping the low-level optimized stuff out of your head and [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
-
-Inside templates you can not use `return` because is not a function.
 
 Python `with open("file.txt", mode = "r") as file:` implemented using 1 template:
 
