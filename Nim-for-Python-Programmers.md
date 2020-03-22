@@ -225,18 +225,21 @@ type Cat = object                # Cat object.
   age: int                          
   name: string                   # Attributes of Cat object.
 
-func newCat(age = 2): Cat =      # Cat.__init__(self, age=2)                    
+func initCat(age = 2): Cat =     # Cat.__init__(self, age=2)                    
   result.age = age               # self.age = age         
   result.name = "adopt_me"       # self.name = "adopt_me" 
 
-var kitten = newCat()            # Cat object instance.
+var kitten = initCat()            # Cat object instance.
 
 assert kitten.name == "adopt_me" # Assert on Cat object.
 assert kitten.age == 2
 ```
 
 Naming is a convention and best practice, when you want init for `Foo` just make `newFoo()` or `initFoo()`.
-As you may notice `newCat` is just a function that returns a `Cat`.
+As you may notice `initCat` is just a function that returns a `Cat`.
+
+- `initFoo()` for `object`.
+- `newFoo()` for `ref object`.
 
 [Read the documentation for Naming things following conventions and best practices.](https://nim-lang.org/docs/apis.html)
 
