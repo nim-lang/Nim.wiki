@@ -312,7 +312,7 @@ assert variable[0..3] == @[1, 2, 3, 4]
 
 ## Static Bounds Check
 
-- Nim has static bounds checking at compile-time.
+- Nim has [static bounds checking at compile-time.](https://en.wikipedia.org/wiki/Static_program_analysis)
 
 Lets compare very simplified examples:
 
