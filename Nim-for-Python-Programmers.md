@@ -385,7 +385,7 @@ other = s if s is not None else "default value"
 ```
 
 Nim has [wrapnils module](https://nim-lang.github.io/Nim/wrapnils.html) with `?.` Null Coalescing Operator,
-that simplifies code by reducing need for `if..elif...else` branches around intermediate values that maybe be Null.
+that simplifies code by reducing need for `if..elif...else` branches around **intermediate values that maybe be Null**.
 
 ```nim
 assert ?.foo.bar.baz == ""
