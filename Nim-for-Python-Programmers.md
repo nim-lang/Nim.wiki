@@ -167,8 +167,9 @@ except:
     return somevalue  # Last resource "Emergency" definition (code duplication)
 ```
 
-Nim resolves all imports at compile-time, there is no `ImportError` at run-time,
-no need for `try: import` on Nim.
+Nim resolves all imports at compile-time, there is no `ImportError` at run-time.
+
+No need for `try: import` on Nim.
 
 For better understanding, is recommended to read:
 https://narimiran.github.io/2019/07/01/nim-import.html
