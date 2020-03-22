@@ -394,6 +394,8 @@ that simplifies code by reducing need for `if..elif...else` branches around **in
 assert ?.foo.bar.baz == ""  # "bar" may be Null?, or not ?.
 ```
 
+`null` is `None` on Python. `null` is `nil` on Nim.
+
 See https://nim-lang.github.io/Nim/wrapnils.html
 
 
