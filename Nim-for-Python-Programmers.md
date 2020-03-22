@@ -151,6 +151,10 @@ import
 
 If you are just starting from scratch, you can use imports like Python while learning, it will not produce an error for doing so, until you learn more.
 
+For better understanding, is recommended to read:
+https://narimiran.github.io/2019/07/01/nim-import.html
+
+
 ## try: import
 
 Sometimes on Python you see this kind of constructs:
@@ -171,9 +175,6 @@ except:  # ImportError
 Nim resolves all imports at compile-time, there is no `ImportError` at run-time.
 
 No need for `try: import` on Nim.
-
-For better understanding, is recommended to read:
-https://narimiran.github.io/2019/07/01/nim-import.html
 
 
 ## Arrays
