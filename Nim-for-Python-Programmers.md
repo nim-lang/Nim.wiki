@@ -107,6 +107,7 @@ Import                                | :snake: Python                  | :crown
 Only 1 symbol, use unqualified        | `from math import sin`          | `from math import sin`
 All symbols, use unqualified          | `from math import *`            | **`import math` (recommended)**
 All symbols, use fully qualified      | **`import math` (recommended)** | `from math import nil`
+"import as" another name              | `import math as potato`         | `import math as potato`
 All symbols except 1, use unqualified | :negative_squared_cross_mark:   | `import math except sin`
 
 In Nim, ``import math`` imports all the symbols from the math module (``sin()``, ``cos()``, etc) so that they can be used unqualified. The Python equivalent is ``from math import *``.
