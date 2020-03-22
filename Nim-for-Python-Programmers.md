@@ -382,14 +382,14 @@ there is a [draft](https://www.python.org/dev/peps/pep-0505) (as of year ~2020).
 Python uses this kind of constructs:
 
 ```python
-other = bar if bar is not None else "default value"  # "bar" may be Null or not ?.
+other = bar if bar is not None else "default value"  # "bar" may be Null?, or not ?.
 ```
 
 Nim has [wrapnils module](https://nim-lang.github.io/Nim/wrapnils.html) with `?.` Null Coalescing Operator,
 that simplifies code by reducing need for `if..elif...else` branches around **intermediate values that maybe be Null**.
 
 ```nim
-assert ?.foo.bar.baz == ""  # "bar" may be Null or not ?.
+assert ?.foo.bar.baz == ""  # "bar" may be Null?, or not ?.
 ```
 
 See https://nim-lang.github.io/Nim/wrapnils.html
