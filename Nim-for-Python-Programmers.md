@@ -150,7 +150,7 @@ import
 
 If you are just starting from scratch, you can use imports like Python while learning, it will not produce an error for doing so, until you learn more.
 
-#### try: import
+## try: import
 
 Sometimes on Python you see this kind of constructs:
 
@@ -308,6 +308,67 @@ assert variable[0..1] == @[1, 2]
 assert variable[0..<2] == @[1, 2]
 assert variable[0..3] == @[1, 2, 3, 4]
 ```
+
+
+## Static Bounds Check
+
+- Nim has static bounds checking at compile-time.
+
+Lets compare very simplified examples:
+
+```python
+[0, 1, 2][9]  # No Index 9
+```
+
+Crashes at run-time because there is no index 9:
+
+```console
+$ python3 example.py
+Traceback (most recent call last):
+  File "example.py", line 1, in <module>
+    [0, 1, 2][9]
+IndexError: list index out of range
+
+$
+```
+
+Lets see Nim:
+
+```nim
+discard [0, 1, 2][9] # No Index 9
+```
+
+Compile and run:
+
+```console
+$ nim compile --run example.nim
+example.nim(1, 19) Warning: can prove: 9 > 2  [IndexCheck]
+example.nim(1, 18) Error: index 9 not in 0..2 [0, 1, 2][9]
+
+$
+```
+
+Nim checks at compile-time that there is no index 9 on `[0, 1, 2]`,
+wont compile nor run.
+
+This also works with Subrange, lets say you have a integer variable that **must be positive**:
+
+```nim
+let must_be_positive: Positive = -9
+```
+
+Compile and run:
+
+```console
+$ nim compile --run example.nim
+example.nim(1, 34) Warning: can prove: 1 > -9 [IndexCheck]
+example.nim(1, 34) Error: conversion from int literal -9 to Positive is invalid.
+
+$
+```
+
+Nim checks at compile-time that `must_be_positive` is not `Positive` because `1 > -9`,
+wont compile nor run.
 
 
 ## Strings
