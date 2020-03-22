@@ -352,7 +352,7 @@ example.nim(1, 18) Error: index 9 not in 0..2 [0, 1, 2][9]
 $
 ```
 
-Nim checks at compile-time that there is no index 9 on `[0, 1, 2]`, wont compile nor run.
+Nim checks at compile-time that `[0, 1, 2]` has no index `9`, because `9 > 2`, wont compile nor run.
 
 This also works with Subrange, lets say you have a integer variable that **must be positive**:
 
