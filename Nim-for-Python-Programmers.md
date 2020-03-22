@@ -168,8 +168,10 @@ except:  # ImportError
 try:
   import module
 except:  # ImportError
-  def somefunc(): 
-    return somevalue  # Last resource "emergency" definition (code duplication)
+  def somefunc(): # Last resource "emergency" definition (code duplication)
+    return somevalue  
+  # More code here...
+
 ```
 
 Nim resolves all imports at compile-time, there is no `ImportError` at run-time.
