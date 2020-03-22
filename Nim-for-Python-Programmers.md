@@ -116,6 +116,7 @@ In Nim, ``import math`` imports all the symbols from the math module (``sin()``,
 If you prefer not to import all the symbols, and instead to use qualified names, the Nim code is ``from math import nil``. Then you can call ``math.sin()`` etc. The Python equivalent is ``import math``.
 
 The reasons that it is generally safe to import all names in Nim are that the compiler will not actually include any unused functions (so there's no overhead), and because Nim is statically typed it can usually distinguish between two imported functions with the same names based on the types of the arguments they are called with. And in the rare cases where the types are the same, you can still fully qualify the name to disambiguate.
+Nim resolves all imports at compile-time, there is no `ImportError` at run-time.
 
 Nim can use the imports on the same line.
 From Python to Nim *as minimum as possible* example:
