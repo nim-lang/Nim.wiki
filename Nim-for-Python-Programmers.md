@@ -868,6 +868,8 @@ Uses `func` for [Functional Programming](https://en.wikipedia.org/wiki/Functiona
 
 [Nim has side-effects tracking.](https://nim-lang.github.io/Nim/manual.html#procedures-func)
 
+You can not use `echo` inside `func`, because `echo` mutates `stdout`, is a Side-Effect, use `debugEcho` instead.
+
 If you are just starting from scratch, you can use `proc` for all the functions while learning,
 it will not produce an error for doing so, until you learn more.
 
