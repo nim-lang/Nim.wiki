@@ -370,7 +370,7 @@ Nim checks at compile-time that `must_be_positive` is not `Positive` because `1 
 
 You can control this with `--staticBoundChecks:on` or `--staticBoundChecks:off`.
 
-With `--staticBoundChecks:off` it may crash at run-time like Python.
+With `--staticBoundChecks:off` it may raise error at run-time like Python.
 
 
 ## Strings
