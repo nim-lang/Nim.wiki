@@ -89,7 +89,7 @@ Si estas recien comenzando desde cero, podes usar `var` para todo cuando estas a
 Import                                | :snake: Python                  | :crown: Nim
 --------------------------------------|---------------------------------|-----------------------------
 Solo 1 simbolo, usar sin calificar    | `from math import sin`          | `from math import sin`
-Todos los simbolos, usar sin calificadar   | `from math import *`            | **`import math` (recomendado)**
+Todos los simbolos, usar sin calificar   | `from math import *`            | **`import math` (recomendado)**
 Todos los simbolo, usar calificado    | **`import math` (recomendado)** | `from math import nil`
 "import as" con otro nombre           | `import math as papota`         | `import math as papota`
 Todos los simbolos excepto 1, usar sin calificar | :negative_squared_cross_mark:   | `import math except sin`
