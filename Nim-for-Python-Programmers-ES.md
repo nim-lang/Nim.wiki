@@ -968,7 +968,7 @@ Si estas recien comenzando desde cero, podes usar los estilos como en Python par
 
 - Por que Nim no usa `def` en vez de `proc`?.
 
-Nim usa `proc` pra funciones del nombre "Procedure".
+Nim usa `proc` para funciones del nombre "Procedimiento" (Procedure).
 
 Usa `func` para [Programacion Funcional](https://en.wikipedia.org/wiki/Functional_programming) [Libre de side-effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) funciones de "funcion matematica".
 
