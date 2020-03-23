@@ -235,15 +235,15 @@ El `__init__()` de Python es el `newObject()` o `initObject()` de Nim, podemos h
 ```nim
 type Gato = object                # Gato objeto.
   edad: int
-  nombre: string                  # Atributos de objeto Gato.
+  nombre: string                  # Atributos de Gato.
 
 func initGato(edad = 2): Gato =  # Gato.__init__(self, edad=2)
-  result.edad = age              # self.edad = edad
+  result.edad = edad             # self.edad = edad
   result.nombre = "adoptame"     # self.nombre = "adoptame"
 
 var gatito = initGato()          # Gato instancia de objeto.
 
-assert gatito.nombre == "adoptame" # Assert en Gato objeto.
+assert gatito.nombre == "adoptame" # Assert en el Gato.
 assert gatito.edad == 2
 ```
 
