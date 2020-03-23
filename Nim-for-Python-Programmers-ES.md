@@ -1065,7 +1065,7 @@ debes importar esa libreria cuando llamas ese template.
 Adentro de los templates no se puede usar `return` por que no es una funcion.
 
 Templates te permiten implementear una bonita API de muy alto nivel para uso habitual,
-mientras mantienen las cosas de optimizadas y de bajo nivel fuera de tu cabeza y [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
+mientras mantienen las cosas de optimizaciones y de bajo nivel fuera de tu cabeza y [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
 
 Python `with open("file.txt", mode = "r") as file:` implementado usando 1 template:
 
