@@ -299,6 +299,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Video
     - srt: https://github.com/achesak/nim-srt
     - subviewer: https://github.com/achesak/nim-subviewer
+    - VapourSynth: https://github.com/mantielero/VapourSynth.nim
   * 3D, VR
     - @see: Algorithms > Graphics algorithms
   * EBook
