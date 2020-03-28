@@ -55,6 +55,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - quadtree: https://github.com/Nycto/QuadtreeNim
     - RTree: https://github.com/StefanSalewski/RTree
     - sorta: https://github.com/narimiran/sorta
+    - StashTable: https://github.com/olliNiinivaara/StashTable
   * Collections
   * Sorts
   * Regular expressions
