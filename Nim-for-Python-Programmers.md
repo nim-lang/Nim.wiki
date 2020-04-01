@@ -360,6 +360,8 @@ You can control this with `--staticBoundChecks:on` or `--staticBoundChecks:off`.
 
 With `--staticBoundChecks:off` it may raise error at run-time like Python.
 
+- For better documentation see: https://nim-lang.github.io/Nim/drnim.html
+
 
 # Null Coalescing
 
