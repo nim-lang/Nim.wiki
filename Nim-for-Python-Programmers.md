@@ -5,7 +5,7 @@
 | [Comparison](#Comparison)                 | [Objects](#Objects)                                     | [Do I have to know C?](#do-i-have-to-know-c)                | [Named Tuples](#named-tuple-1)                |
 | [Variables](#Variables)                   | [`self.__init__()`](#self__init__)                      | [Strings](#Strings)              | [Lists](#Lists)                               |
 | [Imports](#Imports)                       | [Ranges](#Ranges)                                       | [String Operations](#string-ops) | [List Comprehensions](#List-Comprehensions)   |
-| [try: import](#try-import) | [Static Bounds Checks](#static-bounds-check) | [Null Coalescing](#null-coalescing) | |
+| [try: import](#try-import) | [Static Bounds Checks](#static-bounds-check) | [Null Coalescing](#null-coalescing) |  [`with` Context Manager](#with-context-manager) |
 | [Arrays](#Arrays)                         | [Slices](#Slices)                                       | [Tuples](#Tuples)                | [Dict Comprehensions](#Dict-Comprehensions)   |
 | [Set Comprehensions](#Set-Comprehensions) | [Reading and writing files](#Reading-and-writing-files) | [Decorators](#Decorators)        | [Lambdas](#Lambdas)                           |
 | [Sets](#Sets)                             | [JSON](#JSON)                                           | [Map & Filter](#map--filter)     | [Optional Indentation](#Optional-Indentation) |
@@ -383,6 +383,15 @@ assert ?.foo.bar.baz == ""  # "bar" may be Null?, or not ?.
 Null is `None` on Python. Null is `nil` on Nim.
 
 See https://nim-lang.github.io/Nim/wrapnils.html
+
+
+## With Context Manager
+
+For "With Context Manager" on Nim you have the following options:
+
+- https://nim-lang.github.io/Nim/with.html
+- [`template`](#templates)
+- [`macros`](https://nim-lang.github.io/Nim/manual.html#macros)
 
 
 ## Strings
