@@ -35,7 +35,7 @@ Feature              |  TypeScript                          | Nim
 Execution model      | JavaScript code (Compiler)           | JavaScript code (Compiler)
 Written using        | TypeScript                           | Nim
 License              | Apache                               | MIT
-Version (Mayor)      | `3.x`                                | `1.x`
+Version (Major)      | `3.x`                                | `1.x`
 Typing               | Static, ["provably correct" types](https://github.com/Microsoft/TypeScript/wiki/TypeScript-Design-Goals#non-goals) | Static, Strong, Inferred
 Meta-programming     | :negative_squared_cross_mark: [#issue-13252](https://github.com/Microsoft/TypeScript/issues/13252#issuecomment-334646630), [Decorators](https://www.typescriptlang.org/docs/handbook/decorators.html) are limited | :heavy_check_mark: template, macro
 int8/16/32/64 types  | :negative_squared_cross_mark:        | :heavy_check_mark:
