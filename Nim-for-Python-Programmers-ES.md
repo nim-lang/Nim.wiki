@@ -365,6 +365,8 @@ Podes controlar esto con `--staticBoundChecks:on` o `--staticBoundChecks:off`.
 
 Con `--staticBoundChecks:off` puede lanzar error en tiempo de ejecucion como en Python.
 
+- Para una mejor documentacion ver: https://nim-lang.github.io/Nim/drnim.html
+
 
 # Null Coalescing
 
