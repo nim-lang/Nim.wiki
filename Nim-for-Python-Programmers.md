@@ -392,6 +392,7 @@ For "With Context Manager" on Nim you have the following options:
 - https://nim-lang.github.io/Nim/with.html
 - [`template`](#templates)
 - [`macros`](https://nim-lang.github.io/Nim/manual.html#macros)
+- [`block:`](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-block-statement)
 
 
 ## Strings
