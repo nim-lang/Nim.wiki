@@ -1104,9 +1104,11 @@ Sharing variables between functions is similar to Python.
 global_variable = ""
 
 def function0():
+    global global_variable
     global_variable = "cat"
 
 def function1():
+    global global_variable
     global_variable = "dog"
 
 function0()
