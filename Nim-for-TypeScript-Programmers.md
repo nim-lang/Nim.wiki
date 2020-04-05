@@ -219,7 +219,8 @@ https://github.com/yglukhov/nimx#nimx--
 You can run Nim inside Electron.
 
 You can also use cross-platform tiny (1 `.h` file) and fast (C code) WebView:
-https://github.com/oskca/webview#webview-for-nim
+- https://github.com/juancarlospaco/webgui#buit-in-dark-mode
+- https://github.com/oskca/webview#webview-for-nim
 
 WIISH also provides a similar cross-platform WebView, with other targets too:
 https://github.com/iffy/wiish#features
