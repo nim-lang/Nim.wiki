@@ -428,4 +428,13 @@ func functionName2(namedArgument: SomeNumber | string | bool): SomeNumber = {.em
 ```
 
 
+# More
+
+To not duplicate all documentation here, please continue reading:
+
+- https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers#table-of-contents
+
+It is Python-oriented, but the same concepts also work for Frontend too!.
+
+
 [ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#Table-Of-Contents "Go to top")
