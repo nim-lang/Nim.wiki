@@ -972,7 +972,7 @@ it will not produce an error for doing so until you learn more.
 
 Nim is using `proc` for normal functions from "Procedure" naming.
 
-Uses `func` for [Functional Programming](https://en.wikipedia.org/wiki/Functional_programming) [side-effect free](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) functions like from "mathematical functions".
+Use `func` for when your routine cannot and should not access global or thread local variables.
 
 [Nim has side-effects tracking.](https://nim-lang.github.io/Nim/manual.html#procedures-func)
 
