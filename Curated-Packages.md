@@ -53,6 +53,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - faststack: https://github.com/Vladar4/FastStack
     - minmaxheap: https://github.com/stefansalewski/minmaxheap
     - quadtree: https://github.com/Nycto/QuadtreeNim
+    - k-d tree: https://github.com/jblindsay/kdtree
     - RTree: https://github.com/StefanSalewski/RTree
     - sorta: https://github.com/narimiran/sorta
     - StashTable: https://github.com/olliNiinivaara/StashTable
