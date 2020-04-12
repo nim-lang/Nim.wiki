@@ -198,9 +198,9 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Editor, IDE & plugins
     - nimlsp: https://github.com/PMunch/nimlsp
   * REPL, scripting
+    - INim: https://github.com/inim-repl/INim
     - nimr: https://github.com/Jeff-Ciesielski/nimr
     - nimcr: https://github.com/PMunch/nimcr
-    - INim: https://github.com/AndreiRegiani/INim
   * Benchmarking
     - criterion: https://github.com/LemonBoy/criterion.nim
     - nimbench: https://github.com/ivankoster/nimbench
