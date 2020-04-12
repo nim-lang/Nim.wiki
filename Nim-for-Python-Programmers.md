@@ -66,7 +66,7 @@ Package Manager      | :heavy_check_mark: `pip`             | :heavy_check_mark:
 Code AutoFormatter   | :heavy_check_mark: `black` via PIP   | :heavy_check_mark: `nimpretty` built-in
 File extensions      | .py, .pyi, .pyd, .pyo, .pyw, .pyz, .pyx | .nim, .nims
 Temporary Intermediate Representation format | .pyc | C
-Uses #!shebang on files | :heavy_check_mark:                  | :heavy_check_mark:  (nimr, nimcr)
+Uses #!shebang on files | :heavy_check_mark:                  | :heavy_check_mark:  `nimr`, `nimcr`
 Indentation          | Tabs and Spaces                      | Spaces
 
 
