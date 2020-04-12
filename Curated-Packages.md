@@ -143,7 +143,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   
 ### Development
   * REPL
-    - INim: https://github.com/inim-repl/INim
+    - inim: https://github.com/inim-repl/INim
   * Parser:
     - lilt: https://github.com/quelklef/lilt
     - binaryparse: https://github.com/PMunch/binaryparse
