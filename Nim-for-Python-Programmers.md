@@ -67,6 +67,7 @@ Code AutoFormatter   | :heavy_check_mark: `black` via PIP   | :heavy_check_mark:
 File extensions      | .py, .pyi, .pyd, .pyo, .pyw, .pyz, .pyx | .nim, .nims
 Temporary Intermediate Representation format | .pyc | C
 Uses #!shebang on files | :heavy_check_mark:                  | :heavy_check_mark:  `nimr`, `nimcr`
+REPL                 | :heavy_check_mark:                   | Partial support with `inim`
 Indentation          | Tabs and Spaces                      | Spaces
 
 
