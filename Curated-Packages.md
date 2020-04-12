@@ -142,6 +142,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - pylib: https://github.com/Yardanico/nimpylib
   
 ### Development
+  * REPL
+    - INim: https://github.com/inim-repl/INim
   * Parser:
     - lilt: https://github.com/quelklef/lilt
     - binaryparse: https://github.com/PMunch/binaryparse
@@ -197,8 +199,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - coco: https://github.com/samuelroy/coco
   * Editor, IDE & plugins
     - nimlsp: https://github.com/PMunch/nimlsp
-  * REPL, scripting
-    - INim: https://github.com/inim-repl/INim
+  * Scripting
     - nimr: https://github.com/Jeff-Ciesielski/nimr
     - nimcr: https://github.com/PMunch/nimcr
   * Benchmarking
