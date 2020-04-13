@@ -1,35 +1,147 @@
-* Use "nim check myfile.nim" to check your program for errors, without code generation. This makes the process quicker.
+# Nim Tips and tricks
 
-## Using reserved words as identifiers
+A mix of bits of code, cookbook recipes, deep knowledge, tips and tricks about Nim programming.
 
-You can use the slanted quote string syntax (stropping) if you need to use a reserved word as an identifier: ``var `type`: int``
+## Compilation
 
-## Tricks with conditional compilation
+### Syntax
 
-```nimrod
-when defined(useSomeFeature):
-  const someSubFeature = true
-  type ID_Type = int32
-  var defaultUserName = "Frank"
-else:
-  type ID_Type = int16
-  var defaultUserName = "Molly"
+#### Check syntax
 
-# `when` does not open a new scope, so `ID_Type` and `defaultUserName`
-# are available here.
+Use `nim check myfile.nim` to check your program for errors, without code generation. This makes the process quicker.
 
-when isMainModule:
-  #this code is ran only when this module is the main compilation module
-  echo "This module was compiled on ", CompileDate, " at ", CompileTime
+### Using reserved words as identifiers
+
+You can use the slanted quote string syntax (stropping) if you need to use a reserved word as an identifier.
+
+```nim
+var `type`: int
 ```
 
-#### Defining `useSomeFeature`
+### Conditional compilation
+
+#### Defining a compile time symbol
+
+You want to define `useSomeFeature` at compilation time and use it in the code.
+
 * Do it when you compile: `$ nim c -d:useSomeFeature myApp`
 * Put it in the local `nim.cfg` file `define:useSomeFeature`
 
-## How do I echo in a ``{.noSideEffect.}`` proc?
+```nim
+when defined(useSomeFeature):
+  const someSubFeature = true
+  type idType = int32
+  var defaultUserName = "Frank"
+else:
+  type idType = int16
+  var defaultUserName = "Molly"
 
-You can use ``debugEcho`` for this.
+# `when` does not open a new scope, so `idType` and `defaultUserName` are available here.
+
+when isMainModule:
+  # this code is ran only when this module is the main compilation module
+  echo "This module was compiled on ", CompileDate, " at ", CompileTime
+```
+
+### Errors
+
+#### Error: attempting to call routine: 'a'
+
+Nim likes spaces. This is a quirk of the command syntax where `a +b` is evaluated as `a(+(b))`.
+Use spaces, preferably, like `a + b` or else `a+b`, but don't mix space and no-spaces usage.
+
+#### Error: expression '...' has no type (or is ambiguous)
+
+- Have you tried to `discard` the value from a proc that does not return any value?
+
+```nim
+proc noReturnValue =
+  echo "Foo!"
+
+discard noReturnValue()
+```
+
+## Tests
+
+#### How to test that the compiler will reject a piece of code?
+
+Use [compiles](https://nim-lang.org/docs/system.html#compiles%2Cuntyped).
+
+```nim
+import unittest
+
+suite "valid syntax":
+  test "syntax errors":
+    let a = "foo"
+    let b = 5
+    assert not compiles(let c = a + b), "Can't mix string and int"
+```
+
+#### Enhance documentation with examples
+
+You can provide examples of in your documentation, with [runnableExamples](https://nim-lang.org/docs/system.html#runnableExamples%2Cuntyped).
+When the documentation is extracted from the source with `$ nim doc myfile.nim`, these examples are extracted and put in a temporary
+file, compiled and tested. This is a good way to provide examples for your API and check that they are still valid.
+
+```nim
+proc isOdd(i: int): bool =
+  ## Test if its argument is odd.
+  runnableExamples:
+    assert 5.isOdd, "5 is an odd number"
+    assert not isOdd(3 * 2), "6 is not an odd number"
+
+  result = i mod 2 == 1
+```
+
+## Macros
+
+#### Dump macro expansion
+
+[dumpMacro](https://nim-lang.org/docs/macros.html#expandMacros.m%2Ctyped) shows how a macro call is expanded at compilation time.
+It's very useful for debugging macros...
+
+```nim
+import macros
+
+let x, y = (4, 8)
+expandMacros:
+  echo "x > y is expanded to ", x > y
+```
+
+## Output
+
+#### Echo to stderr
+
+`echo` writes to `stdout`. If you want to print to `stderr` use [write](https://nim-lang.org/docs/streams.html#write%2CStream%2Cvarargs%5Bstring%2C%5D) and [writeLine](https://nim-lang.org/docs/streams.html#writeLine%2CStream%2Cvarargs%5Bstring%2C%5D)
+
+```nim
+writeLine(stderr, "Write to stderr")
+```
+
+#### How do I echo in a `{.noSideEffect.}` proc?
+
+You can use [debugEcho](https://nim-lang.org/docs/system.html#debugEcho%2Cvarargs%5Btyped%2C%5D) for this.
+
+
+## Enums
+
+#### Converting string to enum
+
+Strings can be converted to enum using [parseEnum](https://nim-lang.org/docs/strutils.html#parseEnum%2Cstring) from [strutils](https://nim-lang.org/docs/strutils.html). Beware that a `ValueError` is raised if the enum is not found. If you don't want to manage
+the exception, provide a default with [parseEnum](https://nim-lang.org/docs/strutils.html#parseEnum%2Cstring%2CT).
+
+```nim
+import strutils
+
+type
+  Fruit = enum
+    Apple,
+    Banana,
+    Cherry
+
+  let fruit = parseEnum[Fruit]("cherry")
+  let pineapple = parseEnum[Fruit]("pineapple", Banana)
+```
 
 ## Language details
 
