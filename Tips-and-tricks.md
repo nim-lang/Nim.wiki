@@ -61,6 +61,25 @@ proc noReturnValue =
 discard noReturnValue()
 ```
 
+#### Error: '...' doesn't have a concrete type, due to unspecified generic parameters.
+
+- A inner proc "inherits" the including proc generics declaration and you don't need to re-define them.
+
+```nim
+proc foo[T](x: T) =
+  proc bar[T](y: T) =    <== Error is here
+    echo "In bar"
+  echo "In foo"
+```
+You must write:
+
+```nim
+proc foo[T](x: T) =
+  proc bar(y: T) =    # Generic type T is defined by englobing proc
+    echo "In bar"
+  echo "In foo"
+```
+
 ## Tests
 
 #### How to test that the compiler will reject a piece of code?
