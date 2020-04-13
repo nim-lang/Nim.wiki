@@ -25,7 +25,8 @@ var `type`: int
 You want to define `useSomeFeature` at compilation time and use it in the code.
 
 * Do it when you compile: `$ nim c -d:useSomeFeature myApp`
-* Put it in the local `nim.cfg` file `define:useSomeFeature`
+* Put it in the `yourfilename.nims` file located in the same directory as your source file `yourfilename.nim` as `switch("define", "useSomeFeature")`
+* Put it in the `nim.cfg` file located in the same directory as source file and write `define:useSomeFeature`
 
 ```nim
 when defined(useSomeFeature):
