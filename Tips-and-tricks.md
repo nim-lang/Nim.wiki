@@ -163,6 +163,40 @@ type
   let pineapple = parseEnum[Fruit]("pineapple", Banana)
 ```
 
+## Tuple
+
+#### Enumerate the fields of a tuple or object.
+
+[fields](https://nim-lang.org/docs/iterators.html#fields.i%2CS%2CT) and [fieldPairs](https://nim-lang.org/docs/iterators.html#fieldPairs.i%2CT) will help you discover the fields and values of a tuple or object. But as Nim is strongly type, you can't build a result mixing types. Either use conditional compilation for different code paths or use overloading.
+
+```nim
+type
+  Custom = object
+    foo: string
+    bar: bool
+
+proc `$`(x: Custom): string =
+  result = "Custom:"
+  for name, value in x.fieldPairs:
+    when value is bool:
+      result.add("\n\t" & name & " is " & $value)
+    else:
+      result.add("\n\t" & name & " \'" & value & "\'")
+
+proc `$1`(x: string): string = $x
+proc `$1`(x: bool): string = $x
+
+proc `$1`(x: Custom): string =
+  result = "Custom:"
+  for name, value in x.fieldPairs:
+    result.add("\n\t" & name & " is " & `$1`(value))
+
+let o = Custom(foo: "Hi there!", bar: false)
+
+echo "o=", $o
+echo "o1=", `$1`(o)
+```
+
 ## Language details
 
 #### Shallow vs. DeepCopy
