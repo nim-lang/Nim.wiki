@@ -117,14 +117,17 @@ proc isOdd(i: int): bool =
 
 #### Dump macro expansion
 
-[dumpMacro](https://nim-lang.org/docs/macros.html#expandMacros.m%2Ctyped) shows how a macro call is expanded at compilation time.
-It's very useful for debugging macros...
+[expandMacros](https://nim-lang.org/docs/macros.html#expandMacros.m%2Ctyped) shows how a macro call is expanded at compilation time. It's very useful for debugging macros...
+
+[dumpTree](https://nim-lang.org/docs/macros.html#dumpTree.m%2Cuntyped) can also be used to print how a block of code is parsed at compile time.
 
 ```nim
 import macros
 
 let x, y = (4, 8)
 expandMacros:
+  echo "x > y is expanded to ", x > y
+dumpTree:
   echo "x > y is expanded to ", x > y
 ```
 
