@@ -1,6 +1,6 @@
 # A curated list of Nimble packages
 
-A common problem with Nim is finding packages as the search feature in Nimble is limited and package authors don't always make their package descriptors easily searchable. Here is a classified list of packages. The taxonomy can be improved: you can use it to find packages in some categories, but also to find categories without packages. This list favours *pure* Nim packages. Bindings and wrappers for external libraries or services could be added in another page eventually. Another limitation is that is does not specify with which version of Nim these packages can be used.
+A common problem with Nim is finding packages as the search feature in Nimble is limited and package authors don't always make their package descriptors easily searchable. Here is a classified list of packages. The taxonomy can be improved: you can use it to find packages in some categories, but also to find categories without packages. This list favours *pure* Nim packages. Bindings and wrappers for external libraries or services could be added in another page eventually. Another limitation is that is does not specify with which version of Nim these packages can be used. This list has been curated to include *quality* packages well written and with supporting documentation.
 
 ### Standard Nim libraries
   * The standard Nim libraries already include many optimized algorithms: https://nim-lang.org/docs/lib.html
@@ -74,6 +74,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Graphics algorithms
     - delaunay: https://github.com/Nycto/DelaunayNim
     - ract_packer: https://github.com/yglukhov/rect_packer
+  * States machine and automata
+    - Synthesis: https://github.com/mratsim/Synthesis
 
 ### Text
   * Text algorithms
