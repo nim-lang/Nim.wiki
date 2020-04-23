@@ -1,4 +1,4 @@
-**Note**: This document is succeeded by https://github.com/nim-lang/Nim/wiki/Destructors,-2nd-edition
+**Note**: The most recent version of this document can be found here: https://nim-lang.org/docs/destructors.html
 
 This page is a follow-up of https://nim-lang.org/araq/destructors.html and further outlines of where Nim is heading in the future. (Did I hear anyone say "Nim v2"?)
 
