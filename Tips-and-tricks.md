@@ -113,6 +113,37 @@ proc isOdd(i: int): bool =
   result = i mod 2 == 1
 ```
 
+## Templates
+
+#### Templates overloading
+
+Like proc or funct, template follow overloading rules. You can use normal types for parameters but they can have meta-types too: `typed`, `untyped` and `typedesc`.
+
+There are [lazy type resolution rules for `untyped`](https://nim-lang.org/docs/manual.html#overloading-resolution-lazy-type-resolution-for-untyped) parameters.
+
+For `typed` parameters, you can use [parameter constraints](https://nim-lang.org/docs/manual_experimental.html#term-rewriting-macros-parameter-constraints) to reduce the scope of the parameters.
+
+```nim
+template foo(x: typed{lit}) =
+  echo "foo matched the literal '", x, "'"
+
+template foo(x: typed{ident}) =
+  echo "foo matched the identifier '", x, "'"
+```
+
+#### Template scopes
+
+You have defined a `dsl:` and you want to define an `options:` template that can be used only within `dsl:`. How do you do this? Use template scopes and define `options` within `dsl`, like following:
+
+```nim
+template dsl*(body: untyped) =
+  template options(body: untyped) =
+    # Here define the options code...
+  # Here define the dsl code...
+```
+
+Note that you only need to make the englobing template public with the `*`.
+
 ## Macros
 
 #### Dump macro expansion
