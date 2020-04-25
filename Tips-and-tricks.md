@@ -81,6 +81,26 @@ proc foo[T](x: T) =
   echo "In foo"
 ```
 
+#### undeclared field: 'major' for type foo.Version
+
+To access fields of a public object, these fields must be public too.
+
+This is causing the error, where ``Version`` is defined in ``foo.nim``:
+
+```nim
+type
+  Version* = object
+    major: int
+```
+
+You must write:
+
+```nim
+type
+  Version* = object
+    major*: int
+```
+
 ## Tests
 
 #### How to test that the compiler will reject a piece of code?
@@ -176,7 +196,6 @@ writeLine(stderr, "Write to stderr")
 
 You can use [debugEcho](https://nim-lang.org/docs/system.html#debugEcho%2Cvarargs%5Btyped%2C%5D) for this.
 
-
 ## Enums
 
 #### Converting string to enum
@@ -236,3 +255,9 @@ echo "o1=", `$1`(o)
 #### Shallow vs. DeepCopy
 
 * https://forum.nim-lang.org/t/2665#16487
+
+#### import vs include
+
+``import`` imports the public symbols (the ones with `*` after the name) from the imported module. You can't access the non-public symbols.
+
+``include`` replace the include line with the content of the included file. You can access public and non-public symbols as they are part of the code now. ``include`` is mainly used to break big Nim files into smaller ones.
