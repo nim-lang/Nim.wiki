@@ -81,7 +81,7 @@ proc foo[T](x: T) =
   echo "In foo"
 ```
 
-#### undeclared field: 'major' for type foo.Version
+#### Error: undeclared field: 'major' for type foo.Version
 
 To access fields of a public object, these fields must be public too.
 
@@ -100,6 +100,28 @@ type
   Version* = object
     major*: int
 ```
+
+#### Error: template instantiation too nested
+
+Remember that templates replace template call with template body recursively. This can occur even in non-recursive templates in case of parameter clash. For instance:
+
+```nim
+template foo(body: untyped) =
+  template bar(body: untyped) =
+    ...
+```
+
+Here the ``body`` parameter is not seen both by ``foo`` and ``bar`` as different symbols. When ``foo`` instantiates, it will replace the occurrence in ``bar`` parameters. To prevent the symbol name clash, you must write:
+
+```nim
+template foo(fooBody: untyped) =
+  template bar(barBody: untyped) =
+    ...
+```
+
+#### Error: identifier expected, but found '...
+
+See also `Error: template instantiation too nested`
 
 ## Tests
 
