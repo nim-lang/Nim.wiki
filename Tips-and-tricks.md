@@ -258,6 +258,6 @@ echo "o1=", `$1`(o)
 
 #### import vs include
 
-``import`` imports the public symbols (the ones with `*` after the name) from the imported module. You can't access the non-public symbols.
+``import`` imports the public symbols (the ones with `*` after the name) from the imported module. You can't access the non-public symbols. ``import`` lines can be used only at the top level of a module.
 
-``include`` replace the include line with the content of the included file. You can access public and non-public symbols as they are part of the code now. ``include`` is mainly used to break big Nim files into smaller ones.
+``include`` replace the include line with the content of the included file. You can access public and non-public symbols as they are part of the code now. ``include`` is mainly used to break big Nim files into smaller ones. ``include`` statements are not limited to the top level of module.
