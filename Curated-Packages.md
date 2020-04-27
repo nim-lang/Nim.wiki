@@ -261,6 +261,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * SQL parser
   * Drivers
     * SQLite
+      - SQLiteral: https://github.com/olliNiinivaara/SQLiteral
     * MySQL
       - asyncmysql: https://github.com/tulayang/asyncmysql
     * PostgreSQL
