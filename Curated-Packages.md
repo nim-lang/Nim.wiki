@@ -186,6 +186,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Build system
     - c2nim: https://github.com/nim-lang/c2nim
     - nake: https://github.com/fowlmouth/nake
+    - nimterop: https://github.com/nimterop/nimterop
   * Package management
     - nifty: https://github.com/h3rald/nifty
     - plz: https://github.com/juancarlospaco/nim-pypi
