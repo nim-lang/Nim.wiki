@@ -169,6 +169,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     * Arguments parser
       - docopt: https://github.com/docopt/docopt.nim
       - cligen: https://github.com/c-blake/cligen
+    * Line-oriented command interpreter
+      - Loki: https://github.com/beshrkayali/loki
     * Text entry
   * Config parser
     - confutils: https://github.com/status-im/nim-confutils
