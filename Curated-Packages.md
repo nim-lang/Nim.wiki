@@ -355,7 +355,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Bot building
     - telebot: https://github.com/ba0f3/telebot.nim
   * Web services
-
+  * Webdav
+    - webdavclient: https://github.com/beshrkayali/webdavclient
 
 ### Specific targets
   * JavaScript
