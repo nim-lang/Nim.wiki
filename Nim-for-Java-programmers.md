@@ -60,6 +60,7 @@ Namespacing & importing | `public`/`private`/package-scope modifiers, can import
 Typeclasses | Interfaces | Experimental [concepts](https://nim-lang.org/docs/manual_experimental.html#concepts), intersection/union types, [`openarray`](https://nim-lang.org/docs/manual.html#types-open-arrays), [`range`](https://nim-lang.org/docs/manual.html#types-subrange-types)
 Generics | Erased and for reference types (subject to change with [Project Valhalla](https://openjdk.java.net/projects/valhalla/), uses angle brackets like C++ | Similar in implementation to C++ templates but uses square brackets like Scala
 Variance in generics | `? extends T`/`? super T`, generics invariant by default | `out T`/`in T`, [experimental](https://nim-lang.org/docs/manual_experimental.html#covariance), generics invariant by default
+Dependent types | No | Yes
 Type aliases | None | `type Foo = Bar`
 Type inference | `var` type for locals, diamond operator, [lambda inference](https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html#target-typing) | `let`/`const`/`var` don't need type annotation if initialized, routine generics can be inferred from arguments, `auto` return type. No inference for anonymous procs (though generic anonymous procs are automatically specialized so you can use `auto` params) or object constructor generics. Empty collections (`@[]`, `[]`, `{}`) need type annotation
 Effect/exception tracking | Forced explicit checked exceptions with `throws` | Inferred effect & exception tracking, can be explicitly written with `raises` and `tags` pragmas
@@ -72,6 +73,7 @@ Varargs | Yes | Yes, can also use a [transformation proc](https://nim-lang.org/d
 Constructor overloading | Yes, `public Obj() {}` | No, convention is to use `proc newObj(): Obj`
 Destructors | `finalize()`, discouraged, try with resources/Closable is preferred | `=destroy`, `withFoo` templates/`defer: ` can be used to emulate Closable behaviour
 Null checking | Boolean check is `x == null`. Dereferencing null is NullPointerException, no compile-time mechanisms except Java EE `@NotNull`, other JVM languages have better null semantics and nullable types, [`Optional<T>`](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html) | Boolean check is `isNil(x)`. Dereferencing nil is a segmentation fault with `--nilchecks:off`, [experimental `not nil` annotation](https://nim-lang.org/docs/manual.html#types-not-nil-annotation), [`Option[T]` in options module](https://nim-lang.org/docs/options.html)
+Exceptions | `Exception` and `Error` implement `Throwable`, `Error` isn't supposed to be caught | `CatchableError` and `Defect` extend `Exception`, `Defect` isn't supposed to be caught
 
 ### Data types
 
