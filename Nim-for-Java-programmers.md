@@ -54,7 +54,7 @@ Collection literals | `new int[] {1, 2, 3}` | array: `[1, 2, 3]`, seq: `@[1, 2, 
 
 Feature | Java | Nim
 ---|---|---
-Namespacing & importing | `public`/`private`/package-scope modifiers, can import: single classes or all classes from a package, single or all static members from a class | `export`/`*` postfix based, can import: exported symbols from modules with `import mod`, only import specific symbols from a module with `from mod import foo, bar`, force all symbols from a module to be qualified with `from mod import nil`, don't import specific symbols from a module with `import mod except foo, bar`, can alias imports for both symbols and modules with `import mod as m`. `include file` is also possible, embeds files inside modules
+Namespacing & importing | `public`/`private`/package-scope modifiers, can import: single classes or all classes from a package, single or all static members from a class | `export`/`*` postfix based, can import: exported symbols from modules with `import mod`, only import specific symbols from a module with `from mod import foo, bar`, force all symbols from a module to be qualified with `from mod import nil`, don't import specific symbols from a module with `import mod except foo, bar`, can alias imports for both symbols and modules with `import mod as m`. `include file` is also possible, embeds source files inside modules
 Typeclasses | Interfaces | Experimental [concepts](https://nim-lang.org/docs/manual_experimental.html#concepts), intersection/union types, [`openarray`](https://nim-lang.org/docs/manual.html#types-open-arrays), [`range`](https://nim-lang.org/docs/manual.html#types-subrange-types)
 Generics | Erased and for reference types (subject to change with [Project Valhalla](https://openjdk.java.net/projects/valhalla/), uses angle brackets like C++ | Similar in implementation to C++ templates but uses square brackets like Scala
 Variance in generics | `? extends T`/`? super T`, generics invariant by default | `out T`/`in T`, [experimental](https://nim-lang.org/docs/manual_experimental.html#covariance), generics invariant by default
@@ -68,6 +68,8 @@ Named, order agnostic parameters | No | Yes
 Default parameters | No | Yes
 Varargs | Yes | Yes, can also use a [transformation proc](https://nim-lang.org/docs/manual.html#types-varargs)
 Constructor overloading | Yes, `public Obj() {}` | No, convention is to use `proc newObj(): Obj`
+Destructors | `finalize()`, discouraged, try with resources/Closable is preferred | `=destroy`, `withFoo` templates/`defer: ` can be used to emulate Closable behaviour
+Null checking | Dereferencing null is NullPointerException, no compile-time mechanisms except Java EE `@NotNull`, other JVM languages have better null semantics and nullable types, [`Optional<T>`](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html) | Dereferencing nil is a segmentation fault in with `--nilchecks:off`, [experimental `not nil` annotation](https://nim-lang.org/docs/manual.html#types-not-nil-annotation), [`Option[T]` in options module](https://nim-lang.org/docs/options.html)
 
 ### Data types
 
