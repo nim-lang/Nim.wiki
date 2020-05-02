@@ -15,7 +15,7 @@ There are 3 most common ways to install Nim:
 |Service |Linux |OSX | Android |Windows 
 |TravisCI |✅ |✅ |❌ |✅ 
 |CircleCI |✅ |"coming soon"? |❌ |✅ 
-|github action |✅ |? |? |? 
+|github action |✅ |✅ |"ARM"? |✅ 
 |===
 
 
