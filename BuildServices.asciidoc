@@ -9,6 +9,16 @@ There are 3 most common ways to install Nim:
 * Using a Docker image: slower but requires little maintenance
 * Using choosenim: slow when compiling Nim from sources
 
+
+.Table CI services comparison
+|===
+|Service |Linux |OSX | Android |Windows 
+|TravisCI |✅ |✅ |❌ |✅ 
+|CircleCI |✅ |paid |❌ |paid 
+|github action |✅ |? |? |? 
+|===
+
+
 ## Github Actions
 
 For building a nimble application with an executable named `hello_world`.  The built executable will be available in the `release` artifact.  See https://github.com/hiteshjasani/nim-hello-world[nim-hello-world] for an example project.
