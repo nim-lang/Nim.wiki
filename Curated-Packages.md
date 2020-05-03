@@ -88,7 +88,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - unicodeplus: https://github.com/nitely/nim-unicodeplus
     - strunicode: https://github.com/nitely/nim-strunicode
   * Calendar, date, time
-    - systimes: https://github.com/GULPF/systimes
     - timezones: https://github.com/GULPF/timezones
     - chrono: https://github.com/treeform/chrono
   * Internationalization
