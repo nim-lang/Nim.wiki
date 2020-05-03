@@ -26,8 +26,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - gimei: https://github.com/mkanenobu/nim-gimei
     - faker: https://github.com/jiro4989/faker
   * Maths
-    * Formula parser
-      - mathexpr: https://github.com/yardanico/nim-mathexpr
     * Numerical methods
       - numericalnim: https://github.com/HugoGranstrom/numericalnim/
     * Tensors, matrix
