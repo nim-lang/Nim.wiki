@@ -1,7 +1,7 @@
 Works (and tested) with ARC
 - https://github.com/zevv/npeg
 - https://github.com/yglukhov/variant
-
+- https://github.com/yglukhov/nimpy
 ***
 
 Works (and tested) with ORC
