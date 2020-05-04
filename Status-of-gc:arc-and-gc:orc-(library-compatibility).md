@@ -1,5 +1,4 @@
 Works (and tested) with ARC
-- https://github.com/StefanSalewski/gintro
 - https://github.com/zevv/npeg
 - https://github.com/yglukhov/variant
 - https://github.com/yglukhov/nimpy
@@ -11,6 +10,7 @@ Works (and tested) with ORC
 ***
 
 Works with ARC
+- https://github.com/StefanSalewski/gintro
 - https://github.com/treeform/typography
 - https://github.com/bluenote10/NimData
 - https://github.com/alehander92/gara
