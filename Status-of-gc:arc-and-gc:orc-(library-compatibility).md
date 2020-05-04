@@ -1,3 +1,9 @@
+Works (and tested) with ARC
+- https://github.com/zevv/npeg
+
+***
+
+
 Works with ARC
 - https://github.com/treeform/typography
 - https://github.com/bluenote10/NimData
