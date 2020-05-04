@@ -1,4 +1,5 @@
 Works (and tested) with ARC
+- https://github.com/StefanSalewski/gintro
 - https://github.com/zevv/npeg
 - https://github.com/yglukhov/variant
 - https://github.com/yglukhov/nimpy
