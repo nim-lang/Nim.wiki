@@ -1,4 +1,4 @@
-Tested (and works) with ARC
+Works with ARC
 - https://github.com/treeform/typography
 - https://github.com/bluenote10/NimData
 - https://github.com/alehander92/gara
@@ -12,7 +12,7 @@ Tested (and works) with ARC
 
 ***
 
-Tested (and works) with ORC
+Works with ORC
 - https://github.com/nim-lang/irc - https://github.com/nim-lang/Nim/issues/14207
 
 
