@@ -12,7 +12,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - RollingHash: https://marcazar.github.io/RollingHash
     - bslcurve: https://github.com/status-im/nim-blscurve
     - fletcher: https://github.com/Akito13/nim-fletcher
-    - sphincs: https://github.com/ehmry/nim-sphincs
     - xxtea: https://github.com/xxtea/xxtea-nim
     - des: https://github.com/LucaWolf/des.nim
     - ed25519: https://github.com/niv/ed25519.nim
