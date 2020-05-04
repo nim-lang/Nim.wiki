@@ -1,28 +1,21 @@
-✅ - tested (and works) with ARC
+Tested (and works) with ARC
+- https://github.com/treeform/typography
+- https://github.com/nim-lang/irc - https://github.com/nim-lang/Nim/issues/14207
+- https://github.com/bluenote10/NimData
+- https://github.com/alehander92/gara
+- https://github.com/GULPF/timezones
+- https://github.com/bluenote10/NimSvg
+- https://github.com/jangko/nimAES
+- https://github.com/narimiran/itertools
+- https://github.com/jangko/nimpdf
+- https://github.com/vindaar/seqmath
+- https://github.com/vindaar/shell
 
-☑️ - tested (and works) with ORC
+***
 
-✅ https://github.com/treeform/typography
+Tested (and works) with ORC
 
-✅ https://github.com/nim-lang/irc - https://github.com/nim-lang/Nim/issues/14207
 
-✅ https://github.com/bluenote10/NimData
-
-✅ https://github.com/alehander92/gara
-
-✅ https://github.com/GULPF/timezones
-
-✅ https://github.com/bluenote10/NimSvg
-
-✅ https://github.com/jangko/nimAES
-
-✅ https://github.com/narimiran/itertools
-
-✅ https://github.com/jangko/nimpdf
-
-✅ https://github.com/vindaar/seqmath
-
-✅ https://github.com/vindaar/shell
 
 ***
 
