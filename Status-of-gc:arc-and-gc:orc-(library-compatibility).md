@@ -1,5 +1,6 @@
 Works (and tested) with ARC
 - https://github.com/zevv/npeg
+- https://github.com/yglukhov/variant
 
 ***
 
