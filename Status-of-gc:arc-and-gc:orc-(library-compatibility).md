@@ -7,14 +7,21 @@ Work with arc:
 - [x] https://github.com/bluenote10/NimSvg
 - [x] https://github.com/jangko/nimAES
 - [x] https://github.com/narimiran/itertools
-
 - [x] https://github.com/jangko/nimpdf
+- [x] https://github.com/vindaar/seqmath
+- [x] https://github.com/vindaar/shell
 
 Won't work in arc without changes in the libraries:
 
-https://gist.github.com/Yardanico/5a9f7e9842101443ebf662c58340f406#gistcomment-3289689 :
-- [ ] https://github.com/brentp/hts-nim doesn't work https://github.com/nim-lang/Nim/issues/14226 
-- [ ] https://github.com/brentp/mosdepth doesn't work because hts-nim doesn't work
+- [ ] persvector: because of `deepCopy` here: 
+  https://github.com/PMunch/nim-persistent-vector/blob/master/persvector.nim#L56
+- [ ] arraymancer: known, issue here: 
+  https://github.com/mratsim/Arraymancer/issues/423
+- [ ] ggplotnim: partly because of the above two, and also because of a similar thing regarding `deepCopy`. I don't know how to replace it.
+
+- [ ] https://gist.github.com/Yardanico/5a9f7e9842101443ebf662c58340f406#gistcomment-3289689 :
+  - [ ] https://github.com/brentp/hts-nim doesn't work https://github.com/nim-lang/Nim/issues/14226 
+  - [ ] https://github.com/brentp/mosdepth doesn't work because hts-nim doesn't work
 
 A bug or not yet sure:
 - [ ] https://github.com/nitely/nim-regex (compiler error in C backend) - https://github.com/nim-lang/Nim/issues/14224
