@@ -1,15 +1,16 @@
-Work with arc/orc:
-- [x] https://github.com/treeform/typography
-- [x] https://github.com/nim-lang/irc - https://github.com/nim-lang/Nim/issues/14207
-- [x] https://github.com/bluenote10/NimData
-- [x] https://github.com/alehander92/gara
-- [x] https://github.com/GULPF/timezones
-- [x] https://github.com/bluenote10/NimSvg
-- [x] https://github.com/jangko/nimAES
-- [x] https://github.com/narimiran/itertools
-- [x] https://github.com/jangko/nimpdf
-- [x] https://github.com/vindaar/seqmath
-- [x] https://github.com/vindaar/shell
+✅ - tested (and works) with ARC
+☑️ - tested (and works) with ORC
+✅ https://github.com/treeform/typography
+✅ https://github.com/nim-lang/irc - https://github.com/nim-lang/Nim/issues/14207
+✅ https://github.com/bluenote10/NimData
+✅ https://github.com/alehander92/gara
+✅ https://github.com/GULPF/timezones
+✅ https://github.com/bluenote10/NimSvg
+✅ https://github.com/jangko/nimAES
+✅ https://github.com/narimiran/itertools
+✅ https://github.com/jangko/nimpdf
+✅ https://github.com/vindaar/seqmath
+✅ https://github.com/vindaar/shell
 
 Won't work in arc without changes in the libraries:
 - [ ] https://gist.github.com/Yardanico/5a9f7e9842101443ebf662c58340f406#gistcomment-3289689 :
