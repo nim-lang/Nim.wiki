@@ -4,6 +4,10 @@ Works (and tested) with ARC
 
 ***
 
+Works (and tested) with ORC
+-- https://github.com/bung87/htmlparser
+
+***
 
 Works with ARC
 - https://github.com/treeform/typography
@@ -21,7 +25,6 @@ Works with ARC
 
 Works with ORC
 - https://github.com/nim-lang/irc - https://github.com/nim-lang/Nim/issues/14207
-
 
 ***
 
@@ -44,5 +47,3 @@ A bug or not yet sure:
 - https://github.com/PMunch/nimlsp - doesn't work as it depends on nimsuggest
 - https://github.com/cheatfate/nimcrypto - https://github.com/nim-lang/Nim/issues/14219
 - https://github.com/oprypin/nim-random - https://github.com/nim-lang/Nim/issues/14219
-
-
