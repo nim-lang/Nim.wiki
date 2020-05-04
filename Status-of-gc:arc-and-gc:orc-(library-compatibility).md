@@ -19,7 +19,7 @@ Works with ORC
 ***
 
 Won't work in arc without changes in the libraries:
-- https://gist.github.com/Yardanico/5a9f7e9842101443ebf662c58340f406#gistcomment-3289689 :
+- https://gist.github.com/Yardanico/5a9f7e9842101443ebf662c58340f406#gistcomment-3289689:
   - https://github.com/brentp/hts-nim doesn't work https://github.com/nim-lang/Nim/issues/14226 
   - https://github.com/brentp/mosdepth doesn't work because hts-nim doesn't work
 
