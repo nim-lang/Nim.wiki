@@ -9,7 +9,7 @@ Works (and tested) with ORC
 
 ***
 
-Works with ARC
+Works with ARC (as of writing)
 - https://github.com/StefanSalewski/gintro
 - https://github.com/treeform/typography
 - https://github.com/bluenote10/NimData
@@ -24,7 +24,7 @@ Works with ARC
 
 ***
 
-Works with ORC
+Works with ORC (as of writing)
 - https://github.com/nim-lang/irc - https://github.com/nim-lang/Nim/issues/14207
 
 ***
