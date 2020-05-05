@@ -25,7 +25,7 @@ Works with ARC (as of writing)
 ***
 
 Works with ORC (as of writing)
-- https://github.com/nim-lang/irc - [wrong sink parameter passing](https://github.com/nim-lang/Nim/issues/14207)
+- https://github.com/nim-lang/irc - ~~[wrong sink parameter passing](https://github.com/nim-lang/Nim/issues/14207)~~
 
 ***
 
