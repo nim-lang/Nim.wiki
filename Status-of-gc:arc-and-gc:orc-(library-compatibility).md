@@ -40,9 +40,9 @@ A bug or not yet sure:
 - https://github.com/trustable-code/NiGui - [[ARC] Incorrect sinking of an argument?](https://github.com/nim-lang/Nim/issues/14233)
 - [ARC: deepCopy in new runtime feature missing, do we have alternatives?](https://github.com/nim-lang/Nim/issues/13997):
   - https://github.com/PMunch/nim-persistent-vector: because of `deepCopy` [here](https://github.com/PMunch/nim-persistent-vector/blob/master/persvector.nim#L56)
-  - https://github.com/Vindaar/ggplotnim: partly because of the above two, and also because of a similar thing regarding `deepCopy`.
-  - https://github.com/NimParsers/parsetoml: uses deepCopy too
   - https://github.com/mratsim/Arraymancer: known, issue here: https://github.com/mratsim/Arraymancer/issues/423
+  - https://github.com/Vindaar/ggplotnim: partly because of the above two, and also because of a similar thing regarding `deepCopy`
+  - https://github.com/NimParsers/parsetoml: uses `deepCopy` too
 - https://github.com/nitely/nim-regex (compiler error in C backend) - [Libraries which don't work with ARC](https://github.com/nim-lang/Nim/issues/14224)
 - nimsuggest - compiles if you put ~10 `{.nosinks.}`, but fails for the first `nimsuggest` test.
 - https://github.com/PMunch/nimlsp - doesn't work as it depends on `nimsuggest`
