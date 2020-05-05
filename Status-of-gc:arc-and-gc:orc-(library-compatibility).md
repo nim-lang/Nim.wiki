@@ -37,6 +37,7 @@ Won't work in arc without changes in the libraries:
 ***
 
 A bug or not yet sure:
+- https://github.com/trustable-code/NiGui - https://github.com/nim-lang/Nim/issues/14233
 - https://github.com/nim-lang/Nim/issues/13997 :
   - persvector: because of `deepCopy` here: 
     https://github.com/PMunch/nim-persistent-vector/blob/master/persvector.nim#L56
