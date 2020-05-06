@@ -123,6 +123,10 @@ template foo(fooBody: untyped) =
 
 See also `Error: template instantiation too nested`
 
+#### Error: type mismatch: got &lt;X&gt; but expression is of type: X
+
+This can happen when a type is defined twice, probably because of a file ``include``. This can occur too when you create duplicated types in macro code.
+
 ## Tests
 
 #### How to test that the compiler will reject a piece of code?
@@ -272,6 +276,51 @@ echo "o=", $o
 echo "o1=", `$1`(o)
 ```
 
+## Seq and lists
+
+#### Heterogeneous lists
+
+Nim being strongly typed, you can't mix multiple types in a ``seq``. [andrea](https://forum.nim-lang.org/t/4415) came out with heterogeneous lists that fit that special need:
+
+```nim
+# hlist.nim
+
+type
+  HNil* = object
+  HCons*[H, T] = ref object
+    h: H
+    t: T
+  HList = HNil or HCons
+
+let hNil* = HNil()
+
+proc cons*[H; T: HList](hd: H; tl:T): auto =
+  HCons[H, T](h: hd, t: tl)
+
+template `<>`*(hd, tl: untyped): untyped = cons(hd, tl)
+
+proc head*[H, T](c: HCons[H, T]): H {.inline.} = c.h
+
+proc tail*[H, T](c: HCons[H, T]): T {.inline.} = c.t
+```
+
+They can be used like in this short example where ``l`` contains a ``string`` and an ``int``.
+
+```nim
+import hlist
+
+proc printAll(n: HNil) =
+  discard
+
+proc printAll[H; T](hl: HCons[H, T]) =
+  echo hl.head
+  printAll(hl.tail)
+
+let l = "hi" <> (2 <> hNil)
+printAll(l)
+```
+
+
 ## Language details
 
 #### Shallow vs. DeepCopy
@@ -282,4 +331,4 @@ echo "o1=", `$1`(o)
 
 ``import`` imports the public symbols (the ones with `*` after the name) from the imported module. You can't access the non-public symbols. ``import`` lines can be used only at the top level of a module.
 
-``include`` replace the include line with the content of the included file. You can access public and non-public symbols as they are part of the code now. ``include`` is mainly used to break big Nim files into smaller ones. ``include`` statements are not limited to the top level of module.
+``include`` replace the include line with the content of the included file. You can access public and non-public symbols as they are part of the code now. ``include`` is mainly used to break big Nim files into smaller ones. ``include`` statements are not limited to the top level of module. But ``include`` files can create strange error messages too (see Error: type mismatch: got &lt;X&gt; but expression is of type: X).
