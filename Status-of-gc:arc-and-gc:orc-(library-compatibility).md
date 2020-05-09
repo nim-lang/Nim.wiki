@@ -22,7 +22,7 @@ Works with ARC (as of writing)
 - https://github.com/vindaar/seqmath
 - https://github.com/vindaar/shell
 - https://github.com/gokr/spryvm (compiled with ARC by default)
-
+- https://github.com/ftsf/nico (tested the platformer example)
 ***
 
 Works with ORC (as of writing)
