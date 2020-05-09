@@ -21,6 +21,7 @@ Works with ARC (as of writing)
 - https://github.com/jangko/nimpdf
 - https://github.com/vindaar/seqmath
 - https://github.com/vindaar/shell
+- https://github.com/gokr/spryvm (compiled with ARC by default)
 
 ***
 
