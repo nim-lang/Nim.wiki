@@ -126,11 +126,14 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Control structures
     - itertools: https://github.com/narimiran/itertools
     - loopfusion: https://github.com/numforge/loopfusion
+    - looper: https://github.com/b3liever/looper
   * Metaprogramming
     - nesm: https://xomachine.gitlab.io/NESM/
   * Object orientation
     - classy: https://github.com/nigredo-tori/classy
+    - interfaced: https://github.com/andreaferretti/interfaced
     - protocoled: https://github.com/b3liever/protocoled
+    - oop_utils: https://github.com/bluenote10/oop_utils
   * Toy languages
     - MiNiM: https://h3rald.com/minim
     - spry: https://github.com/gokr/spry
