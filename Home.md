@@ -23,7 +23,7 @@ Welcome to the Nim Programming Language wiki!
 ## Getting Help
 * [Nim Forum](http://forum.nim-lang.org)
 
-All of these are bridged together:
+All of these are bridged together (logs - https://irclogs.nim-lang.org/):
 * #nim on [[Freenode|http://freenode.net]]
 * [Nim Discord server](https://discord.gg/ezDFDw2)
 * [Nim Gitter server](https://gitter.im/nim-lang/Nim)
