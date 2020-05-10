@@ -11,6 +11,7 @@
 * [[Nim for C programmers]]
 * [[Nim for Python programmers]]
 * [Nim for TypeScript programmers](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents)
+* [[Nim for D programmers|https://github.com/timotheecour/D_vs_nim]]
 * [[Nim for Java programmers]]
 
 **Developing**
