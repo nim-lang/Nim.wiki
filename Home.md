@@ -26,6 +26,7 @@ All of these are bridged together:
 * [Nim Forum](http://forum.nim-lang.org)
 * [Nim Discord server](https://discord.gg/ezDFDw2)
 * [Nim Gitter server](https://gitter.im/nim-lang/Nim)
+
 Not bridged:
 * [Nim Telegram group](https://t.me/nim_lang)
 
