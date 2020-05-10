@@ -61,5 +61,4 @@ During a spam attack such as the one that was [occurring on 01-08-2018](https://
 The ``+z`` channel mode allows operators to see messages sent by quietened users. See here for reference: https://freenode.net/kb/answer/channelmodes
 
 ## Useful links
-
-* https://freenode.net/using_the_network.shtml
+* https://freenode.net/kb/all
