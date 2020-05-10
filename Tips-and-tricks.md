@@ -179,16 +179,21 @@ template foo(x: typed{ident}) =
 
 #### Template scopes
 
-You have defined a `dsl:` and you want to define an `options:` template that can be used only within `dsl:`. How do you do this? Use template scopes and define `options` within `dsl`, like following:
+You have defined a `dsl:` and you want to define an `options:` template that can be used only within `dsl:`. How do you do this? Use `block:` scopes and [declaredInScope](https://nim-lang.org/docs/system.html#declaredInScope%2Cuntyped), like following:
 
 ```nim
 template dsl*(body: untyped) =
-  template options(body: untyped) =
+  block:
+    let inDsl {. inject, used .} = true
+    # Here define the dsl code...
+
+template options(body: untyped) =
+  when not declaredInScope(inDsl):
+    {. fatal: "`options` can be used only in `dsl` block" .}
     # Here define the options code...
-  # Here define the dsl code...
 ```
 
-Note that you only need to make the englobing template public with the `*`.
+Don't try to create englobing templates! Templates are text code rewriting macros and you'll get unexpected results...
 
 ## Macros
 
