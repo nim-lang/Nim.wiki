@@ -5,6 +5,7 @@ Welcome to the Nim Programming Language wiki!
 * [[Bootstrapping|https://github.com/Araq/Nim#compiling]]
 * [[Tutorial|http://nim-lang.org/docs/tut1.html]]
 * [[Editor support]]
+* [[Curated Packages]]
 * [[Unofficial FAQ]]
 * [[Nim for C programmers]]
 * [[Nim for Python programmers]]
