@@ -78,7 +78,7 @@ Overflow checking | No | Yes, `OverflowError`, can be turned off
 
 ### Data types
 
-Feature | Java | Nim
+Feature | JVM | Nim
 ---|---|---
 Number types | Signed integers of 8, 16, 32 and 64 bits (8 and 16 bits are actually 32 bits in bytecode), floats of 32 and 64 bits | Unsigned and signed integers with bitsize in type name e.g. `int32`, `int` has platform-dependent size, `float` is always float64, compatibility types like `cint` available and use C defined types.
 Boolean type | `boolean`, one of `true` or `false`, 32 bit integer | `bool`, enum of `true` or `false`, 8 bit integer
