@@ -21,9 +21,10 @@ Welcome to the Nim Programming Language wiki!
 * [[Tips and Tricks]]
 
 ## Getting Help
+* [Nim Forum](http://forum.nim-lang.org)
+
 All of these are bridged together:
 * #nim on [[Freenode|http://freenode.net]]
-* [Nim Forum](http://forum.nim-lang.org)
 * [Nim Discord server](https://discord.gg/ezDFDw2)
 * [Nim Gitter server](https://gitter.im/nim-lang/Nim)
 
