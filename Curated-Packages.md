@@ -130,6 +130,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - nesm: https://xomachine.gitlab.io/NESM/
   * Object orientation
     - classy: https://github.com/nigredo-tori/classy
+    - protocoled: https://github.com/b3liever/protocoled
   * Toy languages
     - MiNiM: https://h3rald.com/minim
     - spry: https://github.com/gokr/spry
