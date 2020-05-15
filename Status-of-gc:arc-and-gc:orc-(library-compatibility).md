@@ -23,6 +23,8 @@ Works with ARC (as of writing)
 - https://github.com/vindaar/shell
 - https://github.com/gokr/spryvm (compiled with ARC by default)
 - https://github.com/ftsf/nico (tested the platformer example)
+- https://github.com/nitely/nim-regex - [[ARC] ICE with static objects](https://github.com/nim-lang/Nim/issues/14236)
+- https://github.com/trustable-code/NiGui - [[ARC] Incorrect sinking of an argument?](https://github.com/nim-lang/Nim/issues/14233)
 ***
 
 Works with ORC (as of writing)
@@ -38,8 +40,6 @@ Won't work in arc without changes in the libraries:
 ***
 
 A bug or not yet sure:
-- https://github.com/trustable-code/NiGui - [[ARC] Incorrect sinking of an argument?](https://github.com/nim-lang/Nim/issues/14233)
-- https://github.com/nitely/nim-regex - [[ARC] ICE with static objects](https://github.com/nim-lang/Nim/issues/14236)
 - [ARC: deepCopy in new runtime feature missing, do we have alternatives?](https://github.com/nim-lang/Nim/issues/13997):
   - https://github.com/PMunch/nim-persistent-vector: because of `deepCopy` [here](https://github.com/PMunch/nim-persistent-vector/blob/master/persvector.nim#L56)
   - https://github.com/mratsim/Arraymancer: known, [issue here](https://github.com/mratsim/Arraymancer/issues/423)
