@@ -49,3 +49,4 @@ A bug or not yet sure:
 - https://github.com/PMunch/nimlsp - doesn't work as it depends on `nimsuggest`
 - https://github.com/cheatfate/nimcrypto - [ARC codegen bug with inline iterators](https://github.com/nim-lang/Nim/issues/14219)
 - https://github.com/oprypin/nim-random - [ARC codegen bug with inline iterators](https://github.com/nim-lang/Nim/issues/14219)
+- https://github.com/zedeus/nitter - [[ARC] Undeclared variable in C with inline pragma and iterators](https://github.com/nim-lang/Nim/issues/14251) - works if you workaround this bug (by removing inline pragma from some nim-regex functions) and add a few ``{.nosinks.}`` annotations.
