@@ -2,6 +2,7 @@ Works (and tested) with ARC
 - https://github.com/zevv/npeg
 - https://github.com/yglukhov/variant
 - https://github.com/yglukhov/nimpy
+- https://github.com/gokr/spryvm (compiled with ARC by default)
 ***
 
 Works (and tested) with ORC
@@ -23,7 +24,6 @@ Works with ARC (as of writing)
 - https://github.com/jangko/nimpdf
 - https://github.com/vindaar/seqmath
 - https://github.com/vindaar/shell
-- https://github.com/gokr/spryvm (compiled with ARC by default)
 - https://github.com/ftsf/nico (tested the platformer example)
 - https://github.com/nitely/nim-regex - ~~[[ARC] ICE with static objects](https://github.com/nim-lang/Nim/issues/14236)~~
 - https://github.com/trustable-code/NiGui - ~~[[ARC] Incorrect sinking of an argument?](https://github.com/nim-lang/Nim/issues/14233)~~
