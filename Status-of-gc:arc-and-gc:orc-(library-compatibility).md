@@ -10,6 +10,7 @@ Works (and tested) with ORC
 ***
 
 Works with ARC (as of writing)
+- https://github.com/johnnovak/illwill
 - https://github.com/jangko/msgpack4nim
 - https://github.com/StefanSalewski/gintro
 - https://github.com/treeform/typography
