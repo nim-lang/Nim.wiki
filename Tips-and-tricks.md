@@ -8,7 +8,7 @@ A mix of bits of code, cookbook recipes, deep knowledge, tips and tricks about N
 
 #### Check syntax
 
-Use `nim check myfile.nim` to check your program for errors, without code generation. This makes the process quicker.
+Use `nim check myfile.nim` to check your program for errors, without code generation. This makes the process quicker. Also, `nim check` displays more error messages than `nim c` and it can help finding the cause of an error.
 
 ### Using reserved words as identifiers
 
@@ -126,6 +126,21 @@ See also `Error: template instantiation too nested`
 #### Error: type mismatch: got &lt;X&gt; but expression is of type: X
 
 This can happen when a type is defined twice, probably because of a file ``include``. This can occur too when you create duplicated types in macro code.
+
+#### Error: ambiguous call; both procName...
+
+You have forward declared `procName` to define recursive macro procs but the compiler complains that it found two declarations of `procName`. Additionally, there's a hint that `procName` is declared but not used!
+
+This happens because the forward declaration does not [use the same parameter names](https://github.com/nim-lang/Nim/issues/12175) as in the proc definition .
+
+```nim
+# Forward declaration of procName that will cause a compile error.
+# Use argument `stmt` instead of `arg` to have it compile.
+proc procName(arg: NimNode): NimNode
+
+proc procName(stmt: NimNode): NimNode =
+  ...
+```
 
 ## Tests
 
