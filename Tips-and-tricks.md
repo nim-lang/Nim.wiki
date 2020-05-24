@@ -340,6 +340,47 @@ let l = "hi" <> (2 <> hNil)
 printAll(l)
 ```
 
+## External libraries
+
+### Managing external libraries memory allocations
+
+Some external libraries provide an API to give access to data structures that they allocated on their own. They also provide a reference counting process in order for the client code to manage when the library can release the memory or resources used by these data structures. The use of [destructors](https://nim-lang.org/docs/destructors.html) and compiling with ``--gc:arc`` or ``--gc:orc`` can ease bridging to these API. In the following sample, ``apiX()`` are calls to the external library API.
+
+```nim
+type
+  MyObject = object
+    ## The Nim proxy object that is used in Nim code
+    apiObject: pointer
+      ## The pointer to the library object
+
+proc initMyObject: MyObject =
+  ## Get a new library object.
+  result = MyObject(apiObject: apiGetObject(...))
+  # We increment the reference counter for this object
+  apiIncRefCounter(apiObject)
+
+proc `=destroy`(o: var MyObject) =
+  ## When a ``MyObject`` is destroyed in Nim code, we need to decrement
+  ## the API reference counter of that object.
+  if not isNil(o.apiObject):
+    apiDecRefCounter(o.apiObject)
+    o.apiObject = nil
+
+proc `=`(a: var MyObject; b: MyObject) =
+  # Do nothing for self-assignments:
+  if a.apiObject == b.apiObject:
+    return
+
+  # Destroy what is allocated in a
+  `=destroy`(a)
+
+  # Copy new content to a and increment reference counter
+  if not isNil(b.apiObject):
+    a.apiObject = b.apiObject
+    apiIncRefCounter(a.apiObject)
+```
+
+Don't forget to compile with ``--gc:arc`` or ``--gc:orc`` to enable destructors.
 
 ## Language details
 
