@@ -348,12 +348,12 @@ Some external libraries provide an API to give access to data structures that th
 
 ```nim
 type
-  MyObject = object
+  MyObject* = object
     ## The Nim proxy object that is used in Nim code
     apiObject: pointer
       ## The pointer to the library object
 
-proc initMyObject: MyObject =
+proc initMyObject*: MyObject =
   ## Get a new library object.
   result = MyObject(apiObject: apiGetObject(...))
   # We increment the reference counter for this object
@@ -380,7 +380,7 @@ proc `=`(a: var MyObject; b: MyObject) =
     apiIncRefCounter(a.apiObject)
 ```
 
-Don't forget to compile with ``--gc:arc`` or ``--gc:orc`` to enable destructors.
+Don't forget to compile with ``--gc:arc`` or ``--gc:orc`` to enable destructors. Notice how ``MyObject`` has public visibility while its ``apiObject`` field is kept private.
 
 ## Language details
 
