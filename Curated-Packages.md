@@ -326,6 +326,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - random_font_color: https://github.com/juancarlospaco/nim-random-font-color
     * Parsing
       - nimquery: https://github.com/GULPF/nimquery
+      - [Q](https://github.com/OpenSystemsLab/q.nim)
     * Generator
       - Gen: https://github.com/Adeohluwa/gen
     * Generating
@@ -336,8 +337,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     * Websockets
       - websocket: https://github.com/niv/websocket.nim
       - ws: https://github.com/treeform/ws
-  * Standalone Web Server
-    - nimwc: https://nimwc.org/
   * Templating
     - emerald: https://flyx.github.io/emerald/
     - moustachu: https://github.com/fenekku/moustachu
@@ -346,6 +345,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Frameworks
     - jester: https://github.com/dom96/jester
     - prologue: https://github.com/planety/prologue
+    - [NimWC](https://nimwc.org/login) https://github.com/ThomasTJdev/nim_websitecreator
 
 ### Internet
   * URI, URL
