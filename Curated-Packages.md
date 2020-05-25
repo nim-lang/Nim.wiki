@@ -484,15 +484,15 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - eth: https://github.com/status-im/nim-eth
     - nimbus: https://github.com/status-im/nimbus
   * Geo / GIS
-   - [OpenStreetMap](https://github.com/juancarlospaco/nim-openstreetmap#nim-openstreetmap)
-   - [OpenStreetMap Nominatim](https://github.com/juancarlospaco/nim-nominatim#nim-nominatim)
-   - [OpenStreetMap Overpass](https://github.com/juancarlospaco/nim-overpass#nim-overpass)
-   - [Open Source Routing Machine for OpenStreetMap](https://github.com/juancarlospaco/nim-osrm#nim-osrm)
-   - [OpenWeatherMap](https://github.com/juancarlospaco/nim-openweathermap#nim-openweathermap)
-   - [OpenElevation](https://github.com/juancarlospaco/nim-open-elevation#nim-open-elevation)
-   - [GeoRef Argentina](https://github.com/juancarlospaco/nim-georefar#nim-georefar)
-   - [USIG Argentina](https://github.com/juancarlospaco/nim-usigar#nim-usigar)
-   - [OpenStreetCams](https://github.com/juancarlospaco/nim-openstreetcam#nim-openstreetcam) (WIP)
+    - [OpenStreetMap](https://github.com/juancarlospaco/nim-openstreetmap#nim-openstreetmap)
+    - [OpenStreetMap Nominatim](https://github.com/juancarlospaco/nim-nominatim#nim-nominatim)
+    - [OpenStreetMap Overpass](https://github.com/juancarlospaco/nim-overpass#nim-overpass)
+    - [Open Source Routing Machine for OpenStreetMap](https://github.com/juancarlospaco/nim-osrm#nim-osrm)
+    - [OpenWeatherMap](https://github.com/juancarlospaco/nim-openweathermap#nim-openweathermap)
+    - [OpenElevation](https://github.com/juancarlospaco/nim-open-elevation#nim-open-elevation)
+    - [GeoRef Argentina](https://github.com/juancarlospaco/nim-georefar#nim-georefar)
+    - [USIG Argentina](https://github.com/juancarlospaco/nim-usigar#nim-usigar)
+    - [OpenStreetCams](https://github.com/juancarlospaco/nim-openstreetcam#nim-openstreetcam) (WIP)
   * Office applications
   * Natural language processing
   * Security
