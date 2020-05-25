@@ -202,6 +202,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - p4ztag_to_json: https://github.com/kaushalmodi/p4ztag_to_json
     - semver: https://github.com/euantorano/semver.nim
     - spdx_licenses: https://github.com/euantorano/spdx_licenses.nim
+    - [parseLicense](https://github.com/juancarlospaco/parselicense#parselicense) Parse SPDX Licenses from string to Enum at compile-time
   * Input validation
     - validateip: https://github.com/Akito13/nim-validateip
   * Code analysis
