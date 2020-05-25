@@ -2,9 +2,11 @@
 
 A common problem with Nim is finding packages as the search feature in Nimble is limited and package authors don't always make their package descriptors easily searchable. Here is a classified list of packages. The taxonomy can be improved: you can use it to find packages in some categories, but also to find categories without packages. This list favours *pure* Nim packages. Bindings and wrappers for external libraries or services could be added in another page eventually. Another limitation is that is does not specify with which version of Nim these packages can be used. This list has been curated to include *quality* packages well written and with supporting documentation.
 
-### Standard Nim libraries
+### Standard libraries
   * The standard Nim libraries already include many optimized algorithms: https://nim-lang.org/docs/lib.html
 
+### Nim distribution
+  * [Fusion are modules that will create a "Nim distribution"](https://github.com/nim-lang/fusion) in the future (WIP).
 
 ### Algorithms & data structures
   * Cryptography
@@ -485,6 +487,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Office applications
   * Natural language processing
   * Security
+    - [Fully Automated Nim Packages Security Audit](https://github.com/juancarlospaco/nim_packages_security_audit#fully-automated-nim-packages-security-audit "Security Audit on all Nim packages")
   * Platform specific
     * Linux & *nix
     * Windows
