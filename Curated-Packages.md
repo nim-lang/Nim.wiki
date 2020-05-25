@@ -280,6 +280,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * ORM
     - norm: https://github.com/moigagoo/norm
     - allographer: https://github.com/itsumura-h/nim-allographer
+    - [Gatabase](https://github.com/juancarlospaco/nim-gatabase#gatabase)
   * NoSQL
     - litestore: https://h3rald.com/litestore
     - nimongo: https://github.com/SSPkrolik/nimongo
