@@ -304,6 +304,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - nimSvg: https://github.com/bluenote10/NimSvg
       - nimPNG: https://github.com/jangko/nimPNG
       - pnm: https://github.com/jiro4989/pnm
+      - [X-Pixmap, NetPBM (PGM, PBM)](https://github.com/juancarlospaco/xpm#x-pixmap--netpbm) 
     * Filters and effects
       - imageman: https://github.com/SolitudeSF/imageman
       - perlin: https://github.com/Nycto/PerlinNim
