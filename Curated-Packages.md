@@ -213,7 +213,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - nimr: https://github.com/Jeff-Ciesielski/nimr
     - nimcr: https://github.com/PMunch/nimcr
   * Benchmarking
-    - criterion: https://github.com/LemonBoy/criterion.nim
+    - criterion: https://github.com/disruptek/criterion
     - nimbench: https://github.com/ivankoster/nimbench
     - stopwatch: https://gitlab.com/define-private-public/stopwatch
     - timeit: https://github.com/xflywind/timeit
