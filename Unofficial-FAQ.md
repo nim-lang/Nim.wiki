@@ -63,11 +63,10 @@ Usually this comes from Nim's ability to dereference null pointers and it's deal
 - Compiler flags:
   - you can pass flags like `-fsanitize`, or `-fsanitize=null` for nil checks, which provide minimal overhead.
   - In the near future, `-nilChecks:On|Off` will be available for explicit nil checking and instead of Segmentation Faults, when a null pointer is dereferenced, it will be a NilError Exception
-  - Also in the near future, `-d:safety` will be available to use along with `-d:release` for performance _and_ safety (see: [#2809](https://github.com/Araq/Nim/issues/2809))
 - `-d:release` config
-  - by default, `-d:release` turns safety checks off, but if you configure `config/nim.cfg`, you can allow the checks you want enabled when invoking `-d:release`
+  - `-d:release` has safety checks enabled by default, but if you want to disable some checks you can edit `config/nim.cfg` or disable all of them with ``-d:danger`` (specifying ``-d:release`` in this case is optional)
 - Thread Safety
-  - shared memory via lockable heaps is a feature Nim seems will implement soon.
+  - ``--gc:arc|orc`` both have a shared heap and they'll become the preferred memory management choice in the future.
 
 You should also keep in mind these 5 points:
   1. It's not a problem in practice in the real world, where people have access to a very good debug mode that catches all sorts of things at compile-time and at run-time.
