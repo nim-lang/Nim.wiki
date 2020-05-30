@@ -23,6 +23,26 @@ There are 3 most common ways to install Nim:
 
 For building a nimble application with an executable named `hello_world`.  The built executable will be available in the `release` artifact.  See https://github.com/hiteshjasani/nim-hello-world[nim-hello-world] for an example project.
 
+### Github Actions using jiro4989/setup-nim-action
+
+[source,yaml]
+----
+name: BuildAndTest
+
+on: [push]
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - uses: jiro4989/setup-nim-action@v1
+        with:
+          nim-version: '1.2.0'
+      - run: nimble build -y
+      - run: nimble test -y
+----
+
 ### Github Actions using a container
 
 [source,yaml]
