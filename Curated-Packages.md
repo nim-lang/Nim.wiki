@@ -8,6 +8,10 @@ A common problem with Nim is finding packages as the search feature in Nimble is
 ### Nim distribution
   * [Fusion are modules that will create a "Nim distribution"](https://github.com/nim-lang/fusion) in the future (WIP).
 
+#### Packages Security 
+  * [Fully Automated Nim Packages Security Audit](https://github.com/juancarlospaco/nim_packages_security_audit#fully-automated-nim-packages-security-audit "Security Audit on all Nim packages")
+    Not a package, but a Bot, [PTrace based](https://en.wikipedia.org/wiki/Ptrace), everyday generates new audit logs for all Nim packages.
+
 ### Algorithms & data structures
   * Cryptography
     - nimcrypto: https://github.com/cheatfate/nimcrypto
@@ -500,7 +504,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Office applications
   * Natural language processing
   * Security
-    - [Fully Automated Nim Packages Security Audit](https://github.com/juancarlospaco/nim_packages_security_audit#fully-automated-nim-packages-security-audit "Security Audit on all Nim packages")
   * Platform specific
     * Linux & *nix
     * Windows
