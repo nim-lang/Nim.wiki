@@ -14,7 +14,7 @@
 | [Syntax Python para Nim](#Python-Syntax-for-Nim) | [Publicar a PYPI](#Publish-to-PYPI)              | [Compilacion Silenciosa](#Silent-Compilation) | [Ayuda de Compilador](#Compiler-Help)      |
 | [Modos de Compilacion](#Build-Modes)               | [Abstract Base Classes](#ABC)                           | [Decoradores](#Decorators)        |                      |
 | [Templates](#Templates) | [Nim corriendo Interpretado](https://nim-lang.org/docs/nims.html) | [Nim en el browser](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | [Equivalencias de Libreria Standard](#Standard-Library-Equivalents) |
-| [Instalar Paquetes Nim desde PIP](https://github.com/juancarlospaco/nimble_install#use) | [Cheatsheet PDF](https://www.overleaf.com/read/svnxffsjvscy) | | |
+| [Instalar Paquetes Nim desde PIP](https://github.com/juancarlospaco/nimble_install#use) | [Instalar Nim desde PIP](https://github.com/juancarlospaco/choosenim_install#use) | [Cheatsheet PDF](https://www.overleaf.com/read/svnxffsjvscy) | |
 | [Arduino, MicroPython, CircuitPython](#MicroPython) | [LiveCoding, FoxDot, SuperCollider](#SuperCollider) | [Como compartir variables entre funciones?](#How-to-share-variables-between-functions) | [Async](#Async) |
 
 * [English Version](https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers#table-of-contents)
