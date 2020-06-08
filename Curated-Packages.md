@@ -147,6 +147,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - ad: https://github.com/subsetpark/ad
     - awk: https://github.com/greencardamom/awk
     - brainfuck: https://github.com/def-/nim-brainfuck
+  * Compiler
+    - nlvm: https://github.com/arnetheduck/nlvm
   * Miscellaneous
     - pykot: https://github.com/jabbalaci/nimpykot
     - pylib: https://github.com/Yardanico/nimpylib
