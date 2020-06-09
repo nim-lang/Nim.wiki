@@ -1,4 +1,4 @@
-Nim is growing fast in the lead up to v1.0. This page lists the companies, organisations and individuals that are already using it or actively engaged with Nim projects. Are you using Nim at your company or for your project? Please add yourself in alphabetical order to the list under the corresponding industry!
+Nim is growing fast. This page lists the companies, organisations and individuals that are already using it or actively engaged with Nim projects. Are you using Nim at your company or for your project? Please add yourself in alphabetical order to the list under the corresponding industry!
 
 Feel free to add your industry if it's missing as well.
 
@@ -11,6 +11,10 @@ Feel free to add your industry if it's missing as well.
 [Everledger](https://www.everledger.io/) - Supply-chain and asset provenance company, London & Australia
 
 [Status.im](https://status.im/) ([Reference](https://status.im/open-positions.html?gh_jid=952000))
+
+### Finance
+
+[Sesco](https://sescollc.com/) - Proprietary energy trading
 
 ### Cloud
 
