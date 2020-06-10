@@ -211,6 +211,9 @@ Nim has some similarities with Svelte for Frontend, but at the time of writing S
 You can think of Nim like a Svelte but with TypeScript like static typing and a whole Backend ecosystem.
 Svelte can not do Backend (is not designed to).
 
+- Svelte inspired Nim Frontend https://mildred.github.io/nclearseam
+
+
 ## Parcel
 
 Theres a Nim module for ParcelJS support: 
