@@ -160,7 +160,7 @@ let functionName = () {.inline.} => 42
 let another_name = () {.inline.} => 42
 ```
 
-You can use a function names *and* Pragmas on your Arrow Functions:
+You can use function names *and* Pragmas on your Arrow Functions:
 ```nim
 function_name(argument0, argument1: int) {.noSideEffect.} => argument0 + argument1
 let variab = (argument0, argument1: int) {.noSideEffect.} => argument0 + argument1
