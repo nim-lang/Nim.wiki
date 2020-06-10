@@ -148,20 +148,22 @@ If you do not need to pass any argument, just do not pass anything.
 let purr = () => echo "Purr Purr" # No arguments
 ```
 
-You can use a function name and/or Pragmas:
-```nim
-function_name(argument0, argument1: int) {.noSideEffect.} => argument0 + argument1
-let variab = (argument0, argument1: int) {.noSideEffect.} => argument0 + argument1
-```
-
+You can use function names with your Arrow Functions:
 ```nim
 functionName(argument0, argument1: int) => argument0 + argument1
 another_name(argument0, argument1: int) => argument0 + argument1
 ```
 
+You can use Pragmas on your Arrow Functions:
 ```nim
 let functionName = () {.inline.} => 42
 let another_name = () {.inline.} => 42
+```
+
+You can use a function names *and* Pragmas on your Arrow Functions:
+```nim
+function_name(argument0, argument1: int) {.noSideEffect.} => argument0 + argument1
+let variab = (argument0, argument1: int) {.noSideEffect.} => argument0 + argument1
 ```
 
 - Using Arrow Functions requires `import sugar`, on Nim syntax sugar is on the `sugar` module.
