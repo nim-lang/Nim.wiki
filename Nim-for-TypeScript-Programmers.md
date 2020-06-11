@@ -270,8 +270,9 @@ https://github.com/andreaferretti/react.nim#reactnim
 
 ## WebAssembly
 
-You can compile your Nim code to WebAssembly using 
-[Clang WASM target](https://clang.llvm.org) OR 
+You can compile your Nim code to WebAssembly using:
+
+- [Clang WASM target](https://clang.llvm.org) OR 
 [Emscripten](https://emscripten.org) OR 
 [NLVM](https://github.com/arnetheduck/nlvm#introduction).
 
