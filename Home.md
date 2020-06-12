@@ -1,38 +1,71 @@
-Welcome to the Nim Programming Language wiki!
+```nim
+echo "Welcome to the Nim programming language wiki!."
+```
 
 ## Getting Started
 
-* [[Bootstrapping|https://github.com/Araq/Nim#compiling]]
-* [[Tutorial|http://nim-lang.org/docs/tut1.html]]
-* [[Editor support]]
-* [[Curated Packages]]
-* [[Unofficial FAQ]]
-* [[Nim for C programmers]]
-* [[Nim for Python programmers]]
-* [Nim for TypeScript programmers](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents)
-* [[Nim for D programmers|https://github.com/timotheecour/D_vs_nim]]
-* [[Nim for Java programmers]]
+|   |   |   |   |
+| :------------: | :------------: | :------------: | :------------: |
+| [Bootstrapping](https://github.com/Araq/Nim#compiling) | [[Curated Packages]] | [[Editor support]] | [FAQ](https://github.com/nim-lang/Nim/wiki/Unofficial-FAQ)  |   
+| [Tutorial 1](http://nim-lang.org/docs/tut1.html) | [Tutorial 2](http://nim-lang.org/docs/tut2.html) | [Tutorial 3](http://nim-lang.org/docs/tut3.html) | [User Manual](https://nim-lang.org/docs/manual.html) | 
 
-## More information
 
+## Learn
+
+| | | |
+| :------------: | :------------: | :------------: |
+| [[Nim for Python programmers]] | [Nim for TypeScript programmers](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | [[Nim for C programmers]] |
+| [[Nim for Java programmers]]  | [Nim for D programmers](https://github.com/timotheecour/D_vs_nim)  |   |
+
+
+## Get Help
+
+#### Bridged Chats
+
+- [Discord](https://discord.gg/ezDFDw2) 
+- [Gitter](https://gitter.im/nim-lang/Nim)
+- [Matrix](https://matrix.to/#/#freenode_#nim:matrix.org)
+- [IRC](irc://freenode.net/nim) 
+
+> Official Bridged Chats are the most active.
+
+#### Not Bridged Chats
+
+- [Telegram](https://t.me/nim_lang)
+
+#### Local Community Chats
+
+- [Spanish, Americas :argentina:](https://t.me/NimArgentina)
+- [Spanish, Americas :paraguay:](https://t.me/NimParaguay)
+- [Portuguese, Americas :brazil:](https://t.me/nimbrasil)
+- [Italian, Europe :it:](https://t.me/nimitalia)
+- [Chinese, Asia :cn:](https://nim-cn.com)
+- [Indonesia, Asia :indonesia:](https://t.me/nimindonesia)
+
+> Most likely an incomplete list.
+
+
+## Social & Web
+
+| | | | |
+| :------------: | :------------: | :------------: | :------------: |
+| [Forum](https://forum.nim-lang.org) | [Twitter](https://twitter.com/nim_lang) | [Reddit](https://reddit.com/r/nim) | [Compiler Explorer](https://nim.godbolt.org) |
+| [StackOverflow](https://stackoverflow.com/questions/tagged/nim-lang) | [IRC Logs](https://irclogs.nim-lang.org) | [DevTo](https://dev.to/t/nim) | [GetTogether](https://gettogether.community/?name=nim) |
+| [Exercism](https://exercism.io/my/tracks/nim) | [Code Golf](https://code-golf.io/scores/all-holes/nim) | [Code Wars](https://www.codewars.com/?language=nim) | [Youtube](https://www.youtube.com/watch?v=zSXbifhuZSo&list=PLXIivpcMlfwAevvA4IvLIiYOujqSuyyKY) |
+| [RosettaCode](http://rosettacode.org/wiki/Category:Nim) | [RosettaGit](https://rosettagit.org/languages/nim) | [DevDocs](https://devdocs.io/nim) | [Learn Nim in 5 Minutes](https://learnxinyminutes.com/docs/nim) |
+
+
+## Featured Pages
+
+* [[Tips and Tricks]]
 * [[Feature Requests|Feature-suggestions]]
 * [[Community Projects]]
 * [[Coding Guidelines|Style Guide for Nim Code]]
-* [[Tips and Tricks]]
 
-## Getting Help
-* [Nim Forum](http://forum.nim-lang.org)
 
-All of these are bridged together (logs - https://irclogs.nim-lang.org/):
-* #nim on [[Freenode|http://freenode.net]]
-* [Nim Discord server](https://discord.gg/ezDFDw2)
-* [Nim Gitter server](https://gitter.im/nim-lang/Nim)
+## Disclaimer
 
-Not bridged:
-* [Nim Telegram group](https://t.me/nim_lang)
+- **Everything on the Wiki is Unofficial.** All documentation on this wiki is unofficial.
 
-## Special Events
 
-* [[GSoC 2016 Ideas]]
-* [[GSoC 2015 Ideas]]
-* [[GSoC 2014 Ideas]]
+[ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#getting-started "Go to top")
