@@ -47,13 +47,20 @@ echo "Welcome to the Nim programming language wiki!."
 
 ## Social & Web
 
+#### Official
+
 | | | | |
 | :------------: | :------------: | :------------: | :------------: |
-| [Forum](https://forum.nim-lang.org) | [Twitter](https://twitter.com/nim_lang) | [Reddit](https://reddit.com/r/nim) | [Compiler Explorer](https://nim.godbolt.org) |
-| [StackOverflow](https://stackoverflow.com/questions/tagged/nim-lang) | [IRC Logs](https://irclogs.nim-lang.org) | [DevTo](https://dev.to/t/nim) | [GetTogether](https://gettogether.community/?name=nim) |
-| [Exercism](https://exercism.io/my/tracks/nim) | [Code Golf](https://code-golf.io/scores/all-holes/nim) | [Code Wars](https://www.codewars.com/?language=nim) | [Youtube](https://www.youtube.com/watch?v=zSXbifhuZSo&list=PLXIivpcMlfwAevvA4IvLIiYOujqSuyyKY) |
-| [RosettaCode](http://rosettacode.org/wiki/Category:Nim) | [RosettaGit](https://rosettagit.org/languages/nim) | [DevDocs](https://devdocs.io/nim) | [Learn Nim in 5 Minutes](https://learnxinyminutes.com/docs/nim) |
-| [AtCoder](https://atcoder.jp "Nim Competitive Programming") | [SPOJ](https://www.spoj.com "Nim Competitive Programming") | | |
+| [**Forum**](https://forum.nim-lang.org) | [Twitter](https://twitter.com/nim_lang) | [IRC Logs](https://irclogs.nim-lang.org) | [Playground](https://play.nim-lang.org) |
+
+#### Miscelaneous
+
+| | | | |
+| :------------: | :------------: | :------------: | :------------: |
+| [Youtube](https://www.youtube.com/watch?v=zSXbifhuZSo&list=PLXIivpcMlfwAevvA4IvLIiYOujqSuyyKY) | [StackOverflow](https://stackoverflow.com/questions/tagged/nim-lang) | [Reddit](https://reddit.com/r/nim) | [Compiler Explorer](https://nim.godbolt.org) | [Compiler Explorer](https://nim.godbolt.org)
+| [Exercism](https://exercism.io/my/tracks/nim) | [Learn Nim in 5 Minutes](https://learnxinyminutes.com/docs/nim) | [DevTo](https://dev.to/t/nim) | [GetTogether](https://gettogether.community/?name=nim) |
+| [SPOJ](https://www.spoj.com "Nim Competitive Programming") | [Code Golf](https://code-golf.io/scores/all-holes/nim) | [Code Wars](https://www.codewars.com/?language=nim) | [AtCoder](https://atcoder.jp "Nim Competitive Programming") |
+| [RosettaCode](http://rosettacode.org/wiki/Category:Nim) | [RosettaGit](https://rosettagit.org/languages/nim) | [DevDocs](https://devdocs.io/nim) | [Docker Hub](https://hub.docker.com/r/nimlang/nim) |
 
 
 ## Featured Pages
