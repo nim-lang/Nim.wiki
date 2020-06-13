@@ -53,6 +53,7 @@ echo "Welcome to the Nim programming language wiki!."
 | [StackOverflow](https://stackoverflow.com/questions/tagged/nim-lang) | [IRC Logs](https://irclogs.nim-lang.org) | [DevTo](https://dev.to/t/nim) | [GetTogether](https://gettogether.community/?name=nim) |
 | [Exercism](https://exercism.io/my/tracks/nim) | [Code Golf](https://code-golf.io/scores/all-holes/nim) | [Code Wars](https://www.codewars.com/?language=nim) | [Youtube](https://www.youtube.com/watch?v=zSXbifhuZSo&list=PLXIivpcMlfwAevvA4IvLIiYOujqSuyyKY) |
 | [RosettaCode](http://rosettacode.org/wiki/Category:Nim) | [RosettaGit](https://rosettagit.org/languages/nim) | [DevDocs](https://devdocs.io/nim) | [Learn Nim in 5 Minutes](https://learnxinyminutes.com/docs/nim) |
+| [AtCoder](https://atcoder.jp "Nim Competitive Programming") | [SPOJ](https://www.spoj.com "Nim Competitive Programming") | | |
 
 
 ## Featured Pages
