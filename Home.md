@@ -36,6 +36,7 @@ echo "Welcome to the Nim programming language wiki!."
 #### Local Community Chats
 
 - [Spanish, Americas :argentina:](https://t.me/NimArgentina)
+- [Spanish, Americas :argentina:](https://discord.gg/rNFg9pS)
 - [Spanish, Americas :paraguay:](https://t.me/NimParaguay)
 - [Portuguese, Americas :brazil:](https://t.me/nimbrasil)
 - [Italian, Europe :it:](https://t.me/nimitalia)
