@@ -35,13 +35,13 @@ echo "Welcome to the Nim programming language wiki!."
 
 #### Local Community Chats
 
-- [Spanish, Americas :argentina:](https://t.me/NimArgentina)
-- [Spanish, Americas :argentina:](https://discord.gg/rNFg9pS)
-- [Spanish, Americas :paraguay:](https://t.me/NimParaguay)
-- [Portuguese, Americas :brazil:](https://t.me/nimbrasil)
-- [Italian, Europe :it:](https://t.me/nimitalia)
+- [Spanish, Americas :argentina:](https://t.me/NimArgentina "Telegram")
+- [Spanish, Americas :argentina:](https://discord.gg/rNFg9pS "Discord")
+- [Spanish, Americas :paraguay:](https://t.me/NimParaguay "Telegram")
+- [Portuguese, Americas :brazil:](https://t.me/nimbrasil "Telegram")
+- [Italian, Europe :it:](https://t.me/nimitalia "Telegram")
 - [Chinese, Asia :cn:](https://nim-cn.com)
-- [Indonesia, Asia :indonesia:](https://t.me/nimindonesia)
+- [Indonesia, Asia :indonesia:](https://t.me/nimindonesia "Telegram")
 
 > Most likely an incomplete list.
 
