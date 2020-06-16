@@ -12,9 +12,9 @@
 | [Diccionarios](#Dictionaries)             | [CamelCase](#CamelCase)                                 | [DocStrings](#DocStrings)        | [Importar archivos Nim en Python](#Import-Nim-files-on-Python) |
 | [Operador Ternario](#Ternary-operators)   | [Unittests](#Unittests)                                 | [def Vs proc / func](#def-vs-procfunc)    | [Auto-Ejecucion de Modulo Principal](#Self-Execution-of-Main-Module) |
 | [Syntax Python para Nim](#Python-Syntax-for-Nim) | [Publicar a PYPI](#Publish-to-PYPI)              | [Compilacion Silenciosa](#Silent-Compilation) | [Ayuda de Compilador](#Compiler-Help)      |
-| [Modos de Compilacion](#Build-Modes)               | [Abstract Base Classes](#ABC)                           | [Decoradores](#Decorators)        |                      |
+| [Modos de Compilacion](#Build-Modes)               | [Abstract Base Classes](#ABC)                           | [Decoradores](#Decorators)        | [WebAssembly](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#WebAssembly) |
 | [Templates](#Templates) | [Nim corriendo Interpretado](https://nim-lang.org/docs/nims.html) | [Nim en el browser](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | [Equivalencias de Libreria Standard](#Standard-Library-Equivalents) |
-| [Instalar Paquetes Nim desde PIP](https://github.com/juancarlospaco/nimble_install#use) | [Instalar Nim desde PIP](https://github.com/juancarlospaco/choosenim_install#use) | [Cheatsheet PDF](https://www.overleaf.com/read/svnxffsjvscy) | |
+| [Instalar Paquetes Nim desde PIP](https://github.com/juancarlospaco/nimble_install#use) | [Instalar Nim desde PIP](https://github.com/juancarlospaco/choosenim_install#use) | [Cheatsheet PDF](https://www.overleaf.com/read/svnxffsjvscy) | [Arrow Functions](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#Arrow-Functions) |
 | [Arduino, MicroPython, CircuitPython](#MicroPython) | [LiveCoding, FoxDot, SuperCollider](#SuperCollider) | [Como compartir variables entre funciones?](#How-to-share-variables-between-functions) | [Async](#Async) |
 
 * [English Version](https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers#table-of-contents)
