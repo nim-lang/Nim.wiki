@@ -303,6 +303,21 @@ assert variable[0..<2] == @[1, 2]
 assert variable[0..3] == @[1, 2, 3, 4]
 ```
 
+#### Reverse Index Slices
+
+En Nim los indices reversos usan `^` con el numero, por ejemplo `^1`,
+los indices reversos tiene un Tipo especifico `BackwardsIndex`,
+y tambien pueden ser "preparados" en tiempo de compilacion como un `const`:
+
+```nim
+const ultimo = ^1  # Compile-time
+assert ultimo is BackwardsIndex
+assert [1, 2, 3, 4, 5][2 .. ultimo] == @[3, 4, 5]
+assert [1, 2, 3, 4, 5][2 .. ^1] == @[3, 4, 5]
+var otro = ^3    # Run-time
+assert [1, 2, 3, 4, 5][0 .. otro] == @[1, 2, 3]
+```
+
 
 ## Static Bounds Check
 
