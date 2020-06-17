@@ -299,6 +299,21 @@ assert variable[0..<2] == @[1, 2]
 assert variable[0..3] == @[1, 2, 3, 4]
 ```
 
+#### Reverse Index Slices
+
+On Nim a reverse index or backwards index use `^` with the number, like `^1`,
+backwards index has a specific type `BackwardsIndex`,
+and also it can be "prepared" at compile-time as a `const`:
+
+```nim
+const lastOne = ^1  # Compile-time
+assert lastOne is BackwardsIndex
+assert [1, 2, 3, 4, 5][2 .. lastOne] == @[3, 4, 5]
+assert [1, 2, 3, 4, 5][2 .. ^1] == @[3, 4, 5]
+var another = ^3    # Run-time
+assert [1, 2, 3, 4, 5][0 .. another] == @[1, 2, 3]
+```
+
 
 ## Static Bounds Check
 
