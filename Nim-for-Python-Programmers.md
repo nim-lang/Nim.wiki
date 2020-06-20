@@ -262,17 +262,17 @@ As you may notice `initCat` is just a function that returns a `Cat`.
 In Python, simple integer for loops use the `range` generator function. For the 1- and 2- argument forms of this function, nim's [`..` iterator](https://nim-lang.org/docs/system.html#...i%2CT%2CT) works almost the same way:
 
 ``` Nim
-for i in 0..10:
+for i in 0 .. 10:
   echo i  # Prints 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
 
-for i in 5..10:
+for i in 5 .. 10:
   echo i  # Prints 5, 6, 7, 8, 9, 10
 ```
 
 Note that the `..` operator includes the end of the range, whereas Python's `range(a, b)` does not include `b`. If you prefer this behavior, use the [`..<` iterator](https://nim-lang.org/docs/system.html#..%3C.i%2CT%2CT) instead:
 
 ``` Nim
-for i in 0..<10:
+for i in 0 ..< 10:
   echo i  # Prints 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
 ```
 
@@ -289,14 +289,14 @@ for i in countup(1, 10, 2):
 
 ## Slices
 
-The syntax for slice ranges is different. Python `a[x:y]` is Nim `a[x..<y]`.
+The syntax for slice ranges is different. Python `a[x:y]` is Nim `a[x ..< y]`.
 
 ``` Nim
 let variable = [1, 2, 3, 4]
-assert variable[0..0] == @[1]
-assert variable[0..1] == @[1, 2]
-assert variable[0..<2] == @[1, 2]
-assert variable[0..3] == @[1, 2, 3, 4]
+assert variable[0 .. 0] == @[1]
+assert variable[0 .. 1] == @[1, 2]
+assert variable[0 ..< 2] == @[1, 2]
+assert variable[0 .. 3] == @[1, 2, 3, 4]
 ```
 
 #### Reverse Index Slices
@@ -431,7 +431,7 @@ For "With Context Manager" on Nim you have the following options:
 | Starts With | `"abc".startswith("ab")` | `"abc".startswith("ab")` |
 | Ends With | `"abc".endswith("ab")` | `"abc".endswith("ab")` |
 | Split Lines | `"1\n2\n3".splitlines()` | `"1\n2\n3".splitlines()` |
-| Slicing | `"abcd"[0:2]` | `"abcd"[0..<2]` |
+| Slicing | `"abcd"[0:2]` | `"abcd"[0 ..< 2]` |
 | Slicing 1 char | `"abcd"[2]` | `"abcd"[2]`  |
 | Reverse Slicing | `"abcd"[-1]` |  `"abcd"[^1]` |
 | Normalize | [`unicodedata.normalize("NFC", "Foo")`](https://docs.python.org/3/library/unicodedata.html#unicodedata.normalize "str().lower() is not the recommended way") | `"Foo".normalize()`
@@ -938,7 +938,7 @@ let a = try: 1 + 2 except: 42 finally: echo "Inline Try"
 
 let b = if true: 2 / 4 elif false: 4 * 2 else: 0
 
-for i in 0..9: echo i
+for i in 0 .. 9: echo i
 
 proc foo() = echo "Function"
 
