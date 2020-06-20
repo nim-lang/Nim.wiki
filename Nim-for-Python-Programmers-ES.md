@@ -137,6 +137,32 @@ import
 
 Si estas recien comenzando desde cero, podes usar los import como en Python para todo cuando estas aprendiendo, no produce error por hacerlo.
 
+
+#### Exports
+
+En Python todos los simbolos en un modulo son visibles desde otro modulo que lo importa,
+incluido simbolos "dunder" y cosas que no deberian ser mutadas desde afuera.
+
+En Nim todo es privado por defecto y no es visible desde otro modulo que lo importa,
+para hacer un simbolo Publico y visible desde afuera podes usar la Star `*`:
+
+```nim
+let variable* = 42
+const constante* = 0.0
+proc unaFuncion*() = discard
+template unTemplate*() = discard
+type Platipo* = object
+  fufflyness*: int
+```
+
+Star hace el simbolo visible desde el mundo exterior,
+hace el simbolo aparecer en la documentacion generada,
+cuando importas el modulo el simbolo estara en el namespace,
+pero los simbolos internos de detalles de implementacion sin `*` no son visibles,
+y las cosas que no deberian ser mutadas desde afuera no seran visibles,
+tiene el beneficio *visual* para humanos que es facil reconocer "la API Publica" de un modulo con solo ver el codigo.
+
+
 Para entender mejor, es recomendado leer (en Ingles):
 https://narimiran.github.io/2019/07/01/nim-import.html
 
