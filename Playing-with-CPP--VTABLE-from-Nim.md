@@ -56,6 +56,13 @@ public:
 
 ### How Nim emulate C++ VTABLE
 
+**As a side note:**
+
+> For every class that contains virtual functions, the compiler constructs a virtual table (vtable). The vtable contains an entry for each virtual function accessible by the class and stores a pointer to its definition.
+
+That means that VTABLE is only an array of pointers to functions, we can handle that easily.
+
+
 ILexer is the real interface to external lexer that we must provide from our dll. IDocument is the interface we need to communicate with Scintilla. Both of them are pure virtual functions classes. Nim not support C++ classes nor virtual functions, really? yes, no C++ equivalent class in Nim, no virtual functions in Nim. That's why this wiki is written, to overcome this kind of problem.
 
 First, we will look at how Scintilla obtain pointer to ILexer instance from our dll.
