@@ -27,6 +27,7 @@ Works with ARC (as of writing)
 - https://github.com/ftsf/nico (tested the platformer example)
 - https://github.com/nitely/nim-regex - ~~[[ARC] ICE with static objects](https://github.com/nim-lang/Nim/issues/14236)~~
 - https://github.com/trustable-code/NiGui - ~~[[ARC] Incorrect sinking of an argument?](https://github.com/nim-lang/Nim/issues/14233)~~
+- https://github.com/avahe-kellenberger/nimdow - need to replace two `cast[Pcuchar](wmName)` with `cstring(wmName)` in `windowmanager.nim`
 ***
 
 Works with ORC (as of writing)
