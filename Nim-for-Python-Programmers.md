@@ -84,8 +84,7 @@ You can assign functions to variables.
 `let`         | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 `const`       | :heavy_check_mark: | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
-If you are just starting from scratch, you can use `var` while learning, it will not produce an error for doing so, until you learn more.
-
+When learning Nim or quick prototyping it's okay to `var`, although it's much better to learn the difference between different variable declarations. 
 
 ## Imports
 
@@ -98,11 +97,11 @@ All symbols, use fully qualified      | **`import math` (recommended)** | `from 
 All symbols except 1, use unqualified | :negative_squared_cross_mark:   | `import math except sin`
 All symbols except 3, use unqualified | :negative_squared_cross_mark:   | `import math except sin, tan, PI`
 
-In Nim, ``import math`` imports all the symbols from the math module (``sin()``, ``cos()``, etc) so that they can be used unqualified. The Python equivalent is ``from math import *``.
+In Nim, ``import math`` imports all the symbols from the ``math`` module (``sin``, ``cos``, etc) so that they can be used unqualified. The Python equivalent is ``from math import *``.
 
-If you prefer not to import all the symbols, and instead to use qualified names, the Nim code is ``from math import nil``. Then you can call ``math.sin()`` etc. The Python equivalent is ``import math``.
+If you prefer to not import all the symbols, and always use qualified names instead, the Nim code is ``from math import nil``. Then you can call ``math.sin()``, ``math.cos()``, etc. The Python equivalent is ``import math``.
 
-The reasons that it is generally safe to import all names in Nim are that the compiler will not actually include any unused functions (so there's no overhead), and because Nim is statically typed it can usually distinguish between two imported functions with the same names based on the types of the arguments they are called with. And in the rare cases where the types are the same, you can still fully qualify the name to disambiguate.
+It is generally safe to import all names in Nim because the compiler will not actually compile any unused functions (so there's no overhead), and since Nim is statically typed it can usually distinguish between the two imported functions with the same names based on the types of the arguments they are called with. In the rare cases where the types are the same, you can still fully qualify the name to disambiguate.
 
 Nim can use the imports on the same line.
 From Python to Nim *as minimum as possible* example:
