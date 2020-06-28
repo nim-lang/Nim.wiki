@@ -26,11 +26,11 @@
 Feature              | :snake: Python                       | :crown: Nim
 ---------------------|--------------------------------------|-----------------------------------------
 Execution model      | Virtual Machine (Interpreter)        | Machine code via C/C++ (Compiler)
-Written using        | C                                    | Nim
+Written using        | C (CPython), Python (PyPy)                          | Nim
 License              | Python Software Foundation License   | MIT
 Version (Major)      | `3.x`                                | `1.x`
-Meta-programming     | :heavy_check_mark: metaclass, eval   | :heavy_check_mark: template, macro
-Memory Management    | Garbage collector                    | Multi-paradigm memory management strategies (garbage collectors or ARC or manual)
+Metaprogramming      | :heavy_check_mark: metaclass, eval   | :heavy_check_mark: template, macro
+Memory management    | Garbage collector                    | Multi-paradigm memory management (garbage collectors or ARC or manual)
 Typing               | Dynamic                              | Static
 Dependent types      | :negative_squared_cross_mark:        | :heavy_check_mark: Partial support
 Generics             | Duck typing                          | :heavy_check_mark:
@@ -40,36 +40,36 @@ Char types           | :negative_squared_cross_mark:        | :heavy_check_mark:
 Subrange types       | :negative_squared_cross_mark:        | :heavy_check_mark:
 Enum types           | :heavy_check_mark:                   | :heavy_check_mark:
 Bigints (arbitrary size) | :heavy_check_mark:               | :heavy_check_mark: via Nimble
-Biggest Integer Std Lib | Unknown? (Limited by free RAM)    | `18_446_744_073_709_551_615`, `uint64()` type
+Biggest built-in integer | Unknown? (Limited by free RAM)    | `18_446_744_073_709_551_615` for `uint64` type
 Arrays               | :heavy_check_mark:                   | :heavy_check_mark:
 Type inference       | Duck typing                          | :heavy_check_mark: 
 Closures             | :heavy_check_mark:                   | :heavy_check_mark:
-Operator Overloading | :heavy_check_mark:                   | :heavy_check_mark: on any type
-Custom Operators     | :negative_squared_cross_mark:        | :heavy_check_mark:
+Operator overloading | :heavy_check_mark:                   | :heavy_check_mark: on any type
+Custom operators     | :negative_squared_cross_mark:        | :heavy_check_mark:
 Object-Oriented      | :heavy_check_mark:                   | :heavy_check_mark:
 Methods              | :heavy_check_mark:                   | :heavy_check_mark:
 Exceptions           | :heavy_check_mark:                   | :heavy_check_mark:
-Anonymous Functions  | :heavy_check_mark: single-line only  | :heavy_check_mark: multi-line
-List Comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
-Dict Comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
-Set Comprehensions   | :heavy_check_mark:                   | :heavy_check_mark:
-Custom Object Comprehensions | :negative_squared_cross_mark:  | :heavy_check_mark:
+Anonymous functions  | :heavy_check_mark: single-line only  | :heavy_check_mark: multi-line
+List comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
+Dict comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
+Set comprehensions   | :heavy_check_mark:                   | :heavy_check_mark:
+Custom object comprehensions | :negative_squared_cross_mark:  | :heavy_check_mark:
 Immutability         | Limited (frozenset, tuple, etc)      | :heavy_check_mark:
-Function Arguments Immutability | Mutable                              | Immutable
-Formatted String Literals | :heavy_check_mark: F-Strings    | :heavy_check_mark: strformat
-FFI                  | :heavy_check_mark: CTypes (C only)   | :heavy_check_mark: C/C++/JS
+Function arguments immutability | Mutable                              | Immutable
+Formatted string literals | :heavy_check_mark: F-Strings    | :heavy_check_mark: strformat
+FFI                  | :heavy_check_mark: CTypes (C only)   | :heavy_check_mark: depending of the used backend - C / C++ / Objective C / JS
 Async                | :heavy_check_mark:                   | :heavy_check_mark:
 Threads              | :heavy_check_mark: (Global Interpreter Lock) | :heavy_check_mark:
-Regex                | :heavy_check_mark: Not Perl-compatible | :heavy_check_mark: Perl Compatible Regular Expressions
-Self-Documentation comments | :heavy_check_mark: plain-text multi-line strings | :heavy_check_mark: ReStructuredText/Markdown
-Package Publishing   | :heavy_check_mark: not built-in, requires `twine` | :heavy_check_mark: built-in, `nimble`
-Package Manager      | :heavy_check_mark: `pip`             | :heavy_check_mark: `nimble`
-Code AutoFormatter   | :heavy_check_mark: `black` via PIP   | :heavy_check_mark: `nimpretty` built-in
+Regex                | :heavy_check_mark: Not Perl-compatible | :heavy_check_mark: Perl Compatible Regular Expressions (using PCRE library)
+Self-documenting comments | :heavy_check_mark: plain-text multi-line strings | :heavy_check_mark: ReStructuredText/Markdown
+Package publishing   | :heavy_check_mark: not built-in, requires `twine` | :heavy_check_mark: built-in, `nimble`
+Package manager      | :heavy_check_mark: `pip`             | :heavy_check_mark: `nimble`
+Code autoformatter   | :heavy_check_mark: `black` via PIP   | :heavy_check_mark: `nimpretty` built-in
 File extensions      | .py, .pyi, .pyd, .pyo, .pyw, .pyz, .pyx | .nim, .nims
-Temporary Intermediate Representation format | .pyc | C
+Temporary intermediate representation (IR) format | .pyc (CPython VM bytecode) | C, C++, Objective C or JavaScript depending on the backend, also LLVM IR (nlvm)
 Uses #!shebang on files | :heavy_check_mark:                  | :heavy_check_mark:  `nimr`, `nimcr`
 REPL                 | :heavy_check_mark:                   | :negative_squared_cross_mark: Partial support with `inim`
-Indentation          | Tabs and Spaces                      | Spaces
+Indentation          | Tabs and spaces                      | Spaces only
 
 
 ## Variables
