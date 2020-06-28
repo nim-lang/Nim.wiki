@@ -25,7 +25,7 @@
 
 Feature              | :snake: Python                       | :crown: Nim
 ---------------------|--------------------------------------|-----------------------------------------
-Execution model      | Virtual Machine, JIT (Interpreter)   | Machine code via C/C++ (Compiler)
+Execution model      | Virtual Machine (Interpreter)        | Machine code via C/C++ (Compiler)
 Written using        | C                                    | Nim
 License              | Python Software Foundation License   | MIT
 Version (Major)      | `3.x`                                | `1.x`
@@ -40,7 +40,7 @@ Char types           | :negative_squared_cross_mark:        | :heavy_check_mark:
 Subrange types       | :negative_squared_cross_mark:        | :heavy_check_mark:
 Enum types           | :heavy_check_mark:                   | :heavy_check_mark:
 Bigints (arbitrary size) | :heavy_check_mark:               | :heavy_check_mark: via Nimble
-Biggest Integer Std Lib | Unknown?                          | `18_446_744_073_709_551_615`, `uint64()` type
+Biggest Integer Std Lib | Unknown? (Limited by free RAM)    | `18_446_744_073_709_551_615`, `uint64()` type
 Arrays               | :heavy_check_mark:                   | :heavy_check_mark:
 Type inference       | Duck typing                          | :heavy_check_mark: 
 Closures             | :heavy_check_mark:                   | :heavy_check_mark:
