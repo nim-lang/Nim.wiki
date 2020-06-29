@@ -103,8 +103,8 @@ If you prefer to not import all the symbols, and always use qualified names inst
 
 It is generally safe to import all names in Nim because the compiler will not actually compile any unused functions (so there's no overhead), and since Nim is statically typed it can usually distinguish between the two imported functions with the same names based on the types of the arguments they are called with. In the rare cases where the types are the same, you can still fully qualify the name to disambiguate.
 
-Nim can use the imports on the same line.
-From Python to Nim *as minimum as possible* example:
+Nim can have multiple imports on the same line.
+From Python to Nim with *as minimal as possible* examples:
 ```python
 import foo
 import bar
@@ -115,7 +115,7 @@ import baz
 import foo, bar, baz
 ```
 
-If your line gets too long, imports can also be an indented block:
+If your line gets too long, imports can also be indented block:
 
 ```nim
 import 
@@ -124,7 +124,7 @@ import
 
 ```
 
-If you like 1 import per line, because of Git diffs, imports can also be 1 per line:
+If you like 1 import per line, maybe because of Git diffs, you can then do one per line:
 
 ```nim
 import 
@@ -134,16 +134,15 @@ import
 
 ```
 
-If you are just starting from scratch, you can use imports like Python while learning, it will not produce an error for doing so, until you learn more.
-
+If you're just starting out with Nim you can use the Python-like import style, there wouldn't be any errors / warnings, but it would be nice if you learn to use Nim's import features as well :)
 
 #### Exports
 
-On Python all symbols on a module are visible from another module that imports it,
-including "dunder" symbols and stuff should not be mutated from the outside of it.
+In Python all symbols in the module are visible from modules that imports it,
+including "dunder" symbols and stuff which should not be mutated outside of the module.
 
-On Nim everything is private by default and is not visible from another module,
-to make symbols Public and visible from outside of its module you can use the Star `*`:
+In Nim everything is private by default and is not visible from another module,
+to make symbols public and visible from other modules you have to use the asterisk `*`:
 
 ```nim
 let variable* = 42
@@ -154,21 +153,13 @@ type Platypus* = object
   fufflyness*: int
 ```
 
-Star makes the symbol visible from the outside world,
-makes a symbol appear on the generated Documentation,
-when you import the module the symbol will be in the namespace,
-but internal implementation detail symbols without `*` will not be visible,
-and stuff that should not be mutated from the outside will not be visible,
-has the *visual* benefit for humans that is easy to see "the Public API" of a module by just looking at the code.
+Star makes the symbol visible from the outside world, it'll appear in the generated documentation. When you import the module the symbol will be automatically added to the namespace, but private (not exported) symbols without `*` will not be visible. The asterisk is like a __visual cue__ for humans to immediately understand what symbols are a part of the "the Public API" jus tby just looking at the module's source code.
 
-
-For better understanding, is recommended to read:
-https://narimiran.github.io/2019/07/01/nim-import.html
-
+For better understanding, it is recommended to read https://narimiran.github.io/2019/07/01/nim-import.html
 
 ## try: import
 
-Sometimes on Python you see this kind of constructs:
+Sometimes on Python you see these kind of constructs:
 
 ```python
 try:
@@ -185,9 +176,7 @@ except:  # ImportError
 
 ```
 
-Nim resolves all imports at compile-time, there is no `ImportError` at run-time.
-
-No need for `try: import` on Nim.
+Nim resolves all imports at compile-time, so something like `ImportError` does not exist. This means that there's no need for `try: import` on Nim.
 
 
 ## Arrays
