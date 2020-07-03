@@ -7,7 +7,7 @@
 | [Svelte](#Svelte)                   | [Parcel](#Parcel)            | [CommonJS](#CommonJS)                     | [WebGL GUI](#WebGL-GUI)                     |
 | [Electron](#Electron)               | [React](#React)              | [WebAssembly](#WebAssembly)               | [Build Modes](#Build-Modes)                 |
 | [Minification](#Minification)       | [Obfuscation](#Obfuscation)  | [Compile-Time Function Execution](#Compile-Time-Function-Execution) | [JavaScript Interoperability](#JavaScript-Interoperability) |
-| [Interoperability Template](#Interoperability-Template) | [Regular Expressions](https://nim-lang.github.io/Nim/jsre.html) | | |
+| [Interoperability Template](#Interoperability-Template) | [Regular Expressions](https://nim-lang.github.io/Nim/jsre.html) | [Pragmas for Interoperability](#useful-pragmas-for-interoperability) | |
 
 <details>
   <summary>DISCLAIMER!</summary>
@@ -427,7 +427,7 @@ func example1(foo, bar, baz: SomeNumber) = {.emit: """
 
 ```
 
-#### Useful Pragmas for Interoperability
+## Useful Pragmas for Interoperability
 
 - [`{.importjs.}` import JavaScript.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-importjs-pragma)
 - [`{.compiletime.}` Force code to run at compile-time.](https://nim-lang.github.io/Nim/manual.html#pragmas-compiletime-pragma)
