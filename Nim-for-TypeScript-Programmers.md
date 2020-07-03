@@ -439,6 +439,11 @@ func example1(foo, bar, baz: SomeNumber) = {.emit: """
 - [`{.discardable.}` Allow to discard unused return values (for debug, quick prototyping, etc).](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-discard-statement)
 - [`{.injectStmt.}` Inject code before every other statement in the current module.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-injectstmt-pragma)
 
+**See also:**
+
+- [`static:` Force a block of code to run at compile-time.](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-static-statementslashexpression)
+- [`when` Compile-time `if`](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-when-expression)
+
 
 # Interoperability Template
 
