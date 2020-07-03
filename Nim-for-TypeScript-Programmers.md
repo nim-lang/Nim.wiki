@@ -443,6 +443,8 @@ func example1(foo, bar, baz: SomeNumber) = {.emit: """
 
 - [`static:` Force a block of code to run at compile-time.](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-static-statementslashexpression)
 - [`when` Compile-time `if`](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-when-expression)
+- [`jsre` module for an example of actual code.](https://github.com/nim-lang/Nim/blob/devel/lib/js/jsre.nim)
+- [`jsconsole` module for an example of actual code.](https://github.com/nim-lang/Nim/blob/devel/lib/js/jsconsole.nim)
 
 
 # Interoperability Template
