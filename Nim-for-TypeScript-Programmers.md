@@ -430,13 +430,13 @@ func example1(foo, bar, baz: SomeNumber) = {.emit: """
 #### Useful Pragmas for Interoperability
 
 - [`{.importjs.}` import JavaScript.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-importjs-pragma)
-- [`{.compiletime.}` Force code to be run at compile-time.](https://nim-lang.github.io/Nim/manual.html#pragmas-compiletime-pragma)
+- [`{.compiletime.}` Force code to run at compile-time.](https://nim-lang.github.io/Nim/manual.html#pragmas-compiletime-pragma)
 - [`{.exportc.}` Escape Name Mangling (for Debug, Obfuscation, etc).](https://nim-lang.github.io/Nim/manual.html#foreign-function-interface-exportc-pragma)
 - [`{.emit.}` Emit code directly with passed arguments.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-emit-pragma)
 - [`{.varargs.}` Force a function to accept several arguments.](https://nim-lang.github.io/Nim/manual.html#foreign-function-interface-varargs-pragma)
 - [`{.codegendecl.}` Emit code directly on code generator.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-codegendecl-pragma)
 - [`{.noinit.}` Escape implicit auto-initialization.](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-var-statement)
-- [`{.discardable.}` Allow to discard unused return values (for Debug, quick prototyping, etc).](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-discard-statement)
+- [`{.discardable.}` Allow to discard unused return values (for debug, quick prototyping, etc).](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-discard-statement)
 - [`{.injectStmt.}` Inject code before every other statement in the current module.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-injectstmt-pragma)
 
 
