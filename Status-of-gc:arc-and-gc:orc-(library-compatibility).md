@@ -29,6 +29,7 @@ Works with ARC (as of writing)
 - https://github.com/trustable-code/NiGui - ~~[[ARC] Incorrect sinking of an argument?](https://github.com/nim-lang/Nim/issues/14233)~~
 - https://github.com/avahe-kellenberger/nimdow - need to replace two `cast[Pcuchar](wmName)` with `cstring(wmName)` in `windowmanager.nim`
 ***
+- - https://github.com/cheatfate/nimcrypto - ~~[ARC codegen bug with inline iterators](https://github.com/nim-lang/Nim/issues/14219)~~
 
 Works with ORC (as of writing)
 - https://github.com/nim-lang/irc - ~~[wrong sink parameter passing](https://github.com/nim-lang/Nim/issues/14207)~~
@@ -50,6 +51,5 @@ A bug or not yet sure:
   - https://github.com/NimParsers/parsetoml: uses `deepCopy` too
 - nimsuggest - compiles if you put ~10 `{.nosinks.}`, but fails for the first `nimsuggest` test.
 - https://github.com/PMunch/nimlsp - doesn't work as it depends on `nimsuggest`
-- https://github.com/cheatfate/nimcrypto - [ARC codegen bug with inline iterators](https://github.com/nim-lang/Nim/issues/14219)
 - https://github.com/oprypin/nim-random - [ARC codegen bug with inline iterators](https://github.com/nim-lang/Nim/issues/14219)
 - https://github.com/zedeus/nitter - [[ARC] Undeclared variable in C with inline pragma and iterators](https://github.com/nim-lang/Nim/issues/14251) - works if you workaround this bug (by removing inline pragma from some nim-regex functions) and add a few ``{.nosinks.}`` annotations.
