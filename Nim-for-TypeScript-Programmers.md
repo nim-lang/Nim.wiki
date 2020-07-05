@@ -434,6 +434,8 @@ func example1(foo, bar, baz: SomeNumber) = {.emit: """
 - [`{.exportc.}` Escape Name Mangling (for Debug, Obfuscation, etc).](https://nim-lang.github.io/Nim/manual.html#foreign-function-interface-exportc-pragma)
 - [`{.emit.}` Emit code directly with passed arguments.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-emit-pragma)
 - [`{.varargs.}` Force a function to accept several arguments.](https://nim-lang.github.io/Nim/manual.html#foreign-function-interface-varargs-pragma)
+- [`{.hint.}` Human-friendly colored messages at compile-time that generates no code.](https://nim-lang.github.io/Nim/manual.html#pragmas-hint-pragma)
+- [`{.warning.}` Human-friendly colored messages at compile-time that generates no code.](https://nim-lang.github.io/Nim/manual.html#pragmas-warning-pragma)
 - [`{.codegendecl.}` Emit code directly on code generator.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-codegendecl-pragma)
 - [`{.noinit.}` Escape implicit variable auto-initialization.](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-var-statement)
 - [`{.discardable.}` Allow to discard unused return values (for debug, quick prototyping, etc).](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-discard-statement)
