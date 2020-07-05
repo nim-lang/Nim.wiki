@@ -437,8 +437,8 @@ func example1(foo, bar, baz: SomeNumber) = {.emit: """
 - [`{.codegendecl.}` Emit code directly on code generator.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-codegendecl-pragma)
 - [`{.noinit.}` Escape implicit auto-initialization.](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-var-statement)
 - [`{.discardable.}` Allow to discard unused return values (for debug, quick prototyping, etc).](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-discard-statement)
-- [`{.noreturn.}` Force a function no never return](https://nim-lang.github.io/Nim/manual.html#pragmas-noreturn-pragma)
-- [`{.asmnostackframe.}` Force a function no not have the `result = ` auto-injected (for debug, quick prototyping, etc)](https://nim-lang.github.io/Nim/manual.html#pragmas-asmnostackframe-pragma)
+- [`{.noreturn.}` Force a function to never return](https://nim-lang.github.io/Nim/manual.html#pragmas-noreturn-pragma)
+- [`{.asmnostackframe.}` Force a function to not have the `result = ` auto-injected, useful with `{.emit.}`](https://nim-lang.github.io/Nim/manual.html#pragmas-asmnostackframe-pragma)
 - [`{.injectStmt.}` Inject code before every other statement in the current module.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-injectstmt-pragma)
 
 **See also:**
