@@ -361,6 +361,7 @@ func functionName(argument: SomeNumber) {.importjs: """ console.log(#) """.}
 - `$$` to escape a single `$` on string or Regex.
 - Argument types and return types are Nim types, from std lib or your own custom.
 - `importcpp` is sometimes used as `importjs`.
+- You can use `openArray` *as return type* on functions, it will return `array` instead of `seq`.
 - Print to console using vanilla JavaScript `console.log()` and similar.
 - [Ensure that DOM is ready](https://developer.mozilla.org/en-US/docs/Web/API/Document/readyState#Examples) using vanilla JavaScript `(function(){  ...  })();`.
 - [Enforce Strict Mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode) using vanilla JavaScript `"use strict";`.
@@ -387,6 +388,7 @@ func functionName(namedArgument: int) = {.emit: """ console.log( `namedArgument`
 - ``` `namedArgument` ``` is replaced by arguments *by name*.
 - Argument types and return types are Nim types, from std lib or your own custom.
 - Print to console using `console.log()` and similar.
+- You can use `openArray` *as return type* on functions, it will return `array` instead of `seq`.
 - [Ensure that DOM is ready](https://developer.mozilla.org/en-US/docs/Web/API/Document/readyState#Examples) using vanilla JavaScript `(function(){  ...  })();`.
 - You can use `"use strict"` if you want, but it may not have effect.
 - The rest is similar to `importjs`, as explained above.
@@ -442,7 +444,6 @@ func example1(foo, bar, baz: SomeNumber) = {.emit: """
 - [`{.noreturn.}` Force a function to never return](https://nim-lang.github.io/Nim/manual.html#pragmas-noreturn-pragma)
 - [`{.asmnostackframe.}` Force a function to not have the `result = ` auto-injected, useful with `{.emit.}`](https://nim-lang.github.io/Nim/manual.html#pragmas-asmnostackframe-pragma)
 - [`{.injectStmt.}` Inject code before every other statement in the current module.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-injectstmt-pragma)
-- You can use `openArray` *as return type* on functions, it will return `array` instead of `seq`.
 
 **See also:**
 
