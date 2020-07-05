@@ -444,6 +444,7 @@ func example1(foo, bar, baz: SomeNumber) = {.emit: """
 - [`{.noreturn.}` Force a function to never return](https://nim-lang.github.io/Nim/manual.html#pragmas-noreturn-pragma)
 - [`{.asmnostackframe.}` Force a function to not have the `result = ` auto-injected, useful with `{.emit.}`](https://nim-lang.github.io/Nim/manual.html#pragmas-asmnostackframe-pragma)
 - [`{.injectStmt.}` Inject code before every other statement in the current module.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-injectstmt-pragma)
+- [Pragmas are just `macro`, so you can create your own.](https://nim-lang.github.io/Nim/manual.html#userminusdefined-pragmas-macro-pragmas)
 
 **See also:**
 
