@@ -442,6 +442,7 @@ func example1(foo, bar, baz: SomeNumber) = {.emit: """
 - [`{.noreturn.}` Force a function to never return](https://nim-lang.github.io/Nim/manual.html#pragmas-noreturn-pragma)
 - [`{.asmnostackframe.}` Force a function to not have the `result = ` auto-injected, useful with `{.emit.}`](https://nim-lang.github.io/Nim/manual.html#pragmas-asmnostackframe-pragma)
 - [`{.injectStmt.}` Inject code before every other statement in the current module.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-injectstmt-pragma)
+- You can use `openArray` *as return type* on functions, it will return `array` instead of `seq`.
 
 **See also:**
 
