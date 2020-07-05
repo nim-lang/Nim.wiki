@@ -435,7 +435,7 @@ func example1(foo, bar, baz: SomeNumber) = {.emit: """
 - [`{.emit.}` Emit code directly with passed arguments.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-emit-pragma)
 - [`{.varargs.}` Force a function to accept several arguments.](https://nim-lang.github.io/Nim/manual.html#foreign-function-interface-varargs-pragma)
 - [`{.codegendecl.}` Emit code directly on code generator.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-codegendecl-pragma)
-- [`{.noinit.}` Escape implicit auto-initialization.](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-var-statement)
+- [`{.noinit.}` Escape implicit variable auto-initialization.](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-var-statement)
 - [`{.discardable.}` Allow to discard unused return values (for debug, quick prototyping, etc).](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-discard-statement)
 - [`{.noreturn.}` Force a function to never return](https://nim-lang.github.io/Nim/manual.html#pragmas-noreturn-pragma)
 - [`{.asmnostackframe.}` Force a function to not have the `result = ` auto-injected, useful with `{.emit.}`](https://nim-lang.github.io/Nim/manual.html#pragmas-asmnostackframe-pragma)
