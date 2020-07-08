@@ -432,20 +432,15 @@ The whole body text of the template would be assigned to the ``result`` automati
 ### Templates on types
 Can a template be used in contexts other than proc calls? For instance, can we define a template for a type declaration?
 ```
-template foo =
-  array[4, int]
-
-var a: foo = [0, 1, 2, 3]
-```
-is not valid syntax (`Error: type expected`) nor
-```nim
-template foo =
+template foo: untyped =
   array[4, int]
 
 var a: foo() = [0, 1, 2, 3]
+echo "a = ", a
 ```
-that gives `Error: expression 'array[4, int]' is of type 'type array[0..3, int]' and has to be discarded`.
-Conclusion, template expansion only occurs in statement context (as if a proc was evaluated) and can't be used in other contexts.
+correctly prints ``[0, 1, 2, 3]``.
+
+Template expansion is not limited to statements context (as if a proc was evaluated) and can't be used in other contexts.
 
 ### Term rewriting templates
 TODO
