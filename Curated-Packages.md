@@ -236,6 +236,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Concurrent
     - chronos: https://github.com/status-im/nim-chronos
     * Threading
+      - weave: https://github.com/mratsim/weave
       - shared: https://github.com/genotrance/shared
       - timerpool: https://github.com/mikra01/timerpool
     * Process
@@ -321,6 +322,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - srt: https://github.com/achesak/nim-srt
     - subviewer: https://github.com/achesak/nim-subviewer
     - VapourSynth.nim: https://github.com/mantielero/VapourSynth.nim
+  * Raytracing
+    - trace of radiance: https://github.com/mratsim/trace-of-radiance
   * 3D, VR
     - @see: Algorithms > Graphics algorithms
   * EBook
