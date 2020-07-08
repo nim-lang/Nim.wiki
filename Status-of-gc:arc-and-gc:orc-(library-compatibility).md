@@ -47,9 +47,9 @@ Won't work in arc without changes in the libraries:
 A bug or not yet sure:
 - [ARC: deepCopy in new runtime feature missing, do we have alternatives?](https://github.com/nim-lang/Nim/issues/13997):
   - https://github.com/PMunch/nim-persistent-vector: because of `deepCopy` [here](https://github.com/PMunch/nim-persistent-vector/blob/master/persvector.nim#L56)
-  - https://github.com/mratsim/Arraymancer: known, [issue here](https://github.com/mratsim/Arraymancer/issues/423)
-  - https://github.com/Vindaar/ggplotnim: partly because of the above two, and also because of a similar thing regarding `deepCopy`
   - https://github.com/NimParsers/parsetoml: uses `deepCopy` too
+- https://github.com/mratsim/Arraymancer: known, [issue here](https://github.com/mratsim/Arraymancer/issues/423)
+- https://github.com/Vindaar/ggplotnim: blocked by arraymancer
 - nimsuggest - compiles if you put ~10 `{.nosinks.}`, but fails for the first `nimsuggest` test.
 - https://github.com/PMunch/nimlsp - doesn't work as it depends on `nimsuggest`
 - https://github.com/zedeus/nitter - [[ARC] Undeclared variable in C with inline pragma and iterators](https://github.com/nim-lang/Nim/issues/14251) - works if you workaround this bug (by removing inline pragma from some nim-regex functions) and add a few ``{.nosinks.}`` annotations.
