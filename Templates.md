@@ -514,9 +514,9 @@ echo "foo = ", foo(incr a)
 echo "a = ", a
 ```
 
-1. Parameter hygiene in template-generating template
+2. Parameter hygiene in template-generating template
 
-1. Obscure error message
+3. Obscure error message
 ```nim
 template foo(a: int, b: int) =
   template bar(a: int): int =
