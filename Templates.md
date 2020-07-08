@@ -1,6 +1,6 @@
 ## Templates
 
-The goal of this page is to be a draft for brainstorming about Nim templates, before writing a [RFC](https://github.com/nim-lang/RFCs). The goal is to complete the [specification about templates](https://nim-lang.org/docs/manual.html#templates), before completing the implementation in the compiler.
+This page is a draft for brainstorming about Nim templates, before writing a [RFC](https://github.com/nim-lang/RFCs). The goal is to complete the [specification about templates](https://nim-lang.org/docs/manual.html#templates), before completing the implementation in the compiler.
 
 ### How does it work?
 Templates in Nim work by replacing code: the template call is substituted by the template body in the call location.
@@ -484,6 +484,8 @@ template execSQL(sql: string): Rows =
 # ... in code
 t = execSQL "select * from ..." 
 ```
+
+1. When some part of the code must be evaluated at compilation time.
 
 ### Consequences of using templates
 1. Even if code can be smaller when using templates, executable will be probably larger because template code is replicated when templates are instantiated, compared when using procs.
