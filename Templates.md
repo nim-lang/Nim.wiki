@@ -1,6 +1,6 @@
 ## Templates
 
-This page is a draft for brainstorming about Nim templates, before writing a [RFC](https://github.com/nim-lang/RFCs). The goal is to complete the [specification about templates](https://nim-lang.org/docs/manual.html#templates), before completing the implementation in the compiler.
+This page is a draft for brainstorming about Nim templates, before writing a [RFC](https://github.com/nim-lang/RFCs). The goal is to complete the [specification of templates](https://nim-lang.org/docs/manual.html#templates) and eventually complete the implementation in the compiler.
 
 ### How does it work?
 Templates in Nim work by replacing code: the template call is substituted by the template body in the call location.
@@ -445,6 +445,42 @@ echo "a = ", a
 correctly prints ``[0, 1, 2, 3]``.
 
 Template expansion is not limited to statements context (as if a proc was evaluated) and can't be used in other contexts.
+
+### Defining an iterator in a template
+Using a template to define an iterator is not as direct as for a proc. The first way is to use an inline closure iterator with no name:
+```nim
+type
+  Melon = object
+
+template pairs*(m: Melon): tuple[key: int, val: int] =
+  let iter = iterator(melon: Melon): tuple[key: int, val: int] =
+    for i in a .. 10:
+      yield (key: i, val: i * i)
+  iter(m)
+
+block:
+  let a = 2
+  let m = Melon()
+  for k, v in m:
+    echo "k=", k, "; v=", v
+```
+or without a closure iterator:
+```nim
+type
+  Melon = object
+
+template pairs*(m: Melon): tuple[key: int, val: int] =
+  (iterator(melon: Melon): tuple[key: int, val: int] =
+    for i in a .. 10:
+      yield (key: i, val: i * i))(m)
+
+block:
+  let a = 2
+  let m = Melon()
+  for k, v in m:
+    echo "k=", k, "; v=", v
+```
+Reference: https://forum.nim-lang.org/t/6378
 
 ### Term rewriting templates
 TODO
