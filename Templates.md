@@ -133,6 +133,26 @@ proc fizz =
 fizz()
 ```
 
+Taking an example from compiler [semtempl.nim](https://github.com/nim-lang/Nim/blob/devel/compiler/semtempl.nim#L12-L27):
+```nim
+template `||` (a, b: untyped): untyped =
+  let aa = a
+  if aa: aa else: b
+
+var
+  a, b: bool
+echo a || b || a
+```
+First, using the temporary variable ``aa`` with the parameter ``a`` value prevent multiple evaluations of ``a``, because ``a`` value when the template is instantiated will be replicated as-is from the template definition into the code.
+
+Then, when ``a || b || a`` is evaluated, the ``a`` here is not the same as the one in the template arguments, and the template argument ``a`` will need to be renamed with a temporary name to prevent clashes. This will need to be done multiple times as the template is invoked twice. The resulting code will look like:
+```nim
+var
+  a, b: bool
+echo (let aa2 = (let aa1 = a; if aa1: aa1 else b); if aa2: aa2 else: a)
+```
+This renaming of template variables is some sort of hygiene to prevent name clashes and is done automatically by Nim compiler while the programmer must prevent multiple unwanted parameter evaluations.
+
 ### Template parameters
 As already explained, templates are selected on there name and then checked for their parameters against the type of the arguments on the call site. In case of ambiguity when multiple templates definitions exist with the same name, parameters are used to select the right template definition to apply in a process similar to proc overloading.
 
