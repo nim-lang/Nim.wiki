@@ -1,0 +1,6 @@
+.. contents:: How do I ...
+
+
+Use a global variable at compile-time?
+--------------------------------------
+See `this <https://nim-lang.org/docs/manual.html#constants-and-constant-expressions>`_ section of the manual.
