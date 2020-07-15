@@ -11,7 +11,7 @@ Works (and tested) with ORC
 ***
 
 Works with ARC (as of writing)
-- https://github.com/fox0430/moe - ~~https://github.com/nim-lang/Nim/issues~~
+- https://github.com/fox0430/moe - ~~https://github.com/nim-lang/Nim/issues/14994~~
 - https://github.com/johnnovak/illwill
 - https://github.com/jangko/msgpack4nim
 - https://github.com/StefanSalewski/gintro
