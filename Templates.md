@@ -2,6 +2,16 @@
 
 This page is a draft for brainstorming about Nim templates, before writing a [RFC](https://github.com/nim-lang/RFCs). The goal is to complete the [specification of templates](https://nim-lang.org/docs/manual.html#templates) and eventually complete the implementation in the compiler.
 
+#### Compiler sources
+Some sources related to templates...
+* Proc and template calls: [semcall.nim](https://github.com/nim-lang/Nim/blob/devel/compiler/semcall.nim)
+* Template instantiation: [evaltempl.nim](https://github.com/nim-lang/Nim/blob/devel/compiler/evaltempl.nim)
+* Semantic analysis of hygienic templates: [semtempl.nim](https://github.com/nim-lang/Nim/blob/devel/compiler/semtempl.nim)
+* Semantic checking of type declarations: [semtypes.nim](https://github.com/nim-lang/Nim/blob/devel/compiler/semtypes.nim)
+* Generic instantiation: [semgnrc.nim](https://github.com/nim-lang/Nim/blob/devel/compiler/semgnrc.nim)
+* Semantic analysis of expressions: [semexprs.nim](https://github.com/nim-lang/Nim/blob/devel/compiler/semexprs.nim)
+* Semantic analysis of statements: [semstmts.nim](https://github.com/nim-lang/Nim/blob/devel/compiler/semstmts.nim)
+
 ### How does it work?
 Templates in Nim work by replacing code: the template call is substituted by the template body in the call location.
 ```nim
@@ -296,6 +306,8 @@ i is now = 0
 ```
 showing that the recursive template has been invoked 6 times.
 
+There's a constant defined to prevent endless recursion in template instantiation: https://github.com/nim-lang/Nim/blob/devel/compiler/evaltempl.nim#L143
+
 ### Co-recursion
 ```nim
 import macros
@@ -321,7 +333,7 @@ As explained in [Nim manual](https://nim-lang.org/docs/manual.html#templates-pas
 Templates accept ``varargs[]`` arguments but they can't be processed by the templates (i.e, the template can't scan the ``varargs`` content).
 
 ### Templates and generic parameters
-Like we already explained, templates are not procedure calls but source text replacement, after selection of the correct instance of template definition based on its name and parameter types. Each parameter is substituted by its expression on the template instantiation site. The same process occurs for template generic parameters. Generic parameters are considered like functional parameters for template selection; there is no type instantiation like what occurs with procs. When they are unconstrained by a type, they are considered ``untyped``.
+Like we already explained, templates are not procedure calls but source text replacement, after selection of the correct instance of template definition based on its name and parameter types. Each parameter is substituted by its expression on the template instantiation site. The same process occurs for template generic parameters. [Generic parameters are considered like functional parameters for template selection](https://github.com/nim-lang/Nim/blob/devel/compiler/semcall.nim#L525-L526) because there is no type instantiation like what occurs with procs. When they are unconstrained by a type, they are considered ``untyped``.
 ```nim
 template foo[N](a: N): int =
   len(a)
