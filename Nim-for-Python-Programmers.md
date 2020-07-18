@@ -153,7 +153,7 @@ type Platypus* = object
   fufflyness*: int
 ```
 
-Star makes the symbol visible from the outside world, it'll appear in the generated documentation. When you import the module the symbol will be automatically added to the namespace, but private (not exported) symbols without `*` will not be visible. The asterisk is like a __visual cue__ for humans to immediately understand what symbols are a part of the "the Public API" jus tby just looking at the module's source code.
+Star makes the symbol visible from the outside world, it'll appear in the generated documentation. When you import the module the symbol will be automatically added to the namespace, but private (not exported) symbols without `*` will not be visible. The asterisk is like a __visual cue__ for humans to immediately understand what symbols are a part of the "the Public API" just by looking at the module's source code.
 
 For better understanding, it is recommended to read https://narimiran.github.io/2019/07/01/nim-import.html
 
