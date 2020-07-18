@@ -5,7 +5,7 @@
 | [Comparison](#Comparison)                 | [Objects](#Objects)                                     | [Do I have to know C?](#do-i-have-to-know-c)                | [Named Tuples](#named-tuple-1)                |
 | [Variables](#Variables)                   | [`self.__init__()`](#self__init__)                      | [Strings](#Strings)              | [Lists](#Lists)                               |
 | [Imports](#Imports)                       | [Ranges](#Ranges)                                       | [String Operations](#string-ops) | [List Comprehensions](#List-Comprehensions)   |
-| [try: import](#try-import) | [Static Bounds Checks](#static-bounds-check) | [Null Coalescing](#null-coalescing) |  [`with` Context Manager](#with-context-manager) |
+| [try/import/except](#tryimportexcept) | [Static Bounds Checks](#static-bounds-check) | [Null Coalescing](#null-coalescing) |  [`with` Context Manager](#with-context-manager) |
 | [Arrays](#Arrays)                         | [Slices](#Slices)                                       | [Tuples](#Tuples)                | [Dict Comprehensions](#Dict-Comprehensions)   |
 | [Set Comprehensions](#Set-Comprehensions) | [Reading and writing files](#Reading-and-writing-files) | [Decorators](#Decorators)        | [Lambdas](#Lambdas)                           |
 | [Sets](#Sets)                             | [JSON](#JSON)                                           | [Map & Filter](#map--filter)     | [Optional Indentation](#Optional-Indentation) |
@@ -26,21 +26,21 @@
 Feature              | :snake: Python                       | :crown: Nim
 ---------------------|--------------------------------------|-----------------------------------------
 Execution model      | Virtual Machine (Interpreter)        | Machine code via C/C++ (Compiler)
-Written using        | C (CPython), Python (PyPy)                          | Nim
+Written using        | C (CPython), RPython (PyPy)          | Nim
 License              | Python Software Foundation License   | MIT
 Version (Major)      | `3.x`                                | `1.x`
-Metaprogramming      | :heavy_check_mark: metaclass, eval   | :heavy_check_mark: template, macro
-Memory management    | Garbage collector                    | Multi-paradigm memory management (garbage collectors or ARC or manual)
-Typing               | Dynamic                              | Static
+Metaprogramming      | :heavy_check_mark: metaclass, function/class decorator, exec, eval, [ast](https://docs.python.org/3/library/ast.html) manipulation | :heavy_check_mark: template, macro
+Memory management    | Garbage collector                    | Multi-paradigm memory management (garbage collectors, ARC or manual)
+Typing               | Static with dynamic binding          | Static
 Dependent types      | :negative_squared_cross_mark:        | :heavy_check_mark: Partial support
 Generics             | Duck typing                          | :heavy_check_mark:
 int8/16/32/64 types  | :negative_squared_cross_mark:        | :heavy_check_mark:
 float32/float64 types | :negative_squared_cross_mark:       | :heavy_check_mark:
 Char types           | :negative_squared_cross_mark:        | :heavy_check_mark:
-Subrange types       | :negative_squared_cross_mark:        | :heavy_check_mark:
+Subrange types       | :heavy_check_mark:        			| :heavy_check_mark:
 Enum types           | :heavy_check_mark:                   | :heavy_check_mark:
-Bigints (arbitrary size) | :heavy_check_mark:               | :heavy_check_mark: via Nimble
-Biggest built-in integer | Unknown? (Limited by free RAM)    | `18_446_744_073_709_551_615` for `uint64` type
+Bigints (arbitrary size) | :heavy_check_mark:               | :heavy_check_mark: via `nimble`
+Biggest built-in integer | Only limited by free RAM         | `18_446_744_073_709_551_615` for `uint64` type
 Arrays               | :heavy_check_mark:                   | :heavy_check_mark:
 Type inference       | Duck typing                          | :heavy_check_mark: 
 Closures             | :heavy_check_mark:                   | :heavy_check_mark:
@@ -49,27 +49,27 @@ Custom operators     | :negative_squared_cross_mark:        | :heavy_check_mark:
 Object-Oriented      | :heavy_check_mark:                   | :heavy_check_mark:
 Methods              | :heavy_check_mark:                   | :heavy_check_mark:
 Exceptions           | :heavy_check_mark:                   | :heavy_check_mark:
-Anonymous functions  | :heavy_check_mark: single-line only  | :heavy_check_mark: multi-line
+Anonymous functions  | :heavy_check_mark: single-expression only | :heavy_check_mark: multi-line
 List comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
 Dict comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
 Set comprehensions   | :heavy_check_mark:                   | :heavy_check_mark:
-Custom object comprehensions | :negative_squared_cross_mark:  | :heavy_check_mark:
-Immutability         | Limited (frozenset, tuple, etc)      | :heavy_check_mark:
-Function arguments immutability | Mutable                              | Immutable
-Formatted string literals | :heavy_check_mark: F-Strings    | :heavy_check_mark: strformat
-FFI                  | :heavy_check_mark: CTypes (C only)   | :heavy_check_mark: depending of the used backend - C / C++ / Objective C / JS
+Custom object comprehensions | :heavy_check_mark: (via generator expressions) | :heavy_check_mark:
+Immutability         | Basic types (number, string, bool), tuple, frozenset | :heavy_check_mark:
+Function arguments immutability | Depending on type         | Immutable
+Formatted string literals | :heavy_check_mark: f-strings    | :heavy_check_mark: strformat
+FFI                  | :heavy_check_mark: ctypes, C extension API, Cython | :heavy_check_mark: depending of the used backend - C / C++ / Objective C / JS
 Async                | :heavy_check_mark:                   | :heavy_check_mark:
 Threads              | :heavy_check_mark: (Global Interpreter Lock) | :heavy_check_mark:
-Regex                | :heavy_check_mark: Not Perl-compatible | :heavy_check_mark: Perl Compatible Regular Expressions (using PCRE library)
-Self-documenting comments | :heavy_check_mark: plain-text multi-line strings | :heavy_check_mark: ReStructuredText/Markdown
+Regex                | :heavy_check_mark: Perl-compatible regular expressions | :heavy_check_mark: Perl-compatible regular expressions (using pcre library)
+Documentation comments | :heavy_check_mark: plain-text multi-line strings (reStructuredText via Sphinx) | :heavy_check_mark: ReStructuredText/Markdown
 Package publishing   | :heavy_check_mark: not built-in, requires `twine` | :heavy_check_mark: built-in, `nimble`
 Package manager      | :heavy_check_mark: `pip`             | :heavy_check_mark: `nimble`
-Code autoformatter   | :heavy_check_mark: `black` via PIP   | :heavy_check_mark: `nimpretty` built-in
-File extensions      | .py, .pyi, .pyd, .pyo, .pyw, .pyz, .pyx | .nim, .nims
+Code autoformatter   | :heavy_check_mark: `black` and others, via pip   | :heavy_check_mark: `nimpretty` built-in
+File extensions      | .py, .pyc, .pyd, .so | .nim, .nims
 Temporary intermediate representation (IR) format | .pyc (CPython VM bytecode) | C, C++, Objective C or JavaScript depending on the backend, also LLVM IR (nlvm)
 Uses #!shebang on files | :heavy_check_mark:                  | :heavy_check_mark:  `nimr`, `nimcr`
 REPL                 | :heavy_check_mark:                   | :negative_squared_cross_mark: Partial support with `inim`
-Indentation          | Tabs and spaces                      | Spaces only
+Indentation          | Tabs and spaces, uniform per code block | Spaces only (per convention two spaces per level)
 
 
 ## Variables
@@ -84,65 +84,70 @@ You can assign functions to variables.
 `let`         | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 `const`       | :heavy_check_mark: | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
-When learning Nim or quick prototyping it's okay to `var`, although it's much better to learn the difference between different variable declarations. 
+When learning Nim or quick prototyping it's okay to use `var`, although it's much better to learn the difference between different variable declarations. 
 
 ## Imports
 
-Import                                | :snake: Python                  | :crown: Nim
---------------------------------------|---------------------------------|-----------------------------
-Only 1 symbol, use unqualified        | `from math import sin`          | `from math import sin`
-All symbols, use unqualified          | `from math import *`            | **`import math` (recommended)**
-All symbols, use fully qualified      | **`import math` (recommended)** | `from math import nil`
-"import as" another name              | `import math as potato`         | `import math as potato`
-All symbols except 1, use unqualified | :negative_squared_cross_mark:   | `import math except sin`
-All symbols except 3, use unqualified | :negative_squared_cross_mark:   | `import math except sin, tan, PI`
+Import                                      | :snake: Python                  | :crown: Nim
+--------------------------------------------|---------------------------------|-----------------------------
+Only one symbol, use unqualified            | `from math import sin`          | `from math import sin`
+All symbols, use unqualified                | `from math import *`            | **`import math` (recommended)**
+All symbols, use fully qualified            | **`import math` (recommended)** | `from math import nil`
+"import as" another name                    | `import math as potato`         | `import math as potato`
+All symbols except one, use unqualified     | :negative_squared_cross_mark:   | `import math except sin`
+All symbols except several, use unqualified | :negative_squared_cross_mark:   | `import math except sin, tan, PI`
 
 In Nim, ``import math`` imports all the symbols from the ``math`` module (``sin``, ``cos``, etc) so that they can be used unqualified. The Python equivalent is ``from math import *``.
 
 If you prefer to not import all the symbols, and always use qualified names instead, the Nim code is ``from math import nil``. Then you can call ``math.sin()``, ``math.cos()``, etc. The Python equivalent is ``import math``.
 
-It is generally safe to import all names in Nim because the compiler will not actually compile any unused functions (so there's no overhead), and since Nim is statically typed it can usually distinguish between the two imported functions with the same names based on the types of the arguments they are called with. In the rare cases where the types are the same, you can still fully qualify the name to disambiguate.
+It is generally safe to import all names in Nim because the compiler will not actually compile any unused functions (so there's no overhead), and since Nim is statically typed, it can usually distinguish between the two imported functions with the same names based on the types of the arguments they are called with. In the rare cases where the types are the same, you can still fully qualify the name to disambiguate.
 
-Nim can have multiple imports on the same line.
-From Python to Nim with *as minimal as possible* examples:
-```python
+Python and Nim share these import statements:
+```
+# Python and Nim
+import foo, bar, baz
+
 import foo
 import bar
 import baz
 ```
-:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
-```nim
-import foo, bar, baz
+
+Alternative syntaxes:
+
+```python
+# Python
+import foo, \
+       bar, \
+       baz
 ```
 
-If your line gets too long, imports can also be indented block:
-
 ```nim
-import 
-  foo, bar, baz, more, imports, 
-  here, we, split, multiple, lines
+# Nim
+import foo,
+       bar,
+       baz
 
-```
-
-If you like 1 import per line, maybe because of Git diffs, you can then do one per line:
-
-```nim
-import 
-  foo, 
-  bar, 
+# Useful for small diffs when adding/removing imports
+import
+  foo,
+  bar,
   baz
 
+import 
+  foo, bar, baz,
+  more, imports
 ```
 
-If you're just starting out with Nim you can use the Python-like import style, there wouldn't be any errors / warnings, but it would be nice if you learn to use Nim's import features as well :)
+The variant with one `import` statement per line is common in Python and Nim, but in Nim the form `import foo, bar, baz` is also seen often.
 
 #### Exports
 
 In Python all symbols in the module are visible from modules that imports it,
-including "dunder" symbols and stuff which should not be mutated outside of the module.
+including symbols that should not be used outside the module.
 
-In Nim everything is private by default and is not visible from another module,
-to make symbols public and visible from other modules you have to use the asterisk `*`:
+In Nim everything is private by default and therefore is not visible in other modules.
+To make symbols public and visible in other modules you have to use the asterisk `*`:
 
 ```nim
 let variable* = 42
@@ -150,38 +155,37 @@ const constant* = 0.0
 proc someFunction*() = discard
 template someTemplate*() = discard
 type Platypus* = object
-  fufflyness*: int
+  fluffyness*: int
 ```
 
-Star makes the symbol visible from the outside world, it'll appear in the generated documentation. When you import the module the symbol will be automatically added to the namespace, but private (not exported) symbols without `*` will not be visible. The asterisk is like a __visual cue__ for humans to immediately understand what symbols are a part of the "the Public API" just by looking at the module's source code.
+The asterisk not only makes the symbol visible to the outside world, the symbol will also appear in the generated documentation (`nim doc`). When you import the module, the symbol will be automatically added to the namespace, but private (not exported) symbols without `*` will not be visible. The asterisk is like a __visual cue__ for humans to immediately understand what symbols are a part of the "the public API" just by looking at the module's source code.
 
 For better understanding, it is recommended to read https://narimiran.github.io/2019/07/01/nim-import.html
 
-## try: import
+## try/import/except
 
-Sometimes on Python you see these kind of constructs:
+Sometimes in Python you see these kinds of constructs which will be executed at runtime when the module containing these imports is itself imported:
 
 ```python
 try:
-  import module
-except:  # ImportError
-  pass   # Crash at run-time (?)
+    import module
+except ImportError:
+    import othermodule as module
 
 try:
-  import module
-except:  # ImportError
-  def somefunc(): # Last resource "emergency" definition (code duplication)
-    return somevalue  
-  # More code here...
-
+    from module import some_func
+except ImportError:
+    # Fallback implementation
+    def somefunc():
+        return some_value  
 ```
 
-Nim resolves all imports at compile-time, so something like `ImportError` does not exist. This means that there's no need for `try: import` on Nim.
+Nim resolves all imports at compile-time, so something like an `ImportError` does not exist. There's no need to handle import errors at runtime.
 
 
 ## Arrays
 
-Arrays are fixed size, start at index `0` and can contain elements of the same type.
+Arrays in Nim are fixed size, start at index `0` and can contain elements of the same type.
 
 When passing an array to a function in Nim, the argument is an immutable reference.
 Nim will include run-time checks on the bounds of the arrays.
