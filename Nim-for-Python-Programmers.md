@@ -9,7 +9,7 @@
 | [Arrays](#Arrays)                         | [Slices](#Slices)                                       | [Tuples](#Tuples)                | [Dict Comprehensions](#Dict-Comprehensions)   |
 | [Set Comprehensions](#Set-Comprehensions) | [Reading and writing files](#Reading-and-writing-files) | [Decorators](#Decorators)        | [Lambdas](#Lambdas)                           |
 | [Sets](#Sets)                             | [JSON](#JSON)                                           | [Map & Filter](#map--filter)     | [Optional Indentation](#Optional-Indentation) |
-| [Dictionaries](#Dictionaries)             | [CamelCase](#CamelCase)                                 | [DocStrings](#DocStrings)        | [Import Nim files on Python](#Import-Nim-files-on-Python) |
+| [Dictionaries](#Dictionaries)             | [CamelCase](#CamelCase)                                 | [DocStrings](#Docstrings)        | [Import Nim files on Python](#Import-Nim-files-on-Python) |
 | [Ternary operators](#Ternary-operators)   | [Unittests](#Unittests)                                 | [def Vs proc / func](#def-vs-procfunc)    | [Self-Execution of Main Module](#Self-Execution-of-Main-Module) |
 | [Python Syntax for Nim](#Python-Syntax-for-Nim) | [Publish to PYPI](#Publish-to-PYPI)               | [Silent Compilation](#Silent-Compilation) | [Compiler Help](#Compiler-Help)      |
 | [Build Modes](#Build-Modes)               | [Abstract Base Classes](#ABC)                           | [Decorators](#Decorators)        | [WebAssembly](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#WebAssembly)                     |
@@ -197,7 +197,7 @@ and you can use `low(your_array)` and `high(your_array)` to query the bounds of 
 ## Objects
 
 Objects in Nim behave quite differently from classes in Python.
-Objects support inheritance and OOP. Classes are named Types on Nim.
+Objects support inheritance and OOP. Classes are named types on Nim.
 Functions are free floating functions, not bound to objects 
 (however, you can use them in a very similar way to Python),
 you can call a function on objects with the `Object.function()`.
@@ -209,7 +209,7 @@ then you can use it at run-time as if it was Python class and methods.
 From Python to Nim *as minimum as possible* example:
 
 ```python
-class Kitten(object):
+class Kitten:
     """ Documentation Here """
 
     def purr(self):
@@ -424,7 +424,6 @@ See https://nim-lang.github.io/Nim/wrapnils.html
 
 For "With Context Manager" on Nim you have the following options:
 
-- https://nim-lang.github.io/Nim/with.html
 - [`template`](#templates)
 - [`macros`](https://nim-lang.github.io/Nim/manual.html#macros)
 - [`block:`](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-block-statement)
@@ -434,8 +433,8 @@ For "With Context Manager" on Nim you have the following options:
 
 | Lang                      | String  | Multi-line string | Raw String  | Multi-line Raw string | Quote         |  Always Unicode |
 |---------------------------|---------|-------------------|-------------|-----------------------|-----------------|------------
-:snake: Python              | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `"` `'`  |  :negative_squared_cross_mark: | 
-:crown: Nim                 | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `"` | :heavy_check_mark: | 
+:snake: Python              | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `"` `'`  |  :heavy_check_mark: | 
+:crown: Nim                 | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `"` | :negative_squared_cross_mark: | 
 
 #### String Ops
 
@@ -456,14 +455,14 @@ For "With Context Manager" on Nim you have the following options:
 | Count Lines | `len("1\n2\n3".splitlines())` | `"1\n2\n3".countLines()` |
 | Repeat | `"foo" * 9` | `"foo".repeat(9)` |
 | Indent | `textwrap.indent("foo", " " * 9)` | `"a".indent(9)` |
-| Unindent | [`textwrap.dedent("foo")`](https://docs.python.org/3/library/textwrap.html#textwrap.dedent "textwrap.dedent() Removes ALL indentation!") :question: | `"foo".unindent(9)` | 
+| Unindent | [`textwrap.dedent("foo")`](https://docs.python.org/3/library/textwrap.html#textwrap.dedent "textwrap.dedent() Removes ALL indentation!") | `"foo".unindent(9)` | 
 | Parse Bool | [`bool(distutils.util.strtobool("fALse"))`](https://stackoverflow.com/q/715417 "bool('fALse') == True") :question: | `parseBool("fALse")` |
 | Parse Int | `int("42")` | `parseInt("42")` |
 | Parse Float | `float("3.14")` | `parseFloat("3.14")` |
 | Formatted String Literals | `f"foo {1 + 2} bar {variable}"` | [`fmt"foo {1 + 2} bar {variable}"`](https://nim-lang.org/docs/strformat.html) |
 | Levenshtein distance | :negative_squared_cross_mark: | [`editDistance("Kitten", "Bitten")`](https://nim-lang.org/docs/editdistance.html) |
 
-- **Nim string operations requires [`import strutils`.](https://nim-lang.org/docs/strutils.html)**
+- **Nim string operations require [`import strutils`.](https://nim-lang.org/docs/strutils.html)**
 - A [very detailed comparison.](https://scripter.co/notes/string-functions-nim-vs-python/)
 
 
@@ -488,7 +487,7 @@ Serialization                | pickle           | [json](https://nim-lang.org/do
 Base64                       | base64           | [base64](https://nim-lang.org/docs/base64.html)
 Open web browser URL         | webbrowser       | [browsers](https://nim-lang.org/docs/browsers.html)
 Async                        | asyncio          | [asyncdispatch](https://nim-lang.org/docs/asyncdispatch.html), [asyncfile](https://nim-lang.org/docs/asyncfile.html), [asyncnet](https://nim-lang.org/docs/asyncnet.html), [asyncstreams](https://nim-lang.org/docs/asyncstreams.html)
-Unittests                    | unittests        | [unittest](https://nim-lang.org/docs/unittest.html)
+Unittests                    | unittest         | [unittest](https://nim-lang.org/docs/unittest.html)
 Diff                         | difflib          | [diff](https://nim-lang.org/docs/diff.html)
 Colors                       | colorsys         | [colors](https://nim-lang.org/docs/colors.html)
 MD5                          | hashlib.md5      | [md5](https://nim-lang.org/docs/md5.html)
@@ -711,14 +710,14 @@ for line in lines("yourfile.txt"):
 
 - `lines()` Documentation https://nim-lang.org/docs/io.html#lines.i%2Cstring
 
-**Read and write files:**
+**Reading and writing files:**
 
 ```nim
 write_file("yourfile.txt", "this string simulates data")
 assert read_file("yourfile.txt") == "this string simulates data"
 ```
 
-**Read files at compile-time:**
+**Reading files at compile-time:**
 ```nim
 const constant = static_read("yourfile.txt")  # Returns a string at compile-time
 ```
@@ -856,18 +855,18 @@ when is_main_module:
 ```python
 import unittest
 
+
 def setUpModule():
-    """Setup: Run once before all tests."""
+    """Setup: Run once before all tests in this module."""
     pass
 
 def tearDownModule():
-    """Teardown: Run once after all tests."""
+    """Teardown: Run once after all tests in this module."""
     pass
 
 
 class TestName(unittest.TestCase):
-
-    """Test Name"""
+    """Test case description"""
 
     def setUp(self):
         """Setup: Run once before each tests."""
@@ -883,7 +882,6 @@ class TestName(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
@@ -891,7 +889,7 @@ import unittest
 
 suite "Test Name":
 
-  echo "Setup: Run once before all tests."
+  echo "Setup: Run once before all tests in this suite."
 
   setup:
     echo "Setup: Run once before each test."
@@ -902,7 +900,7 @@ suite "Test Name":
   test "example":
     assert 42 == 42
 
-  echo "Teardown: Run once after all tests."
+  echo "Teardown: Run once after all tests in this suite."
 ```
 
 - [Unittest documentation.](https://nim-lang.org/docs/unittest.html)
@@ -912,9 +910,9 @@ suite "Test Name":
 - Testament is a more advanced Unittests runner.
 
 
-## DocStrings
+## Docstrings
 
-DocStrings on Nim are ReSTructuredText *and* MarkDown comments starting with `##`,
+Docstrings on Nim are ReSTructuredText *and* MarkDown comments starting with `##`,
 notice ReSTructuredText and MarkDown can be mixed together if you want.
 
 Generate HTML, Latex (PDF) and JSON documentation from source code with `nim doc file.nim`.
@@ -924,35 +922,33 @@ Nim can generate a dependency graph DOT `.dot` file with `nim genDepend file.nim
 [You can run documentation as Unittests with `runnableExamples`](https://nim-lang.org/docs/system.html#runnableExamples%2Cuntyped).
 
 ```python
-""" Documentation of Module """
+"""Documentation of module"""
 
 class Kitten(object):
-    """ Documentation of Class """
-    age: int
+    """Documentation of class"""
 
     def purr(self):
-        """ Documentation of function """
+        """Documentation of method"""
         print("Purr Purr")
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
 ## Documentation of Module *ReSTructuredText* and **MarkDown**
 
-type Kitten = object ## Documentation of Type *ReSTructuredText* and **MarkDown**
-  age: int  ## Documentation of Attribute *ReSTructuredText* and **MarkDown**
+type Kitten = object ## Documentation of type
+  age: int  ## Documentation of field
 
 proc purr(self: Kitten) =
-  ## Documentation of Function *ReSTructuredText* and **MarkDown**
+  ## Documentation of function
   echo "Purr Purr"
 ```
-
 
 ## Optional Indentation
 
 For short lines, you can write the code on a single line, inline constructs without errors or warnings.
 
 ```nim
-let a = try: 1 + 2 except: 42 finally: echo "Inline Try"
+let a = try: 1 + 2 except: 42 finally: echo "Inline try"
 
 let b = if true: 2 / 4 elif false: 4 * 2 else: 0
 
@@ -960,7 +956,7 @@ for i in 0 .. 9: echo i
 
 proc foo() = echo "Function"
 
-(proc   () = echo "Anonimous Function")()
+(proc   () = echo "Anonymous function")()
 
 template bar() = echo "Template"
 
@@ -1082,26 +1078,26 @@ On Nim you code by writing Nim, the same way on Python you code writing Python.
 
 ## Templates
 
-Templates replace its invocation with its content body at compile-time.
+A Template replaces its invocation with the template body at compile-time.
 
-Imagine it like **the compiler will copy&paste a chunk of code for you**.
+Imagine it like **the compiler will copy and paste a chunk of code for you**.
 
-Template allows to have a function-like constructs without any overheads,
-allows you to split huge functions into smaller constructs.
+A template allows to have a function-like constructs without any overhead or
+to split huge functions into smaller parts.
 
-Too much function names and variable names may pollute and saturate the local namespace,
-variables inside templates do not exist outside of its template,
-templates do not exist on the namespace at run-time (if you do not export it),
-templates may optimize certain values if they are known at compile-time.
+Too many function and variable names may pollute the local namespace.
+Variables inside templates do not exist outside of their template.
+Templates do not exist in the namespace at run-time (if you do not export them),
+Templates may optimize certain values if they are known at compile-time.
 
-Templates can *not* do `import` nor `export` of libraries automatically implicitly,
+Templates *cannot* do `import` nor `export` of libraries automatically implicitly,
 templates do *not* "auto-import" symbols used inside itself,
 if you use any imported library on the body of a template,
 you must import that library when invoking that template.
 
-Inside templates you can not use `return` because is not a function.
+Inside templates you can not use `return` because a template is not a function.
 
-Templates allows you to implement a very high-level beautiful API for everyday usage,
+Templates allow you to implement a very high-level beautiful API for everyday usage,
 while keeping the low-level optimized stuff out of your head and [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
 
 Python `with open("file.txt", mode = "r") as file:` implemented using 1 template:
@@ -1115,18 +1111,20 @@ This is not the way to read files on Nim, just an exercise.
 Template is not perfect, but a lazy approximation!, exercise for the reader to try to improve it ;P
 
 ```nim
-template with_open(name: string, mode: char, body: untyped) =
-  let flag = if mode == 'w': fmWrite else: fmRead  # "flag" dont exist outside of this template
-  let file {.inject.} = open(name, flag)   # Create and inject "file" variable, "file" variable exists outside of this template because {.inject.}
-  body                                     # "body" is code passed as argument
-  file.close()                             # Code after code passed as argument
+template withOpen(name: string, mode: char, body: untyped) =
+  let flag = if mode == 'w': fmWrite else: fmRead  # "flag" doen't exist outside of this template
+  let file {.inject.} = open(name, flag)   # Create and inject `file` variable, `file` exists outside of this template because of {.inject.}
+  try:
+    body                                   # `body` is the code passed as argument
+  finally:
+    file.close()                           # Code after the code passed as argument
 
-with_open("testin.nim", 'r'): # Mimic Python with open("file", mode='r') as file
+withOpen("testing.nim", 'r'): # Mimic Python with `open("file", mode='r') as file`
   echo "Hello Templates"      # Code inside the template, this 2 lines are "body" argument on the template
   echo file.read_all()        # This line uses "file" variable
 ```
 
-If you are just starting from scratch, do not worry, you can use Functions for everything while learning.
+If you are just starting from scratch, do not worry, you can use functions for everything while learning.
 
 
 ## How to share variables between functions?
@@ -1174,21 +1172,23 @@ assert global_variable == "cat"
 **Object Attribute:**
 
 ```python
-class IceCream(object):
-  object_attribute: int
+class IceCream:
 
-def functiona(food: IceCream):
+  def __init__(self):
+    self.object_attribute = None
+
+def function_a(food):
     food.object_attribute = 9
 
-def functionb(food: IceCream):
+def function_b(food):
     food.object_attribute = 5
 
 food = IceCream()
-functiona(food)
+function_a(food)
 assert food.object_attribute == 9
-functionb(food)
+function_b(food)
 assert food.object_attribute == 5
-functiona(food)
+function_a(food)
 assert food.object_attribute == 9
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
@@ -1211,7 +1211,7 @@ functiona(food)
 assert food.object_attribute == 9
 ```
 
-You can pass functions as argument of functions like in Python too.
+You can pass functions as argument of functions like in Python.
 
 
 ## Import Nim files on Python
