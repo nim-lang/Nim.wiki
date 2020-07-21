@@ -410,6 +410,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - progress: https://github.com/euantorano/progress.nim
     - NimCx: https://github.com/qqtop/NimCx
     - dashing: https://github.com/FedericoCeratto/nim-dashing
+    - illwill: https://github.com/johnnovak/illwill
     * Curses
   * Forms
   * Reports
