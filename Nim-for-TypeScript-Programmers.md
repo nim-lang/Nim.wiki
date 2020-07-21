@@ -215,6 +215,8 @@ Svelte can not do Backend (is not designed to).
 
 - Svelte inspired Nim Frontend https://mildred.github.io/nclearseam
 
+Note: [Svelte added TypeScript](https://svelte.dev/blog/svelte-and-typescript)
+
 
 ## Parcel
 
