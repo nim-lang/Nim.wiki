@@ -46,6 +46,7 @@ Won't work in arc without changes in the libraries:
 ***
 
 A bug or not yet sure:
+- https://github.com/jangko/nimAES/ - a bug in the library itself, read https://irclogs.nim-lang.org/21-07-2020.html#23:28:13
 - [ARC: deepCopy in new runtime feature missing, do we have alternatives?](https://github.com/nim-lang/Nim/issues/13997):
   - https://github.com/PMunch/nim-persistent-vector: because of `deepCopy` [here](https://github.com/PMunch/nim-persistent-vector/blob/master/persvector.nim#L56)
   - https://github.com/NimParsers/parsetoml: uses `deepCopy` too
