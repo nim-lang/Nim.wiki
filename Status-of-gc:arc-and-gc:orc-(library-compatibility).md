@@ -11,7 +11,6 @@ Works (and tested) with ORC
 ***
 
 Works with ARC (as of writing)
-- https://github.com/fox0430/moe
 - https://github.com/treeform/flippy
 - https://github.com/elijahr/lockfreequeues
 - https://github.com/joachimschmidt557/nimmm
