@@ -11,6 +11,7 @@ Works (and tested) with ORC
 ***
 
 Works with ARC (as of writing)
+- https://github.com/BarrOff/roots (test fails, but it fails with refc and seems because of float precision)
 - https://github.com/jackhftang/lrucache.nim
 - https://github.com/rlipsc/polymorph
 - https://github.com/jiro4989/faker
