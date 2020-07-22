@@ -11,6 +11,7 @@ Works (and tested) with ORC
 ***
 
 Works with ARC (as of writing)
+- https://github.com/treeform/flippy
 - https://github.com/elijahr/lockfreequeues
 - https://github.com/joachimschmidt557/nimmm
 - https://github.com/BarrOff/roots (test fails, but it fails with refc and seems because of float precision)
