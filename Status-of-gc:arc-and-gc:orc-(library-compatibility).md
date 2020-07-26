@@ -10,6 +10,11 @@ Works (and tested) with ORC
 
 ***
 
+
+Works with ORC (as of writing)
+- https://github.com/nim-lang/irc - ~~[wrong sink parameter passing](https://github.com/nim-lang/Nim/issues/14207)~~
+- https://github.com/flyx/NimYAML - Works with a patch https://gist.github.com/Yardanico/b4aaf28ec157c330a7639103d892b9be ~~[crash when modifying a string with mitems iterator](https://github.com/nim-lang/Nim/issues/15052)~~
+
 Works with ARC (as of writing)
 - https://github.com/treeform/flippy
 - https://github.com/elijahr/lockfreequeues
@@ -40,9 +45,6 @@ Works with ARC (as of writing)
 - https://github.com/oprypin/nim-random - ~~[ARC codegen bug with inline iterators](https://github.com/nim-lang/Nim/issues/14219)~~
 - https://github.com/cheatfate/nimcrypto - ~~[ARC codegen bug with inline iterators](https://github.com/nim-lang/Nim/issues/14219)~~
 ***
-
-Works with ORC (as of writing)
-- https://github.com/nim-lang/irc - ~~[wrong sink parameter passing](https://github.com/nim-lang/Nim/issues/14207)~~
 
 ***
 
