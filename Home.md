@@ -20,20 +20,20 @@ echo "Welcome to the Nim programming language wiki!."
 
 ## Get Help
 
-#### Bridged Chats
+#### Bridged chats
 
-- [Discord](https://discord.gg/ezDFDw2) 
+- [Discord](https://discord.gg/ezDFDw2) - all channels in the "General" section
 - [Gitter](https://gitter.im/nim-lang/Nim)
 - [Matrix](https://matrix.to/#/#freenode_#nim:matrix.org)
-- [IRC](irc://freenode.net/nim) 
+- [IRC](irc://freenode.net/nim) - also #nim-offtopic and #nim-gamedev
 
-> Official Bridged Chats are the most active.
+> Since they're all bridged they have more people online -> you're more likely to get an answer to your question :)
 
-#### Not Bridged Chats
+#### Not bridged chats
 
 - [Telegram](https://t.me/nim_lang)
 
-#### Local Community Chats
+#### Local community chats
 
 - [Spanish :argentina:](https://t.me/NimArgentina "Telegram")
 - [Spanish :argentina:](https://discord.gg/rNFg9pS "Discord")
