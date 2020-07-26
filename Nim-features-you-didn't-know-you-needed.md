@@ -26,12 +26,20 @@ type
   Values = enum
     String, Int, Float, Other
 
+# Here we explicitly specify indexes
 const myArr = [
   String: "some string",
   Int: "some int",
   Float: "some float",
   Other: "something else"
 ]
+echo myArr[Int]
 
-echo myArr[String]
+# Or like that
+const other: array[Values, string] = [
+  "some string", "some int",
+  "some float", "something else"
+]
+
+echo other[Float]
 ```
