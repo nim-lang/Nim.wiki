@@ -18,3 +18,20 @@ var a = 5.Dollar
 int(a) = 3
 ```
 Documented in https://nim-lang.org/docs/manual.html#type-relations-convertible-relation (last sentence in that section)
+
+- Using enums as array indexes
+Since enums are Ordinal types, they can be used for indexing arrays (this example might not be the best since you can define default string representation for enum values, but might be useful in other cases):
+```nim
+type
+  Values = enum
+    String, Int, Float, Other
+
+const myArr = [
+  String: "some string",
+  Int: "some int",
+  Float: "some float",
+  Other: "something else"
+]
+
+echo myArr[String]
+```
