@@ -33,7 +33,7 @@ const myArr = [
   Int: "some int",
   Float: "some float",
   Other: "something else"
-]
+]-+
 echo myArr[Int]
 
 # Or like that
@@ -43,4 +43,16 @@ const other: array[Values, string] = [
 ]
 
 echo other[Float]
+```
+
+- One interesting example of command invocation syntax:
+```nim
+# Same as if unlikely(5 > 3)
+# or if (unlikely) 5 > 3
+if(unlikely) 5 > 3:
+  echo "not possible"
+else:
+  echo "true"
+
+(echo)5 # Same as echo 5 or echo(5)
 ```
