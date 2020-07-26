@@ -34,3 +34,4 @@
 * [[Community Projects]]
 * [[IRC guidelines]]
 * [[Status of gc:arc and gc:orc (library compatibility)]]
+* [[Nim features you didn't know you needed]]
