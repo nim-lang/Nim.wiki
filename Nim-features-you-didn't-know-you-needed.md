@@ -56,3 +56,19 @@ else:
 
 (echo)5 # Same as echo 5 or echo(5)
 ```
+
+- Try / except expressions
+
+You can use try / except as an expression:
+```nim
+import strutils
+
+let mystr = "hello"
+
+let myint = try:
+  mystr.parseInt()
+except ValueError:
+  -1
+
+echo myint
+```
