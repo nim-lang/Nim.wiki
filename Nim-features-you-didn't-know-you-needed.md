@@ -9,7 +9,7 @@ type
 
 let t = Test(port: 70000) # error
 ```
-- Lvalue type conversion for distinct or equivalent types, better explained with code:
+- lvalue type conversion for distinct or equivalent types, better explained with code:
 ```nim
 type
   Dollar = distinct int
