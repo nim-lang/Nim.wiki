@@ -72,3 +72,5 @@ except ValueError:
 
 echo myint
 ```
+
+Documented at https://nim-lang.org/docs/manual.html#exception-handling-try-expression
