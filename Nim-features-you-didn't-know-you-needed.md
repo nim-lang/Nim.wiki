@@ -33,7 +33,7 @@ const myArr = [
   Int: "some int",
   Float: "some float",
   Other: "something else"
-]-+
+]
 echo myArr[Int]
 
 # Or like that
