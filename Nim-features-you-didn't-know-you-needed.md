@@ -74,3 +74,28 @@ echo myint
 ```
 
 Documented at https://nim-lang.org/docs/manual.html#exception-handling-try-expression
+
+- Overloading based on the named argument
+```nim
+proc foo(a: int) =
+  echo "argument a: ", a
+
+proc foo(b: int) =
+  echo "argument b: ", b
+
+foo(a=1)
+foo(b=2)
+```
+
+- (Ab)using statement list expressions to allow using parenthesis like braces in Nim:
+```nim
+proc square(inSeq: seq[float]): seq[float] = (
+  result = newSeq[float](len(inSeq));
+  for i, v in inSeq: (
+    result[i] = v * v;
+  )
+)
+
+echo square(@[1.0, 2, 3])
+```
+See https://nim-lang.org/docs/manual.html#statements-and-expressions-statement-list-expression
