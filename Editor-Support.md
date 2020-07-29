@@ -23,6 +23,14 @@ The following editors have some Nim support:
  * https://marketplace.visualstudio.com/items?itemName=webfreak.debug (debugger)
  * http://forum.nim-lang.org/t/2061 (Nim Forum Thread)
 
+### IntelliJ IDEA, CLion, etc. (Jetbrains IDEs)
+
+* https://plugins.jetbrains.com/plugin/14520-nimatron/ (Nimatron plugin)
+
+ * Syntax-highlighting.
+ * Nim routines (funcs, procs, etc) listed in Structure View.
+ * Folding of Nim statements.
+
 ### Emacs
 * https://github.com/nim-lang/nim-mode (requires emacs 24.4)
 * https://github.com/jameshfisher/nimrod-mode (works with emacs 23 too, as of 2014-02-15)
