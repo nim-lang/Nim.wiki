@@ -15,6 +15,7 @@ Works with ORC (as of writing)
 - https://github.com/soasme/nim-markdown - ~~https://github.com/nim-lang/Nim/issues/15039~~ Fully fixed in https://github.com/nim-lang/Nim/pull/15113
 - https://github.com/nim-lang/irc - ~~[wrong sink parameter passing](https://github.com/nim-lang/Nim/issues/14207)~~
 - https://github.com/flyx/NimYAML - Works with a patch https://gist.github.com/Yardanico/b4aaf28ec157c330a7639103d892b9be ~~[crash when modifying a string with mitems iterator](https://github.com/nim-lang/Nim/issues/15052)~~
+- https://github.com/jabbalaci/nimpykot/
 
 Works with ARC (as of writing)
 - https://github.com/ba0f3/ptrace.nim - ~~https://github.com/ba0f3/ptrace.nim/pull/2~~
