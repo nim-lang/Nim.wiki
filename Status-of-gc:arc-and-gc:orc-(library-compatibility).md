@@ -12,10 +12,14 @@ Works (and tested) with ORC
 
 
 Works with ORC (as of writing)
+- https://github.com/soasme/nim-markdown - ~~https://github.com/nim-lang/Nim/issues/15039~~ Fully fixed in https://github.com/nim-lang/Nim/pull/15113
 - https://github.com/nim-lang/irc - ~~[wrong sink parameter passing](https://github.com/nim-lang/Nim/issues/14207)~~
 - https://github.com/flyx/NimYAML - Works with a patch https://gist.github.com/Yardanico/b4aaf28ec157c330a7639103d892b9be ~~[crash when modifying a string with mitems iterator](https://github.com/nim-lang/Nim/issues/15052)~~
 
 Works with ARC (as of writing)
+- https://github.com/ba0f3/ptrace.nim - ~~https://github.com/ba0f3/ptrace.nim/pull/2~~
+- https://github.com/D-Nice/nbaser - ~~https://github.com/D-Nice/nbaser/issues/6~~
+- https://github.com/Nycto/RBTreeNim - ~~partially fixed by https://github.com/nim-lang/Nim/issues/15024 , but still SIGSEGVs on some tests.~~ Fully fixed in https://github.com/nim-lang/Nim/pull/15113
 - https://github.com/treeform/flippy
 - https://github.com/elijahr/lockfreequeues
 - https://github.com/joachimschmidt557/nimmm
