@@ -133,11 +133,12 @@ proc meow(self: Kitten) = echo "Meow Meow" # self
 
 ## Arrow Functions
 
-Nim has Arrow Functions, they are syntax sugar for normal functions.
+Nim has Arrow Functions, they are syntax sugar for normal functions. Using Arrow Functions requires `import sugar`.
 
 Lets convert the Kitten example to use Arrow Functions.
 
 ```nim
+import sugar
 type Kitten = object
 let purr = (this: Kitten) => echo "Purr Purr" # this
 let meow = (self: Kitten) => echo "Meow Meow" # self
@@ -145,6 +146,7 @@ let meow = (self: Kitten) => echo "Meow Meow" # self
 
 If you do not need to pass any argument, just do not pass anything.
 ```nim
+import sugar
 let purr = () => echo "Purr Purr" # No arguments
 ```
 
@@ -165,8 +167,6 @@ You can use function names *and* Pragmas on your Arrow Functions:
 function_name(argument0, argument1: int) {.noSideEffect.} => argument0 + argument1
 let variab = (argument0, argument1: int) {.noSideEffect.} => argument0 + argument1
 ```
-
-- Using Arrow Functions requires `import sugar`, on Nim syntax sugar is on the `sugar` module.
 
 
 ## Server-Side Render
