@@ -525,6 +525,7 @@ SSL                          | ssl              | [openssl](https://nim-lang.org
 CGI                          | cgi              | [cgi](https://nim-lang.org/docs/cgi.html)
 Run functions at exit        | atexit           | [exitprocs](https://nim-lang.github.io/Nim/exitprocs.html)
 Set file permissions         | os, stat         | [os](https://nim-lang.github.io/Nim/os.html), [filepermissions](https://nim-lang.github.io/Nim/filepermissions.html)
+Recursive walk of filesystem | os.walk          | [os.walkDirRec](https://nim-lang.github.io/Nim/os.html#walkDirRec.i%2Cstring), [globs.walkDirRecFilter](https://nim-lang.github.io/Nim/globs.html#walkDirRecFilter.i%2Cstring%2Cproc%28PathEntry%29)
 Parse JSON                   | json             | [parsejson](https://nim-lang.org/docs/parsejson.html), [json](https://nim-lang.org/docs/json.html)
 Parse INI                    | configparser     | [parsecfg](https://nim-lang.org/docs/parsecfg.html)
 Parse XML                    | xml              | [parsexml](https://nim-lang.org/docs/parsexml.html), [xmltree](https://nim-lang.org/docs/xmltree.html)
