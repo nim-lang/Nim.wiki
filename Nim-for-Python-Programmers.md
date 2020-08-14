@@ -141,6 +141,23 @@ import
 
 The variant with one `import` statement per line is common in Python and Nim, but in Nim the form `import foo, bar, baz` is also seen often.
 
+
+#### Prelude
+
+Sometimes you may feel that Python has more symbols available by default without any `import` compared to Nim,
+to get a similar experience of having the basic most common imports ready to start coding you can use `prelude`:
+
+```nim
+include prelude
+
+echo now()             
+echo getCurrentDir() 
+echo "Hello $1".format("World")
+```
+
+`prelude` is an `include` file that simply imports common modules for your convenience, to save some typing.
+
+
 #### Exports
 
 In Python all symbols in the module are visible from modules that imports it,
