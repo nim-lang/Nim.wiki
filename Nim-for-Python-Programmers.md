@@ -523,6 +523,7 @@ Windows Registry             | winreg           | [registry](https://nim-lang.or
 POSIX                        | posix            | [posix](https://nim-lang.org/docs/posix.html), [posix_utils](https://nim-lang.org/docs/posix_utils.html)
 SSL                          | ssl              | [openssl](https://nim-lang.org/docs/openssl.html)
 CGI                          | cgi              | [cgi](https://nim-lang.org/docs/cgi.html)
+Monotonic time               | time.monotonic   | [monotimes](https://nim-lang.github.io/Nim/monotimes.html)
 Run functions at exit        | atexit           | [exitprocs](https://nim-lang.github.io/Nim/exitprocs.html)
 Set file permissions         | os, stat         | [os](https://nim-lang.github.io/Nim/os.html), [filepermissions](https://nim-lang.github.io/Nim/filepermissions.html)
 Recursive walk of filesystem | os.walk          | [os.walkDirRec](https://nim-lang.github.io/Nim/os.html#walkDirRec.i%2Cstring), [globs.walkDirRecFilter](https://nim-lang.github.io/Nim/globs.html#walkDirRecFilter.i%2Cstring%2Cproc%28PathEntry%29)
