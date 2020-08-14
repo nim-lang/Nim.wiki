@@ -534,7 +534,7 @@ Colors on the Terminal       | :negative_squared_cross_mark: | [terminal](https:
 Linux Distro Detection       | :negative_squared_cross_mark: | [distros](https://nim-lang.org/docs/distros.html)
 HTML Generator               | :negative_squared_cross_mark: | [htmlgen](https://nim-lang.org/docs/htmlgen.html)
 Syntax Sugar                 | :negative_squared_cross_mark: | [sugar](https://nim-lang.org/docs/sugar.html)
-JavaScript & Frontend        | :negative_squared_cross_mark: | [dom](https://nim-lang.org/docs/dom.html), [asyncjs](https://nim-lang.org/docs/asyncjs.html), [jscore](https://nim-lang.org/docs/jscore.html), [jsffi](https://nim-lang.org/docs/jsffi.html)
+JavaScript & Frontend        | :negative_squared_cross_mark: | [dom](https://nim-lang.org/docs/dom.html), [asyncjs](https://nim-lang.org/docs/asyncjs.html), [jscore](https://nim-lang.org/docs/jscore.html), [jsffi](https://nim-lang.org/docs/jsffi.html), [dom_extensions](https://nim-lang.github.io/Nim/dom_extensions.html), [jsre](https://nim-lang.github.io/Nim/jsre.html)
 
 - Not complete just a quick overview. For more info see https://nim-lang.org/docs/lib.html
 
