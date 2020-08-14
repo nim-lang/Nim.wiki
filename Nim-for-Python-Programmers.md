@@ -524,6 +524,7 @@ POSIX                        | posix            | [posix](https://nim-lang.org/d
 SSL                          | ssl              | [openssl](https://nim-lang.org/docs/openssl.html)
 CGI                          | cgi              | [cgi](https://nim-lang.org/docs/cgi.html)
 Run functions at exit        | atexit           | [exitprocs](https://nim-lang.github.io/Nim/exitprocs.html)
+Set file permissions         | os, stat         | [os](https://nim-lang.github.io/Nim/os.html), [filepermissions](https://nim-lang.github.io/Nim/filepermissions.html)
 Parse JSON                   | json             | [parsejson](https://nim-lang.org/docs/parsejson.html), [json](https://nim-lang.org/docs/json.html)
 Parse INI                    | configparser     | [parsecfg](https://nim-lang.org/docs/parsecfg.html)
 Parse XML                    | xml              | [parsexml](https://nim-lang.org/docs/parsexml.html), [xmltree](https://nim-lang.org/docs/xmltree.html)
