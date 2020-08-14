@@ -523,6 +523,7 @@ Windows Registry             | winreg           | [registry](https://nim-lang.or
 POSIX                        | posix            | [posix](https://nim-lang.org/docs/posix.html), [posix_utils](https://nim-lang.org/docs/posix_utils.html)
 SSL                          | ssl              | [openssl](https://nim-lang.org/docs/openssl.html)
 CGI                          | cgi              | [cgi](https://nim-lang.org/docs/cgi.html)
+Run functions at exit        | atexit           | [exitprocs](https://nim-lang.github.io/Nim/exitprocs.html)
 Parse JSON                   | json             | [parsejson](https://nim-lang.org/docs/parsejson.html), [json](https://nim-lang.org/docs/json.html)
 Parse INI                    | configparser     | [parsecfg](https://nim-lang.org/docs/parsecfg.html)
 Parse XML                    | xml              | [parsexml](https://nim-lang.org/docs/parsexml.html), [xmltree](https://nim-lang.org/docs/xmltree.html)
