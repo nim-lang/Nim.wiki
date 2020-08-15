@@ -522,6 +522,14 @@ assert fmt("( variable ) { variable }", '(', ')') == "42 { variable }"
 assert fmt("< variable > { variable }", '<', '>') == "42 { variable }"
 ```
 
+Notice that using characters like Backtick and Space `' '` works:
+
+```nim
+import strformat
+let variable = 42
+assert fmt(" variable`{variable}", ' ', '`') == "42{variable}"
+```
+
 - [Recommended to read the full documentation of `strformat`.](https://nim-lang.github.io/Nim/strformat.html)
 
 
