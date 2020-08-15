@@ -3,7 +3,7 @@
 |                                           |                                                         |                                  |                                               |
 |:-----------------------------------------:|:-------------------------------------------------------:|:--------------------------------:|:---------------------------------------------:|
 | [Comparison](#Comparison)                 | [Objects](#Objects)                                     | [Do I have to know C?](#do-i-have-to-know-c)                | [Named Tuples](#named-tuple-1)                |
-| [Variables](#Variables)                   | [`self.__init__()`](#self__init__)                      | [Strings](#Strings)              | [Lists](#Lists)                               |
+| [Variables](#Variables)                   | [`self.__init__()`](#self__init__)                      | [Strings, F-Strings](#Strings)              | [Lists](#Lists)                               |
 | [Imports](#Imports)                       | [Ranges](#Ranges)                                       | [String Operations](#string-ops) | [List Comprehensions](#List-Comprehensions)   |
 | [try/import/except](#tryimportexcept) | [Static Bounds Checks](#static-bounds-check) | [Null Coalescing](#null-coalescing) |  [`with` Context Manager](#with-context-manager) |
 | [Arrays](#Arrays)                         | [Slices](#Slices)                                       | [Tuples](#Tuples)                | [Dict Comprehensions](#Dict-Comprehensions)   |
