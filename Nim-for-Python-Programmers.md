@@ -144,7 +144,7 @@ The variant with one `import` statement per line is common in Python and Nim, bu
 
 #### Code without imports
 
-Sometimes you may see code samples or files **without** the imports but they work anyway (?).
+Sometimes in the wild you may see code samples or files **without** the imports but they work anyway (?).
 
 Nim can use `import` from the compile command, or from a `.nims` file:
 
