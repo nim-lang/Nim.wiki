@@ -505,7 +505,7 @@ Nim `strformat` supports Backslash, while Python F-string does not:
 >>> print( f"""{ "yep\nope" }""" ) # Run-time error.
 Error: f-string expression part cannot include a backslash.
 ```
-
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
 echo fmt"""{ "yep\nope" }"""       # Nim works.
 
