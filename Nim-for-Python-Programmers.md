@@ -142,6 +142,23 @@ import
 The variant with one `import` statement per line is common in Python and Nim, but in Nim the form `import foo, bar, baz` is also seen often.
 
 
+#### Code without imports
+
+Sometimes you may see code samples or files **without** the imports but they work anyway (?).
+
+Nim can use `import` from the compile command, or from a `.nims` file:
+
+- `nim c --import:sugar file.nim`
+- `nim c --import:folder/mymodule file.nim`
+- `nim js --import:strutils --include:mymodule file.nim`
+
+Sometimes projects or quick code examples use this to save some typing,
+thanks to Dead Code Elimination if the imported symbols are not used they will not exist on the compiled output.
+
+See also:
+- [Nim Command line switches](https://nim-lang.github.io/Nim/nimc.html#compiler-usage-command-line-switches) 
+
+
 #### Prelude
 
 Sometimes you may feel that Python has more symbols available by default without any `import` compared to Nim,
