@@ -483,6 +483,48 @@ For "With Context Manager" on Nim you have the following options:
 - A [very detailed comparison.](https://scripter.co/notes/string-functions-nim-vs-python/)
 
 
+### F-Strings
+
+Nim `strformat` implements formatted string literals inspired by Python F-strings.
+`strformat` is implemented using metaprogramming and the code expansion is done at compile-time.
+It also works for JavaScript target.
+
+Similar to Python F-string you can 
+[debug the key-value inside the string using an equal sign](https://nim-lang.github.io/Nim/strformat.html#debugging-strings),
+`fmt"{key=}"` expands to `fmt"key={value}"`:
+
+```nim
+let x = "hello"
+assert fmt"{x=}" == "x=hello"
+assert fmt"{x   =  }" == "x   =  hello"
+```
+
+Nim `strformat` supports Backslash, while Python F-string does not:
+
+```python
+>>> print( f"""{ "yep\nope" }""" ) # Run-time error.
+Error: f-string expression part cannot include a backslash.
+```
+
+```nim
+echo fmt"""{ "yep\nope" }"""       # Nim works.
+
+yep
+ope
+```
+
+You can choose a custom character pair to open and close the formatting inside the string just passing the `char` as argument:
+
+```nim
+import strformat
+let variable = 42
+assert fmt("( variable ) { variable }", '(', ')') == "42 { variable }"
+assert fmt("< variable > { variable }", '<', '>') == "42 { variable }"
+```
+
+- [Recommended to read the full documentation of `strformat`.](https://nim-lang.github.io/Nim/strformat.html)
+
+
 ## Standard Library Equivalents
 
 Use                          | :snake: Python   | :crown: Nim
