@@ -522,7 +522,7 @@ assert fmt("( variable ) { variable }", '(', ')') == "42 { variable }"
 assert fmt("< variable > { variable }", '<', '>') == "42 { variable }"
 ```
 
-Notice that using characters like Backtick and Space `' '` works:
+Using characters like Backtick and Space `' '` works:
 
 ```nim
 import strformat
