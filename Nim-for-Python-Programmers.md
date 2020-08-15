@@ -193,6 +193,7 @@ type Platypus* = object
 ```
 
 The asterisk not only makes the symbol visible to the outside world, the symbol will also appear in the generated documentation (`nim doc`). When you import the module, the symbol will be automatically added to the namespace, but private (not exported) symbols without `*` will not be visible. The asterisk is like a __visual cue__ for humans to immediately understand what symbols are a part of the "the public API" just by looking at the module's source code.
+The asterisk `*` sometimes is mentioned as "star".
 
 For better understanding, it is recommended to read https://narimiran.github.io/2019/07/01/nim-import.html
 
