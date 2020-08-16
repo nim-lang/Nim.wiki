@@ -1,3 +1,6 @@
+:toc: left
+:sectnums:
+
 ## Building Nim projects on commercial CI systems
 
 Building your code on CI is useful to check regressions against the master and devel branches of Nim.
