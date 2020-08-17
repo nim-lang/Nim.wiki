@@ -1,8 +1,8 @@
-# A curated list of Nimble packages
+# Curated list of Nim packages
 
 A common problem with Nim is finding packages as the search feature in Nimble is limited and package authors don't always make their package descriptors easily searchable. Here is a classified list of packages. The taxonomy can be improved: you can use it to find packages in some categories, but also to find categories without packages. This list favours *pure* Nim packages. Bindings and wrappers for external libraries or services could be added in another page eventually. Another limitation is that is does not specify with which version of Nim these packages can be used. This list has been curated to include *quality* packages well written and with supporting documentation.
 
-### Standard libraries
+### Standard library
   * [The standard library](https://nim-lang.org/docs/lib.html) already include many optimized algorithms.
 
 ### Nim distribution
@@ -522,3 +522,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Servers
   * Intelligent Home
     - nimha: https://github.com/ThomasTJdev/nim_homeassistant
+
+
+[ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#curated-list-of-nim-packages "Go to top")
