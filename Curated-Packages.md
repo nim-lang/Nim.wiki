@@ -6,7 +6,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * The standard Nim libraries already include many optimized algorithms: https://nim-lang.org/docs/lib.html
 
 ### Nim distribution
-  * [Fusion are modules that will create a "Nim distribution"](https://github.com/nim-lang/fusion) in the future (WIP).
+  * [Fusion are modules that will create a "Nim distribution"](https://github.com/nim-lang/fusion).
 
 #### Packages Security 
   * [Fully Automated Nim Packages Security Audit](https://github.com/juancarlospaco/nim_packages_security_audit#fully-automated-nim-packages-security-audit "Security Audit on all Nim packages")
@@ -15,6 +15,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
 #### Metapackages
 * [Fision](https://github.com/juancarlospaco/fision/blob/master/fision.nimble): A "metapackage" with all [important_packages](https://github.com/nim-lang/Nim/blob/devel/testament/important_packages.nim) with 0 dependencies and all unittests passing.
   Automatically updated once a month by GitHub Actions to be neutral to opinions and keep always fresh.
+
 ### Algorithms & data structures
   * Cryptography
     - nimcrypto: https://github.com/cheatfate/nimcrypto
