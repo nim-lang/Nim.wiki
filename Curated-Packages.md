@@ -6,7 +6,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * The standard Nim libraries already include many optimized algorithms: https://nim-lang.org/docs/lib.html
 
 ### Nim distribution
-  * [Fusion are modules that will create a "Nim distribution"](https://github.com/nim-lang/fusion).
+  * [Fusion are new modules that help evolve the stdlib.](https://github.com/nim-lang/fusion).
 
 #### Packages Security 
   * [Fully Automated Nim Packages Security Audit](https://github.com/juancarlospaco/nim_packages_security_audit#fully-automated-nim-packages-security-audit "Security Audit on all Nim packages")
