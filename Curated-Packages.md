@@ -8,6 +8,8 @@
 | [Internet](#internet) | [Specific targets](#specific-targets) | [IoT](#iot) | [Cloud](#cloud) |
 | [GUI](#gui) | [Games](#games) | [Science](#science) | [Vertical Domains](#vertical-domains) |
 
+See also: [Nimble web](http://nimble.directory) 
+
 
 # Curated list of Nim packages
 
