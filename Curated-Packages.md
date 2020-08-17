@@ -1,22 +1,33 @@
+# Table of contents
+
+|                |                |                |                |
+| :------------: | :------------: | :------------: | :------------: |
+| [Standard Library](#standard-library) | [Nim Distribution](#nim-distribution) | [Packages Security](#packages-security) | [MetaPackages](#metapackages) |
+| [Algorithms & data structures](#algorithms-&-data-structures) | [Text](#text) | [Languages](#languages) | [Development](#development) |
+| [System](#system) | [Database](#database) | [Multimedia](#multimedia) | [Web](#web) |
+| [Internet](#internet) | [Specific targets](#specific-targets) | [IoT](#iot) | [Cloud](#cloud) |
+| [GUI](#gui) | [Games](#games) | [Science](#science) | [Vertical Domains](#vertical-domains) |
+  
+
 # Curated list of Nim packages
 
 A common problem with Nim is finding packages as the search feature in Nimble is limited and package authors don't always make their package descriptors easily searchable. Here is a classified list of packages. The taxonomy can be improved: you can use it to find packages in some categories, but also to find categories without packages. This list favours *pure* Nim packages. Bindings and wrappers for external libraries or services could be added in another page eventually. Another limitation is that is does not specify with which version of Nim these packages can be used. This list has been curated to include *quality* packages well written and with supporting documentation.
 
-### Standard library
+## Standard library
   * [The standard library](https://nim-lang.org/docs/lib.html) already include many optimized algorithms.
 
-### Nim distribution
+## Nim distribution
   * [Fusion are new modules that help evolve the stdlib.](https://github.com/nim-lang/fusion).
 
-#### Packages Security 
+## Packages Security 
   * [Fully Automated Nim Packages Security Audit](https://github.com/juancarlospaco/nim_packages_security_audit#fully-automated-nim-packages-security-audit "Security Audit on all Nim packages")
     Not a package, but a Bot, [PTrace based](https://en.wikipedia.org/wiki/Ptrace), everyday generates new audit logs for all Nim packages.
 
-#### Metapackages
+## Metapackages
 * [Fision](https://github.com/juancarlospaco/fision/blob/master/fision.nimble): A "metapackage" with all [important_packages](https://github.com/nim-lang/Nim/blob/devel/testament/important_packages.nim) with 0 dependencies and all unittests passing.
   Automatically updated once a month by GitHub Actions to be neutral to opinions and keep always fresh.
 
-### Algorithms & data structures
+## Algorithms & data structures
   * Cryptography
     - nimcrypto: https://github.com/cheatfate/nimcrypto
     - RollingHash: https://marcazar.github.io/RollingHash
@@ -86,7 +97,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * States machine and automata
     - Synthesis: https://github.com/mratsim/Synthesis
 
-### Text
+
+## Text
   * Text algorithms
     - cello: https://unicredit.github.io/cello/
     - porter: https://github.com/iourinski/porter
@@ -157,7 +169,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - pykot: https://github.com/jabbalaci/nimpykot
     - pylib: https://github.com/Yardanico/nimpylib
   
-### Development
+
+## Development
   * REPL
     - inim: https://github.com/inim-repl/INim
   * Parser:
@@ -232,7 +245,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * External libraries integration
     - nimgen: https://github.com/genotrance/nimgen
 
-### System
+
+## System
   * Platform
     - psutil: https://github.com/johnscillieri/psutil-nim
   * Logs & syslog
@@ -273,7 +287,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - stew: https://github.com/status-im/nim-stew
     - tempdir: https://github.com/euantorano/tempdir.nim
 
-### Database
+
+## Database
   * JSON parser, generator
   * CSV parser
     - csvtools: https://github.com/unicredit/csvtools
@@ -301,7 +316,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - sonic: https://github.com/xmonader/nim-sonic-client
 
 
-### Multimedia
+## Multimedia
   * Magic file detection
     - imghdr: https://github.com/achesak/nim-imghdr/blob/master/imghdr.nim
   * Audio and music
@@ -334,7 +349,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - biblioteca_guarrilla: https://github.com/juancarlospaco/biblioteca-guarrilla
 
 
-### Web
+## Web
   * Single page applications
     - react: https://github.com/andreaferretti/react.nim
     - karax: https://github.com/pragmagic/karax
@@ -363,7 +378,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - prologue: https://github.com/planety/prologue
     - [NimWC](https://nimwc.org/login) https://github.com/ThomasTJdev/nim_websitecreator
 
-### Internet
+
+## Internet
   * URI, URL
   * MIME
   * Email
@@ -380,17 +396,18 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Webdav
     - webdavclient: https://github.com/beshrkayali/webdavclient
 
-### Specific targets
+
+## Specific targets
   * JavaScript
     * Websockets
 
 
-### IoT
+## IoT
   * Hardware
     - boneIO: https://github.com/xyz32/boneIO
 
 
-### Cloud
+## Cloud
   * Distributed systems
   * Map, reduce
   * Streams
@@ -398,7 +415,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * HyperLogLog and family
 
 
-### GUI
+## GUI
   - nimx: https://github.com/yglukhov/nimx
   - wnim: https://github.com/khchen/wNim
   - winim: https://github.com/khchen/winim
@@ -435,7 +452,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - NEd: https://github.com/StefanSalewski/NEd
 
 
-### Games
+## Games
   * Games development
     - turn_based_game: https://github.com/JohnAD/turn_based_game/wiki
     * Game engine
@@ -455,7 +472,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - nasher: https://github.com/squattingmonk/nasher.nim
       - neverwinter: https://github.com/niv/neverwinter.nim
 
-### Science
+## Science
   * Science
     - @see: Algorithms > Graphics algorithms
     - units: https://github.com/Udiknedormin/NimUnits
@@ -497,7 +514,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - opencv: https://github.com/dom96/nim-opencv
 
 
-### Vertical domains
+## Vertical domains
   * Blockchain
     - eth: https://github.com/status-im/nim-eth
     - nimbus: https://github.com/status-im/nimbus
@@ -524,4 +541,4 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - nimha: https://github.com/ThomasTJdev/nim_homeassistant
 
 
-[ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#curated-list-of-nim-packages "Go to top")
+[ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#table-of-contents "Go to top")
