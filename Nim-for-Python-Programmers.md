@@ -1027,7 +1027,7 @@ discard """
 
   errormsg: ""      # Error message the test should print, if any.
 
-  batchable: true   # Can be run in Batch, or not.
+  batchable: true   # Can be run in batch mode, or not.
 
   joinable: true    # Can be run Joined with other tests to run all togheter, or not.
 
