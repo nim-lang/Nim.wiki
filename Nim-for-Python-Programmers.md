@@ -1053,6 +1053,7 @@ assert 42 == 42
 - Spec has sane defaults, so you dont need to provide them all, any simple assert like `assert true` will work Ok.
 - [This is not the full spec of Testament, check the Testament Spec on GitHub.](https://github.com/nim-lang/Nim/blob/devel/testament/specs.nim#L170-L304)
 - [Nim itself uses Testament, so theres plenty of test examples.](https://github.com/nim-lang/Nim/tree/devel/tests)
+- Has some built-in CI compatibility, like Azure Pipelines, etc.
 
 Testament is an advanced automatic unittests runner for Nim tests, 
 offers process isolation for your tests, it can generate statistics about test cases, supports multiple targets (C, JS, etc),
