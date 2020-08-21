@@ -337,6 +337,9 @@ If you need this behavior, use the [`countup`](https://nim-lang.org/docs/system.
 ``` Nim
 for i in countup(1, 10, 2):
   echo i  # Prints 1, 3, 5, 7, 9
+
+for i in countdown(9, 0, 2):
+  echo i  # Prints 9, 7, 5, 3, 1
 ```
 
 
