@@ -775,7 +775,7 @@ for key, value in dictionary:
 
 #### B-Tree Tables
 
-[B-Tree based generic sorted Tables](https://nim-lang.github.io/Nim/btreetables.html) using similar API.
+[B-Tree based generic sorted Tables](https://nim-lang.github.io/Nim/btreetables.html) using the same API.
 
 See also:
 - [Whats B-Tree ?.](https://en.wikipedia.org/wiki/B-tree)
