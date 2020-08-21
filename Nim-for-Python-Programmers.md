@@ -1050,10 +1050,10 @@ assert true
 
 - As you can see the "Spec" is just a `discard """  """`.
 - Spec has sane defaults, so you dont need to provide them all, any simple assert like `assert true` will work Ok.
-- [This is not the full spec of Testament, check the Testament Specon GitHub.](https://github.com/nim-lang/Nim/blob/devel/testament/specs.nim#L170-L304)
+- [This is not the full spec of Testament, check the Testament Spec on GitHub.](https://github.com/nim-lang/Nim/blob/devel/testament/specs.nim#L170-L304)
 - [Nim itself uses Testament, so theres plenty of test examples.](https://github.com/nim-lang/Nim/tree/devel/tests)
 
-Testament is an advanced automatic unittests runner for Nim tests, is used for the development of Nim itself,
+Testament is an advanced automatic unittests runner for Nim tests, 
 offers process isolation for your tests, it can generate statistics about test cases, supports multiple targets (C, JS, etc),
 [simulated Dry-Runs](https://en.wikipedia.org/wiki/Dry_run_(testing)),
 has logging, can generate HTML reports, skip tests from a file and more,
