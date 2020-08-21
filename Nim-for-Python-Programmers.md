@@ -1046,6 +1046,7 @@ discard """
 """
 
 assert true
+assert 42 == 42
 ```
 
 - As you can see the "Spec" is just a `discard """  """`.
