@@ -1008,7 +1008,56 @@ suite "Test Name":
 - [Nimble the package manager can also run Unittests.](https://github.com/nim-lang/nimble#nimble-tasks)
 - [NimScript can also run Unittests.](https://nim-lang.org/docs/nims.html)
 - [You can run documentation as Unittests with `runnableExamples`](https://nim-lang.org/docs/system.html#runnableExamples%2Cuntyped).
-- Testament is a more advanced Unittests runner.
+
+### Testament
+
+Testament is a built-in tool to run tests, similar to PyTest *but different*.
+Basically Testament takes Nim test code with instructions about how to run the tests:
+
+```nim
+discard """
+
+  action: "run"     # What to do, one of "compile" OR "run".
+
+  exitcode: 0       # This is the Exit Code the test should return, zero typically.
+
+  output: ""        # This is the Standard Output the test should print, if any.
+
+  input:  ""        # This is the Standard Input the test should take, if any.
+
+  errormsg: ""      # Error message the test should print, if any.
+
+  batchable: true   # Can be run in Batch, or not.
+
+  joinable: true    # Can be run Joined with other tests to run all togheter, or not.
+
+  valgrind: false   # Can use Valgrind to check for memory leaks, or not (Linux 64Bit only).
+
+  cmd: "c -r $file" # Command the test should use to run.
+
+  maxcodesize: 666  # Maximum generated temporary intermediate code file size for the test.
+
+  timeout: 666      # Timeout microseconds to run the test.
+
+  target: "c js"    # Targets to run the test into (C, C++, JavaScript, etc).
+
+  disabled: "bsd"   # Disable the test by condition, here BSD is disabled just as an example.
+
+"""
+
+assert true
+```
+
+- As you can see the "Spec" is just a `discard """  """`.
+- Spec has sane defaults, so you dont need to provide them all, any simple assert like `assert true` will work Ok.
+- [This is not the full spec of Testament, check the Testament Specon GitHub.](https://github.com/nim-lang/Nim/blob/devel/testament/specs.nim#L170-L304)
+- [Nim itself uses Testament, so theres plenty of test examples.](https://github.com/nim-lang/Nim/tree/devel/tests)
+
+Testament is an advanced automatic unittests runner for Nim tests, is used for the development of Nim itself,
+offers process isolation for your tests, it can generate statistics about test cases, supports multiple targets (C, JS, etc),
+[simulated Dry-Runs](https://en.wikipedia.org/wiki/Dry_run_(testing)),
+has logging, can generate HTML reports, skip tests from a file and more,
+so can be useful to run your tests, even the most complex ones.
 
 
 ## Docstrings
