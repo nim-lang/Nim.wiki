@@ -1,19 +1,23 @@
 **(Spanish only)**
 
-Nim es un lenguaje de programación imperativo de tipado estático,
+[Nim](http://nim-lang.org) es un lenguaje de programación imperativo de tipado estático,
 que le da al programador mucho poder sin comprometer la eficiencia.
 
-Nim es eficiente, expresivo y elegante.
+- **Nim es eficiente, expresivo y elegante.**
 
 ```nim
 # Los comentarios de una linea comienzan con un #
 ## La Documentacion comienza con un ##
 
+
 #[
   Este es un comentario multi-linea.
+
   En Nim, los comentarios multi-linea pueden estar anidados, empezando con un #[
   ... y terminando con un ]#
+
 ]#
+
 
 var                      # Declarar (y asignar) variables,
   letra: char = 'n'      # con o sin anotaciones de Tipado.
@@ -22,29 +26,31 @@ var                      # Declarar (y asignar) variables,
   flotante: float
   booleano: bool = false
 
+
 let               # Usa let para declarar y asignar variables.
   piernas = 400   # piernas es immutable por que usa let.
   brazos = 2_000  # _ es ignorado y es útil para números largos.
   acercaDePi = 3.15
 
+
 const           # Las constantes son computadas en tiempo de compilación. Esto provee
   debug = true  # rendimiento y es útil para expresiones en tiempo de compilación.
   compilarCodigoMalo = false
+
 
 when compilarCodigoMalo:           # `when` es un `if` en tiempo de compilación.
   piernas = piernas + 1            # Esto es un error y no compilara.
   const entrada = readLine(stdin)  # Los valores de las const deben ser conocidos en tiempo de compilacion.
 
+
 discard 1 > 2 # Nota: El compilador se quejara si el resultado de una expresión
               # no es usado. `discard` puede evitar esto.
 
 
-#
-# Estructuras de Datos
-#
+# Estructuras de Datos ########################################################
+
 
 # Tuplas
-
 var
   chicos: tuple[nombre: string, edad: int]     # Tuplas tienen *ambos* nombres de campo
   hoy: tuple[pronostico: string, temp: float]  # *y* orden.
@@ -53,8 +59,8 @@ chicos = (nombre: "Pepe", edad: 2)  # Asignar todo de una sola vez es posible co
 hoy.pronostico = "Nublado"          # o campos individuales.
 hoy.temp = 22.1
 
-# Secuencias
 
+# Secuencias
 var bebidas: seq[string]
 
 bebidas = @["Agua", "Jugo", "Chocolatada"] # @[V1,..,Vn] es la secuencia literal
@@ -66,13 +72,12 @@ if "Leche" in bebidas:
 
 let miBebida = bebidas[2]
 
-#
-# Definiendo Tipos
-#
+
+# Tipos ########################################################################
+
 
 # Definiendo tus propios tipos pone al compilador a trabajar por ti.
 # Es lo que hace el tipado estático poderoso y útil.
-
 type
   Nombre = string # Un alias de tipo te da un nuevo tipo que es intercambiable
   Edad = int      # con el tipo viejo original pero es mas descriptivo.
@@ -99,12 +104,11 @@ when compilarCodigoMalo:
   juan.edad = dinero         # Error! edad es de tipo int y dinero es Cash.
   john.nombre = descripcion  # El compilador dice: "No!"
 
-#
-# Mas Tipos y Estructuras de Datos
-#
+
+# Mas Tipos y Estructuras de Datos ########################################################
+
 
 # Enumeraciones permiten un tipo tener uno de un numero limitado de valores.
-
 type
   Color = enum cRojo, cAzul, cVerde
   Direccion = enum # Formato alternativo de como escribir el Enum.
@@ -119,16 +123,16 @@ var
 
 discard dNorte > dEste  # Enums son usualmente un tipo "ordinal".
 
-# Subranges especifican un rango valido limitado.
 
+# Subranges especifican un rango valido limitado.
 type CarasDeUnDado = range[1..20]  # Solamente un int desde 1 hasta 20 es un valor valido.
 var tirar_dado: CarasDeUnDado = 13
 
 when compilarCodigoMalo:
   tirar_dado = 23 # Error!
 
-# Arrays
 
+# Arrays
 type
   ContadorDado = array[CarasDeUnDado, int]  # Los Array tienen longitud fija y
   NombresDeDir = array[Direccion, string]   # son indexados por cualquier tipo ordinal.
@@ -151,17 +155,17 @@ contador[tirar_dado] += 1
 
 var otroArray = ["El Indice por defecto", "comienza en", "0"]
 
-# Mas estructuras de datos estan disponibles, incluyendo tablas, sets, listas, colas,
-# y arboles crit bit.
+
+# Mas estructuras de datos estan disponibles, incluyendo tablas, sets, listas, colas, y arboles crit-bit.
 # http://nim-lang.org/docs/lib.html#collections-and-algorithms
 
-#
-# IO y Control de flujo
-#
 
-# `case`, `readLine()`
+# IO y Control de flujo ###########################################################
 
+
+# case, readLine()
 echo "Leiste algun libro bueno ultimamente?"
+
 case readLine(stdin)
 of "no", "No":
   echo "Ve a tu biblioteca local."
@@ -170,8 +174,8 @@ of "yes", "Yes":
 else:
   echo "Eso es genial; Supongo."
 
-# `while`, `if`, `continue`, `break`
 
+# while, if, continue, break
 import strutils as str # http://nim-lang.org/docs/strutils.html
 
 echo "Estoy pensando un numero entre 41 y 43. Adivina cual!."
@@ -195,9 +199,9 @@ while adivinado != numero:
   else:
     echo "Yeeeeeehaw!"
 
-#
-# Iteracion
-#
+
+# Iteracion ########################################################
+
 
 for i, elem in ["Si", "No", "Tal vez"]:  # O solamente `for elem in`.
   echo elem, " esta en el indice: ", i
@@ -219,9 +223,9 @@ for i, c in miString:        # Indice y letra. O `for j in` para solamente la le
   elif c == 'X': break
   else: echo c
 
-#
-# Procedimientos
-#
+
+# Procedimientos #############################################################
+
 
 type Respuesta = enum rSi, rNo
 
@@ -248,9 +252,9 @@ of aNo:
   agregarAzucar()
 # No hay necesidad de un `else` aqui. Unicamente `yes` o `no` son los valores posibles.
 
-#
-# FFI
-#
+
+# FFI #####################################################################
+
 
 # Nim compila a C, por tal motivo el FFI es muy fácil:
 
@@ -261,3 +265,5 @@ let cmp = strcmp("C?", "Facil!")
 
 Adicionalmente, Nim se diferencia del resto por su metaprogramación,
 rendimiento, y características de ejecución de código en tiempo de compilación.
+
+- [Continuar leyendo Nim para desarrolladores Python.](https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers-ES#tabla-de-contenidos)
