@@ -35,3 +35,4 @@
 * [[IRC guidelines]]
 * [[Status of gc:arc and gc:orc (library compatibility)]]
 * [[Nim features you didn't know you needed]]
+* [Aprende Nim en 5 Minutos (Spanish)](https://github.com/nim-lang/Nim/wiki/Aprende-Nim-en-5-Minutos)
