@@ -1,5 +1,4 @@
-# Aprende Nim en 5 Minutos
-**(Spanish)**
+**(Spanish only)**
 
 Nim es un lenguaje de programación imperativo de tipado estático,
 que le da al programador mucho poder sin comprometer la eficiencia.
