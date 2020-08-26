@@ -174,6 +174,39 @@ echo "Hello $1".format("World")
 
 `prelude` is an `include` file that simply imports common modules for your convenience, to save some typing.
 
+#### Where Symbols come from?
+
+- If Symbols are unqualified, how do you know where symbols come from?
+
+Given `foo()` is a symbol:
+- On Python you typically have `object.foo()` rather than `module.foo()`.
+- On Nim you typically have `foo()`.
+
+Typically the [Editor/IDE](https://marketplace.visualstudio.com/items?itemName=kosz78.nim) 
+should hint where the Symbols come from, like any other programming language:
+
+![](https://raw.githubusercontent.com/pragmagic/vscode-nim/master/images/nim_vscode_output_demo.gif)
+
+Nim comes built-in with [NimSuggest](https://nim-lang.org/docs/nimsuggest.html) for Editor/IDE integrations.
+
+Contrary to Python, Nim type system has all the info about all the symbols:
+
+```nim
+import macros
+macro findSym(thing: typed) = echo thing.getType.lineInfo
+
+findSym:
+  echo
+```
+
+Prints:
+```
+lib/system.nim(1929, 12)
+```
+
+When learning Nim or quick prototyping it is okay to still use the symbols fully qualified if you want, 
+produces no errors for doing so, but it is much better to code idiomatic Nim.
+
 
 #### Exports
 
