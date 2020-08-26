@@ -179,8 +179,8 @@ echo "Hello $1".format("World")
 - If Symbols are unqualified, how do you know where symbols come from?
 
 Given `foo()` is a symbol:
-- On Python you typically have `object.foo()` rather than `module.foo()`.
-- On Nim you typically have `foo()`.
+- On Python you typically have `object.foo()` rather than `module.foo()`, no UFCS.
+- On Nim you typically have `foo()`, [with UFCS support](https://en.wikipedia.org/wiki/Uniform_Function_Call_Syntax#Nim_programming_language).
 
 Typically the [Editor/IDE](https://marketplace.visualstudio.com/items?itemName=kosz78.nim) 
 should hint where the Symbols come from, like any other programming language:
