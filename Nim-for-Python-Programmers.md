@@ -196,7 +196,7 @@ import macros
 macro findSym(thing: typed) = echo thing.getType.lineInfo
 
 findSym:
-  echo  # Where echo come from?.
+  echo  # Where echo comes from?.
 ```
 
 `echo` comes from:
