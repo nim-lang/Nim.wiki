@@ -142,7 +142,7 @@ import
 The variant with one `import` statement per line is common in Python and Nim, but in Nim the form `import foo, bar, baz` is also seen often.
 
 
-#### Code without imports
+### Code without imports
 
 Sometimes in the wild you may see code samples or files **without** the imports but they work anyway (?).
 
@@ -159,7 +159,7 @@ See also:
 - [Nim Command line switches](https://nim-lang.github.io/Nim/nimc.html#compiler-usage-command-line-switches) 
 
 
-#### Prelude
+### Prelude
 
 Sometimes you may feel that Python has more symbols available by default without any `import` compared to Nim,
 to get a similar experience of having the basic most common imports ready to start coding you can use `prelude`:
@@ -174,13 +174,13 @@ echo "Hello $1".format("World")
 
 `prelude` is an `include` file that simply imports common modules for your convenience, to save some typing.
 
-#### Where Symbols come from?
+### Where Symbols come from?
 
 - If Symbols are unqualified, how do you know where symbols come from?
 
 Given `foo()` is a symbol:
-- In Python you typically have `object.foo()` rather than `module.foo()`, no UFCS.
-- In Nim you typically have `foo()`, [with UFCS support](https://en.wikipedia.org/wiki/Uniform_Function_Call_Syntax#Nim_programming_language).
+- Python: you typically have `object.foo()` rather than `module.foo()`, no UFCS.
+- Nim: you typically have `foo()`, [with UFCS support](https://en.wikipedia.org/wiki/Uniform_Function_Call_Syntax#Nim_programming_language).
 
 Typically the [Editor/IDE](https://marketplace.visualstudio.com/items?itemName=kosz78.nim) 
 should hint where the Symbols come from, like any other programming language:
@@ -196,10 +196,10 @@ import macros
 macro findSym(thing: typed) = echo thing.getType.lineInfo
 
 findSym:
-  echo
+  echo  # Where echo come from?.
 ```
 
-Prints:
+`echo` comes from:
 ```
 lib/system.nim(1929, 12)
 ```
@@ -208,7 +208,7 @@ When learning Nim or quick prototyping it is okay to still use the symbols fully
 produces no errors for doing so, but it is much better to code idiomatic Nim.
 
 
-#### Exports
+### Exports
 
 In Python all symbols in the module are visible from modules that imports it,
 including symbols that should not be used outside the module.
