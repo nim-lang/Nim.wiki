@@ -116,12 +116,12 @@ var variable = (() => {
 var variable = (proc (var1, var2: int): int = var1 + var2)
 ```
 
-[Anonymous Functions on Nim](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs) are basically a function without a name and surrounded by parens.
+[Anonymous Functions in Nim](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs) are basically a function without a name and surrounded by parens.
 
 
 ## This
 
-`this` on Nim does not have a fixed or hardcoded naming, so you may see some code using `self`, 
+`this` in Nim does not have a fixed or hardcoded naming, so you may see some code using `self`, 
 Nim only cares about it being the first argument. `this` or `self` is immutable by default.
 
 ```nim
@@ -192,7 +192,7 @@ they get compiled into normal Nim code, providing excellent performance.
 
 ## Client-Side Render
 
-[Karax](https://github.com/pragmagic/karax) does Client-Side Render on Nim, it can do Server-Side render too, among other really cool things.
+[Karax](https://github.com/pragmagic/karax) does Client-Side Render in Nim, it can do Server-Side render too, among other really cool things.
 
 ![Karax Clien Side Render](https://raw.githubusercontent.com/juancarlospaco/nim-presentation-slides/master/karax.png)
 
