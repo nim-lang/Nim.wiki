@@ -9,7 +9,7 @@
 | [Arrays](#Arrays)                         | [Slices](#Slices)                                       | [Tuples](#Tuples)                | [Dict Comprehensions](#Dict-Comprehensions)   |
 | [Set Comprehensions](#Set-Comprehensions) | [Reading and writing files](#Reading-and-writing-files) | [Decorators](#Decorators)        | [Lambdas](#Lambdas)                           |
 | [Sets](#Sets)                             | [JSON](#JSON)                                           | [Map & Filter](#map--filter)     | [Optional Indentation](#Optional-Indentation) |
-| [Dictionaries](#Dictionaries)             | [CamelCase](#CamelCase)                                 | [DocStrings](#Docstrings)        | [Import Nim files on Python](#Import-Nim-files-on-Python) |
+| [Dictionaries](#Dictionaries)             | [CamelCase](#CamelCase)                                 | [DocStrings](#Docstrings)        | [Import Nim files in Python](#Import-Nim-files-on-Python) |
 | [Ternary operators](#Ternary-operators)   | [Unittests](#Unittests)                                 | [def Vs proc / func](#def-vs-procfunc)    | [Self-Execution of Main Module](#Self-Execution-of-Main-Module) |
 | [Python Syntax for Nim](#Python-Syntax-for-Nim) | [Publish to PYPI](#Publish-to-PYPI)               | [Silent Compilation](#Silent-Compilation) | [Compiler Help](#Compiler-Help)      |
 | [Build Modes](#Build-Modes)               | [Abstract Base Classes](#ABC)                           | [Decorators](#Decorators)        | [WebAssembly](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#WebAssembly)                     |
@@ -179,8 +179,8 @@ echo "Hello $1".format("World")
 - If Symbols are unqualified, how do you know where symbols come from?
 
 Given `foo()` is a symbol:
-- On Python you typically have `object.foo()` rather than `module.foo()`, no UFCS.
-- On Nim you typically have `foo()`, [with UFCS support](https://en.wikipedia.org/wiki/Uniform_Function_Call_Syntax#Nim_programming_language).
+- In Python you typically have `object.foo()` rather than `module.foo()`, no UFCS.
+- In Nim you typically have `foo()`, [with UFCS support](https://en.wikipedia.org/wiki/Uniform_Function_Call_Syntax#Nim_programming_language).
 
 Typically the [Editor/IDE](https://marketplace.visualstudio.com/items?itemName=kosz78.nim) 
 should hint where the Symbols come from, like any other programming language:
@@ -265,7 +265,7 @@ and you can use `low(your_array)` and `high(your_array)` to query the bounds of 
 ## Objects
 
 Objects in Nim behave quite differently from classes in Python.
-Objects support inheritance and OOP. Classes are named types on Nim.
+Objects support inheritance and OOP. Classes are named types in Nim.
 Functions are free floating functions, not bound to objects 
 (however, you can use them in a very similar way to Python),
 you can call a function on objects with the `Object.function()`.
@@ -390,7 +390,7 @@ assert variable[0 .. 3] == @[1, 2, 3, 4]
 
 #### Reverse Index Slices
 
-On Nim a reverse index or backwards index use `^` with the number, like `^1`,
+In Nim a reverse index or backwards index use `^` with the number, like `^1`,
 backwards index has a specific type `BackwardsIndex`,
 and also it can be "prepared" at compile-time as a `const`:
 
@@ -486,14 +486,14 @@ that simplifies code by reducing need for `if..elif...else` branches around **in
 assert ?.foo.bar.baz == ""  # "bar" may be Null?, or not ?.
 ```
 
-Null is `None` on Python. Null is `nil` on Nim.
+Null is `None` in Python. Null is `nil` in Nim.
 
 See https://nim-lang.github.io/Nim/wrapnils.html
 
 
 ## With Context Manager
 
-For "With Context Manager" on Nim you have the following options:
+For "With Context Manager" in Nim you have the following options:
 
 - [`template`](#templates)
 - [`macros`](https://nim-lang.github.io/Nim/manual.html#macros)
@@ -888,7 +888,7 @@ variable: typing.Callable[[int, int], int] = lambda var1, var2: var1 + var2
 var variable = (proc (var1, var2: int): int = var1 + var2)
 ```
 
-[Anonymous Functions on Nim](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs) is basically a function without a name and surrounded by parents.
+[Anonymous Functions in Nim](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs) is basically a function without a name and surrounded by parents.
 
 
 ## Decorators
@@ -964,7 +964,7 @@ echo variable
 - `%*` can have variables and literals inside the braces.
 - JSON can have comments inside the braces of `%*`, Nim kind of comments.
 - If the JSON is not valid JSON the code will not compile.
-- `JsonNode` can be useful on Nim because is a type that can have mixed types and grow/shrink.
+- `JsonNode` can be useful in Nim because is a type that can have mixed types and grow/shrink.
 - You can read JSON at compile-time, and store it on a constant as a string.
 - To parse JSON from string you can use `parseJson("{}")`.
 - To parse JSON from a file `parseFile("file.json")`.
@@ -1097,7 +1097,7 @@ so can be useful to run your tests, even the most complex ones.
 
 ## Docstrings
 
-Docstrings on Nim are ReSTructuredText *and* MarkDown comments starting with `##`,
+Docstrings in Nim are ReSTructuredText *and* MarkDown comments starting with `##`,
 notice ReSTructuredText and MarkDown can be mixed together if you want.
 
 Generate HTML, Latex (PDF) and JSON documentation from source code with `nim doc file.nim`.
@@ -1172,7 +1172,7 @@ assert snakeCase == 1   # Using as camelCase
 
 For more homogeneous code default is chosen, and can even be enforced if you want,
 to enforce the default code style you can add to the compile command `--styleCheck:hint`,
-Nim will *style check* your code before compilation, similar to `pycodestyle` on Python,
+Nim will *style check* your code before compilation, similar to `pycodestyle` in Python,
 if you want even more strict style you can use `--styleCheck:error`.
 
 A lot of programming languages have some kind of Case Insensitivity, such as:
@@ -1209,7 +1209,7 @@ Nim has Async built-in since a long time ago, works as you may expect with `asyn
 
 `Future` is a Type (like a Future in Python, like a Promise on JavaScript).
 
-`{.async.}` is a Pragma that converts functions to Async (like `async def` on Python).
+`{.async.}` is a Pragma that converts functions to Async (like `async def` in Python).
 
 Let's convert the official Python Asyncio *Hello World* to Nim:
 
@@ -1242,13 +1242,13 @@ Internally Async is implemented using metaprogramming (Macros, Templates, Pragma
 
 - Why Nim won't use `async def`?.
 
-Async is just a `macro` on Nim, no need to change the syntax of the language, is like a Decorator on Python.
+Async is just a `macro` in Nim, no need to change the syntax of the language, is like a Decorator in Python.
 
-Also on Nim the same function can be Async *and* Sync at the same time, with the same code, with the same name.
+Also in Nim the same function can be Async *and* Sync at the same time, with the same code, with the same name.
 
-On Python when you have a library lets say *"foo"*, then maybe you have `foo` (Sync) and `aiofoo` (Async),
+In Python when you have a library lets say *"foo"*, then maybe you have `foo` (Sync) and `aiofoo` (Async),
 usually completely different projects, repos, developers and APIs,
-this is not needed on Nim, or rarely seen, thanks to said feature.
+this is not needed in Nim, or rarely seen, thanks to said feature.
 
 See also [asyncfile](https://nim-lang.org/docs/asyncfile.html), 
 [asyncnet](https://nim-lang.org/docs/asyncnet.html), 
@@ -1259,9 +1259,9 @@ See also [asyncfile](https://nim-lang.org/docs/asyncfile.html),
 
 # Do I have to know C?
 
-You never have to actually manually edit C, the same way on Python you never manually edit the PYC files.
+You never have to actually manually edit C, the same way in Python you never manually edit the PYC files.
 
-On Nim you code by writing Nim, the same way on Python you code writing Python.
+In Nim you code by writing Nim, the same way in Python you code writing Python.
 
 
 ## Templates
@@ -1294,7 +1294,7 @@ Python `with open("file.txt", mode = "r") as file:` implemented using 1 template
 
 GIF is not perfect, but a lazy simplified approximation!. 
 
-This is not the way to read files on Nim, just an exercise.
+This is not the way to read files in Nim, just an exercise.
 
 Template is not perfect, but a lazy approximation!, exercise for the reader to try to improve it ;P
 
@@ -1402,7 +1402,7 @@ assert food.object_attribute == 9
 You can pass functions as argument of functions like in Python.
 
 
-## Import Nim files on Python
+## Import Nim files in Python
 
 - https://github.com/Pebaz/nimporter#nimporter
 
