@@ -7,7 +7,7 @@
 | [Svelte](#Svelte)                   | [Parcel](#Parcel)            | [CommonJS](#CommonJS)                     | [WebGL GUI](#WebGL-GUI)                     |
 | [Electron](#Electron)               | [React](#React)              | [WebAssembly](#WebAssembly)               | [Build Modes](#Build-Modes)                 |
 | [Minification](#Minification)       | [Obfuscation](#Obfuscation)  | [Compile-Time Function Execution](#Compile-Time-Function-Execution) | [JavaScript Interoperability](#JavaScript-Interoperability) |
-| [Interoperability Template](#Interoperability-Template) | [Regular Expressions](https://nim-lang.github.io/Nim/jsre.html) | [Pragmas for Interoperability](#useful-pragmas-for-interoperability) | |
+| [Interoperability Template](#Interoperability-Template) | [Regular Expressions](https://nim-lang.github.io/Nim/jsre.html) | [Pragmas for Interoperability](#useful-pragmas-for-interoperability) | [HTML/CSS WYSYWIG Editor for Nim](#htmlcss-wysywig-editor-for-nim) |
 
 <details>
   <summary>DISCLAIMER!</summary>
@@ -483,6 +483,22 @@ func functionName2(namedArgument: SomeNumber | string | bool): SomeNumber = {.em
 
 
 ```
+
+
+# HTML/CSS WYSYWIG Editor for Nim
+
+This is a community maintained open source project thats a HTML/CSS WYSYWIG Editor with Nim Support without JavaScript required,
+for creating [Source Code Filter starter templates](https://nim-lang.org/docs/filters.html) (similar to Pug templating, etc),
+so you dont have to start by hand with an empty blank file, not meant to produce a "finished" page but a template to edit,
+it uses [Spectre CSS because it wont need third-party JavaScript libraries, is 9 Kilobytes, pure CSS, JavaScript framework agnostic.](https://picturepan2.github.io/spectre/experimentals/viewer-360.html#viewer-360) Pull Requests welcome.
+
+- Drag&drop your components in the page and press the "View Code" green button.
+- Documentation of each component clicking on the "?" link.
+- Ready-made full-page templates on the "Templates" category.
+
+![](https://raw.githubusercontent.com/juancarlospaco/grapespectre/master/screenshot2.png)
+
+- https://juancarlospaco.github.io/grapespectre
 
 
 # More
