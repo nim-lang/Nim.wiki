@@ -1196,6 +1196,7 @@ You can not use `echo` inside `func`, because `echo` mutates `stdout`, is a Side
 
 See also:
 - [Strict Func](https://nim-lang.github.io/Nim/manual_experimental.html#strict-funcs)
+- [Write Tracking for Nim](https://nim-lang.org/araq/writetracking_2.html)
 
 If you are just starting from scratch, you can use `proc` for all the functions while learning,
 it will not produce an error for doing so, until you learn more.
