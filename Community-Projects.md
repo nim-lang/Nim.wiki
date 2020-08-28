@@ -57,4 +57,4 @@ Many packages can be found on [Nimble packages](http://nim-lang.org/docs/lib.htm
 * Command line parsing module https://github.com/gradha/argument_parser
 * https://github.com/def-/nim-unsorted
 * Simple math expression evaluator in pure Nim https://github.com/Yardanico/nim-mathexpr
-* Documentation as ePub and docset for [Dash](https://kapeli.com/dash), [Zeal](https://zealdocs.org) or compatible offline documentation browsers https://www.dropbox.com/sh/7jdv2e8zdr03dfz/AADlSvHZ5IRehieM--J1c4Dxa?dl=0
+* Documentation as ePub and docset for [Dash](https://kapeli.com/dash), [Zeal](https://zealdocs.org) or compatible offline documentation browsers https://www.dropbox.com/sh/7jdv2e8zdr03dfz/AADlSvHZ5IRehieM--J1c4Dxa?dl=0 (_Note:_ This docs describe version 0.19.0 of Nim, so they are rather outdated.)
