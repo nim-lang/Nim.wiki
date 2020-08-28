@@ -25,6 +25,7 @@
 * [[Debugging the compiler]]
 * [Travis CI/Circle CI/App Veyor](https://github.com/nim-lang/Nim/wiki/BuildServices)
 * [[GitLab CI setup]]
+* [[Standard library and the JavaScript backend]]
 
 **Misc**
 * [[Companies using Nim]]
