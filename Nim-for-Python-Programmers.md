@@ -40,7 +40,7 @@ float32/float64 types | :negative_squared_cross_mark:       | :heavy_check_mark:
 Char types           | :negative_squared_cross_mark:        | :heavy_check_mark:
 Subrange types       | :heavy_check_mark:        			| :heavy_check_mark:
 Enum types           | :heavy_check_mark:                   | :heavy_check_mark:
-Bigints (arbitrary size) | :heavy_check_mark:               | :heavy_check_mark: via `nimble`
+Bigints (arbitrary size) | :heavy_check_mark:               | :heavy_check_mark: via `nimble`, [#14696](https://github.com/nim-lang/Nim/issues/14696#issue-640117621)
 Biggest built-in integer | Only limited by free RAM         | `18_446_744_073_709_551_615` for `uint64` type
 Arrays               | :heavy_check_mark:                   | :heavy_check_mark:
 Type inference       | Duck typing                          | :heavy_check_mark: 
