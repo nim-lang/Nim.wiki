@@ -613,6 +613,7 @@ Mathematic                   | math, cmath      | [math](https://nim-lang.org/do
 MIME Types                   | mimetypes        | [mimetypes](https://nim-lang.org/docs/mimetypes.html)
 SQLite SQL                   | sqlite3          | [db_sqlite](https://nim-lang.org/docs/db_sqlite.html)
 Postgres SQL                 | :negative_squared_cross_mark: | [db_postgres](https://nim-lang.org/docs/db_postgres.html)
+Levenshtein Distance         | :negative_squared_cross_mark: | [editdistance](https://nim-lang.github.io/Nim/editdistance.html)
 Serialization                | pickle           | [json](https://nim-lang.org/docs/json.html), [jsonutils](https://nim-lang.github.io/Nim/jsonutils.html), [marshal](https://nim-lang.org/docs/marshal.html)
 Base64                       | base64           | [base64](https://nim-lang.org/docs/base64.html)
 Open web browser URL         | webbrowser       | [browsers](https://nim-lang.org/docs/browsers.html)
