@@ -644,7 +644,7 @@ Set file permissions         | os, stat         | [os](https://nim-lang.github.i
 Recursive walk of filesystem | os.walk          | [os.walkDirRec](https://nim-lang.github.io/Nim/os.html#walkDirRec.i%2Cstring), [globs.walkDirRecFilter](https://nim-lang.github.io/Nim/globs.html#walkDirRecFilter.i%2Cstring%2Cproc%28PathEntry%29)
 Templating engine            | string.Template  | [Source Code Filters](https://nim-lang.github.io/Nim/filters.html)
 Deques                       | collections.deque | [deques](https://nim-lang.github.io/Nim/deques.html)
-B-Tree based Dictionary      | :negative_squared_cross_mark: | [btreetables](https://nim-lang.github.io/Nim/btreetables.html)
+B-Tree based ordered Dictionary | :negative_squared_cross_mark: | [btreetables](https://nim-lang.github.io/Nim/btreetables.html)
 Pooled Memory Allocation     | :negative_squared_cross_mark: | [pools](https://nim-lang.github.io/Nim/pools.html)
 Parse JSON                   | json             | [parsejson](https://nim-lang.org/docs/parsejson.html), [json](https://nim-lang.org/docs/json.html)
 Parse INI                    | configparser     | [parsecfg](https://nim-lang.org/docs/parsecfg.html)
