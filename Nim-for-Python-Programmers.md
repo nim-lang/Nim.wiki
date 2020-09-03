@@ -654,6 +654,8 @@ Parse SQL                    | :negative_squared_cross_mark: | [parsesql](https:
 Colors on the Terminal       | :negative_squared_cross_mark: | [terminal](https://nim-lang.org/docs/terminal.html)
 Linux Distro Detection       | :negative_squared_cross_mark: | [distros](https://nim-lang.org/docs/distros.html)
 HTML Generator               | :negative_squared_cross_mark: | [htmlgen](https://nim-lang.org/docs/htmlgen.html)
+Arrow Functions              | :negative_squared_cross_mark: | [sugar](https://nim-lang.org/docs/sugar.html#%3D%3E.m%2Cuntyped%2Cuntyped)
+In-Place to Work-on-Copy     | :negative_squared_cross_mark: | [sugar.dup](https://nim-lang.org/docs/sugar.html#dup.m%2CT%2Cvarargs%5Buntyped%5D)
 Syntax Sugar                 | :negative_squared_cross_mark: | [sugar](https://nim-lang.org/docs/sugar.html)
 JavaScript & Frontend        | :negative_squared_cross_mark: | [dom](https://nim-lang.org/docs/dom.html), [asyncjs](https://nim-lang.org/docs/asyncjs.html), [jscore](https://nim-lang.org/docs/jscore.html), [jsffi](https://nim-lang.org/docs/jsffi.html), [dom_extensions](https://nim-lang.github.io/Nim/dom_extensions.html), [jsre](https://nim-lang.github.io/Nim/jsre.html)
 
