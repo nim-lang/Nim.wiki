@@ -511,10 +511,10 @@ For "With Context Manager" in Nim you have the following options:
 
 ## Strings
 
-| Lang                      | String  | Multi-line string | Raw String  | Multi-line Raw string | Quote         |  Always Unicode |
-|---------------------------|---------|-------------------|-------------|-----------------------|-----------------|------------
-:snake: Python              | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `"` `'`  |  :heavy_check_mark: | 
-:crown: Nim                 | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `"` | :negative_squared_cross_mark: | 
+| Lang                      | String  | Multi-line string | Raw String  | Multi-line Raw string | Formatted Literals | Quote   |  
+|---------------------------|---------|-------------------|-------------|-----------------------|--------------------|---------|
+:snake: Python              | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `f"""{1 + 2}"""`   | `"` `'` |  
+:crown: Nim                 | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `fmt"""{1 + 2}"""` | `"`     |  
 
 #### String Ops
 
