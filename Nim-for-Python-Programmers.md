@@ -30,15 +30,15 @@ Execution model      | Virtual Machine (Interpreter)        | Machine code via C
 Written using        | C (CPython), RPython (PyPy)          | Nim
 License              | Python Software Foundation License   | MIT
 Version (Major)      | `3.x`                                | `1.x`
-Metaprogramming      | :heavy_check_mark: metaclass, function/class decorator, exec, eval, [ast](https://docs.python.org/3/library/ast.html) manipulation | :heavy_check_mark: template, macro
-Memory management    | Garbage collector                    | Multi-paradigm memory management (garbage collectors, ARC or manual)
-Typing               | Static with dynamic binding          | Static
+Metaprogramming      | :heavy_check_mark: metaclass, exec, eval, [ast](https://docs.python.org/3/library/ast.html) manipulation | :heavy_check_mark: template, macro
+Memory management    | Garbage collector                    | Multi-paradigm memory management (garbage collectors, ARC/ORC, manual)
+Typing               | Dynamic, Duck Typing                 | Static
 Dependent types      | :negative_squared_cross_mark:        | :heavy_check_mark: Partial support
-Generics             | Duck typing                          | :heavy_check_mark:
+Generics             | Duck Typing                          | :heavy_check_mark:
 int8/16/32/64 types  | :negative_squared_cross_mark:        | :heavy_check_mark:
 float32/float64 types | :negative_squared_cross_mark:       | :heavy_check_mark:
 Char types           | :negative_squared_cross_mark:        | :heavy_check_mark:
-Subrange types       | :heavy_check_mark:        			| :heavy_check_mark:
+Subrange types       | :heavy_check_mark:        	    | :heavy_check_mark:
 Enum types           | :heavy_check_mark:                   | :heavy_check_mark:
 Bigints (arbitrary size) | :heavy_check_mark:               | :heavy_check_mark: via `nimble`, [#14696](https://github.com/nim-lang/Nim/issues/14696#issue-640117621)
 Biggest built-in integer | Only limited by free RAM         | `18_446_744_073_709_551_615` for `uint64` type
