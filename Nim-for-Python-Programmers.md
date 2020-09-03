@@ -504,7 +504,9 @@ For "With Context Manager" in Nim you have the following options:
 
 - [`template`](#templates)
 - [`macros`](https://nim-lang.github.io/Nim/manual.html#macros)
-- [`block:`](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-block-statement)
+- Named [`block`](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-block-statement)
+
+[See the Templates section for examples.](#templates)
 
 
 ## Strings
