@@ -173,7 +173,8 @@ echo getCurrentDir()
 echo "Hello $1".format("World")
 ```
 
-`prelude` is an `include` file that simply imports common modules for your convenience, to save some typing.
+`prelude` is an [`include` file](https://nim-lang.github.io/Nim/manual.html#modules-include-statement) 
+that simply imports common modules for your convenience, to save some typing.
 
 ### Where Symbols come from?
 
