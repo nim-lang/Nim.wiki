@@ -1103,6 +1103,9 @@ assert 42 == 42
 - [Nim itself uses Testament, so theres plenty of test examples.](https://github.com/nim-lang/Nim/tree/devel/tests)
 - Has some built-in CI compatibility, like Azure Pipelines, etc.
 
+[Testament supports inlined error messages on Unittests](https://github.com/nim-lang/Nim/commit/9a110047cbe2826b1d4afe63e3a1f5a08422b73f#diff-39e2e2b8c73eed59aee09e55c2d3827e),
+basically comments with the expected error directly on the code.
+
 Testament is an advanced automatic unittests runner for Nim tests, 
 offers process isolation for your tests, it can generate statistics about test cases, supports multiple targets (C, JS, etc),
 [simulated Dry-Runs](https://en.wikipedia.org/wiki/Dry_run_(testing)),
