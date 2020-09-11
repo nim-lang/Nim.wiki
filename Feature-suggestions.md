@@ -50,9 +50,10 @@ quickly).
 
 - easier sorting, that doesn't need wrestling with types.
 
-- a ternary condition - like  ?: in C, or iif()
+- <del>a ternary condition - like  ?: in C, or iif()</del>
   - You can do: ``if cond: a else: b``, IIRC the ``?:`` won't make it into Nim.
   - A user-defined ternary operator is entirely possible (and really simple).
+  - [elvis](https://github.com/mattaylor/elvis)
 
 - <del>a simple way of indexing the last element of an array or sequence, to avoid long-hand code like ``arr[arr.len-1]``</del>
   - You can do: ``arr[arr.high]`` or ``arr[arr.low]`` for indexing the last and first element or an array or sequence or ``arr[^1]`` for the last element.
@@ -61,6 +62,7 @@ quickly).
 - a shorthand initialization of arrays or sequences, eg   var x: array[0..25, int] = -1
 would initialize all elements of x to -1 
   - Not possible until result type overloading and result-type generic match is introduced to the language.
+  - [sequtils.repeat](https://nim-lang.org/docs/sequtils.html#repeat%2CT%2CNatural)
 
 - <del>array/sequence comprehension</del>
   - They are present in the ``future`` module of the standard library.
