@@ -97,6 +97,7 @@ All symbols, use fully qualified            | **`import math` (recommended)** | 
 "import as" another name                    | `import math as potato`         | `import math as potato`
 All symbols except one, use unqualified     | :negative_squared_cross_mark:   | `import math except sin`
 All symbols except several, use unqualified | :negative_squared_cross_mark:   | `import math except sin, tan, PI`
+Include another module in this module       | :negative_squared_cross_mark:   | `include somemodule`
 
 In Nim, ``import math`` imports all the symbols from the ``math`` module (``sin``, ``cos``, etc) so that they can be used unqualified. The Python equivalent is ``from math import *``.
 
