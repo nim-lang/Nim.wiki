@@ -79,11 +79,11 @@ Creating a new variable uses `var` or `let` or `const`.
 Nim has immutability and compile-time function execution.
 You can assign functions to variables.
 
-| Declaration | Compile-Time | Run-Time | Immutable | Requires Assignment |
-|-------------|--------------|----------|-----------|---------------------|
-`var`         | :negative_squared_cross_mark: | :heavy_check_mark: | :negative_squared_cross_mark: |  :negative_squared_cross_mark: |
-`let`         | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-`const`       | :heavy_check_mark: | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Declaration | Compile-Time | Run-Time | Immutable | Requires Assignment | Basic Types AutoInitialized |
+|-------------|--------------|----------|-----------|---------------------|-----------------------------|
+`var`         | :negative_squared_cross_mark: | :heavy_check_mark: | :negative_squared_cross_mark: |  :negative_squared_cross_mark: | :heavy_check_mark: |
+`let`         | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+`const`       | :heavy_check_mark: | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 When learning Nim or quick prototyping it's okay to use `var`, although it's much better to learn the difference between different variable declarations. 
 
