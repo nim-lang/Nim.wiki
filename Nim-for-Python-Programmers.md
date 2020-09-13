@@ -568,8 +568,7 @@ For "With Context Manager" in Nim you have the following options:
 
 Single memory allocation strings can be done with `newStringOfCap(capacity = 42)`,
 that returns 1 new empty string `""` but with allocated `capacity` of `42`, 
-but if you pass beyond the `capacity` it will not crash nor buffer overflow,
-only for performance optimization purposes:
+but if you pass beyond the `capacity` it will not crash nor buffer overflow:
 
 ```python
 variable = ""
@@ -592,7 +591,7 @@ variable.add "d"      # length is 4, capacity is 4, 3 allocations, 0 copies
 assert variable == "abcd" 
 # TOTAL: 3 allocations, 0 copies
 ```
-This difference may get worse for strings inside for loops or while loops.
+This difference may get bigger for strings inside for loops or while loops.
 
 
 ### F-Strings
