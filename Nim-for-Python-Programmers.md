@@ -875,7 +875,8 @@ for key, value in dictionary:
 [B-Tree based generic sorted Tables](https://nim-lang.github.io/Nim/btreetables.html) using the same API.
 
 See also:
-- [Whats B-Tree ?.](https://en.wikipedia.org/wiki/B-tree)
+- [Whats B-Tree ? (Wikipedia).](https://en.wikipedia.org/wiki/B-tree)
+- [Whats B-Tree ? (1 Minute Animated Video).](https://youtu.be/coRJrcIYbF4)
 
 
 ### Ternary operators
