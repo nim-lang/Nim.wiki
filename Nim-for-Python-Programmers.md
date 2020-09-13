@@ -266,7 +266,8 @@ Arrays in Nim are fixed size, start at index `0` and can contain elements of the
 When passing an array to a function in Nim, the argument is an immutable reference.
 Nim will include run-time checks on the bounds of the arrays.
 
-You can use an `openarray` to accept an array of any size on the function arguments,
+You can use an [`openarray`](https://nim-lang.github.io/Nim/manual.html#types-open-arrays) 
+to accept an array of any size on the function arguments,
 and you can use `low(your_array)` and `high(your_array)` to query the bounds of the array.
 
 
