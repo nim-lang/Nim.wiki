@@ -564,6 +564,8 @@ For "With Context Manager" in Nim you have the following options:
 - **Nim string operations require [`import strutils`.](https://nim-lang.org/docs/strutils.html)**
 - A [very detailed comparison.](https://scripter.co/notes/string-functions-nim-vs-python/)
 
+#### String Efficiency
+
 Single memory allocation strings can be done with `newStringOfCap(capacity = 42)`,
 that returns 1 new empty string `""` but with allocated `capacity` of `42`, 
 but if you pass beyond the `capacity` it will not crash nor buffer overflow,
