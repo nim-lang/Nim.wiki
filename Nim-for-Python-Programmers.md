@@ -532,8 +532,8 @@ For "With Context Manager" in Nim you have the following options:
 
 | Lang                      | String  | Multi-line string | Raw String  | Multi-line Raw string | Formatted Literals | Quote   |  
 |---------------------------|---------|-------------------|-------------|-----------------------|--------------------|---------|
-:snake: Python              | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `f"""{1 + 2}"""`   | `"` `'` |  
-:crown: Nim                 | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `fmt"""{1 + 2}"""` | `"`     |  
+| :snake: Python            | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `f"""{1 + 2}"""`   | `"` `'` |  
+| :crown: Nim               | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `fmt"""{1 + 2}"""` | `"`     |  
 
 #### String Ops
 
@@ -563,6 +563,34 @@ For "With Context Manager" in Nim you have the following options:
 
 - **Nim string operations require [`import strutils`.](https://nim-lang.org/docs/strutils.html)**
 - A [very detailed comparison.](https://scripter.co/notes/string-functions-nim-vs-python/)
+
+Single memory allocation strings can be done with `newStringOfCap(capacity = 42)`,
+that returns 1 new empty string `""` but with allocated `capacity` of `42`, 
+but if you pass beyond the `capacity` it will not crash nor buffer overflow,
+only for performance optimization purposes:
+
+```python
+variable = ""
+assert variable == "" # length is 0, capacity is 0, 1 allocations, 0 copies
+variable += "a"       # length is 1, capacity is 1, 2 allocations, 1 copies
+variable += "b"       # length is 2, capacity is 2, 3 allocations, 2 copies
+variable += "c"       # length is 3, capacity is 3, 4 allocations, 3 copies
+variable += "d"       # length is 4, capacity is 4, 5 allocations, 4 copies
+assert variable == "abcd" 
+# TOTAL: 5 allocations, 4 copies
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+var variable = newStringOfCap(2)
+assert variable == "" # length is 0, capacity is 2, 1 allocations, 0 copies
+variable.add "a"      # length is 1, capacity is 2, 1 allocations, 0 copies
+variable.add "b"      # length is 2, capacity is 2, 1 allocations, 0 copies
+variable.add "c"      # length is 3, capacity is 3, 2 allocations, 0 copies
+variable.add "d"      # length is 4, capacity is 4, 3 allocations, 0 copies
+assert variable == "abcd" 
+# TOTAL: 3 allocations, 0 copies
+```
+This difference may get worse for strings inside for loops or while loops.
 
 
 ### F-Strings
