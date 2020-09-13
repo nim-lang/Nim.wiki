@@ -351,6 +351,23 @@ As you may notice `initCat` is just a function that returns a `Cat`.
 
 [Read the documentation for Naming things following conventions and best practices.](https://nim-lang.org/docs/apis.html)
 
+#### Object Attribute Default Values
+
+Object constructor is also the way to set custom default values to the attributes of your objects:
+
+```nim
+type Cat = object
+  age: int                 # AutoInitialized to 0
+  name: string             # AutoInitialized to ""
+  playfulness: float       # AutoInitialized to 0.0
+  sleeping: bool           # AutoInitialized to false 
+func initCat(): Cat =    
+  result.age = 1           # Set default value to 1
+  result.name = "Bastet"   # Set default value to "Bastet"
+  result.playfulness = 9.0 # Set default value to 9.0
+  result.sleeping = true   # Set default value to true
+```
+
 
 ## Ranges
 
