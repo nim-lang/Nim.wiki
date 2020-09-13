@@ -1319,6 +1319,8 @@ In Python when you have a library lets say *"foo"*, then maybe you have `foo` (S
 usually completely different projects, repos, developers and APIs,
 this is not needed in Nim, or rarely seen, thanks to said feature.
 
+[Because Async is just a `macro` in Nim you can create your own Async your way too.](https://github.com/disruptek/cps#why)
+
 See also [asyncfile](https://nim-lang.org/docs/asyncfile.html), 
 [asyncnet](https://nim-lang.org/docs/asyncnet.html), 
 [asyncstreams](https://nim-lang.org/docs/asyncstreams.html), 
