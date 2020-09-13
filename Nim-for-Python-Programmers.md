@@ -100,6 +100,8 @@ All symbols except one, use unqualified     | :negative_squared_cross_mark:   | 
 All symbols except several, use unqualified | :negative_squared_cross_mark:   | `import math except sin, tan, PI`
 Include another module in this module       | :negative_squared_cross_mark:   | `include somemodule`
 
+- **Your modules and types are not going to collide!, even if you have types named like modules, just chill and keep coding...**
+
 In Nim, ``import math`` imports all the symbols from the ``math`` module (``sin``, ``cos``, etc) so that they can be used unqualified. The Python equivalent is ``from math import *``.
 
 If you prefer to not import all the symbols, and always use qualified names instead, the Nim code is ``from math import nil``. Then you can call ``math.sin()``, ``math.cos()``, etc. The Python equivalent is ``import math``.
