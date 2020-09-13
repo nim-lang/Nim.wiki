@@ -100,7 +100,7 @@ All symbols except one, use unqualified     | :negative_squared_cross_mark:   | 
 All symbols except several, use unqualified | :negative_squared_cross_mark:   | `import math except sin, tan, PI`
 Include another module in this module       | :negative_squared_cross_mark:   | `include somemodule`
 
-- **Your modules and types are not going to collide!, even if you have types named like modules, just chill and keep coding...**
+**Your modules and types are not going to collide!, even if you have types named like modules, just chill and keep coding...**
 
 In Nim, ``import math`` imports all the symbols from the ``math`` module (``sin``, ``cos``, etc) so that they can be used unqualified. The Python equivalent is ``from math import *``.
 
@@ -145,6 +145,17 @@ import
 ```
 
 The variant with one `import` statement per line is common in Python and Nim, but in Nim the form `import foo, bar, baz` is also seen often.
+
+More examples:
+
+```nim
+## This is documentation for the module.
+#  This is a comment.
+include prelude
+import sugar as stevia
+from math import nil
+from with as what import nil
+```
 
 
 ### Code without imports
