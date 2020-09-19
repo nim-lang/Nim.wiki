@@ -99,3 +99,12 @@ proc square(inSeq: seq[float]): seq[float] = (
 echo square(@[1.0, 2, 3])
 ```
 See https://nim-lang.org/docs/manual.html#statements-and-expressions-statement-list-expression
+
+- Using complex expressions based on other arguments as default arguments in procedures:
+```nim
+proc mytest(a: string, b = "hello " & $(len(a) + 5)) =  
+  echo b
+
+mytest("hello world")
+```
+That example is a bit stupid, but it gives you an idea of what is possible :)
