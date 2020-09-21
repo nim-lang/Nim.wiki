@@ -130,11 +130,11 @@ type
     idx: int
 
 func `[]`(l: Lexer, idx: static[int]): string = 
-  ## Get token realtive to current position - only works with literal integers
+  ## Get token relative to current position - only works with literal integers
   l.buf[l.idx + idx]
 
 func `[]`(l: Lexer, idx: int = l.idx): string = 
-  ## Get current token by default but can get one at specific index if parameter is providede
+  ## Get current token by default but can get one at specific index if parameter is provided
   l.buf[idx]
 
 func next(l: var Lexer) = inc l.idx
