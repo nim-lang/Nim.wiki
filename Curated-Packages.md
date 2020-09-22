@@ -425,6 +425,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   - gintro: https://github.com/StefanSalewski/gintro
   - imgui: https://github.com/nimgl/imgui
   - fidget: https://github.com/treeform/fidget
+  - nim-qml: https://github.com/status-im/nimqml
   - webgui: https://github.com/juancarlospaco/webgui
   * Console/Terminal
     - progress: https://github.com/euantorano/progress.nim
