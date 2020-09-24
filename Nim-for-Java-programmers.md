@@ -37,7 +37,7 @@ Return statements | `return x;` | [Multiple options](https://nim-lang.org/docs/m
 Try/catch/finally | `try { foo(); } catch (Exception ex) { bar(); } finally { baz(); }` | `try: foo() except Exception as ex: bar() finally: bar()` - can omit `as ex` or `Exception as ex`
 Throw exception | `throw ex;` | `raise ex`
 Procedure definition | `static T foo(U a, S b) {}` in class body | `proc foo(a: U, b: S): T = discard` in module
-Method definition | `T foo(U a, S b) {}` in class body | method foo(obj: Obj, a: U, b: S): T = discard` in module
+Method definition | `T foo(U a, S b) {}` in class body | `method foo(obj: Obj, a: U, b: S): T = discard` in module
 Calling procedure | `ClassName.foo(a, b)` | `foo(a, b)`, `foo a, b`, `a.foo(b)`, `a.foo b`
 Calling method | `obj.foo(a, b)` | `foo(obj, a, b)`, `foo obj, a, b`, `obj.foo(a, b)`, `obj.foo a, b`
 Method/procedure declarations are order-agnostic | Yes | No, can use forward declarations, experimental [code reordering](https://nim-lang.org/docs/manual.html#scope-rules-code-reordering)
