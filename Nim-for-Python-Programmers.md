@@ -315,6 +315,13 @@ proc purr(self: Kitten) = echo "Purr Purr"
 Kitten().purr()
 ```
 
+Minimal inheritance example:
+```nim
+type Animal = object of RootObj
+type Kitten = object of Animal
+assert Kitten is Animal
+```
+
 Python-like object orientation example:
 
 ``` Nim
