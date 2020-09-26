@@ -489,17 +489,28 @@ func functionName2(namedArgument: SomeNumber | string | bool): SomeNumber = {.em
 
 This is a community maintained open source project thats a HTML/CSS WYSYWIG Editor with Nim Support without JavaScript required,
 for creating [Source Code Filter starter templates](https://nim-lang.org/docs/filters.html) (similar to Pug templating, etc),
-so you dont have to start by hand with an empty blank file, not meant to produce a "finished" page but a template to edit,
-it uses [Spectre CSS because it wont need third-party JavaScript libraries, is 9 Kilobytes, pure CSS, JavaScript framework agnostic.](https://picturepan2.github.io/spectre/experimentals/viewer-360.html#viewer-360) 
+so you dont have to start by hand with an empty blank file, not meant to produce a "finished" page but a template to edit.
 Ideas to make it more useful welcome. Pull Requests welcome.
 
 - Drag&drop your components in the page and press the "View Code" green button.
 - Documentation of each component clicking on the "?" link.
 - Ready-made full-page templates on the "Templates" category.
 
+### Spectre CSS
+
+Uses [Spectre CSS because it wont need third-party JavaScript libraries, is 9 Kilobytes, pure CSS, JavaScript framework agnostic.](https://picturepan2.github.io/spectre/experimentals/viewer-360.html#viewer-360) 
+
 ![](https://raw.githubusercontent.com/juancarlospaco/grapespectre/master/screenshot2.png)
 
 - https://juancarlospaco.github.io/grapespectre
+
+### Bulma CSS
+
+Uses [Bulma CSS because it wont need third-party JavaScript libraries, pure CSS, JavaScript framework agnostic.](https://bulma.io/documentation) 
+
+![](https://raw.githubusercontent.com/juancarlospaco/grabulma/master/screenshot.png)
+
+- https://juancarlospaco.github.io/grabulma
 
 
 # More
