@@ -832,7 +832,12 @@ let variable = collect(initHashSet):
 
 ## Sets
 
-You can emulate a Python Set using a [HashSet or OrderedSet](http://nim-lang.org/docs/sets.html).
+| Lang                      | Set        | Ordered Set                   | Bitset                        | [Bit Fields](https://en.wikipedia.org/wiki/Bit_field) | Imports       | 
+|---------------------------|------------|-------------------------------|-------------------------------|---------------|---------------|
+:snake: Python              | `set()`    | :negative_squared_cross_mark: | :negative_squared_cross_mark: | :negative_squared_cross_mark: |               | 
+:crown: Nim                 | [`HashSet()`](https://nim-lang.github.io/Nim/sets.html#HashSet) | [`OrderedSet()`](https://nim-lang.github.io/Nim/sets.html#OrderedSet)       | [`set`](http://nim-lang.org/docs/manual.html#types-set-type) | [Bit Fields](https://nim-lang.org/docs/manual.html#set-type-bit-fields) | `import sets` |   
+
+You can emulate a Python Set using a [HashSet](http://nim-lang.org/docs/sets.html).
 
 Python Sets are not like [Nim set type](http://nim-lang.org/docs/manual.html#types-set-type),
 the "default" Set is a [Bitset](https://en.wikipedia.org/wiki/Bitset), 
