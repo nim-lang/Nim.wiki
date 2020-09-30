@@ -832,10 +832,18 @@ let variable = collect(initHashSet):
 
 ## Sets
 
-Python sets are not like [Nim set type](http://nim-lang.org/docs/manual.html#types-set-type).
-If the values that will go in the set are known beforehand and finite, you can create an Enum for them.
-Otherwise, you can emulate a Python set using a [HashSet](http://nim-lang.org/docs/sets.html).
-The Nim set type is faster and memory-efficient. In fact, the set is implemented with a bit vector, whereas HashSet is implemented as a dictionary. For simple flag types and small mathematical sets, use set.
+You can emulate a Python Set using a [HashSet or OrderedSet](http://nim-lang.org/docs/sets.html).
+
+Python Sets are not like [Nim set type](http://nim-lang.org/docs/manual.html#types-set-type),
+the "default" Set is a [Bitset](https://en.wikipedia.org/wiki/Bitset), 
+that for every possible value of the contained type,
+it stores 1 Bit indicating whether it is present in the set,
+so you should use it if the type has a finite limited range of possible values,
+if the possible values that will go in the set are finite and known at compile-time, you can create an `Enum` for them.
+
+The Nim set type is faster and memory-efficient. 
+In fact, the set is implemented with a bit vector, whereas HashSet is implemented as a dictionary. 
+For simple flag types and small mathematical sets, use set.
 
 
 ## Dictionaries
