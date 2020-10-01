@@ -849,7 +849,7 @@ if the possible values that will go in the set are finite and known at compile-t
 The biggest integer you can fit on a set normally is `65535` equals to `high(uint16)`.
 
 You can fit bigger integers using an integer Subrange, if you dont need small integers,
-heres an example that fits `2147483647` equals to `high(int32)` on a set at compile-time:
+an example really stressing set to fit `2_147_483_647` equals to `high(int32)` on a set at compile-time:
 
 ```nim
 const x = {range[2147483640..2147483647](2147483647)}
