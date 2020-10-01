@@ -83,9 +83,16 @@ LiClipse is a plugin for Eclipse (which also provides a standalone version for c
 Recent versions of Scite have out-of-the-box support for Nim. For older versions: <br />
 http://sourceforge.net/p/scintilla/scite/ci/default/tree/src/nimrod.properties?format=raw
 
-To enable nim, edit the global config file: *(from http://forum.nim-lang.org/t/312)*
-   * remove nimrod from the list in  `imports.exclude=(...lots of stuff)` 
-   * edit `source.files` to make scintilla recognise .nim
+To enable syntax highlighting, edit the global config file: *(from http://forum.nim-lang.org/t/312)*
+   * remove `nimrod` from the list in  `imports.exclude=(...lots of stuff)` 
+
+To add _*.nim_ to Scite's "All Source" filter (tell Scite to treat _.nim_ files as source code):
+
+ * _nimrod.properties_ : after `file.patterns.nimrod=*.nim`, add one more line : `*source.patterns.nimrod=$(file.patterns.nimrod);`
+ * _SciTEGlobal.properties_ : if _source.files_ line already looks like `source.files=$(star *source.patterns.)`, we're done ;
+   * otherwise, edit _source.files_ to make scintilla recognise .nim -- e.g. add .nim directly to the list, etc
+
+
 
 ### Aporia
 Aporia is a Nim IDE written in Nim.
