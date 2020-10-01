@@ -837,7 +837,7 @@ let variable = collect(initHashSet):
 :snake: Python              | `set()`    | :negative_squared_cross_mark: | :negative_squared_cross_mark: | :negative_squared_cross_mark: |               | 
 :crown: Nim                 | [`HashSet()`](https://nim-lang.github.io/Nim/sets.html#HashSet) | [`OrderedSet()`](https://nim-lang.github.io/Nim/sets.html#OrderedSet)       | [`set`](http://nim-lang.org/docs/manual.html#types-set-type) | [Bit Fields](https://nim-lang.org/docs/manual.html#set-type-bit-fields) | `import sets` |   
 
-You can emulate a Python Set using a [HashSet](http://nim-lang.org/docs/sets.html).
+- **Python Set can be replaced with [HashSet](http://nim-lang.org/docs/sets.html).**
 
 Python Sets are not like [Nim set type](http://nim-lang.org/docs/manual.html#types-set-type),
 the "default" Set is a [Bitset](https://en.wikipedia.org/wiki/Bitset), 
@@ -846,9 +846,21 @@ it stores 1 Bit indicating whether it is present in the set,
 so you should use it if the type has a finite limited range of possible values,
 if the possible values that will go in the set are finite and known at compile-time, you can create an `Enum` for them.
 
+The biggest integer you can fit on a set normally is `65535` equals to `high(uint16)`.
+
+You can fit bigger integers using an integer Subrange, if you dont need small integers,
+heres an example that fits `2147483647` equals to `high(int32)` on a set at compile-time:
+
+```nim
+const x = {range[2147483640..2147483647](2147483647)}
+assert x is set  # Equals to {2147483647}
+```
+
 The Nim set type is faster and memory-efficient. 
 In fact, the set is implemented with a bit vector, whereas HashSet is implemented as a dictionary. 
 For simple flag types and small mathematical sets, use set.
+
+- If you are just learning, use [HashSet](http://nim-lang.org/docs/sets.html).
 
 
 ## Dictionaries
