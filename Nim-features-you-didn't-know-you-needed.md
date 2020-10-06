@@ -149,4 +149,49 @@ for i in 0 ..< buf.buf.len:
   echo buf[i] # Iterate over all tokens
 ```
 
+### [`using` statement](https://nim-lang.org/docs/manual.html#statements-and-expressions-using-statement)
+
+For modules where some kind of common state object is being passed around as argument to all procs it quickly becomes annoying to write it over and over again, especially if it has name that is longer than several characters. One possible workaround is to use type alias like `type Ps = ProcessingState` or try to use shorter names, but `using` statement is a better solution.
+
+NOTE: even though it is possible to do so you should avoid it since it will introduce inconsistency in your code.
+
+```nim
+type 
+  ProcessingContext = object
+    env: seq[string]
+
+using 
+  pc: ProcessingContext
+
+# Argument type is inferred from `using`
+proc doThings1(pc; args: seq[int]) = 
+  #              ^
+  #              Note that semicolon (`;`) should be used to separate arguments
+  #              with implicit types (declared with `using`) declaration
+  static: echo "1 ", typeof pc
+  echo pc.env
+
+# Written explicitly
+proc doThings2(pc: ProcessingContext, args: seq[int]) =
+  #                ^                ^
+  #                |                If type is written explicitly you can use
+  #                |                regular comma (`,`)                      
+  #                Can set parameter type explicitly. Not needed with `using` but
+  #                still possible.
+  static: echo "2 ", typeof pc
+  echo pc.env
+  
+# You can of course override type of the `pc` parameter - `using` only provides
+# default fallback type.
+proc doThings3(pc: int, args: seq[int]) =
+  static: echo "3 ", typeof pc
+```
+
+Output:
+
+```
+1 ProcessingContext
+2 ProcessingContext
+3 int
+```
 
