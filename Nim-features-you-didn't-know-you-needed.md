@@ -153,6 +153,9 @@ for i in 0 ..< buf.buf.len:
 
 For modules where some kind of common state object is being passed around as argument to all procs it quickly becomes annoying to write it over and over again, especially if it has name that is longer than several characters. One possible workaround is to use type alias like `type Ps = ProcessingState` or try to use shorter names, but `using` statement is a better solution.
 
+  
+You can of override type of the `pc` parameter - `using` only provides  default fallback type.
+
 NOTE: even though it is possible to do so you should avoid it since it will introduce inconsistency in your code.
 
 ```nim
@@ -180,9 +183,8 @@ proc doThings2(pc: ProcessingContext, args: seq[int]) =
   #                still possible.
   static: echo "2 ", typeof pc
   echo pc.env
-  
-# You can of course override type of the `pc` parameter - `using` only provides
-# default fallback type.
+
+# Override argument type
 proc doThings3(pc: int, args: seq[int]) =
   static: echo "3 ", typeof pc
 ```
