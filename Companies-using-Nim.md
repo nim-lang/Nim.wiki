@@ -38,6 +38,10 @@ Feel free to add your industry if it's missing as well.
 
 [finddit](https://finddit.com) - A personal search engine, deployed anywhere on any device.
 
+### Bioinformatics
+
+[Pacific Biosciences](https://github.com/pacificbiosciences/pbbioconda) - It's mostly C++ software, but much Nim within the assembly workflow.
+
 ### Misc
 
 [SnapCube](http://snapcube.de) - Uploading photos in real-time
