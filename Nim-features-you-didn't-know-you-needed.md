@@ -121,7 +121,7 @@ mytest("hello world")
 
 That example is a bit stupid, but it gives you an idea of what is possible :)
 
-More complex example which also make use of `static[int]` parameter
+A more complex example which also makes use of the `static[int]` argument:
 
 ```nim
 type
