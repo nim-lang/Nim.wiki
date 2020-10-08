@@ -1,3 +1,5 @@
+# **Disclaimer: this list is outdated - nowadays most libraries work with ARC/ORC just fine**
+
 Works (and tested) with ARC
 - https://github.com/zevv/npeg
 - https://github.com/yglukhov/variant
