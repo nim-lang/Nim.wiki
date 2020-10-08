@@ -33,7 +33,7 @@ echo "Welcome to the Nim programming language wiki!."
 
 - [Telegram](https://t.me/nim_lang)
 
-#### Local community chats
+#### Other unofficial communities
 
 - [Spanish :argentina:](https://t.me/NimArgentina "Telegram")
 - [Spanish :argentina:](https://discord.gg/rNFg9pS "Discord")
