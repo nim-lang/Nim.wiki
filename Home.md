@@ -25,7 +25,7 @@ echo "Welcome to the Nim programming language wiki!."
 - [Discord](https://discord.gg/ezDFDw2) - all channels in the "General" section
 - [Gitter](https://gitter.im/nim-lang/Nim)
 - [Matrix](https://matrix.to/#/#freenode_#nim:matrix.org)
-- [IRC](irc://freenode.net/nim) - also #nim-offtopic and #nim-gamedev
+- [IRC](irc://freenode.net/nim) - also #nim-offtopic, #nim-gamedev, #nim-embedded, #nim-science
 
 > Since they're all bridged they have more people online -> you're more likely to get an answer to your question :)
 
