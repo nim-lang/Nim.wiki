@@ -28,7 +28,7 @@
 * [[Standard library and the JavaScript backend]]
 
 **Misc**
-* [[Companies using Nim]]
+* [[Organizations using Nim]]
 * [[Feature suggestions]]
 * [[Common Criticisms]]
 * [[Tips and Tricks]]
