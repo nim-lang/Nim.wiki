@@ -379,6 +379,9 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - jester: https://github.com/dom96/jester
     - prologue: https://github.com/planety/prologue
     - [NimWC](https://nimwc.org/login) https://github.com/ThomasTJdev/nim_websitecreator
+    - Basolato: https://github.com/itsumura-h/nim-basolato
+    - Starlight: https://github.com/planety/starlight
+    - Akane: https://github.com/Ethosa/akane
 
 
 ## Internet
