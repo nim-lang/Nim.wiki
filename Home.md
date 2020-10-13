@@ -55,13 +55,13 @@ echo "Welcome to the Nim programming language wiki!"
 
 ###### Chats
 
-- [Spanish :argentina:](https://t.me/NimArgentina "Telegram")
-- [Spanish :argentina:](https://discord.gg/rNFg9pS "Discord")
-- [Spanish :paraguay:](https://t.me/NimParaguay "Telegram")
-- [Portuguese :brazil:](https://t.me/nimbrasil "Telegram")
-- [Italian :it:](https://t.me/nimitalia "Telegram")
-- [Indonesian :indonesia:](https://t.me/nimindonesia "Telegram")
-- [Russian :ru:](https://t.me/ru_nim_talks "Telegram")
+- [Spanish :argentina: Telegram "Nim Argentina"](https://t.me/NimArgentina)
+- [Spanish :argentina: Discord "Nim Argentina"](https://discord.gg/rNFg9pS)
+- [Spanish :paraguay: Telegram "Nim Paraguay"](https://t.me/NimParaguay)
+- [Portuguese :brazil: Telegram "Nim Brasil"](https://t.me/nimbrasil)
+- [Italian :it: Telegram "Nim Italia (programmazione in linguaggio Nimlang)"](https://t.me/nimitalia)
+- [Indonesian :indonesia: Telegram "Nim Language Indonesia"](https://t.me/nimindonesia "Telegram")
+- [Russian :ru: Telegram "ru.nim.talks"](https://t.me/ru_nim_talks)
 
 > Most likely an incomplete list, feel free to add missing communities :)
 
