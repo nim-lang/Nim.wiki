@@ -89,4 +89,4 @@ echo "Welcome to the Nim programming language wiki!"
 
 - **Everything on this wiki is unofficial.**
 
-[ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#getting-started "Go to top")
+[ :arrow_up: Go to the top](#getting-started)
