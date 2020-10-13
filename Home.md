@@ -22,7 +22,9 @@ echo "Welcome to the Nim programming language wiki!."
 
 #### Bridged chats
 
-- [Discord](https://discord.gg/ezDFDw2) - all channels in the "General" section
+- [Discord](https://discord.gg/nim)
+  - Primary: #main, #offtopic, #nimconf
+  - Community: #gamedev, #webdev, #langdev, #science, #embedded
 - [Gitter](https://gitter.im/nim-lang/Nim)
 - [Matrix](https://matrix.to/#/#freenode_#nim:matrix.org)
 - [IRC](irc://freenode.net/nim) - also #nim-offtopic, #nimconf, #nim-gamedev, #nim-webdev, #nim-langdev, #nim-embedded, #nim-science
@@ -33,7 +35,7 @@ echo "Welcome to the Nim programming language wiki!."
 
 - [Telegram](https://t.me/nim_lang)
 - [Discord](https://discord.gg/ezDFDw2)
-  - Community: #gamedev, #webdev, #langdev,#science, #embedded
+  - Primary: #nimble
   - Language-Specific: #русский, #deutsch, #français, #español, #polski, #ελληνικά, #官话
 #### Other unofficial communities
 
