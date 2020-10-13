@@ -46,13 +46,20 @@ echo "Welcome to the Nim programming language wiki!"
   - Language-Specific: #русский, #deutsch, #français, #español, #polski, #ελληνικά, #官话
 
 #### Other unofficial communities
+> These communities are unofficial, so they can be inactive or contain outdated info
+
+###### Websites
+
+- [Japanese :jp:](http://nim-lang-081.osdn.jp/)
+- [Chinese :cn:](https://nim-cn.com)
+
+###### Chats
 
 - [Spanish :argentina:](https://t.me/NimArgentina "Telegram")
 - [Spanish :argentina:](https://discord.gg/rNFg9pS "Discord")
 - [Spanish :paraguay:](https://t.me/NimParaguay "Telegram")
 - [Portuguese :brazil:](https://t.me/nimbrasil "Telegram")
 - [Italian :it:](https://t.me/nimitalia "Telegram")
-- [Chinese :cn:](https://nim-cn.com)
 - [Indonesian :indonesia:](https://t.me/nimindonesia "Telegram")
 - [Russian :ru:](https://t.me/ru_nim_talks "Telegram")
 
