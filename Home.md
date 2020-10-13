@@ -1,5 +1,5 @@
 ```nim
-echo "Welcome to the Nim programming language wiki!."
+echo "Welcome to the Nim programming language wiki!"
 ```
 
 ## Getting Started
@@ -12,6 +12,9 @@ echo "Welcome to the Nim programming language wiki!."
 
 ## Learn
 
+- [**Learning resources**](https://nim-lang.org/learn.html)
+
+###### Nim for X programmers
 | | | |
 | :------------: | :------------: | :------------: |
 | [[Nim for Python programmers]] | [Nim for TypeScript programmers](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | [[Nim for C programmers]] |
@@ -20,7 +23,11 @@ echo "Welcome to the Nim programming language wiki!."
 
 ## Get Help
 
-#### Bridged chats
+#### Official communities
+
+- [**Forum**](https://forum.nim-lang.org)
+
+###### Bridged real-time chats
 
 - [Discord](https://discord.gg/nim)
   - Primary: #main, #offtopic, #nimconf
@@ -31,12 +38,13 @@ echo "Welcome to the Nim programming language wiki!."
 
 > Since they're all bridged they have more people online -> you're more likely to get an answer to your question :)
 
-#### Not bridged chats
+###### Not bridged chats
 
 - [Telegram](https://t.me/nim_lang)
-- [Discord](https://discord.gg/ezDFDw2)
+- [Discord](https://discord.gg/nim)
   - Primary: #nimble
   - Language-Specific: #русский, #deutsch, #français, #español, #polski, #ελληνικά, #官话
+
 #### Other unofficial communities
 
 - [Spanish :argentina:](https://t.me/NimArgentina "Telegram")
@@ -48,22 +56,22 @@ echo "Welcome to the Nim programming language wiki!."
 - [Indonesian :indonesia:](https://t.me/nimindonesia "Telegram")
 - [Russian :ru:](https://t.me/ru_nim_talks "Telegram")
 
-> Most likely an incomplete list.
+> Most likely an incomplete list, feel free to add missing communities :)
 
 
 ## Social & Web
 
 #### Official
+- [Twitter](https://twitter.com/nim_lang)
+- [IRC Logs](https://irclogs.nim-lang.org)
+- [Playground](https://play.nim-lang.org)
+- [YouTube channel](https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/)
+
+#### Miscellaneous
 
 | | | | |
 | :------------: | :------------: | :------------: | :------------: |
-| [**Forum**](https://forum.nim-lang.org) | [Twitter](https://twitter.com/nim_lang) | [IRC Logs](https://irclogs.nim-lang.org) | [Playground](https://play.nim-lang.org) |
-
-#### Miscelaneous
-
-| | | | |
-| :------------: | :------------: | :------------: | :------------: |
-| [Youtube](https://www.youtube.com/watch?v=zSXbifhuZSo&list=PLXIivpcMlfwAevvA4IvLIiYOujqSuyyKY) | [StackOverflow](https://stackoverflow.com/questions/tagged/nim-lang) | [Reddit](https://reddit.com/r/nim) | [Compiler Explorer](https://nim.godbolt.org) | [Compiler Explorer](https://nim.godbolt.org)
+| [Playlist with a lot of Nim videos](https://www.youtube.com/watch?v=zSXbifhuZSo&list=PLXIivpcMlfwAevvA4IvLIiYOujqSuyyKY) | [StackOverflow](https://stackoverflow.com/questions/tagged/nim-lang) | [Reddit](https://reddit.com/r/nim) | [Compiler Explorer](https://nim.godbolt.org) | [Compiler Explorer](https://nim.godbolt.org)
 | [Exercism](https://exercism.io/my/tracks/nim) | [Learn Nim in 5 Minutes](https://learnxinyminutes.com/docs/nim) | [DevTo](https://dev.to/t/nim) | [GetTogether](https://gettogether.community/?name=nim) |
 | [SPOJ](https://www.spoj.com "Nim Competitive Programming") | [Code Golf](https://code-golf.io/scores/all-holes/nim) | [Code Wars](https://www.codewars.com/?language=nim) | [AtCoder](https://atcoder.jp "Nim Competitive Programming") |
 | [RosettaCode](http://rosettacode.org/wiki/Category:Nim) | [RosettaGit](https://rosettagit.org/languages/nim) | [DevDocs](https://devdocs.io/nim) | [Docker Hub](https://hub.docker.com/r/nimlang/nim) |
@@ -79,7 +87,6 @@ echo "Welcome to the Nim programming language wiki!."
 
 ## Disclaimer
 
-- **Everything on the Wiki is Unofficial.** All documentation on this wiki is unofficial.
-
+- **Everything on this wiki is unofficial.**
 
 [ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#getting-started "Go to top")
