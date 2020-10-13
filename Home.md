@@ -32,7 +32,9 @@ echo "Welcome to the Nim programming language wiki!."
 #### Not bridged chats
 
 - [Telegram](https://t.me/nim_lang)
-
+- [Discord](https://discord.gg/ezDFDw2)
+  - Community: #gamedev, #webdev, #langdev,#science, #embedded
+  - Language-Specific: #русский, #deutsch, #français, #español, #polski, #ελληνικά, #官话
 #### Other unofficial communities
 
 - [Spanish :argentina:](https://t.me/NimArgentina "Telegram")
