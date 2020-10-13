@@ -65,7 +65,7 @@ echo "Welcome to the Nim programming language wiki!"
 - [Twitter](https://twitter.com/nim_lang)
 - [IRC Logs](https://irclogs.nim-lang.org)
 - [Playground](https://play.nim-lang.org)
-- [YouTube channel](https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/)
+- [YouTube channel](https://www.youtube.com/channel/UCDAYn_VFt0VisL5-1a5Dk7Q/videos)
 
 #### Miscellaneous
 
