@@ -11,6 +11,31 @@ type
 let t = Test(port: 70000) # error
 ```
 
+### Less known examples of Nim argument passing syntax
+
+Both of these ways are actually used with templates/macros, but not a lot of people realise that you can use them with normal procs (because in Nim a code block evaluates to the last expression in it if that block needs to return a value)
+
+```nim
+# first example
+proc tata(a, b: int) = 
+  echo a + b
+
+tata(5): 3 # 8
+
+tata():
+  5
+do:
+  3
+
+# another way of writing the second example
+tata do:
+  5
+do:
+  3
+```
+
+See [do notation](https://nim-lang.org/docs/manual_experimental.html#do-notation)
+
 ### lvalue type conversion for distinct or equivalent types, better explained with code:
 
 ```nim
