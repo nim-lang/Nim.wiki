@@ -174,6 +174,21 @@ for i in 0 ..< buf.buf.len:
   echo buf[i] # Iterate over all tokens
 ```
 
+Or the last, craziest example:
+```nim
+proc tmp(a = 12, b = a + 2, c = ((
+  block:
+    var buf: string
+    for i in 0 .. 2:
+      buf &= " * " & $i
+
+    buf
+))
+) = echo b, c
+
+tmp(b = 122)
+```
+
 ### [`using` statement](https://nim-lang.org/docs/manual.html#statements-and-expressions-using-statement)
 
 For modules where some kind of common state object is being passed around as argument to all procs it quickly becomes annoying to write it over and over again, especially if it has name that is longer than several characters. One possible workaround is to use type alias like `type Ps = ProcessingState` or try to use shorter names, but `using` statement is a better solution.
