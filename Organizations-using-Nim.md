@@ -42,6 +42,9 @@ Feel free to add your industry if it's missing as well.
 
 [Pacific Biosciences](https://github.com/pacificbiosciences/pbbioconda) - It's mostly C++ software, but much Nim within the assembly workflow.
 
+### SaaS
+[Cx Planner](https://cxplanner.com) - Software to manage construction projects with a Commissioning-toolbox
+
 ### Misc
 
 [SnapCube](http://snapcube.de) - Uploading photos in real-time
