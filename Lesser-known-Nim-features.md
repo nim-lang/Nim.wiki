@@ -219,3 +219,20 @@ Output:
 3 int
 ```
 
+## Python-style indexing operators with commas
+Code speaks for itself:
+```nim
+type
+  MyArr = array[8, array[8, int]]
+
+proc `[]`(b: MyArr, r, c: int): int = 
+  b[r][c]
+
+proc `[]=`(b: var MyArr, r, c: int, val: int) = 
+  b[r][c] = val
+
+var b: MyArr
+
+b[0, 3] = 5
+echo b[0, 3]
+``` 
