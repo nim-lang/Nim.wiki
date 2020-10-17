@@ -12,6 +12,9 @@ Feel free to add your industry if it's missing as well.
 
 [Status.im](https://status.im/) ([Reference](https://status.im/open-positions.html?gh_jid=952000))
 
+### Cybersecurity
+[ThreatDefence](https://threatdefence.com/) - SIEM and threat hunting platform.
+
 ### Finance
 
 [Sesco](https://sescollc.com/) - Proprietary energy trading
