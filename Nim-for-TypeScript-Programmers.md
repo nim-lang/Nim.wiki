@@ -109,8 +109,8 @@ You probably notice that the *Ternary Operator* is just an `if..else` inline.
 
 ## Anonymous Functions
 
-```javascript
-var variable = (() => {
+```typescript
+var variable = ((var1: number, var2: number) => {
     return var1 + var2
 })();
 ```
