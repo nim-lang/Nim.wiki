@@ -25,11 +25,30 @@ The following editors have some Nim support:
 
 ### IntelliJ IDEA, CLion, etc. (Jetbrains IDEs)
 
-* https://plugins.jetbrains.com/plugin/14520-nimatron/ (Nimatron plugin)
+* https://plugins.jetbrains.com/plugin/15128-nim (JetBrains Official Nim Plugin)
 
- * Syntax-highlighting.
- * Nim routines (funcs, procs, etc) listed in Structure View.
- * Folding of Nim statements.
+ * Syntax highlighting - token-based and semantic
+ * Syntax errors highlighting
+ * Code completion, find usages and refactoring of unqualified symbols
+ * Import and include resolution to relative files
+ * Code folding
+ * Structure view
+ * Different forms of the same identifier are recognised properly, e.g. foo, f_O_O, fOO or even `f oo` 
+
+ * Coming soon:
+
+    - Import resolution to standard Nim symbols and Nimble packages
+    - Code completion, find usages and refactoring of qualified symbols
+    - Compiler errors in editor
+    - Support for run/debug configurations
+    - Nimscript and nimble files syntax highlighting
+    - Quick documentation 
+
+* ~~https://plugins.jetbrains.com/plugin/14520-nimatron/ (Nimatron plugin):~~ **DEPRECATED**
+
+   * ~~Syntax-highlighting.~~
+   * ~~Nim routines (funcs, procs, etc) listed in Structure View.~~
+   * ~~Folding of Nim statements.~~
 
 ### Emacs
 * https://github.com/nim-lang/nim-mode (requires emacs 24.4)
