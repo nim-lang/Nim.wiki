@@ -244,7 +244,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - timeit: https://github.com/xflywind/timeit
     - timespec_get: https://github.com/Matceporial/nim-timespec_get
     - golden: https://github.com/disruptek/golden
-    - hyperfine: https://github.com/sharkdp/hyperfine
   * External libraries integration
     - nimgen: https://github.com/genotrance/nimgen
 
