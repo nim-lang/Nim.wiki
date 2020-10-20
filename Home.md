@@ -29,10 +29,11 @@ echo "Welcome to the Nim programming language wiki!"
 
 ###### Bridged real-time chats
 
-- [Discord](https://discord.gg/nim)
+
+- [Discord](https://discord.gg/nim) - bridged to IRC using https://github.com/Yardanico/ircord
   - Primary: #main, #offtopic, #nimconf
   - Community: #gamedev, #webdev, #langdev, #science, #embedded
-- [Gitter](https://gitter.im/nim-lang/Nim)
+- [Gitter](https://gitter.im/nim-lang/Nim) - bridged to IRC using https://github.com/oprypin/critter
 - [Matrix](https://matrix.to/#/#freenode_#nim:matrix.org)
 - [IRC](irc://freenode.net/nim) - also #nim-offtopic, #nimconf, #nim-gamedev, #nim-webdev, #nim-langdev, #nim-embedded, #nim-science
 
