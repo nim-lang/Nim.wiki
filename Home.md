@@ -34,7 +34,7 @@ echo "Welcome to the Nim programming language wiki!"
   - Primary: #main, #offtopic, #nimconf
   - Community: #gamedev, #webdev, #langdev, #science, #embedded
 - [Gitter](https://gitter.im/nim-lang/Nim) - bridged to IRC using https://github.com/oprypin/critter
-- [Matrix](https://matrix.to/#/#freenode_#nim:matrix.org)
+- [Matrix](https://matrix.to/#/+nim:asra.gr)
 - [IRC](irc://freenode.net/nim) - also #nim-offtopic, #nimconf, #nim-gamedev, #nim-webdev, #nim-langdev, #nim-embedded, #nim-science
 
 > Since they're all bridged they have more people online -> you're more likely to get an answer to your question :)
