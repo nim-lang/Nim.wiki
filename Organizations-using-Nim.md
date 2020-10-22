@@ -10,7 +10,7 @@ Feel free to add your industry if it's missing as well.
 
 [Everledger](https://www.everledger.io/) - Supply-chain and asset provenance company, London & Australia
 
-[Status.im](https://status.im/) ([Reference](https://status.im/open-positions.html?gh_jid=952000))
+[Status.im](https://status.im/) ([Reference](https://status.im/open-positions.html?gh_jid=952000)), also see [this blog post](https://nim-lang.org/blog/2018/08/07/nim-partners-with-status.html)
 
 ### Cybersecurity
 [ThreatDefence](https://threatdefence.com/) - SIEM and threat hunting platform.
