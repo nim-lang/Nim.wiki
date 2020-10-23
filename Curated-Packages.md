@@ -3,7 +3,7 @@
 |                |                |                |                |
 | :------------: | :------------: | :------------: | :------------: |
 | [Standard Library](#standard-library) | [Nim Distribution](#nim-distribution) | [Packages Security](#packages-security) | [MetaPackages](#metapackages) |
-| [Algorithms & data structures](#algorithms-&-data-structures) | [Text](#text) | [Languages](#language) | [Development](#development) |
+| [Algorithms & data structures](#algorithms--data-structures) | [Text](#text) | [Languages](#language) | [Development](#development) |
 | [System](#system) | [Database](#database) | [Multimedia](#multimedia) | [Web](#web) |
 | [Internet](#internet) | [Specific targets](#specific-targets) | [IoT](#iot) | [Cloud](#cloud) |
 | [GUI](#gui) | [Games](#games) | [Science](#science) | [Vertical Domains](#vertical-domains) |
