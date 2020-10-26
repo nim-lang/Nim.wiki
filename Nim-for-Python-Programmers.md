@@ -808,7 +808,8 @@ let variable = collect(newSeq):
 
 - Whats `collect()`?.
 
-`collect()` takes as argument whatever your returning type uses as the constructor.
+[collect](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped) 
+takes as argument whatever your returning type uses as the constructor.
 
 ## Dict Comprehensions
 
