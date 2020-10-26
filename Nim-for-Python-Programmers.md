@@ -178,7 +178,8 @@ See also:
 ### Prelude
 
 Sometimes you may feel that Python has more symbols available by default without any `import` compared to Nim,
-to get a similar experience of having the basic most common imports ready to start coding you can use `prelude`:
+to get a similar experience of having the basic most common imports ready to start coding you can use 
+[prelude](https://nim-lang.github.io/Nim/prelude.html):
 
 ```nim
 include prelude
@@ -188,8 +189,11 @@ echo getCurrentDir()
 echo "Hello $1".format("World")
 ```
 
-`prelude` is an [`include` file](https://nim-lang.github.io/Nim/manual.html#modules-include-statement) 
+[prelude](https://nim-lang.github.io/Nim/prelude.html) is an
+[`include` file](https://nim-lang.github.io/Nim/manual.html#modules-include-statement) 
 that simply imports common modules for your convenience, to save some typing.
+[prelude](https://nim-lang.github.io/Nim/prelude.html) works for JavaScript target too.
+
 
 ### Where Symbols come from?
 
