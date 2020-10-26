@@ -791,6 +791,9 @@ See [manual](http://nim-lang.org/docs/manual.html#types-tuples-and-object-types)
 @["foo", "bar", "baz"]
 ```
 
+[@](https://nim-lang.github.io/Nim/system.html#%40%2CopenArray%5BT%5D) 
+is a function that converts from `array` to `seq`.
+
 
 ## List Comprehensions
 
@@ -1049,6 +1052,9 @@ let variable {.compiletime.} = 1000 / 2
 
 type Colors {.pure.} = enum Red, Green, Blue
 ```
+
+[@](https://nim-lang.github.io/Nim/system.html#%40%2CopenArray%5BT%5D) 
+is a function that converts from `array` to `seq`.
 
 
 ## JSON
