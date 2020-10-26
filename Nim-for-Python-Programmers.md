@@ -719,6 +719,7 @@ Recursive walk of filesystem | os.walk          | [os.walkDirRec](https://nim-la
 Templating engine            | string.Template  | [Source Code Filters](https://nim-lang.github.io/Nim/filters.html)
 Deques                       | collections.deque | [deques](https://nim-lang.github.io/Nim/deques.html)
 B-Tree based ordered Dictionary | :negative_squared_cross_mark: | [btreetables](https://nim-lang.github.io/Nim/btreetables.html)
+Critical Bit Tree Dict/Set   | :negative_squared_cross_mark: | [critbits](https://nim-lang.github.io/Nim/critbits.html)
 Pooled Memory Allocation     | :negative_squared_cross_mark: | [pools](https://nim-lang.github.io/Nim/pools.html)
 Parse JSON                   | json             | [parsejson](https://nim-lang.org/docs/parsejson.html), [json](https://nim-lang.org/docs/json.html)
 Parse INI                    | configparser     | [parsecfg](https://nim-lang.org/docs/parsecfg.html)
