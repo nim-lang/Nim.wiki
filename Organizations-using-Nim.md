@@ -15,9 +15,6 @@ Feel free to add your industry if it's missing as well.
 ### Cybersecurity
 [ThreatDefence](https://threatdefence.com/) - SIEM and threat hunting platform.
 
-### Construction
-[Cx Planner](https://cxplanner.com/) - Commissioning software - Construction management.
-
 ### Finance
 
 [Sesco](https://sescollc.com/) - Proprietary energy trading
