@@ -64,6 +64,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Compression
     * Zip
       - zip: https://github.com/nim-lang/zip
+      - zippy: https://github.com/guzba/zippy
     * Tar
   * Data structures
     - rbtree: https://github.com/Nycto/RBTreeNim
