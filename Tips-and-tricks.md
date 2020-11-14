@@ -340,6 +340,46 @@ let l = "hi" <> (2 <> hNil)
 printAll(l)
 ```
 
+## Iterators
+
+### Recursive iterators
+
+From a [forum post](https://forum.nim-lang.org/t/7020) demonstrating how to simulate recursive iterator by converting a recursive proc to generate all character permutations of a string. This macro does not support `break` or `continue` statement, but read the referred [post](https://forum.nim-lang.org/t/7020) to find more complete example.
+
+```nim
+import std/macros
+
+macro toItr*(x: ForLoopStmt): untyped =
+    ## Convert factory proc call for inline-iterator-like usage.
+    ## E.g.: ``for a,b in toItr(myFactory(parm)): echo a,b``.
+    let
+        forVars = x[0..^3]
+        call    = x[^2][1] # Get foo out of toItr(foo)
+        body    = x[^1]
+        itrSym  = ident"itr"
+        #itrSym  = genSym(ident="itr")
+    var forTree = nnkForStmt.newTree()  # for
+    for v in forVars: forTree.add v     # for v1,...
+    forTree.add(nnkCall.newTree(itrSym), body) # for v1,... in itr(): body
+    result = quote do:
+        block:
+            let `itrSym` {.inject.} = `call`
+            `forTree`
+    #debugEcho result.repr # uncomment to print the generated code
+
+when isMainModule:
+    proc lex_perm[T: seq|string](s: T, idxStart=0): iterator(): (T,int) =
+        var idx= idxStart
+        result = iterator(): (T,int) =
+            if s.len == 0: yield (s[0..<0], idx)
+            for i in 0 ..< s.len:
+                for s2,_ in toItr lex_perm(s[0 ..< i] & s[i+1 .. ^1], idx):
+                    yield (s[i ..< i+1] & s2, idx)
+                    inc idx
+    
+    for s,idx in toItr lex_perm("123", 1): echo idx,":  ",s
+```
+
 ## External libraries
 
 ### Managing external libraries memory allocations
