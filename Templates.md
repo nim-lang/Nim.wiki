@@ -24,7 +24,7 @@ proc bar =
 
 bar()
 ```
-When the compiler finds a call to ``foo``, instead of inserting a procedure call like with a traditional proc, it replace the call with the body of the template. In our small example, ``bar`` proc is identical as if the programmer had written it like:
+When the compiler finds a call to `foo`, instead of inserting a procedure call like with a traditional proc, it replace the call with the body of the template. In our small example, `bar` proc is identical as if the programmer had written it like:
 ```nim
 proc bar =
   echo "Add the echo line"
@@ -46,7 +46,7 @@ proc bar(i: int) =
 
 bar 3
 ```
-Now, ``bar`` is seen by the compiler as if the developer had written:
+Now, `bar` is seen by the compiler as if the developer had written:
 ```nim
 proc bar(i: int) =
   echo "i = " & $i
@@ -65,7 +65,7 @@ proc fizz =
 
 fizz()
 ```
-Variable ``a`` is not defined nor known in template ``foo`` but the compiler accepts the template definition as valid as long as it respects Nim syntax.
+Variable `a` is not defined nor known in template `foo` but the compiler accepts the template definition as valid as long as it respects Nim syntax.
 
 ### Redefinition
 Contrarily to procs, templates can be redefined in source code and so the following code is valid and prints `1` and `2`.
@@ -163,7 +163,7 @@ The first debugging rule is *If you don't really read a template, use a proc ins
 
 A constant cause of bug in templates is re-using a parameter name as a variable, forgetting that all occurrences of the parameter name are renamed in the template body.
 
-One can sometimes use ``expandMacros`` to get a view of the template's definition with parameters substituted, particularly in the case of template defining other templates.
+One can sometimes use `expandMacros` to get a view of the template's definition with parameters substituted, particularly in the case of template defining other templates.
 
 ### Template hygiene
 When a template is applied, its parameters are substituted by the argument values of the instantiation site.
@@ -178,7 +178,7 @@ proc fizz =
 
 fizz()
 ```
-The variable ``a`` in the proc ``fizz`` is not the same as the one in the template ``foo``. When applying the template, the compiler renames the template arguments before applying them. The previous code is similar to:
+The variable `a` in the proc `fizz` is not the same as the one in the template `foo`. When applying the template, the compiler renames the template arguments before applying them. The previous code is similar to:
 ```nim
 proc fizz =
   let a = 2
@@ -198,9 +198,9 @@ var
   a, b: bool
 echo a || b || a
 ```
-First, using the temporary variable ``aa`` with the parameter ``a`` value prevent multiple evaluations of ``a``, because ``a`` value when the template is instantiated will be replicated as-is from the template definition into the code.
+First, using the temporary variable `aa` with the parameter `a` value prevent multiple evaluations of `a`, because `a` value when the template is instantiated will be replicated as-is from the template definition into the code.
 
-Then, when ``a || b || a`` is evaluated, the ``a`` here is not the same as the one in the template arguments, and the template argument ``a`` will need to be renamed with a temporary name to prevent clashes. This will need to be done multiple times as the template is invoked twice. The resulting code will look like:
+Then, when `a || b || a` is evaluated, the `a` here is not the same as the one in the template arguments, and the template argument `a` will need to be renamed with a temporary name to prevent clashes. This will need to be done multiple times as the template is invoked twice. The resulting code will look like:
 ```nim
 var
   a, b: bool
@@ -234,7 +234,7 @@ In foo of int
 In foo of string
 ```
 
-Beware that the type of template parameters is only used during signature matching (i.e. the compiler just checks that types can match modulo implicit conversions) but somehow is lost when template is instantiated so for instance ``template foo[T](a, b: T)`` could be invoked with ``a`` and ``b`` being respectively ``int`` and ``int32``. This could be considered a bug (https://github.com/nim-lang/Nim/issues/11794).
+Beware that the type of template parameters is only used during signature matching (i.e. the compiler just checks that types can match modulo implicit conversions) but somehow is lost when template is instantiated so for instance `template foo[T](a, b: T)` could be invoked with `a` and `b` being respectively `int` and `int32`. This could be considered a bug (https://github.com/nim-lang/Nim/issues/11794).
 
 ### Parameters evaluation
 Parameters are not evaluated by templates but are substituted in the source code when the template is applied. The following example
@@ -255,7 +255,7 @@ prints the results
 foo = 5
 a = 3
 ```
-Because ``foo`` is a template, its application ``foo(incr a)`` must not be considered as a traditional procedure call (though it looks like one) and its parameter function call has been evaluated twice! Always keep always in mind that templates are text substitution in the source code. This example is rewritten like the following by the Nim compiler:
+Because `foo` is a template, its application `foo(incr a)` must not be considered as a traditional procedure call (though it looks like one) and its parameter function call has been evaluated twice! Always keep always in mind that templates are text substitution in the source code. This example is rewritten like the following by the Nim compiler:
 ```nim
 proc incr(x: var int): int =
   inc x
@@ -269,7 +269,7 @@ echo "a = ", a
 This applies to generic parameters too. While in a procedure, a generic parameter instantiated by a type in a call can be considered as defining another instance of the procedure for that type by the compiler, this mechanism does not apply with templates. In a template application, the generic parameter is instantiated like the other parameters and the template definition is recopied in the source code.
 
 ### Var parameters and templates
-Though it does not make sense to declare template's parameters as ``var``, Nim compiler accepts them and the type system checks that types and variability hold.
+Though it does not make sense to declare template's parameters as `var`, Nim compiler accepts them and the type system checks that types and variability hold.
 ```nim
 template foo(x: var int): int =
   x = x + 1
@@ -291,34 +291,54 @@ x = 2
 ### When are templates invoked?
 Compilation in Nim occurs in multiple passes. At first, the source code is parsed for valid syntax but the types are not checked yet. Then in a second pass, types are checked in what is call semantic analysis. A special type of templates (and macros) can be used to be invoked during the first pass. This allows to process source text that is not valid Nim code, for instance to write a DSL or code rewrite functions.
 
-When a template parameter is declared as ``untyped``, its type is not checked by the compiler.
+When a template parameter is declared as `untyped`, its type is not checked by the compiler.
 
-If all parameters of a template are ``untyped``, then the template is applied during the first pass of compilation. These are called immediate templates.
+If all parameters of a template are `untyped`, then the template is applied during the first pass of compilation. These are called immediate templates.
 
-You can mix ``untyped`` and typed parameters. In that case, the template is evaluated during the semantic phase.
+You can mix `untyped` and `typed` parameters. In that case, the template is evaluated during the semantic phase.
 
-But when is invoked a template without parameters? If the return type is ``untyped``, it makes sure the replacement is done before any semantic or type resolution. If the template has no return type, it is probably applied during the first phase.
+But when is invoked a template without parameters? If the return type is `untyped`, it makes sure the replacement is done before any semantic or type resolution. If the template has no return type, it is probably applied during the first phase.
 
 ### Untyped parameters
-``untyped`` parameters are useful to capture source code text before semantic analysis, that is text that respects Nim syntax but could be invalid. Templates are too limited in their features to process these type of parameters and macros are more suited to process these parameters. But templates can still use ``untyped`` parameters, for instance to define block-like keywords.
+`untyped` parameters are useful to capture source code text before semantic analysis, that is text that respects Nim syntax but could be invalid. Templates are too limited in their features to process these type of parameters and macros are more suited to process these parameters. But templates can still use `untyped` parameters, for instance to define block-like keywords.
 ```nim
 TODO TO BE COMPLETED....
-
 ```
 
 ### Scope again
 According to [Nim manual](https://nim-lang.org/docs/manual.html#templates-symbol-binding-in-templates), templates as *hygienic macro* open a new scope but this is not clear. Why is the following code working in that case?
 ```nim
-template declareInScope(x: untyped, t: typedesc): untyped =
+template declareInScope(x: untyped, t: typedesc) =
   var x: t
 
 declareInScope(a, int)
 a = 3
 echo "a=", a
 ```
-The [reason](https://nim-lang.org/docs/manual.html#templates-typed-vs-untyped-parameters) is that the `declareInScope` template is `untyped` and `x` argument are evaluated before type checking.
+The [reason](https://nim-lang.org/docs/manual.html#templates-typed-vs-untyped-parameters) is that the `declareInScope` template is `untyped` because `x` argument is `untyped` and is evaluated before type checking.
 
-As `untyped` templates can accept invalid syntax that is replaced in the AST of the code being analyzed by the compiler, I don't think we can talk of scope for this kind of templates.
+As `untyped` templates can accept invalid syntax that is replaced in the AST of the code being analysed by the compiler, I don't think we can talk of scope for `untyped` templates with the same meaning as for procs.
+
+### Back on return type
+If a template is given no return type and it contains no `untyped` argument, it is considered `typed` of `void` type. Return type of `typed` templates is checked by the compiler.
+```nim
+template foo: untyped =
+  "untyped foo"
+
+template bar =
+  "bar"
+    
+template fizz: string =
+  "void fizz"
+  
+template bu: void =
+  echo "boo!"
+    
+echo foo()
+echo bar()
+echo fizz()
+bu()
+```
 
 ### Recursion in templates
 The compiler expands templates at compile time. When encountering a call, it checks if it's a template (or macro or proc but we're talking about templates here) and if it's the case, it replaces the call by the template body source after renaming parameters. And then it parses again the new source code  to see if another template substitution must be applied. And again and again until no more templates can be applied.
@@ -345,7 +365,7 @@ Hint: used config file '.../config.nims' [Conf]
 .../tmpl.nim(3, 8) Error: template instantiation too nested
 ```
 
-But the compiler evaluates ``when`` cases at compile-time when expanding template invocation and recursive templates can be evaluated in Nim virtual machine!
+But the compiler evaluates `when` cases at compile-time when expanding template invocation and recursive templates can be evaluated in Nim virtual machine!
 ```nim
 template foo(i: int) =
   echo "i is now = " & $i
@@ -385,17 +405,17 @@ template bar(a: int): int =
   
 expandMacros:
   echo foo(5)
-  ```
+```
 prints the factorial of 5 calculated at compile time. So templates can be co-recursive too.
 
 ### Typed arguments
-As explained in [Nim manual](https://nim-lang.org/docs/manual.html#templates-passing-a-code-block-to-a-template), symbols in a template with ``typed`` arguments must be resolved when the template is instantiated. And this can create strange errors (see example in Manual).
+As explained in [Nim manual](https://nim-lang.org/docs/manual.html#templates-passing-a-code-block-to-a-template), symbols in a template with `typed` arguments must be resolved when the template is instantiated. And this can create strange errors (see example in Manual).
 
 ### Templates and variable arguments
-Templates accept ``varargs[]`` arguments but they can't be processed by the templates (i.e, the template can't scan the ``varargs`` content).
+Templates accept `varargs[]` arguments but they can't be processed by the templates (i.e, the template can't scan the `varargs` content).
 
 ### Templates and generic parameters
-Like we already explained, templates are not procedure calls but source text replacement, after selection of the correct instance of template definition based on its name and parameter types. Each parameter is substituted by its expression on the template instantiation site. The same process occurs for template generic parameters. [Generic parameters are considered like functional parameters for template selection](https://github.com/nim-lang/Nim/blob/devel/compiler/semcall.nim#L525-L526) because there is no type instantiation like what occurs with procs. When they are unconstrained by a type, they are considered ``untyped``.
+Like we already explained, templates are not procedure calls but source text replacement, after selection of the correct instance of template definition based on its name and parameter types. Each parameter is substituted by its expression on the template instantiation site. The same process occurs for template generic parameters. [Generic parameters are considered like functional parameters for template selection](https://github.com/nim-lang/Nim/blob/devel/compiler/semcall.nim#L525-L526) because there is no type instantiation like what occurs with procs. When they are unconstrained by a type, they are considered `untyped`.
 ```nim
 template foo[N](a: N): int =
   len(a)
@@ -422,7 +442,7 @@ template foo[N]: untyped =
 
 echo foo["wellwell"]()
 ```
-does not compile with Nim 1.3.5 but should print ``foo static string``.
+does not compile with Nim 1.3.5 but should print `foo static string`.
 
 ### Executing code in templates
 Can we execute code in template? For instance, would it be possible to have a template that expands to some text code when a condition is defined, and to another text code if not? What about:
@@ -453,7 +473,7 @@ echo (when 6 mod 7 == 0: "buzzle" else: $6)
 echo (when 7 mod 7 == 0: "buzzle" else: $7)
 echo (when 8 mod 7 == 0: "buzzle" else: $8)
 ```
-So the answer is *I don't know*. It seems that ``when`` clauses are executed in Nim VM while expanding templates (look at the recursion examples). So probably ``template`` + ``when`` can be used to create *dynamic* templates...
+So the answer is *I don't know*. It seems that `when` clauses are executed in Nim VM while expanding templates (look at the recursion examples). So probably `template` + `when` can be used to create *dynamic* templates...
 
 ### Lookup for symbols in template
 How does a template find symbols in its definition? For [example from Nim Forum](https://forum.nim-lang.org/t/6560),
@@ -526,7 +546,7 @@ expandMacros:
   foo(bar)
 ```
 
-TODO: I suppose no-types parameters are considered ``untyped``. While templates without return type are probably considered ``void``...
+TODO: I suppose no-types parameters are considered `untyped`. While templates without return type are probably considered `void`...
 All the following definitions are equivalent from a compilation point of view:
 ```nim
 template foo(procName: untyped): untyped =
@@ -545,7 +565,7 @@ template foo(procName) =
 ```
 
 ### You can't discard a template
-Well, at least it makes no consistent sense as a template invocation is not a function call. So even if a template instatiation site looks like a proc call, using ``discard`` is non-predictable as it depends on the template body definition.
+Well, at least it makes no consistent sense as a template invocation is not a function call. So even if a template instantiation site looks like a proc call, using `discard` is non-predictable as it depends on the template body definition.
 ```nim
 template foo =
   echo "Biz"
@@ -553,10 +573,10 @@ template foo =
   
 discard foo()
 ```
-Does the ``discard`` applies on both ``echo "Biz"`` and ``1``, or only on ``1``?
+Does the `discard` applies on both `echo "Biz"` and `1`, or only on `1`?
 
 ### Templates and result variable
-Why the ``result`` variable makes no sense with templates... If `result` existed for templates, the following template
+Why the `result` variable makes no sense with templates... If `result` existed for templates, the following template
 ```nim
 template foo(a: int): int =
   let b = a + 1
@@ -568,7 +588,7 @@ template foo(a: int): int =
 template foo(a: int): int =
   result = `let b = a + 1; echo b; b`
 ```
-The whole body text of the template would be assigned to the ``result`` automatic variable. And you can see that the type of ``result`` (``void`` or ``untyped``?) does not necessarily match with the return type of the template (``int``).
+The whole body text of the template would be assigned to the `result` automatic variable. And you can see that the type of `result` (`void` or `untyped`?) does not necessarily match with the return type of the template (`int`).
 
 ### Templates on types
 Can a template be used in contexts other than proc calls? For instance, can we define a template for a type declaration?
@@ -579,7 +599,7 @@ template foo: untyped =
 var a: foo() = [0, 1, 2, 3]
 echo "a = ", a
 ```
-correctly prints ``[0, 1, 2, 3]``.
+correctly prints `[0, 1, 2, 3]`.
 
 Template expansion is not limited to statements context (as if a proc was evaluated) and can't be used in other contexts.
 
@@ -626,7 +646,7 @@ TODO
 The main rule to using templates is **If you can do without templates, either with procs or macros, don't use templates. You'll save on nasty bugs and debugging trouble.**
 
 Templates are useful to:
-1. Reduce the size of a block of code, when some text parts can be factorized in a template. For instance, in an external GUI library, all API calls share a ``ctx`` parameter that keeps the context of the call. Instead of forcing the user to specify this argument in each call, the library author has defined templates that add this parameter. To the library user, templates invocations seem similar to proc calls, but with a lighter syntax.
+1. Reduce the size of a block of code, when some text parts can be factorized in a template. For instance, in an external GUI library, all API calls share a `ctx` parameter that keeps the context of the call. Instead of forcing the user to specify this argument in each call, the library author has defined templates that add this parameter. To the library user, templates invocations seem similar to proc calls, but with a lighter syntax.
 ```nim
 template newCanvas(body: untyped) =
   block:
@@ -697,8 +717,8 @@ template foo(x: int; y: int) =
 expandMacros:
   foo(1, 2)
 ```
-results in ``Error: identifier expected, but found '1'``.
-Here, ``x`` argument in ``bar`` has been renamed by [template arguments hygiene](https://nim-lang.org/docs/manual.html#templates-hygiene-in-templates) when template ``foo`` is instantiated. This can be seen in the ``expandMacros`` result displayed when compiling, after changing ``x`` in ``bar`` for ``a``.
+results in `Error: identifier expected, but found '1'`.
+Here, `x` argument in `bar` has been renamed by [template arguments hygiene](https://nim-lang.org/docs/manual.html#templates-hygiene-in-templates) when template `foo` is instantiated. This can be seen in the `expandMacros` result displayed when compiling, after changing `x` in `bar` for `a`.
 
 3. Obscure error message
 ```nim
