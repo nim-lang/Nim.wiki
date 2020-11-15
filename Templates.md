@@ -306,6 +306,20 @@ TODO TO BE COMPLETED....
 
 ```
 
+### Scope again
+According to [Nim manual](https://nim-lang.org/docs/manual.html#templates-symbol-binding-in-templates), templates as *hygienic macro* open a new scope but this is not clear. Why is the following code working in that case?
+```nim
+template declareInScope(x: untyped, t: typedesc): untyped =
+  var x: t
+
+declareInScope(a, int)
+a = 3
+echo "a=", a
+```
+The [reason](https://nim-lang.org/docs/manual.html#templates-typed-vs-untyped-parameters) is that the `declareInScope` template is `untyped` and `x` argument are evaluated before type checking.
+
+As `untyped` templates can accept invalid syntax that is replaced in the AST of the code being analyzed by the compiler, I don't think we can talk of scope for this kind of templates.
+
 ### Recursion in templates
 The compiler expands templates at compile time. When encountering a call, it checks if it's a template (or macro or proc but we're talking about templates here) and if it's the case, it replaces the call by the template body source after renaming parameters. And then it parses again the new source code  to see if another template substitution must be applied. And again and again until no more templates can be applied.
 So can we write recursive templates? Based on these explanations, no. The compiler would go into an infinite loop.
