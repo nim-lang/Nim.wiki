@@ -67,6 +67,51 @@ fizz()
 ```
 Variable ``a`` is not defined nor known in template ``foo`` but the compiler accepts the template definition as valid as long as it respects Nim syntax.
 
+### Redefinition
+Contrarily to procs, templates can be redefined in source code and so the following code is valid and prints `1` and `2`.
+```nim
+template foo: int =
+  1
+  
+echo foo()
+  
+template foo: int =
+  2
+  
+echo foo()
+```
+
+You can see that it can lead to nasty bugs when you redefine inadvertently a template because of code move. A template definition is known by the compiler by its last definition at the moment it is used.
+```nim
+template foo: int =
+  1
+  
+template bar: int =
+  foo()
+  
+template foo: int =
+  2
+
+echo bar()
+```
+So the code above prints `1` as only the first definition is known. You can change this behaviour to delay symbol resolution by the compiler with the [`mixin` statement](https://nim-lang.org/docs/manual.html#generics-mixin-statement), but now the compiler raises an error as it sees two `foo` symbols defined!
+```nim
+template foo: int =
+  1
+  
+template bar: int =
+  mixin foo
+  foo()
+  
+template foo: int =
+  2
+
+echo bar()
+```
+```sh
+Error: ambiguous call; both in.foo() [declared in /usercode/in.nim(1, 10)] and in.foo() [declared in /usercode/in.nim(8, 10)] match for: ()
+```
+
 ### Return value
 The last instruction of the templates defines its "return" value. The template is not really returning a value as its whole body text is replaced in the call site. It just signifies to the compiler that the last instruction of the whole text replacement is to be of the type given by the return type of the template definition.
 ```nim
