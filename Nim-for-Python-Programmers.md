@@ -85,6 +85,26 @@ You can assign functions to variables.
 `let`         | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 `const`       | :heavy_check_mark: | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
+Variables can be multi-line without "escaping" them, useful for long lines and long ternary operators, minimal example:
+
+```python
+variable = 666 +  \
+  420 *  \
+  42 -   \
+  9           
+
+assert variable == 18297
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+var variable = 666 +
+  420 *
+  42 -
+  9
+
+assert variable == 18297
+```
+
 When learning Nim or quick prototyping it's okay to use `var`, although it's much better to learn the difference between different variable declarations. 
 
 ## Imports
