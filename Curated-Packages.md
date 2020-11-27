@@ -387,6 +387,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
 
 ## Internet
   * URI, URL
+    - Urlly: https://github.com/treeform/urlly
   * MIME
   * Email
   * SMTP
