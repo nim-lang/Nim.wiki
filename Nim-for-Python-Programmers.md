@@ -1054,7 +1054,7 @@ echo "Go back outside subfolder"
 
 Examples assume a folder `"subfolder"` exists.
 Python optionally has third party dependencies to do the same too, examples use standard library.
-Some third party dependencies may convert the code inside `withDir` to a Generator, 
+Some Python third party dependencies may convert the code inside `withDir` to a Generator, 
 forcing you to change the code (like `return` to `yield` etc), examples use standard library.
 
 See https://nim-lang.github.io/fusion/src/fusion/scripting.html
