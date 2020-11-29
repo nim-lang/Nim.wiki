@@ -1038,10 +1038,9 @@ class withDir:
         os.chdir(self.savedPath)
 
 
-withDir "subfolder"
+with withDir("subfolder"):
   print("Inside subfolder")
 print("Go back outside subfolder")
-
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
