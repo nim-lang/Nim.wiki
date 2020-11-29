@@ -1017,6 +1017,7 @@ chmod "file.txt", 0o777
 
 Examples assume a file `"file.txt"` exists.
 [Both use the Octal Unix file permissions.](https://en.wikipedia.org/wiki/File-system_permissions#Notation_of_traditional_Unix_permissions)
+[Also a lower level API is available on `os` module.](https://nim-lang.github.io/Nim/os.html#setFilePermissions%2Cstring%2Cset%5BFilePermission%5D)
 
 See https://nim-lang.github.io/fusion/src/fusion/filepermissions.html
 
