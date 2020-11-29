@@ -15,7 +15,7 @@
 | [Build Modes](#Build-Modes)               | [Abstract Base Classes](#ABC)                           | [Decorators](#Decorators)        | [WebAssembly](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#WebAssembly)                     |
 | [Templates](#Templates) | [Nim running Interpreted](https://nim-lang.org/docs/nims.html) | [Nim on the browser](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | [Standard Library Equivalents](#Standard-Library-Equivalents) |
 | [Async](#Async) | [Install Nim from PIP](https://github.com/juancarlospaco/choosenim_install#use) | [Cheatsheet PDF](https://www.overleaf.com/read/svnxffsjvscy) | [Arrow Functions](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#Arrow-Functions) |
-| [How to share variables between functions?](#How-to-share-variables-between-functions) | [Change File Permissions](#Change-File-Permissions) | |
+| [How to share variables between functions?](#How-to-share-variables-between-functions) | [Change File Permissions](#Change-File-Permissions) | [Temporarily Change Folder](#Temporarily-Change-Folder) |
 | [Arduino, MicroPython, CircuitPython](#MicroPython) | [LiveCoding, FoxDot, SuperCollider](#SuperCollider) | [PIP-installable Nim embedded inside Python](https://github.com/juancarlospaco/nim4py#nim4python) | [Install Nim packages from PIP](https://github.com/juancarlospaco/nimble_install#use) |
 
 * [English Version](https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers#table-of-contents)
@@ -1015,10 +1015,47 @@ import filepermissions
 chmod "file.txt", 0o777
 ```
 
-Examples assume a file `"file.txt"` exist.
+Examples assume a file `"file.txt"` exists.
 [Both use the Octal Unix file permissions.](https://en.wikipedia.org/wiki/File-system_permissions#Notation_of_traditional_Unix_permissions)
 
 See https://nim-lang.github.io/fusion/src/fusion/filepermissions.html
+
+
+## Temporarily Change Folder
+
+```python
+import os
+
+class withDir:
+    def __init__(self, newPath):
+        self.newPath = os.path.expanduser(newPath)
+
+    def __enter__(self):
+        self.savedPath = os.getcwd()
+        os.chdir(self.newPath)
+
+    def __exit__(self, etype, value, traceback):
+        os.chdir(self.savedPath)
+
+
+withDir "subfolder"
+  print("Inside subfolder")
+print("Go back outside subfolder")
+
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+import scripting
+
+withDir "subfolder":
+  echo "Inside subfolder"
+echo "Go back outside subfolder"
+```
+
+Examples assume a folder `"subfolder"` exists.
+Python optionally has third party dependencies to do the same too, examples use standard library.
+
+See https://nim-lang.github.io/fusion/src/fusion/scripting.html
 
 
 ## Map & Filter
