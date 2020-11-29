@@ -308,6 +308,9 @@ You can use an [`openarray`](https://nim-lang.github.io/Nim/manual.html#types-op
 to accept an array of any size on the function arguments,
 and you can use `low(your_array)` and `high(your_array)` to query the bounds of the array.
 
+See also:
+- [Views](https://nim-lang.github.io/Nim/manual_experimental.html#view-types)
+
 
 ## Objects
 
