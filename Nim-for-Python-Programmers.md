@@ -1005,8 +1005,6 @@ const constant = static_read("yourfile.txt")  # Returns a string at compile-time
 
 ## Change File Permissions
 
-Examples assume a file `"file.txt"` exist.
-
 ```python
 import os
 os.chmod("file.txt", 0o777)
@@ -1017,6 +1015,8 @@ import filepermissions
 chmod "file.txt", 0o777
 ```
 
+Examples assume a file `"file.txt"` exist.
+[Both use the Octal Unix file permissions.](https://en.wikipedia.org/wiki/File-system_permissions#Notation_of_traditional_Unix_permissions)
 See https://nim-lang.github.io/fusion/src/fusion/filepermissions.html
 
 
