@@ -1027,6 +1027,8 @@ See https://nim-lang.github.io/fusion/src/fusion/filepermissions.html
 import os
 
 class withDir:
+    # Unsafe without a __del__()
+
     def __init__(self, newPath):
         self.newPath = os.path.expanduser(newPath)
 
