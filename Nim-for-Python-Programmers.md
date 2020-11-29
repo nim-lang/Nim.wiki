@@ -449,6 +449,9 @@ for i in countdown(9, 0, 2):
   echo i  # Prints 9, 7, 5, 3, 1
 ```
 
+See also:
+- [enumerate](https://nim-lang.github.io/Nim/enumerate.html#enumerate.m%2CForLoopStmt)
+
 
 ## Slices
 
