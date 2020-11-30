@@ -1,17 +1,13 @@
 - ensure travis and appveyor is green (Usually the case these days) for the release branch 0-19, 0-20, etc
-- test if Nimble works with new version
 - Update the version in system.nim
 - Update the changelog (put the release date, copy it to e.g. `changelog_0_20_0.md`)
-- Tag the release, e.g. ```git tag -am "Version 0.15.0" v0.15.0```
-- Push the tag: ```git push origin [tagname]```
 
 - Nightlies now build the binaries for us: https://github.com/nim-lang/nightlies/releases 
 - Ensure nightly builds exist
-- Recompile koch!
-- Generate the full docs;  `koch doc0` (*not* `koch doc`); copy the docs from `upload/$nimversion`
-  not from docs/html! Otherwise the GA code would be missing!
 
-- ~~Merge 0-19 branch into master~~
+- Tag the release, e.g. ```git tag -am "Version 0.15.0" v0.15.0```
+- Push the tag: ```git push origin [tagname]```
+
 - DO NOT Update csources anymore, it's frozen forever.
 
 ## Website
