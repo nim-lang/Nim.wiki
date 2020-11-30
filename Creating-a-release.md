@@ -10,7 +10,7 @@
 
 - Check out the $VERSION_HASH part of the URL from https://github.com/nim-lang/nightlies/releases
 - `ssh username@servername`
-- run `nimrelease/nimrelease $NIM_VER $VERSION_HASH`, for example, `nimrelease/nimrelease 1.0.4 2019-11-27-version-1-0-c8998c4`
+- run `nimrelease/nimrelease all $NIM_VER $VERSION_HASH`, for example, `nimrelease/nimrelease all 1.0.4 2019-11-27-version-1-0-c8998c4`
 
 (The nimrelease program can be found here: https://github.com/Araq/nimrelease )
 
