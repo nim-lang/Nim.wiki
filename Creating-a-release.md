@@ -5,9 +5,6 @@
 - Nightlies now build the binaries for us: https://github.com/nim-lang/nightlies/releases 
 - Ensure nightly builds exist
 
-- Tag the release, e.g. ```git tag -am "Version 0.15.0" v0.15.0```
-- Push the tag: ```git push origin [tagname]```
-
 - DO NOT Update csources anymore, it's frozen forever.
 
 ## Website
@@ -17,6 +14,12 @@
 - run `nimrelease/nimrelease $NIM_VER $VERSION_HASH`, for example, `nimrelease/nimrelease 1.0.4 2019-11-27-version-1-0-c8998c4`
 
 (The nimrelease program can be found here: https://github.com/Araq/nimrelease )
+
+## Git Tag
+
+- Tag the release, e.g. ```git tag -am "Version 0.15.0" v0.15.0```
+- Push the tag: ```git push origin [tagname]```
+
 
 ### Updating the blog/downloads page
 
