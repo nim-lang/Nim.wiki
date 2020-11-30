@@ -7,7 +7,6 @@
 
 - DO NOT Update csources anymore, it's frozen forever.
 
-## Website
 
 - Check out the $VERSION_HASH part of the URL from https://github.com/nim-lang/nightlies/releases
 - `ssh username@servername`
@@ -20,6 +19,7 @@
 - Tag the release, e.g. ```git tag -am "Version 0.15.0" v0.15.0```
 - Push the tag: ```git push origin [tagname]```
 
+## Website
 
 ### Updating the blog/downloads page
 
