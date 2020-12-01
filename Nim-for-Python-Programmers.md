@@ -1117,10 +1117,22 @@ variable: typing.Callable[[int, int], int] = lambda var1, var2: var1 + var2
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-var variable = (proc (var1, var2: int): int = var1 + var2)
+var variable = proc (var1, var2: int): int = var1 + var2
 ```
 
-[Anonymous Functions in Nim](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs) is basically a function without a name and surrounded by parenthesis.
+Multi-line example:
+
+```nim
+var anon = func (x: int): bool =
+             if x > 0:
+               result = true
+             else: 
+               result = false
+
+assert anon(9)
+```
+
+[Anonymous Functions in Nim](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs) is basically a function without a name.
 
 
 ## Decorators
