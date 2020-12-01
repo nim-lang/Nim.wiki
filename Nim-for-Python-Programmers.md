@@ -832,6 +832,33 @@ let variable = collect(newSeq):
   for item in @[-9, 1, 42, 0, -1, 9]: item
 ```
 
+The comprehension is implemented as a `macro` that is expanded at compile-time, 
+you can see the expanded code using the `--expandMacro` compiler option:
+
+```nim
+let variable = 
+  var collectResult = newSeq(Natural(0))
+  for item in items(@[-9, 1, 42, 0, -1, 9]):
+    add(collectResult, item)
+  collectResult
+
+```
+
+The comprehensions can be nested, multi-line, multi-expression:
+
+```nim
+import sugar
+
+let values = collect(newSeq):
+  for val in [1, 2]:
+    collect(newSeq):
+      for val2 in [3, 4]:
+        if (val, val2) != (1, 2):
+          (val, val2)
+        
+assert values == @[@[(1, 3), (1, 4)], @[(2, 3), (2, 4)]]
+```
+
 - Whats `collect()`?.
 
 [collect](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped) 
