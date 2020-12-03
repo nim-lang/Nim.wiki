@@ -26,7 +26,7 @@
 
 Feature              | :snake: Python                       | :crown: Nim
 ---------------------|--------------------------------------|-----------------------------------------
-Execution model      | Virtual Machine (Interpreter)        | Machine code via C/C++ (Compiler, Ahead-of-time)
+Execution model      | Virtual Machine (Interpreter)        | Machine code via C/C++ (Compiler)
 Written using        | C (CPython)                          | Nim
 License              | Python Software Foundation License   | MIT
 Version (Major)      | `3.x`                                | `1.x`
