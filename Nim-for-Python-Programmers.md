@@ -78,7 +78,6 @@ Notes:
 - Python anonymous function lambdas are known to be slow compared to normal functions.
 - Python Regex claims to be PCRE compatible, but in practice PCRE Regexes may not work.
 - Python "multi-line" anonymous functions may require using `;` and Linters/IDE may complain about it.
-- Python Comprehensions convert the code to a Generator, but Nim Comprehensions do not convert the code to an Iterator.
 
 
 ## Variables
@@ -598,8 +597,6 @@ For "With Context Manager" in Nim you have the following options:
 | :snake: Python            | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `f"""{1 + 2}"""`   | `"` `'` |  
 | :crown: Nim               | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `fmt"""{1 + 2}"""` | `"`     |  
 
-To create a new string with a single memory allocation see [`newStringOfCap()`](https://nim-lang.github.io/Nim/system.html#newStringOfCap%2CNatural).
-
 #### String Ops
 
 | Ops   | :snake: Python   | :crown: Nim             |
@@ -872,6 +869,9 @@ let values = collect(newSeq):
         
 assert values == @[@[(1, 3), (1, 4)], @[(2, 3), (2, 4)]]
 ```
+
+Python Comprehensions convert the code to a Generator, 
+but Nim Comprehensions do not convert the code to an Iterator.
 
 - Whats `collect()`?.
 
