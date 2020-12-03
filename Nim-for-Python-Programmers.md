@@ -50,27 +50,27 @@ Custom operators     | :negative_squared_cross_mark:        | :heavy_check_mark:
 Object-Oriented      | :heavy_check_mark:                   | :heavy_check_mark:
 Methods              | :heavy_check_mark:                   | :heavy_check_mark:
 Exceptions           | :heavy_check_mark:                   | :heavy_check_mark:
-Anonymous functions  | :heavy_check_mark: single-expression only | :heavy_check_mark: multi-line
+Anonymous functions  | :heavy_check_mark: multi-line, single-expression | :heavy_check_mark: multi-line, multi-expression
 List comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
 Dict comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
 Set comprehensions   | :heavy_check_mark:                   | :heavy_check_mark:
-Custom object comprehensions | :heavy_check_mark: (via generator expressions) | :heavy_check_mark:
+Custom object comprehensions | :heavy_check_mark: generator expression | :heavy_check_mark:
 Immutability         | Basic types (number, string, bool), tuple, frozenset | :heavy_check_mark:
 Function arguments immutability | Depending on type         | Immutable
 Formatted string literals | :heavy_check_mark: f-strings    | :heavy_check_mark: strformat
-FFI                  | :heavy_check_mark: ctypes, C extension API, Cython | :heavy_check_mark: depending of the used backend - C / C++ / Objective C / JS
+FFI                  | :heavy_check_mark: ctypes, C extension API (Cython via pip) | :heavy_check_mark: C, C++, Objective C, JS (depending on used backend)
 Async                | :heavy_check_mark:                   | :heavy_check_mark:
-Threads              | :heavy_check_mark: (Global Interpreter Lock) | :heavy_check_mark:
-Regex                | :heavy_check_mark: Perl-compatible regular expressions | :heavy_check_mark: Perl-compatible regular expressions (using pcre library)
+Threads              | :heavy_check_mark: Global Interpreter Lock | :heavy_check_mark:
+Regex                | :heavy_check_mark: Perl-compatible | :heavy_check_mark: Perl-compatible
 Documentation comments | :heavy_check_mark: plain-text multi-line strings (reStructuredText via Sphinx) | :heavy_check_mark: ReStructuredText/Markdown
 Package publishing   | :heavy_check_mark: not built-in, requires `twine` | :heavy_check_mark: built-in, `nimble`
 Package manager      | :heavy_check_mark: `pip`             | :heavy_check_mark: `nimble`
-Code autoformatter   | :heavy_check_mark: `black` and others, via pip   | :heavy_check_mark: `nimpretty` built-in
+Code autoformatter   | :heavy_check_mark: `black` and others via pip   | :heavy_check_mark: `nimpretty` built-in
 File extensions      | .py, .pyc, .pyd, .so | .nim, .nims
-Temporary intermediate representation (IR) format | .pyc (CPython VM bytecode) | C, C++, Objective C or JavaScript depending on the backend, also LLVM IR (nlvm)
+Temporary intermediate representation (IR) format | .pyc (CPython VM bytecode) | C, C++, Objective C (LLVM IR via nlvm)
 Uses #!shebang on files | :heavy_check_mark:                  | :heavy_check_mark:  `nimr`, `nimcr`
 REPL                 | :heavy_check_mark:                   | :negative_squared_cross_mark: Partial support with `inim`
-Indentation          | Tabs and spaces, uniform per code block | Spaces only (per convention two spaces per level)
+Indentation          | Tabs and spaces, uniform per code block | Spaces only (2 spaces per level by convention)
 
 
 ## Variables
