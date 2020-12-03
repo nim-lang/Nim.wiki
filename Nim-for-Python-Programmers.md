@@ -75,7 +75,7 @@ REPL                 | :heavy_check_mark:                   | :negative_squared_
 Indentation          | Tabs and spaces, uniform per code block, 4 spaces by convention | Spaces only, uniform per code block, 2 spaces by convention
 
 Notes:
-- Python anonymous function lambdas are known to be slow.
+- Python anonymous function lambdas are known to be slow compared to normal functions.
 - Python Regex claims to be PCRE compatible, but in practice PCRE Regexes may not work.
 - Python "multi-line" anonymous functions may require using `;` and Linters/IDE may complain about it.
 - Python Comprehensions convert the code to a Generator, but Nim Comprehensions do not convert the code to an Iterator.
