@@ -41,7 +41,7 @@ Char types           | :negative_squared_cross_mark:        | :heavy_check_mark:
 Subrange types       | :heavy_check_mark:        	    | :heavy_check_mark:
 Enum types           | :heavy_check_mark:                   | :heavy_check_mark:
 Bigints (arbitrary size) | :heavy_check_mark:               | :heavy_check_mark: via `nimble`, [#14696](https://github.com/nim-lang/Nim/issues/14696#issue-640117621)
-Biggest built-in integer | Only limited by free RAM         | `18_446_744_073_709_551_615` for `uint64` type
+Biggest built-in integer | Unknown, limited by free memory  | `18_446_744_073_709_551_615` for `uint64` type
 Arrays               | :heavy_check_mark:                   | :heavy_check_mark:
 Type inference       | Duck typing                          | :heavy_check_mark: 
 Closures             | :heavy_check_mark:                   | :heavy_check_mark:
@@ -55,7 +55,8 @@ List comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
 Dict comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
 Set comprehensions   | :heavy_check_mark:                   | :heavy_check_mark:
 Custom object comprehensions | :heavy_check_mark: generator expression | :heavy_check_mark:
-Immutability         | Basic types (number, string, bool), tuple, frozenset | :heavy_check_mark:
+Immutability of types | Basic types (number, string, bool), tuple, frozenset | :heavy_check_mark:
+Immutability of variables | :negative_squared_cross_mark:   | :heavy_check_mark:
 Function arguments immutability | Depending on type         | Immutable
 Formatted string literals | :heavy_check_mark: f-strings    | :heavy_check_mark: strformat
 FFI                  | :heavy_check_mark: ctypes, C extension API (Cython via pip) | :heavy_check_mark: C, C++, Objective C, JS (depending on used backend)
@@ -66,11 +67,11 @@ Documentation comments | :heavy_check_mark: plain-text multi-line strings (reStr
 Package publishing   | :heavy_check_mark: not built-in, requires `twine` | :heavy_check_mark: built-in, `nimble`
 Package manager      | :heavy_check_mark: `pip`             | :heavy_check_mark: `nimble`
 Code autoformatter   | :heavy_check_mark: `black` and others via pip   | :heavy_check_mark: `nimpretty` built-in
-File extensions      | .py, .pyc, .pyd, .so | .nim, .nims
+File extensions      | .py, .pyw, .pyc, .pyd, .so | .nim, .nims
 Temporary intermediate representation (IR) format | .pyc (CPython VM bytecode) | C, C++, Objective C (LLVM IR via nlvm)
 Uses #!shebang on files | :heavy_check_mark:                  | :heavy_check_mark:  `nimr`, `nimcr`
 REPL                 | :heavy_check_mark:                   | :negative_squared_cross_mark: Partial support with `inim`
-Indentation          | Tabs and spaces, uniform per code block | Spaces only (2 spaces per level by convention)
+Indentation          | Tabs and spaces, uniform per code block, 4 spaces by convention | Spaces only, uniform per code block, 2 spaces by convention
 
 
 ## Variables
