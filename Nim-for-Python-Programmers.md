@@ -27,7 +27,7 @@
 Feature              | :snake: Python                       | :crown: Nim
 ---------------------|--------------------------------------|-----------------------------------------
 Execution model      | Virtual Machine (Interpreter)        | Machine code via C/C++ (Compiler)
-Written using        | C (CPython), RPython (PyPy)          | Nim
+Written using        | C (CPython)                          | Nim
 License              | Python Software Foundation License   | MIT
 Version (Major)      | `3.x`                                | `1.x`
 Metaprogramming      | :heavy_check_mark: metaclass, exec, eval, [ast](https://docs.python.org/3/library/ast.html) manipulation | :heavy_check_mark: template, macro
