@@ -598,6 +598,8 @@ For "With Context Manager" in Nim you have the following options:
 | :snake: Python            | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `f"""{1 + 2}"""`   | `"` `'` |  
 | :crown: Nim               | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `fmt"""{1 + 2}"""` | `"`     |  
 
+To create a new string with a single memory allocation see [`newStringOfCap()`](https://nim-lang.github.io/Nim/system.html#newStringOfCap%2CNatural).
+
 #### String Ops
 
 | Ops   | :snake: Python   | :crown: Nim             |
