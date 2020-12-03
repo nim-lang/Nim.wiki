@@ -30,12 +30,13 @@ Execution model      | Virtual Machine (Interpreter)        | Machine code via C
 Written using        | C (CPython)                          | Nim
 License              | Python Software Foundation License   | MIT
 Version (Major)      | `3.x`                                | `1.x`
-Metaprogramming      | :heavy_check_mark: metaclass, exec, eval, [ast](https://docs.python.org/3/library/ast.html) manipulation | :heavy_check_mark: template, macro
+Metaprogramming      | :heavy_check_mark: metaclass, exec, eval, [ast](https://docs.python.org/3/library/ast.html) | :heavy_check_mark: template, macros
 Memory management    | Garbage collector                    | Multi-paradigm memory management (garbage collectors, ARC/ORC, manual)
 Typing               | Dynamic, Duck Typing                 | Static
 Dependent types      | :negative_squared_cross_mark:        | :heavy_check_mark: Partial support
 Generics             | Duck Typing                          | :heavy_check_mark:
 int8/16/32/64 types  | :negative_squared_cross_mark:        | :heavy_check_mark:
+uint8/16/32/64 types | :negative_squared_cross_mark:        | :heavy_check_mark:
 float32/float64 types | :negative_squared_cross_mark:       | :heavy_check_mark:
 Char types           | :negative_squared_cross_mark:        | :heavy_check_mark:
 Subrange types       | :heavy_check_mark:        	    | :heavy_check_mark:
@@ -72,6 +73,12 @@ Temporary intermediate representation (IR) format | .pyc (CPython VM bytecode) |
 Uses #!shebang on files | :heavy_check_mark:                  | :heavy_check_mark:  `nimr`, `nimcr`
 REPL                 | :heavy_check_mark:                   | :negative_squared_cross_mark: Partial support with `inim`
 Indentation          | Tabs and spaces, uniform per code block, 4 spaces by convention | Spaces only, uniform per code block, 2 spaces by convention
+
+Notes:
+- Python anonymous function lambdas are known to be slow.
+- Python Regex claims to be PCRE compatible, but in practice PCRE Regexes may not work.
+- Python "multi-line" anonymous functions may require using `;` and Linters/IDE may complain about it.
+- Python Comprehensions convert the code to a Generator, but Nim Comprehensions do not convert the code to an Iterator.
 
 
 ## Variables
