@@ -315,7 +315,8 @@ You can use an [`openarray`](https://nim-lang.github.io/Nim/manual.html#types-op
 to accept an array of any size on the function arguments,
 and you can use `low(your_array)` and `high(your_array)` to query the bounds of the array.
 
-`openArray[char]` is compatible with `string` to avoid unneeded copies for optimizations,
+Nim `string` is compatible with `openArray[char]` to avoid unneeded copies for optimization,
+`char` is compatible with `int`, therefore `string` manipulation can be done with math in-place transparently,
 so a function that takes `openArray[char]` accepts `"abcd"` *and* `['a', 'b', 'c', 'd']`.
 
 See also:
@@ -653,7 +654,12 @@ variable.add "d"      # length is 4, capacity is 4, 3 allocations, 0 copies
 assert variable == "abcd" 
 # TOTAL: 3 allocations, 0 copies
 ```
+
 This difference may get bigger for strings inside for loops or while loops.
+
+Nim `string` is compatible with `openArray[char]` to avoid unneeded copies for optimization,
+`char` is compatible with `int`, therefore `string` manipulation can be done with math in-place transparently,
+so a function that takes `openArray[char]` accepts `"abcd"` *and* `['a', 'b', 'c', 'd']`.
 
 
 ### F-Strings
