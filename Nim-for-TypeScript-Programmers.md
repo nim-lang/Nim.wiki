@@ -372,6 +372,7 @@ func functionName(argument: SomeNumber) {.importjs: """ console.log(#) """.}
 - `#` is replaced by arguments by index, starting at index 0, if any.
 - `@` is replaced by all remaining arguments, if any, separated by comma.
 - `$$` to escape a single `$` on string or Regex.
+- `$1` is replaced by the current function name.
 - Argument types and return types are Nim types, from std lib or your own custom.
 - `importcpp` is sometimes used as `importjs`.
 - You can use `openArray` *as return type* on functions, it will return `array` instead of `seq`.
