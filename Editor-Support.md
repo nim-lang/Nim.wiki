@@ -2,26 +2,33 @@ If you add more editor support, don't forget to add it to the [FAQ](https://nim-
 
 The following editors have some Nim support:
 
-### Visual Studio Code aka VSCode
+### Visual Studio Code aka VSCode (and VSCodium)
 
-* https://marketplace.visualstudio.com/items?itemName=kosz78.nim (Nim Extension)
+* Nim extension written in the Nim language
+* Available on [Visual Studio Market Place](https://marketplace.visualstudio.com/items?itemName=nimsaem.nimvscode) and [OpenVSX](https://open-vsx.org/extension/nimsaem/nimvscode) (Nim Extension)
 
  * Syntax Highlight (nim, nims, nimble, nim.cfg)
  * Code Completion
+ * Signature Help
  * Goto Definition
  * Find References
  * File outline
  * Lint-on-save (optional)
  * Build-on-save and / or hotkey (optional)
  * Workspace symbol search
+ * Quick info
+ * Nim check result reporting (macro development)
 
 * Related extensions and information for Nim with VSCode
 
- * https://code.visualstudio.com (editor homepage)
- * https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow (indent visualizer)
- * https://marketplace.visualstudio.com/items?itemName=mattn.Runner (code runner)
- * https://marketplace.visualstudio.com/items?itemName=webfreak.debug (debugger)
- * http://forum.nim-lang.org/t/2061 (Nim Forum Thread)
+  * https://code.visualstudio.com (editor homepage)
+  * https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow (indent visualizer)
+  * https://marketplace.visualstudio.com/items?itemName=mattn.Runner (code runner)
+  * https://marketplace.visualstudio.com/items?itemName=webfreak.debug (debugger)
+  * https://forum.nim-lang.org/t/6862#42899 (Nim forum )
+  * Original Nim extension written in TypeScript:
+    * https://marketplace.visualstudio.com/items?itemName=kosz78.nim
+    * http://forum.nim-lang.org/t/2061 (Nim Forum Thread)
 
 ### IntelliJ IDEA, CLion, etc. (Jetbrains IDEs)
 
