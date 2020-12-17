@@ -8,7 +8,7 @@
 | [Electron](#Electron)               | [React](#React)              | [WebAssembly](#WebAssembly)               | [Build Modes](#Build-Modes)                 |
 | [Minification](#Minification)       | [Obfuscation](#Obfuscation)  | [Compile-Time Function Execution](#Compile-Time-Function-Execution) | [JavaScript Interoperability](#JavaScript-Interoperability) |
 | [Interoperability Template](#Interoperability-Template) | [Regular Expressions](https://nim-lang.github.io/Nim/jsre.html) | [Pragmas for Interoperability](#useful-pragmas-for-interoperability) | [HTML/CSS WYSYWIG Editor for Nim](#htmlcss-wysywig-editor-for-nim) |
-| [Cheatsheet PDF](https://www.overleaf.com/read/svnxffsjvscy) | | | |
+| [Cheatsheet PDF](https://www.overleaf.com/read/svnxffsjvscy) | [NodeJS Compatibility](#nodejs-compatibility) | | |
 
 <details>
   <summary>DISCLAIMER!</summary>
@@ -523,6 +523,11 @@ Uses [Bulma CSS because it wont need third-party JavaScript libraries, pure CSS,
 ![](https://raw.githubusercontent.com/juancarlospaco/grabulma/master/screenshot.png)
 
 - https://juancarlospaco.github.io/grabulma
+
+
+## NodeJS Compatibility
+
+- [NodeJS Standard Library for Nim](https://github.com/juancarlospaco/nodejs#nodejs-standard-library-for-nim)
 
 
 # More
