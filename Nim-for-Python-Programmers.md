@@ -876,6 +876,16 @@ let values = collect(newSeq):
 assert values == @[@[(1, 3), (1, 4)], @[(2, 3), (2, 4)]]
 ```
 
+Single-line example:
+
+```python
+print([i for i in range(0, 9)])
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+echo(block: collect newSeq: (for i in 0..9: i))
+```
+
 Python Comprehensions convert the code to a Generator, 
 but Nim Comprehensions do not convert the code to an Iterator.
 
