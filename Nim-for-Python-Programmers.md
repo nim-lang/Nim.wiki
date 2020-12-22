@@ -112,6 +112,19 @@ var variable = 666 +
 assert variable == 18297
 ```
 
+You can use underscores, new lines and white spaces on variable names:
+
+```nim
+let `this must  be  
+     positive`: Positive = 9_000.int16
+
+assert this_must_be_positive == 9000
+
+const `this is my nice named variable` = 42
+```
+
+[You can use reserved keywords as variable names.](https://nim-lang.github.io/Nim/manual.html#lexical-analysis-stropping)
+
 When learning Nim or quick prototyping it's okay to use `var`, although it's much better to learn the difference between different variable declarations. 
 
 ## Imports
