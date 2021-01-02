@@ -266,7 +266,7 @@ let cmp = strcmp("C?", "Facil!")
 Adicionalmente, Nim se diferencia del resto por su metaprogramación,
 rendimiento, y características de ejecución de código en tiempo de compilación.
 
-
+- [Tutorial en Espanol](https://github.com/nim-lang/Nim/wiki/Nim-Tutorial-1-(Spanish))
 - [Continuar leyendo Nim para desarrolladores Python.](https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers-ES#tabla-de-contenidos)
 - [Continuar leyendo Nim para desarrolladores JavaScript (en Ingles).](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents)
 - [Usar Nim desde el navegador en el Nim Playground.](https://play.nim-lang.org)
