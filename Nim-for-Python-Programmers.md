@@ -138,7 +138,26 @@ const `this is my nice named variable` = 42
 
 [You can use reserved keywords as variable names.](https://nim-lang.github.io/Nim/manual.html#lexical-analysis-stropping)
 
-When learning Nim or quick prototyping it's okay to use `var`, although it's much better to learn the difference between different variable declarations. 
+When learning Nim or quick prototyping it's okay to use `var`, although it's much better to learn the difference between different variable declarations.
+
+
+## Consistent Spacing
+
+Spaces must be consistent on your code, mainly around operators:
+
+```nim
+echo 2 - 1 # OK
+echo 2-1   # OK
+```
+
+Bad inconsistent spaces:
+```nim
+echo 2 -1 # Error
+#      ^ parses as "-1"
+```
+
+Omitting spaces on your code does not improve anything on Nim.
+
 
 ## Imports
 
