@@ -76,11 +76,11 @@ Crear una nueva usa `var` o `let` o `const`.
 Nim tiene inmutabilidad y ejecucion de funciones en tiempo de compilacion.
 Podes asignar funciones a variables.
 
-| Declaracion | Tiempo de Compilacion | Tiempo de Ejecucion | Inmutable | Requiere Asignacion |
-|-------------|--------------|----------|-----------|---------------------|
-`var`         | :negative_squared_cross_mark: | :heavy_check_mark: | :negative_squared_cross_mark: |  :negative_squared_cross_mark: |
-`let`         | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-`const`       | :heavy_check_mark: | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Declaracion | Tiempo de Compilacion | Tiempo de Ejecucion | Inmutable | Requiere Asignacion | Auto-Inicializado |
+|-------------|-----------------------|---------------------|-----------|---------------------|---------------------|
+`var`         | :negative_squared_cross_mark: | :heavy_check_mark: | :negative_squared_cross_mark: |  :negative_squared_cross_mark: | :heavy_check_mark: |
+`let`         | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+`const`       | :heavy_check_mark: | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
 [Para usuarios avanzados, es posible saltarse la Auto-Initializacion de variables.](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-var-statement)
 
@@ -160,6 +160,7 @@ Todos los simbolo, usar calificado    | **`import math` (recomendado)** | `from 
 "import as" con otro nombre           | `import math as papota`         | `import math as papota`
 Todos los simbolos excepto 1, usar sin calificar | :negative_squared_cross_mark:   | `import math except sin`
 Todos los simbolos excepto 3, usar sin calificar | :negative_squared_cross_mark:   | `import math except sin, tan, PI`
+Incluir otro modulo en este modulo          | :negative_squared_cross_mark:   | `include algunmodulo`
 
 En Nim, ``import math`` importa todos los simbolos del modulo `math` (`sin()`, `cos()`, etc) entonces se pueden usar sin calificar. El equivalente en Python es ``from math import *``.
 
@@ -200,7 +201,84 @@ import
 
 ```
 
+La forma con 1 `import` por linea es comun en in Python y Nim, pero en Nim la forma `import foo, bar, baz` es mas frecuente.
+
+Mas ejemplos:
+
+```nim
+## Esto es documentacion del modulo.
+#  Esto es un comentario.
+include prelude
+import sugar as stevia
+from math import nil
+from with as what import nil
+```
+
 Si estas recien comenzando desde cero, podes usar los import como en Python para todo cuando estas aprendiendo, no produce error por hacerlo.
+
+
+### Code without imports
+
+A veces veras ejemplos de codigo o archivos **sin** los imports pero funcionan igualmente (?).
+
+Nim puede usar `import` desde la linea de comando de compilacion, o dese un archivo `.nims`:
+
+- `nim c --import:sugar file.nim`
+- `nim c --import:folder/mymodule file.nim`
+- `nim js --import:strutils --include:mymodule file.nim`
+
+Algunas veces los projectos o ejemplos de codigo usan esto para salvar tipear tanto.
+
+Ver:
+- [Nim Command line switches](https://nim-lang.github.io/Nim/nimc.html#compiler-usage-command-line-switches) 
+
+
+### Prelude
+
+Puede parecer que Python tiene mas simbolos disponibles por defecto sin ningun `import` comparado con Nim,
+para tener una experiencia similar puedes usar
+[prelude](https://nim-lang.github.io/Nim/prelude.html):
+
+```nim
+include prelude
+
+echo now()
+echo getCurrentDir()
+echo "Hello $1".format("World")
+```
+
+[prelude](https://nim-lang.github.io/Nim/prelude.html) funciona para JavaScript tambien.
+
+
+### Where Symbols come from?
+
+- Si los simbolos son no calificados, como saber de donde vienen?
+
+Si `foo()` es un simbolo:
+- Python: Tipicamente tenes `object.foo()` en lugar de `module.foo()`, sin UFCS.
+- Nim: Tipicamente tenes `foo()`, [con UFCS](https://en.wikipedia.org/wiki/Uniform_Function_Call_Syntax#Nim_programming_language).
+
+Typicamente el [Editor/IDE](https://marketplace.visualstudio.com/items?itemName=kosz78.nim) 
+debe mostrar de donde viene un simbolo, como cualquier otro lenguaje de programacion:
+
+![](https://raw.githubusercontent.com/pragmagic/vscode-nim/master/images/nim_vscode_output_demo.gif)
+
+Nim viene con [NimSuggest](https://nim-lang.org/docs/nimsuggest.html) para Editor/IDE.
+
+Contrario a Python, el sistema de tipos de Nim tiene toda la info de los simbolos:
+
+```nim
+import macros
+macro findSym(thing: typed) = echo thing.getType.lineInfo
+
+findSym:
+  echo  # De donde sale echo?.
+```
+
+`echo` viene de:
+```
+lib/system.nim(1929, 12)
+```
 
 
 #### Exports
@@ -265,6 +343,13 @@ Nim va agregar chequeos de limite de capacidad en tiempo de ejecucion en los arr
 
 Podes usar `openarray` para aceptar un array de cualquier capacidad en argumentos de funcion,
 y podes usar `low(el_array)` y `high(el_array)` para averiguar los limites de capacidad del array.
+
+`string` es compatible con `openArray[char]` para omitir copias innecesarias por optimizacion,
+`char` es compatible con `int`, entonces la manipulacion de `string` puede hacerse usando matematica transparentemente,
+una funcion que toma `openArray[char]` acepta `"abcd"` *y* `['a', 'b', 'c', 'd']`.
+
+Ver:
+- [Views](https://nim-lang.github.io/Nim/manual_experimental.html#view-types)
 
 
 ## Objects
@@ -349,6 +434,24 @@ Como habras notado `initGato` es solo una funcion que retorna un `Gato`.
 [Lee la documentation para Nombrar cosas siguiendo las mejores practicas.](https://nim-lang.org/docs/apis.html)
 
 
+#### Object Attribute Default Values
+
+El constructor de Objeto es tambien la forma de poner valores personalizados por defecto a los atributos de tus objetos:
+
+```nim
+type Cat = object
+  age: int                 # AutoInicializado a 0
+  name: string             # AutoInicializado a ""
+  playfulness: float       # AutoInicializado a 0.0
+  sleeping: bool           # AutoInicializado a false 
+func initCat(): Cat =    
+  result.age = 1           # Poner el valor a 1
+  result.name = "Bastet"   # Poner el valor a "Bastet"
+  result.playfulness = 9.0 # Poner el valor a 9.0
+  result.sleeping = true   # Poner el valor a true
+```
+
+
 ## Ranges
 
 En Python, los bucles de enteros usan el `range`.
@@ -381,6 +484,9 @@ for i in countup(1, 10, 2):
   echo i  # Muestra 1, 3, 5, 7, 9
 ```
 
+Ver:
+- [enumerate](https://nim-lang.github.io/Nim/enumerate.html#enumerate.m%2CForLoopStmt)
+
 
 ## Slices
 
@@ -407,6 +513,7 @@ assert [1, 2, 3, 4, 5][2 .. ultimo] == @[3, 4, 5]
 assert [1, 2, 3, 4, 5][2 .. ^1] == @[3, 4, 5]
 var otro = ^3    # Run-time
 assert [1, 2, 3, 4, 5][0 .. otro] == @[1, 2, 3]
+assert [1, 2, 3, 4, 5][^3 .. ^1] == @[3, 4, 5]
 ```
 
 
@@ -477,7 +584,7 @@ Con `--staticBoundChecks:off` puede lanzar error en tiempo de ejecucion como en 
 
 # Null Coalescing
 
-Python no tiene un [Null Coalescing Operator](https://en.wikipedia.org/wiki/Null_coalescing_operator) (en ~2020).
+Python no tiene un [Null Coalescing Operator](https://en.wikipedia.org/wiki/Null_coalescing_operator) (al tiempo de escribir).
 
 Python usa este tipo de construcciones:
 
@@ -509,10 +616,11 @@ Para un "With Context Manager" (Manejador de Contextos) en Nim tenes las siguien
 
 ## Strings
 
-| Lenguaje                  | String  | String Multi-linea | String Crudo | String Crudo Multi-linea | Comilla    |  Siempre es Unicode |
-|---------------------------|---------|-------------------|-------------|-----------------------|-----------------|------------
-:snake: Python              | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `"` `'`  |  :negative_squared_cross_mark: |
-:crown: Nim                 | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `"` | :heavy_check_mark: |
+| Lenguaje                  | String  | Multi-line string | Raw String  | Multi-line Raw string | Formatted Literals | Quote   |
+|---------------------------|---------|-------------------|-------------|-----------------------|--------------------|---------|
+| :snake: Python            | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `f"""{1 + 2}"""`   | `"` `'` |
+| :crown: Nim               | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `fmt"""{1 + 2}"""` | `"`     |
+
 
 #### String Ops
 
@@ -542,6 +650,88 @@ Para un "With Context Manager" (Manejador de Contextos) en Nim tenes las siguien
 
 - **Las operaciones de string de Nim requieren [`import strutils`.](https://nim-lang.org/docs/strutils.html)**
 - [Comparacion detallada.](https://scripter.co/notes/string-functions-nim-vs-python/)
+
+
+#### String Efficiency
+
+Strings con 1 sola alocacion de memoria son posibles con `newStringOfCap(capacity = 42)`,
+que retorna 1 nuevo string vacio `""` pero con capacidad alocada de `42`,
+pero si pasas mas alla de esa `capacity` no va a dar error (buffer overflow):
+
+```python
+variable = ""
+assert variable == "" # longitud 0, capacidad 0, 1 alloc, 0 copias
+variable += "a"       # longitud 1, capacidad is 1, 2 alloc, 1 copias
+variable += "b"       # longitud 2, capacidad is 2, 3 alloc, 2 copias
+variable += "c"       # longitud 3, capacidad is 3, 4 alloc, 3 copias
+variable += "d"       # longitud 4, capacidad is 4, 5 alloc, 4 copias
+assert variable == "abcd" 
+# TOTAL: 5 alloc, 4 copias
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+var variable = newStringOfCap(2)
+assert variable == "" # longitud 0, capacidad is 2, 1 alloc, 0 copias
+variable.add "a"      # longitud 1, capacidad is 2, 1 alloc, 0 copias
+variable.add "b"      # longitud 2, capacidad is 2, 1 alloc, 0 copias
+variable.add "c"      # longitud 3, capacidad is 3, 2 alloc, 0 copias
+variable.add "d"      # longitud 4, capacidad is 4, 3 alloc, 0 copias
+assert variable == "abcd" 
+# TOTAL: 3 alloc, 0 copias
+```
+
+Esta diferencia es mas grande para strings adento de bucles for o while.
+
+
+### F-Strings
+
+Nim `strformat` implementa string literales formateados inspirados de Python F-string.
+`strformat` es implementado usando metaprogramming y la expansion de codigo es en tiempo de compilacion.
+Funciona para JavaScript tambien.
+
+Similar a Python F-string se puede
+[debugear usando el simbolo igual](https://nim-lang.github.io/Nim/strformat.html#debugging-strings),
+`fmt"{key=}"` expande a `fmt"key={value}"`:
+
+```nim
+let x = "hello"
+assert fmt"{x=}" == "x=hello"
+assert fmt"{x   =  }" == "x   =  hello"
+```
+
+Nim `strformat` soporta Backslash, pero Python F-string no:
+
+```python
+>>> print( f"""{ "yep\nope" }""" ) # Run-time error.
+Error: f-string expression part cannot include a backslash.
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+echo fmt"""{ "yep\nope" }"""       # Nim works.
+
+yep
+ope
+```
+
+Se puede elejir los caracteres delimitadores:
+
+```nim
+import strformat
+let variable = 42
+assert fmt("( variable ) { variable }", '(', ')') == "42 { variable }"
+assert fmt("< variable > { variable }", '<', '>') == "42 { variable }"
+```
+
+Caracteres Backtick y Space `' '` tambien funciona:
+
+```nim
+import strformat
+let variable = 42
+assert fmt(" variable`{variable}", ' ', '`') == "42{variable}"
+```
+
+Ver:
+- [`strformat`.](https://nim-lang.github.io/Nim/strformat.html)
 
 
 ## Standard Library Equivalents
@@ -600,6 +790,9 @@ JavaScript & Frontend        | :negative_squared_cross_mark: | [dom](https://nim
 
 ## Tuples
 
+Tuplas son capacidad fija, comienzan en index `0`, pueden contener tipos mixtos,
+pueden ser anonimas o nombrada, named tuple no tiene costo extra sobre anonymous tuple.
+
 #### Anonymous Tuple
 
 ```python
@@ -635,7 +828,7 @@ type NameHere = tuple[key0: string, key1: int]
 var variable: NameHere = (key0: "foo", key1: 42)
 ```
 
-Tuplas Nim son similares a las Python NamedTuple. Las Tuplas Nim pueden tener Tipos mezclados.
+Tuplas Nim son similares a las Python NamedTuple.
 
 Ver [manual](http://nim-lang.org/docs/manual.html#types-tuples-and-object-types) para mas acerca de tuplas.
 
@@ -664,6 +857,46 @@ variable = [item for item in (-9, 1, 42, 0, -1, 9)]
 let variable = collect(newSeq):
   for item in @[-9, 1, 42, 0, -1, 9]: item
 ```
+
+La comprehension es implementada con `macro` que es expandido en tiempo de compilacion,
+podes ver la expansion de codigo usando la opcion de compilador `--expandMacro` en la terminal:
+
+```nim
+let variable =
+  var collectResult = newSeq(Natural(0))
+  for item in items(@[-9, 1, 42, 0, -1, 9]):
+    add(collectResult, item)
+  collectResult
+
+```
+
+Comprehension puede ser anidada, multi-linea, multi-expresion:
+
+```nim
+import sugar
+
+let values = collect(newSeq):
+  for val in [1, 2]:
+    collect(newSeq):
+      for val2 in [3, 4]:
+        if (val, val2) != (1, 2):
+          (val, val2)
+        
+assert values == @[@[(1, 3), (1, 4)], @[(2, 3), (2, 4)]]
+```
+
+One-liner:
+
+```python
+print([i for i in range(0, 9)])
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+echo(block: collect newSeq: (for i in 0..9: i))
+```
+
+Python Comprehension convierte el codigo en un Generator,
+pero Nim Comprehension no convierte el codigo en un Iterator.
 
 - Que es `collect()`?.
 
@@ -699,6 +932,31 @@ let variable = collect(initHashSet):
 
 ## Sets
 
+
+| Lenguaje                  | Set        | Set Ordenado                  | Bitset                        | [Bit Fields](https://en.wikipedia.org/wiki/Bit_field) | Imports       |
+|---------------------------|------------|-------------------------------|-------------------------------|---------------|---------------|
+:snake: Python              | `set()`    | :negative_squared_cross_mark: | :negative_squared_cross_mark: | :negative_squared_cross_mark: |               | 
+:crown: Nim                 | [`HashSet()`](https://nim-lang.github.io/Nim/sets.html#HashSet) | [`OrderedSet()`](https://nim-lang.github.io/Nim/sets.html#OrderedSet)       | [`set`](http://nim-lang.org/docs/manual.html#types-set-type) | [Bit Fields](https://nim-lang.org/docs/manual.html#set-type-bit-fields) | `import sets` |
+
+- **Python Set puede ser reemplazado con [HashSet](http://nim-lang.org/docs/sets.html).**
+
+Python Set no es igual a [Nim Set](http://nim-lang.org/docs/manual.html#types-set-type),
+el Set "por defecto" es un [Bitset](https://en.wikipedia.org/wiki/Bitset), 
+que por cada posible valor contenido en el set,
+guarda 1 Bit indicando si el valor esta presente,
+entonces deberias usarlo para valores finitos limitados a un rango de posibles valores,
+si los valores posibles son conocidos en tiempo de compilacion, podes crear un `Enum` para los valores.
+
+El numero entero mas grande que entra en un Set por defecto es `65535` equivalente a `high(uint16)`.
+
+Podes usar valores mas grandes usando un Subrange, si no necesitas valores mas chicos,
+un ejemplo stresando un set para poner `2_147_483_647` equivalente a `high(int32)` en un set en tiempo de compilacion:
+
+```nim
+const x = {range[2147483640..2147483647](2147483647)}
+assert x is set  # Equals to {2147483647}
+```
+
 Los Set de Python no son iguales a los [Set de Nim](http://nim-lang.org/docs/manual.html#types-set-type).
 Se debe saber el tipo de los valores que van en el Set y deben ser finitos.
 Podes imitar el Set de Python usando un [HashSet](http://nim-lang.org/docs/sets.html).
@@ -706,6 +964,8 @@ El Set de Nim es mas rapido y es muy eficiente en memoria.
 De hecho, el Set de Nim esta implementado con un Bit Vector,
 y HashSet esta implementado como dicionario.
 Para simples Tipos bandera y sets matematicos, usa Set.
+
+- Ver [HashSet](http://nim-lang.org/docs/sets.html).
 
 
 ## Dictionaries
@@ -762,6 +1022,21 @@ for clave, valor in diccionario:
   echo clave, valor
 ```
 
+Tablas son solamente azucar (syntax sugar) sobre un array de tuplas:
+
+```nim
+assert {"key": "value", "k": "v"} == [("key", "value"), ("k", "v")]
+assert {"key": true, "k": false} == @[("key", true),  ("k", false)]
+```
+
+#### B-Tree Tables
+
+[B-Tree Table](https://nim-lang.github.io/Nim/btreetables.html) usando la misma API.
+
+Ver:
+- [Que es B-Tree ? (Wikipedia).](https://en.wikipedia.org/wiki/B-tree)
+- [Que es B-Tree ? (Video).](https://youtu.be/coRJrcIYbF4)
+
 
 ### Ternary operators
 
@@ -806,6 +1081,63 @@ const constante = static_read("elarchivo.txt")  # Retorna un string en tiempo de
 ```
 
 
+## Change File Permissions
+
+Cambiar permisos a archivos.
+
+```python
+import os
+os.chmod("file.txt", 0o777)
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+import filepermissions
+chmod "file.txt", 0o777
+```
+
+Ejemplo asume que un archivo llamado `"file.txt"` existe.
+[Usa permisos tipo Unix (Octal Unix permissions).](https://en.wikipedia.org/wiki/File-system_permissions#Notation_of_traditional_Unix_permissions)
+
+Ver https://nim-lang.github.io/fusion/src/fusion/filepermissions.html
+
+
+## Temporarily Change Folder
+
+Cambiar de carpeta temporalmente, y volver.
+
+```python
+import os
+
+class withDir:
+    # Unsafe without a __del__()
+
+    def __init__(self, newPath):
+        self.newPath = os.path.expanduser(newPath)
+
+    def __enter__(self):
+        self.savedPath = os.getcwd()
+        os.chdir(self.newPath)
+
+    def __exit__(self, etype, value, traceback):
+        os.chdir(self.savedPath)
+
+
+with withDir("subcarpeta"):
+  print("Adentro de subcarpeta")
+print("Volver fuera de subcarpeta")
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+import scripting
+
+withDir "subcarpeta":
+  echo "Adentro de subcarpeta"
+echo "Volver fuera de subcarpeta"
+```
+
+Ver https://nim-lang.github.io/fusion/src/fusion/scripting.html
+
+
 ## Map & Filter
 
 ```python
@@ -834,11 +1166,23 @@ variable: typing.Callable[[int, int], int] = lambda var1, var2: var1 + var2
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-var variable = (proc (var1, var2: int): int = var1 + var2)
+var variable = proc (var1, var2: int): int = var1 + var2
+```
+
+Multi-linea:
+
+```nim
+var anon = func (x: int): bool =
+             if x > 0:
+               result = true
+             else: 
+               result = false
+
+assert anon(9)
 ```
 
 [Funciones Anonimas en Nim](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs)
-es basicamente una funcion sin nombre y rodeada de parentesis.
+es basicamente una funcion sin nombre.
 
 
 ## Decorators
@@ -992,7 +1336,12 @@ suite "Nombre del Test":
 - [Nimble el manejador de paquetes puede tambien ejecutar Unittests.](https://github.com/nim-lang/nimble#nimble-tasks)
 - [NimScript puede tambien ejecutar Unittests.](https://nim-lang.org/docs/nims.html)
 - [Podes ejecutar la documentation como si fueran Unittests con `runnableExamples`](https://nim-lang.org/docs/system.html#runnableExamples%2Cuntyped).
-- Testament es un ejecutador de Unittests mas avanzado.
+
+### Testament
+
+Alternativa a `unittest`, preparado para proyectos grandes.
+
+- https://nim-lang.github.io/Nim/testament.html **(Recomendado)**
 
 
 ## DocStrings
@@ -1068,6 +1417,9 @@ assert camel_case == 42 # Usa como snake_case
 
 let snake_case = 1      # Declara como snake_case
 assert snakeCase == 1   # Usa como camelCase
+
+let `free style` = 9000
+assert free_style == 9000
 ```
 
 **Esta caracteristica le permite a Nim interoperar transparentemente con muchisimos lenguajes de programacion con diferentes estilos.**
@@ -1076,6 +1428,7 @@ Para un codigo mas homogeneo existe una forma por defecto, y puedes inclusive fo
 para forzar la forma por defecto en el estilo de codigo puedes agregar al comando de compilacion `--styleCheck:hint`,
 Nim va a *chequear estilos* para tu codigo antes de compilar, similar a `pycodestyle` o `black` de Python,
 si quieres aun mas estricto usa `--styleCheck:error`.
+Nim viene con un auto-formateador de codigo llamado Nimpretty.
 
 Muchos lenguajes de programacion tienen algun tipo de Case Insensitivity, como:
 PowerShell, SQL, PHP, Lisp, Assembly, Batch, ABAP, Ada, Visual Basic, VB.NET, Fortran, Pascal, Forth, Cobol, Scheme, Red, Rebol.
@@ -1218,77 +1571,81 @@ Compartir variables entre funciones es similar a Python.
 **Variable Global:**
 
 ```python
-variable_global = ""
+global_variable = ""
 
-def funcion0():
-    variable_global = "gato"
+def function0():
+    global global_variable
+    global_variable = "cat"
 
-def funcion1():
-    variable_global = "perro"
+def function1():
+    global global_variable
+    global_variable = "dog"
 
-funcion0()
-assert variable_global == "gato"
-funcion1()
-assert variable_global == "perro"
-funcion0()
-assert variable_global == "gato"
+function0()
+assert global_variable == "cat"
+function1()
+assert global_variable == "dog"
+function0()
+assert global_variable == "cat"
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-var variable_global = ""
+var global_variable = ""
 
-proc funcion0() =
-  variable_global = "gato"
+proc function0() =
+  global_variable = "cat"
 
-proc funcion1() =
-  variable_global = "perro"
+proc function1() =
+  global_variable = "dog"
 
-funcion0()
-assert variable_global == "gato"
-funcion1()
-assert variable_global == "perro"
-funcion0()
-assert variable_global == "gato"
+function0()
+assert global_variable == "cat"
+function1()
+assert global_variable == "dog"
+function0()
+assert global_variable == "cat"
 ```
 
-**Atributo de Objeto:**
+**Object Attribute:**
 
 ```python
-class IceCream(object):
-  atributo_de_objeto: int
+class IceCream:
 
-def funciona(food: IceCream):
-    food.atributo_de_objeto = 9
+  def __init__(self):
+    self.object_attribute = None
 
-def funcionb(food: IceCream):
-    food.atributo_de_objeto = 5
+def function_a(food):
+    food.object_attribute = 9
+
+def function_b(food):
+    food.object_attribute = 5
 
 food = IceCream()
-funciona(food)
-assert food.atributo_de_objeto == 9
-funcionb(food)
-assert food.atributo_de_objeto == 5
-funciona(food)
-assert food.atributo_de_objeto == 9
+function_a(food)
+assert food.object_attribute == 9
+function_b(food)
+assert food.object_attribute == 5
+function_a(food)
+assert food.object_attribute == 9
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
 type IceCream = object
-  atributo_de_objeto: int
+  object_attribute: int
 
-proc funciona(food: var IceCream) =
-  food.atributo_de_objeto = 9
+proc functiona(food: var IceCream) =
+  food.object_attribute = 9
 
-proc funcionb(food: var IceCream) =
-  food.atributo_de_objeto = 5
+proc functionb(food: var IceCream) =
+  food.object_attribute = 5
 
 var food = IceCream()
-funciona(food)
-assert food.atributo_de_objeto == 9
-funcionb(food)
-assert food.atributo_de_objeto == 5
-funciona(food)
-assert food.atributo_de_objeto == 9
+functiona(food)
+assert food.object_attribute == 9
+functionb(food)
+assert food.object_attribute == 5
+functiona(food)
+assert food.object_attribute == 9
 ```
 
 Podes pasar funciones como argumento de funciones como en Python tambien.
