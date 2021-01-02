@@ -33,3 +33,8 @@ Furthermore all module working in [NimScript](https://nim-lang.org/docs/nims.htm
 * [std/editdistance](https://nim-lang.org/docs/editdistance.html)
 * [std/wordwrap](https://nim-lang.org/docs/wordwrap.html)
 * [std/sums](https://nim-lang.org/docs/sums.html)
+
+See also:
+
+- [JavaScript modules on Fusion.](https://github.com/nim-lang/fusion/tree/master/src/fusion/js)
+- [NodeJS standard library for Nim.](https://github.com/juancarlospaco/nodejs#modules-supported)
