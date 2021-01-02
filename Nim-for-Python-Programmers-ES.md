@@ -82,6 +82,52 @@ Podes asignar funciones a variables.
 `let`         | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 `const`       | :heavy_check_mark: | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
+[Para usuarios avanzados, es posible saltarse la Auto-Initializacion de variables.](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-var-statement)
+
+Las variables pueden ser multi-linea sin "escaparlas", es util para lineas largas y operadores ternarios largos, ejemplo minimo:
+
+```python
+variable = 666 +  \
+  420 *  \
+  42 -   \
+  9           
+
+assert variable == 18297
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+var variable = 666 +
+  420 *
+  42 -
+  9
+
+assert variable == 18297
+```
+
+Funciona para las funciones tambien:
+```nim
+import strutils
+
+var variable = "  12345  "
+  .strip
+  .parseInt
+
+assert variable == 12345
+```
+
+Podes usar guion bajo (underscore), espacios y salto de linea en los nombres de variables:
+
+```nim
+let `this must  be
+     positive`: Positive = 42
+
+assert this_must_be_positive == 42
+
+const `this is my nice named variable` = 42
+```
+
+[Podes usar nombres reservados como nombre de variable.](https://nim-lang.github.io/Nim/manual.html#lexical-analysis-stropping)
+
 Si estas recien comenzando desde cero, podes usar `var` para todo cuando estas aprendiendo, no produce error por hacerlo.
 
 
