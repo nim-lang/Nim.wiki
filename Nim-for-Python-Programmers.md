@@ -809,6 +809,9 @@ JavaScript & Frontend        | :negative_squared_cross_mark: | [dom](https://nim
 
 ## Tuples
 
+Tuples are fixed size, start at index `0`, can contain mixed types,
+can be anonymous or named, named tuple has no extra overhead over anonymous tuple.
+
 #### Anonymous Tuple
 
 ```python
@@ -844,7 +847,7 @@ type NameHere = tuple[key0: string, key1: int]
 var variable: NameHere = (key0: "foo", key1: 42)
 ```
 
-Nim Tuples are a lot like Python NamedTuple in that the tuple members have names. Nim Tuples can have mixed types.
+Nim Tuples are a lot like Python NamedTuple in that the tuple members have names.
 
 See [manual](http://nim-lang.org/docs/manual.html#types-tuples-and-object-types) for a more in depth look at tuples.
 
