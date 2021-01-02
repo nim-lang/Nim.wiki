@@ -1446,6 +1446,7 @@ For more homogeneous code default is chosen, and can even be enforced if you wan
 to enforce the default code style you can add to the compile command `--styleCheck:hint`,
 Nim will *style check* your code before compilation, similar to `pycodestyle` in Python,
 if you want even more strict style you can use `--styleCheck:error`.
+Nim comes with a builtin code auto-formatter named Nimpretty.
 
 A lot of programming languages have some kind of Case Insensitivity, such as:
 PowerShell, SQL, PHP, Lisp, Assembly, Batch, ABAP, Ada, Visual Basic, VB.NET, Fortran, Pascal, Forth, Cobol, Scheme, Red, Rebol.
