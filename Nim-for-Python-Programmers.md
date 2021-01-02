@@ -1359,7 +1359,9 @@ suite "Test Name":
 
 ### Testament
 
-- https://nim-lang.github.io/Nim/testament.html
+Alternative to `unittest`, prepared for big projects and has more features.
+
+- https://nim-lang.github.io/Nim/testament.html **(Recommended)**
 
 
 ## Docstrings
