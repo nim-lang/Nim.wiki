@@ -1038,6 +1038,13 @@ for key, value in dictionary:
   echo key, value
 ```
 
+Tables are just syntax sugar to an array of tuples:
+
+```nim
+assert {"key": "value", "k": "v"} == [("key", "value"), ("k", "v")]
+assert {"key": true, "k": false} == @[("key", true),  ("k", false)]
+```
+
 #### B-Tree Tables
 
 [B-Tree based generic sorted Tables](https://nim-lang.github.io/Nim/btreetables.html) using the same API.
