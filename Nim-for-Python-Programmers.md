@@ -584,7 +584,7 @@ With `--staticBoundChecks:off` it may raise error at run-time like Python.
 
 # Null Coalescing
 
-Python do not have a [Null Coalescing Operator](https://en.wikipedia.org/wiki/Null_coalescing_operator) (as of year ~2020).
+Python do not have a [Null Coalescing Operator](https://en.wikipedia.org/wiki/Null_coalescing_operator) (at the time of writing).
 
 Python uses this kind of constructs:
 
