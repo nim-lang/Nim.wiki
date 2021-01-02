@@ -131,6 +131,25 @@ const `this is my nice named variable` = 42
 Si estas recien comenzando desde cero, podes usar `var` para todo cuando estas aprendiendo, no produce error por hacerlo.
 
 
+## Consistent Spacing
+
+Los espacios deben ser consistentes en el codigo, principalmente en operadores:
+
+```nim
+echo 2 - 1 # OK
+echo 2-1   # OK
+```
+
+Espacios inconsistentes:
+```nim
+echo 2 -1 # Error
+#      ^ es leido como "-1"
+```
+
+Omitir espacios en el codigo no mejora en nada.
+Todos los operadores son funciones en Nim.
+
+
 ## Imports
 
 Import                                | :snake: Python                  | :crown: Nim
