@@ -516,6 +516,7 @@ assert [1, 2, 3, 4, 5][2 .. lastOne] == @[3, 4, 5]
 assert [1, 2, 3, 4, 5][2 .. ^1] == @[3, 4, 5]
 var another = ^3    # Run-time
 assert [1, 2, 3, 4, 5][0 .. another] == @[1, 2, 3]
+assert [1, 2, 3, 4, 5][^3 .. ^1] == @[3, 4, 5]  # 2 Reverse index
 ```
 
 
