@@ -112,13 +112,24 @@ var variable = 666 +
 assert variable == 18297
 ```
 
+This works with function calls too:
+```nim
+import strutils
+
+var variable = "  12345  "
+  .strip
+  .parseInt
+
+assert variable == 12345
+```
+
 You can use underscores, new lines and white spaces on variable names:
 
 ```nim
 let `this must  be  
-     positive`: Positive = 9_000.int16
+     positive`: Positive = 42
 
-assert this_must_be_positive == 9000
+assert this_must_be_positive == 42
 
 const `this is my nice named variable` = 42
 ```
