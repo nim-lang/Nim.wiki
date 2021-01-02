@@ -156,7 +156,7 @@ echo 2 -1 # Error
 #      ^ parses as "-1"
 ```
 
-Omitting spaces on your code does not improve anything in Nim.
+Omitting spaces on your code does not improve anything.
 All operators are functions in Nim.
 
 
