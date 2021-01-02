@@ -1435,6 +1435,9 @@ assert camel_case == 42 # Using as snake_case
 
 let snake_case = 1      # Declaring as snake_case
 assert snakeCase == 1   # Using as camelCase
+
+let `free style` = 9000
+assert free_style == 9000  
 ```
 
 **This feature allows Nim to seamlessly interoperate with a lot of programming languages with different styles.**
