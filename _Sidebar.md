@@ -18,7 +18,6 @@
 * [Build](https://github.com/nim-lang/Nim#compiling)  
 * [Contribute](https://github.com/nim-lang/Nim#contribute)  
 * [Tips & Tools](Development-tips)  
-* [[Code style|Style Guide for Nim Code]]
 * [[Creating a release]]
 * [[Compiler module reference]]
 * [[Consts defined by the compiler]]
