@@ -92,6 +92,8 @@ You can assign functions to variables.
 `let`         | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 `const`       | :heavy_check_mark: | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 
+[For advanced users, is possible to skip variable Auto-Initialization.](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-var-statement)
+
 Variables can be multi-line without "escaping" them, useful for long lines and long ternary operators, minimal example:
 
 ```python
