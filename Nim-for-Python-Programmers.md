@@ -56,6 +56,7 @@ List comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
 Dict comprehensions  | :heavy_check_mark:                   | :heavy_check_mark:
 Set comprehensions   | :heavy_check_mark:                   | :heavy_check_mark:
 Custom object comprehensions | :heavy_check_mark: generator expression | :heavy_check_mark:
+Pattern Matching builtin | :negative_squared_cross_mark:    | :heavy_check_mark:
 Immutability of types | Basic types (number, string, bool), tuple, frozenset | :heavy_check_mark:
 Immutability of variables | :negative_squared_cross_mark:   | :heavy_check_mark:
 Function arguments immutability | Depending on type         | Immutable
