@@ -251,3 +251,21 @@ var b: MyArr
 b[0, 3] = 5
 echo b[0, 3]
 ``` 
+
+## Iteration over `static` values
+
+Iterate over collection of `static` values:
+
+```nim
+import strscans
+
+for ch in fields(("a", "hay$i")):
+  var i: int
+  if scanf("hay12", ch, i):
+    echo i
+```
+
+Regular iteration over `["a", "hay$i"]` would make `ch` just a `string`,
+but with `fields` iterator loop is unrolled, so `ch` is a `static[string]`,
+making it possible to use with `scanf()` which accepts compile-time
+constant as it's second argument.
