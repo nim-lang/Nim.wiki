@@ -57,25 +57,21 @@ Since enums are Ordinal types, they can be used for indexing arrays (this exampl
 
 ```nim
 type
-  Values = enum
-    String, Int, Float, Other
+  Pet = enum
+    Cat, Dog, Parrot
 
 # Here we explicitly specify indexes
-const myArr = [
-  String: "some string",
-  Int: "some int",
-  Float: "some float",
-  Other: "something else"
+const my_pets = [
+  Cat: "meow",
+  Dog: "woof",
+  Parrot: "hello world!"
 ]
-echo myArr[Int]
+echo my_pets[Parrot]
 
-# Or like that
-const other: array[Values, string] = [
-  "some string", "some int",
-  "some float", "something else"
+# Or without indexes:
+const other: array[Pet, string] = [
+  "meow", "woof", "bwak"
 ]
-
-echo other[Float]
 ```
 
 ### One interesting example of command invocation syntax:
