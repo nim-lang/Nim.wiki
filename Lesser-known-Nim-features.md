@@ -1,8 +1,9 @@
 ### Implicit range type:
 
 ```nim
+# `a` can accept values 0, 1, 2, 3
 var a: 0 .. 3 = 2 # ok
-a = 6 # error
+a = 6 # compile error
 
 type
   Test = object
