@@ -53,7 +53,8 @@ Documented in https://nim-lang.org/docs/manual.html#type-relations-convertible-r
 
 ### Using enums as array indexes
 
-Since enums are Ordinal types, they can be used for indexing arrays (this example might not be the best since you can define default string representation for enum values, but might be useful in other cases):
+Since enums are Ordinal types, they can be used for indexing arrays.
+This is much faster and uses less memory than a hash table:
 
 ```nim
 type
