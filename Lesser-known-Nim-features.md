@@ -5,6 +5,8 @@
 var a: 0 .. 3 = 2 # ok
 a = 6 # compile error
 
+a = 0; a.inc 10 # runtime error OverflowDefect
+
 type
   Test = object
     port: 1 .. 65535
