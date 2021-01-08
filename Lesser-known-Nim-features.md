@@ -116,6 +116,7 @@ proc foo(b: int) =
 
 foo(a=1)
 foo(b=2)
+foo(1)  # compilation error: ambiguous call
 ```
 
 ### (Ab)using statement list expressions to allow using parenthesis like braces in Nim:
