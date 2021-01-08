@@ -96,14 +96,11 @@ You can use try / except as an expression:
 ```nim
 import strutils
 
-let mystr = "hello"
-
-let myint = try:
-  mystr.parseInt()
-except ValueError:
-  -1
-
-echo myint
+let myint =
+  try:
+    parseInt("not a number")
+  except ValueError:
+    -1
 ```
 
 Documented at https://nim-lang.org/docs/manual.html#exception-handling-try-expression
