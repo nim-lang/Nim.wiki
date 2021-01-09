@@ -267,3 +267,18 @@ Regular iteration over `["a", "hay$i"]` would make `ch` just a `string`,
 but with `fields` iterator loop is unrolled, so `ch` is a `static[string]`,
 making it possible to use with `scanf()` which accepts compile-time
 constant as it's second argument.
+
+## Wrapping C #define macro
+
+C defines macros can be wrapped like any procedure.
+
+For example the coz profiler https://github.com/plasma-umass/coz/blob/381cbe5/include/coz.h#L83
+exposes the following define for end users:
+
+```C
+#define COZ_PROGRESS_NAMED(name) COZ_INCREMENT_COUNTER(COZ_COUNTER_TYPE_THROUGHPUT, name)
+```
+This can be wrapped with
+```Nim
+proc coz_progress_named*(name: cstring) {.importc: "COZ_PROGRESS_NAMED", header:"path/to/coz.h".}
+```
