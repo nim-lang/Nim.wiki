@@ -1378,6 +1378,20 @@ suite "Test Name":
 - [You can run documentation as Unittests with `runnableExamples`](https://nim-lang.org/docs/system.html#runnableExamples%2Cuntyped).
 
 
+#### Assert with customized messages
+
+- `assert` can take a `block`, you can customize the message for better user experience:
+
+```nim
+let a = 42
+let b = 666
+doAssert a == b, block:
+  ("\nCustom Error Message!:" &
+   "\n  a equals to " & $a &
+   "\n  b equals to " & $b)
+```
+
+
 ### Testament
 
 Alternative to `unittest`, prepared for big projects and has more features.
