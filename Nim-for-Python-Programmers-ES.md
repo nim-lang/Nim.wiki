@@ -1338,6 +1338,20 @@ suite "Nombre del Test":
 - [NimScript puede tambien ejecutar Unittests.](https://nim-lang.org/docs/nims.html)
 - [Podes ejecutar la documentation como si fueran Unittests con `runnableExamples`](https://nim-lang.org/docs/system.html#runnableExamples%2Cuntyped).
 
+#### Assert with customized messages
+
+- `assert` puede tomar como argumento un `block`, podes personalizar el mensaje para una mejor experiencia de usuario:
+
+```nim
+let a = 42
+let b = 666
+doAssert a == b, block:
+  ("\nCustom Error Message!:" &
+   "\n  a equals to " & $a &
+   "\n  b equals to " & $b)
+```
+
+
 ### Testament
 
 Alternativa a `unittest`, preparado para proyectos grandes.
