@@ -81,6 +81,7 @@ would initialize all elements of x to -1
   programming, but the lack of multidimensional arrays is a deal-breaker.</del>
   - [Arraymancer](https://github.com/mratsim/Arraymancer)
 
-- Either a stable 1.0 release or a stable subset with a guarantee of no breaking changes.
+- <del>Either a stable 1.0 release or a stable subset with a guarantee of no breaking changes.</del>
+  - Releases 1+ are out.
 
 - Type-safe access to fields of a case structure, in the corresponding branch of a case statement (i.e. warn/error when accessing a field that doesn't exist for the current tag). In other words, a form of pattern matching.
