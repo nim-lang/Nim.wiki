@@ -161,6 +161,40 @@ Omitting spaces on your code does not improve anything.
 All operators are functions in Nim.
 
 
+## Scope Leaks
+
+```python
+for x in range(0, 9):
+  if x == 6:
+    print(x)
+
+print(x)
+```
+
+Output:
+
+```
+6
+8  # Leak!
+```
+
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+
+```nim
+for x in 0..9:
+  if x == 6:
+    echo x
+
+echo x
+```
+
+Output:
+
+```
+Error: undeclared identifier: 'x'
+```
+
+
 ## Imports
 
 Import                                      | :snake: Python                  | :crown: Nim
