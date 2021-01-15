@@ -185,6 +185,51 @@ Error: undeclared identifier: 'x'
 ```
 
 
+## Mutable arguments
+
+```python
+def example(argument = [0]):
+  argument.append(42)
+  return argument
+
+print(example())
+print(example())
+print(example())
+```
+
+Output:
+
+```
+[0, 42]
+[0, 42, 42]
+[0, 42, 42, 42]
+```
+
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+
+```nim
+func example(argument = @[0]): auto =
+  argument.add 42
+  return argument
+
+echo example()
+echo example()
+echo example()
+```
+
+Output:
+
+```
+Error: type mismatch: got <seq[int], int literal(42)>
+
+but expected one of: 
+proc add[T](x: var seq[T]; y: sink T)
+  first type mismatch at position: 1
+  required type for x: var seq[T]
+  but expression 'argument' is immutable, not 'var'
+```
+
+
 ## Imports
 
 Import                                | :snake: Python                  | :crown: Nim
