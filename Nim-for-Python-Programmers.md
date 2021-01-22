@@ -1016,8 +1016,36 @@ print([i for i in range(0, 9)])
 echo(block: collect newSeq: (for i in 0..9: i))
 ```
 
-Python Comprehensions convert the code to a Generator, 
-but Nim Comprehensions do not convert the code to an Iterator.
+Python Comprehensions convert the code to a Generator,
+but Nim Comprehensions do not convert the code to an Iterator:
+
+```nim
+import sugar
+
+func example() =
+  discard collect(newSeq):
+    for item in @[-9, 1, 42, 0, -1, 9]: 
+      if item == 0: return
+      item
+
+example()
+```
+:arrow_up: Nim :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Python :arrow_down:
+```python
+def example():
+  [item for item in [-9, 1, 42, 0, -1, 9] if item == 0: return]
+      
+example()
+```
+
+Python complains:
+```
+SyntaxError: invalid syntax.
+```
+
+Some code can not work in Python but it should work in Nim, like `return`, etc
+because code is silently converted to Generator by Python, but is expanded to normal code by Nim.
+
 
 - Whats `collect()`?.
 
