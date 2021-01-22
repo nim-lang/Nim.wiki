@@ -979,6 +979,8 @@ let variable = collect(newSeq):
   for item in @[-9, 1, 42, 0, -1, 9]: item
 ```
 
+Comprehensions can be assigned to `const` too, and it will run at compile-time.
+
 The comprehension is implemented as a `macro` that is expanded at compile-time, 
 you can see the expanded code using the `--expandMacro` compiler option:
 
