@@ -993,7 +993,7 @@ let variable =
 
 ```
 
-The comprehensions can be nested, multi-line, multi-expression:
+The comprehensions can be nested, multi-line, multi-expression, zero overhead:
 
 ```nim
 import sugar
