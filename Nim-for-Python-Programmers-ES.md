@@ -938,6 +938,8 @@ let variable = collect(newSeq):
   for item in @[-9, 1, 42, 0, -1, 9]: item
 ```
 
+La Comprension puede ser asignada a `const` tambien, y correra en tiempo de compilacion.
+
 La comprehension es implementada con `macro` que es expandido en tiempo de compilacion,
 podes ver la expansion de codigo usando la opcion de compilador `--expandMacro` en la terminal:
 
@@ -950,7 +952,7 @@ let variable =
 
 ```
 
-Comprehension puede ser anidada, multi-linea, multi-expresion:
+Comprehension puede ser anidada, multi-linea, multi-expresion, costo cero:
 
 ```nim
 import sugar
@@ -976,7 +978,34 @@ echo(block: collect newSeq: (for i in 0..9: i))
 ```
 
 Python Comprehension convierte el codigo en un Generator,
-pero Nim Comprehension no convierte el codigo en un Iterator.
+pero Nim Comprehension no convierte el codigo en un Iterator:
+
+```nim
+import sugar
+
+func example() =
+  discard collect(newSeq):
+    for item in @[-9, 1, 42, 0, -1, 9]: 
+      if item == 0: return
+      item
+
+example()
+```
+:arrow_up: Nim :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Python :arrow_down:
+```python
+def example():
+  [item for item in [-9, 1, 42, 0, -1, 9] if item == 0: return]
+      
+example()
+```
+
+Python se queja:
+```
+SyntaxError: invalid syntax.
+```
+
+Codigo que no funciona en Python funcionara en Nim, cosas como `return`, etc
+por que el codigo es silenciosamente convertido a un Generador por Python, pero es expandido a codigo normal por Nim.
 
 - Que es `collect()`?.
 
