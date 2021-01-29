@@ -281,7 +281,7 @@ print(example())
 
 Output:
 
-```
+```python
 [0, 42]
 [0, 42, 42]
 [0, 42, 42, 42]
@@ -301,7 +301,7 @@ echo example()
 
 Output:
 
-```
+```nim
 Error: type mismatch: got <seq[int], int literal(42)>
 
 but expected one of: 
@@ -380,6 +380,20 @@ include prelude
 import sugar as stevia
 from math import nil
 from with as what import nil
+```
+
+
+### Programatically
+
+```python
+__import__("math")
+```
+
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+
+```nim
+template imports(s) = import s
+imports math
 ```
 
 
