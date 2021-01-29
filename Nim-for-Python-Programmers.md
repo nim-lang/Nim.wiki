@@ -4,6 +4,7 @@
 |:-----------------------------------------:|:-------------------------------------------------------:|:--------------------------------:|:---------------------------------------------:|
 | [Comparison](#Comparison)                 | [Objects](#Objects)                                     | [Do I have to know C?](#do-i-have-to-know-c)                | [Named Tuples](#named-tuple-1)                |
 | [Variables](#Variables)                   | [`self.__init__()`](#self__init__)                      | [Strings, F-Strings](#Strings)              | [Lists](#Lists)                               |
+| [Variable Naming](#variable-naming) | [Consistent Spacing](#consistent-spacing) | [Scoping](#scoping) | [Mutable arguments](#mutable-arguments) |
 | [Imports](#Imports)                       | [Ranges](#Ranges)                                       | [String Operations](#string-ops) | [List Comprehensions](#List-Comprehensions)   |
 | [try/import/except](#tryimportexcept) | [Static Bounds Checks](#static-bounds-check) | [Null Coalescing](#null-coalescing) |  [`with` Context Manager](#with-context-manager) |
 | [Arrays](#Arrays)                         | [Slices](#Slices)                                       | [Tuples](#Tuples)                | [Dict Comprehensions](#Dict-Comprehensions)   |
@@ -95,6 +96,9 @@ You can assign functions to variables.
 
 [For advanced users, is possible to skip variable Auto-Initialization.](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-var-statement)
 
+
+### Variable Naming
+
 Variables can be multi-line without "escaping" them, useful for long lines and long ternary operators, minimal example:
 
 ```python
@@ -161,7 +165,9 @@ Omitting spaces on your code does not improve anything.
 All operators are functions in Nim.
 
 
-## Scope Leaks
+## Scoping
+
+- Scope "leaks", "bugs", "glitches", etc.
 
 ```python
 for x in range(0, 9):
