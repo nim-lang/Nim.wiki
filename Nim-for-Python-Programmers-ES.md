@@ -4,6 +4,7 @@
 |:-----------------------------------------:|:-------------------------------------------------------:|:--------------------------------:|:---------------------------------------------:|
 | [Comparacion](#Comparison)                 | [Objetos](#Objects)                                    | [Es necesario saber C?](#do-i-have-to-know-c)                | [Tuplas Nombradas](#named-tuple-1)                |
 | [Variables](#Variables)                   | [`self.__init__()`](#self__init__)                      | [Strings](#Strings)              | [Listas](#Lists)                               |
+| [Variable Naming](#variable-naming) | [Consistent Spacing](#consistent-spacing) | [Scoping](#scoping) | [Mutable arguments](#mutable-arguments) |
 | [Imports](#Imports)                       | [Ranges](#Ranges)                                       | [Operaciones de String](#string-ops) | [Comprension de Lista](#List-Comprehensions)   |
 | [try: import](#try-import) | [Static Bounds Checks](#static-bounds-check) | [Null Coalescing](#null-coalescing) | [`with` Context Manager](#with-context-manager) |
 | [Arrays](#Arrays)                         | [Slices](#Slices)                                       | [Tuplas](#Tuples)                | [Comprension de Diccionario](#Dict-Comprehensions)   |
@@ -151,7 +152,7 @@ Omitir espacios en el codigo no mejora en nada.
 Todos los operadores son funciones en Nim.
 
 
-## Scope Leaks
+## Scoping
 
 ```python
 for x in range(0, 9):
