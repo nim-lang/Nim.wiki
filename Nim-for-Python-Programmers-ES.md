@@ -161,7 +161,7 @@ for x in range(0, 9):
 print(x)
 ```
 
-Output:
+Resultados:
 
 ```
 6
@@ -178,10 +178,42 @@ for x in 0..9:
 echo x
 ```
 
-Output:
+Resultados:
 
 ```
 Error: undeclared identifier: 'x'
+```
+
+Mas ejemplos:
+
+```python
+x = 0
+y = 0
+
+def example():
+  x = 1
+  y = 1
+  class C:
+    assert x == 0 and y == 1
+    x = 2
+
+example()
+```
+
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+
+```nim
+var x = 0
+var y = 0
+
+proc example() =
+  var x = 1
+  var y = 1
+  type C = object
+  assert x == 1 and y == 1
+  x = 2
+
+example()
 ```
 
 
