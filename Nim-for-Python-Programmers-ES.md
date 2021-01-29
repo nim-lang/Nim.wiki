@@ -194,7 +194,7 @@ def example():
   x = 1
   y = 1
   class C:
-    assert x == 0 and y == 1
+    assert x == 0 and y == 1  # ???
     x = 2
 
 example()
@@ -212,6 +212,46 @@ proc example() =
   type C = object
   assert x == 1 and y == 1
   x = 2
+
+example()
+```
+
+Mas del mismo ejemplo:
+
+```python
+x = 0
+y = 0
+
+def example():
+  x = 1
+  y = 1
+  class C:
+    assert x == 0 and y == 0  # ???
+    x = 2
+    try:
+      raise
+    except Exception as y:
+      pass
+
+example()
+```
+
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+
+```nim
+var x = 0
+var y = 0
+
+proc example() =
+  var x = 1
+  var y = 1
+  type C = object
+  assert x == 1 and y == 1
+  x = 2
+  try:
+    raise
+  except Exception as y:
+    discard
 
 example()
 ```
