@@ -369,6 +369,20 @@ from with as what import nil
 Si estas recien comenzando desde cero, podes usar los import como en Python para todo cuando estas aprendiendo, no produce error por hacerlo.
 
 
+### Programatically
+
+```python
+__import__("math")
+```
+
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+
+```nim
+template imports(s) = import s
+imports math
+```
+
+
 ### Code without imports
 
 A veces veras ejemplos de codigo o archivos **sin** los imports pero funcionan igualmente (?).
