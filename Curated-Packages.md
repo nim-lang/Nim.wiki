@@ -376,6 +376,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Templating
     - emerald: https://flyx.github.io/emerald/
     - moustachu: https://github.com/fenekku/moustachu
+    - mustache: https://github.com/soasme/nim-mustache
     - templates: https://github.com/onionhammer/nim-templates
   * CGI?
   * Frameworks
