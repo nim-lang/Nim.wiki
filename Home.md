@@ -98,5 +98,6 @@ echo "Welcome to the Nim programming language wiki!"
 ## Disclaimer
 
 - **Everything on this wiki is unofficial.**
+- Do NOT open issues on the Nim repo for the Wiki.
 
 [ :arrow_up: Go to the top](#getting-started)
