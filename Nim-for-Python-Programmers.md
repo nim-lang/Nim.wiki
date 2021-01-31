@@ -599,6 +599,9 @@ assert kitten.name == "Tom"         # Assert on Cat object.
 assert kitten.age == 1
 ```
 
+See also:
+- [Dynamic Typing via metaprogramming](https://github.com/Carpall/nobject#here-a-simple-object-for-allowing-dynamic-typing-in-nim)
+
 
 ## `self.__init__()`
 
