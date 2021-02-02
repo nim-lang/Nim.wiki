@@ -554,7 +554,7 @@ Is best practice to put all your types near the top of the file, but not mandato
 Imagine it like **functions get "glued" to the objects at compile-time**,
 then you can use it at run-time as if it was Python class and methods.
 
-Python objects that internally use code generation are very very slow,
+Python objects that internally use code generation are very very slow, scaling with size,
 `dataclass`, `metaclass`, Decorators, etc can be more than 30x slower than normal `class`,
 and defeats any optimization, including a `.pyc` file,
 Nim code expansion is done at compile-time, making it zero cost at run-time.
