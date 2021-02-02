@@ -531,6 +531,12 @@ Nim no tiene un `self` o `this` implicito.
 Imagina que **las funciones son "pegadas" a los objetos durante la compilacion**,
 entonces podes usarlas en tiempo de ejecucion como si fueran classes y metodos de Python.
 
+Objetos Python que internamente usan generacion de codigo son muy muy lentos,
+`dataclass`, `metaclass`, Decoradores, etc pueden ser mas de 30x mas lentos que un `class` normal,
+y derrota cualquier optimizacion, incluyendo un archivo `.pyc`,
+Expansion de codigo en Nim es realizada en tiempo de compilacion, haciendolo costo cero en tiempo de ejecucion.
+
+
 De Python a Nim ejemplo *lo mas minimo posible*:
 
 ```python
