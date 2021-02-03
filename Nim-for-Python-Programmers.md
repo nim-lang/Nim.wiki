@@ -31,7 +31,7 @@ Execution model      | Virtual Machine (Interpreter)        | Machine code via C
 Written using        | C (CPython)                          | Nim
 License              | Python Software Foundation License   | MIT
 Version (Major)      | `3.x`                                | `1.x`
-Metaprogramming      | :heavy_check_mark: metaclass, exec, eval, [ast](https://docs.python.org/3/library/ast.html) | :heavy_check_mark: template, macros
+Metaprogramming      | :heavy_check_mark: metaclass, exec, eval, [ast](https://docs.python.org/3/library/ast.html) (Run-time code expansion) | :heavy_check_mark: template, macros (Compile-time code expansion)
 Memory management    | Garbage collector                    | Multi-paradigm memory management (garbage collectors, ARC/ORC, manual)
 Typing               | Dynamic, Duck Typing                 | Static
 Dependent types      | :negative_squared_cross_mark:        | :heavy_check_mark: Partial support
