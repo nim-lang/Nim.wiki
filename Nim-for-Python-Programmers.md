@@ -1943,11 +1943,13 @@ Practical "best practice" random suggestion guide. TLDR style, arbitrary order, 
 - For Debugging `echo`, `repr`, `astToStr`, `assert`, `expandMacros` are useful.
 - For Macros use `quote do:` instead of `parseStmt` and string ops.
 - For designing new Macros, write the code you want to generate inside a `dumpAstGen` block and check the macro printed.
-- Do NOT use `float` for money.
 - Do NOT use `distinct tuple`.
+- Do NOT use `float` for money.
+- Do NOT use `discard` on a `Future`.
 - Do NOT use `Natural` nor `Positive` as return type.
 - Do NOT use `try` blocks with lots of `except` branches, use explicit control flow instead.
-- Do NOT use `discard` on a `Future`.
+- Do NOT repeat `&` too much to concatenate strings, use `add` instead.
+- Do NOT repeat `&` too much to format strings, use `strformat` instead.
 
 See also:
 - https://nim-lang.github.io/Nim/nep1.html
