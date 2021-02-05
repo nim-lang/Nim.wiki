@@ -1932,7 +1932,7 @@ Practical "best practice" random suggestion guide. TLDR style, arbitrary order, 
 - Use `self` instead of `this`.
 - Use `const` and `let` if possible.
 - Use `testament` instead of `unittest`.
-- Use `tuple` to return multiple values.
+- Use `tuple` to return multiple values of different types.
 - Use `runnableExamples` for documentation.
 - Use `Natural` or `Positive` as argument or input type for non-negative integers.
 - Use `int` or `uint` as return type for integers.
