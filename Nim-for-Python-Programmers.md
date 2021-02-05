@@ -1925,7 +1925,7 @@ You can pass functions as argument of functions like in Python.
 
 ### Best Practices
 
-Practical "best practice" random suggestion guide. TLDR style on arbitrary order.
+Practical "best practice" random suggestion guide. TLDR style, arbitrary order.
 
 - Use `func` if possible.
 - Use `auto` instead of `any`.
