@@ -1922,6 +1922,36 @@ assert food.object_attribute == 9
 You can pass functions as argument of functions like in Python.
 
 
+### Best Practices
+
+Practical "best practice" random suggestion guide. TLDR style on arbitrary order.
+
+- Use `func` if possible.
+- Use `auto` instead of `any`.
+- Use `self` instead of `this`.
+- Use `const` and `let` if possible.
+- Use `testament` instead of `unittest`.
+- Use `tuple` to return multiple values.
+- Use `runnableExamples` for documentation.
+- Use `Natural` or `Positive` as argument or input type for non-negative integers.
+- Use `int` or `uint` as return type for integers.
+- Use standard library imports prefixed `std/`, like `std/os`, etc.
+- Design your code to work in-place, then out-place if needed using `sugar.dup`.
+- Use `options` for optional types and optional returns, `Option` is lightweight.
+- For Debugging mark your code with `{.deprecated.}` **temporarily** to find where a function is used.
+- For Debugging `echo`, `repr`, `astToStr`, `assert`, `expandMacros` are useful.
+- For Macros use `quote do:` instead of `parseStmt` and string ops.
+- For designing new Macros, write the code you want to generate inside a `dumpAstGen` block and check the macro printed.
+- Do NOT use `float` for money.
+- Do NOT use `distinct tuple`.
+- Do NOT use `Natural` nor `Positive` as return type.
+- Do NOT use `try` blocks with lots of `except` branches, use explicit control flow instead.
+- Do NOT use `discard` on a `Future`.
+
+See also:
+- https://nim-lang.github.io/Nim/nep1.html
+
+
 ## Import Nim files in Python
 
 - https://github.com/Pebaz/nimporter#nimporter
