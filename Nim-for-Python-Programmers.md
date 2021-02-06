@@ -70,7 +70,7 @@ Regex                | :heavy_check_mark: Perl-compatible | :heavy_check_mark: P
 Documentation comments | :heavy_check_mark: plain-text multi-line strings (reStructuredText via Sphinx) | :heavy_check_mark: ReStructuredText/Markdown
 Package publishing   | :heavy_check_mark: not built-in, requires `twine` | :heavy_check_mark: built-in, `nimble`
 Package manager      | :heavy_check_mark: `pip`             | :heavy_check_mark: `nimble`
-Code autoformatter   | :heavy_check_mark: `black` and others via pip   | :heavy_check_mark: `nimpretty` built-in
+Code autoformatter   | :heavy_check_mark: `black` and others via pip   | :heavy_check_mark: `nimpretty` built-in, [nimlint](https://github.com/nim-dev/nimlint)
 File extensions      | .py, .pyw, .pyc, .pyd, .so | .nim, .nims
 Temporary intermediate representation (IR) format | .pyc (CPython VM bytecode) | C, C++, Objective C (LLVM IR via nlvm)
 Uses #!shebang on files | :heavy_check_mark:                  | :heavy_check_mark:  `nimr`, `nimcr`
