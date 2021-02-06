@@ -1931,16 +1931,16 @@ Practical "best practice" random suggestion guide. TLDR style, arbitrary order, 
 - Use `auto` instead of `any`.
 - Use `self` instead of `this`.
 - Use `const` and `let` if possible.
-- Use `testament` instead of `unittest`.
-- Use `runnableExamples` for documentation.
+- [Use Testament](https://nim-lang.github.io/Nim/testament.html) instead of `unittest`.
+- [Use `runnableExamples` for documentation.](https://nim-lang.github.io/Nim/system.html#runnableExamples%2Cstring%2Cuntyped)
 - Use `tuple` to return multiple values of different types.
-- Use standard library imports prefixed `std/`, like `std/os`, etc.
-- Design your code to work in-place, then out-place if needed using `sugar.dup`.
+- Use standard library imports prefixed with `std/`, like `std/os`, etc.
+- Design your code to work in-place, then [out-place if needed using `sugar.dup`.](https://nim-lang.github.io/Nim/sugar.html#dup.m%2CT%2Cvarargs%5Buntyped%5D)
 - Prefer in-place functions, example `sort` instead of `sorted` if appropriate.
-- Use `options` for optional types and optional returns, `Option` is lightweight.
+- [Use `options` for optional types and optional returns, `Option` is lightweight.](https://nim-lang.github.io/Nim/options.html#basic-usage)
 - Use `Natural` or `Positive` as argument or input type for non-negative integers.
 - Use `char` overload to operate on single letters, example `"foo" & '\n'` instead of `"foo" & "\n"`.
-- For Debugging mark your code with `{.deprecated.}` **temporarily** to find where a function is used.
+- For Debugging mark your code with `{.deprecated.}` **Temporarily** to find where a function is used.
 - For Debugging `echo`, `repr`, `astToStr`, `assert`, `expandMacros` are useful.
 - For Macros use `quote do:` instead of `parseStmt` and string ops.
 - For designing new Macros, write the code you want to generate inside a `dumpAstGen` block and check the macro printed.
