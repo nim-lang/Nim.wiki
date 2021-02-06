@@ -30,7 +30,7 @@ Feature              | :snake: Python                       | :crown: Nim
 ---------------------|--------------------------------------|-----------------------------------------
 Execution model      | Virtual Machine (Interpreter)        | Machine code via C/C++ (Compiler)
 Written using        | C (CPython)                          | Nim
-License              | Python Software Foundation License   | MIT
+License              | Python Software Foundation License   | [MIT](https://tldrlegal.com/license/mit-license)
 Version (Major)      | `3.x`                                | `1.x`
 Metaprogramming      | :heavy_check_mark: metaclass, exec, eval, [ast](https://docs.python.org/3/library/ast.html) (Run-time code expansion) | :heavy_check_mark: template, macros (Compile-time code expansion)
 Memory management    | Garbage collector                    | Multi-paradigm memory management (garbage collectors, ARC/ORC, manual)
@@ -43,7 +43,7 @@ float32/float64 types | :negative_squared_cross_mark:       | :heavy_check_mark:
 Char types           | :negative_squared_cross_mark:        | :heavy_check_mark:
 Subrange types       | :heavy_check_mark:        	    | :heavy_check_mark:
 Enum types           | :heavy_check_mark:                   | :heavy_check_mark:
-Bigints (arbitrary size) | :heavy_check_mark:               | :heavy_check_mark: via `nimble`, [#14696](https://github.com/nim-lang/Nim/issues/14696#issue-640117621)
+Bigints (arbitrary size) | :heavy_check_mark:               | :heavy_check_mark: [jsbigints](https://nim-lang.github.io/Nim/jsbigints.html), [#14696](https://github.com/nim-lang/Nim/issues/14696#issue-640117621)
 Biggest built-in integer | Unknown, limited by free memory  | `18_446_744_073_709_551_615` for `uint64` type
 Arrays               | :heavy_check_mark:                   | :heavy_check_mark:
 Type inference       | Duck typing                          | :heavy_check_mark: 
