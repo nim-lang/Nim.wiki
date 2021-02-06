@@ -67,7 +67,7 @@ FFI                  | :heavy_check_mark: ctypes, C extension API (Cython via pi
 Async                | :heavy_check_mark:                   | :heavy_check_mark:
 Threads              | :heavy_check_mark: Global Interpreter Lock | :heavy_check_mark:
 Regex                | :heavy_check_mark: Perl-compatible | :heavy_check_mark: Perl-compatible
-Documentation comments | :heavy_check_mark: plain-text multi-line strings (reStructuredText via Sphinx) | :heavy_check_mark: ReStructuredText/Markdown
+Documentation comments | :heavy_check_mark: plain-text multi-line strings (reStructuredText via Sphinx) | :heavy_check_mark: [ReStructuredText/Markdown](https://nim-lang.github.io/Nim/rst.html)
 Package publishing   | :heavy_check_mark: not built-in, requires `twine` | :heavy_check_mark: built-in, `nimble`
 Package manager      | :heavy_check_mark: `pip`             | :heavy_check_mark: `nimble`
 Code autoformatter   | :heavy_check_mark: `black` and others via pip   | :heavy_check_mark: `nimpretty` built-in, [nimlint](https://github.com/nim-dev/nimlint)
