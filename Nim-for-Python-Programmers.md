@@ -1927,7 +1927,7 @@ You can pass functions as argument of functions like in Python.
 
 Practical "best practice" random suggestion guide. TLDR style, arbitrary order, for any level of skills.
 
-- Use `func` if possible.
+- [Use `func` if possible.](https://nim-lang.github.io/Nim/manual.html#procedures-func)
 - [Use `auto` instead of `any`.](https://github.com/nim-lang/RFCs/issues/281#issue-737225894)
 - [Use `self` instead of `this`.](https://github.com/nim-lang/Nim/pull/16927#issue-567131544)
 - Use `const` and `let` if possible.
