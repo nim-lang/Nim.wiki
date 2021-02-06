@@ -62,7 +62,7 @@ Pattern Matching builtin | :negative_squared_cross_mark:    | :heavy_check_mark:
 Immutability of types | Basic types (number, string, bool), tuple, frozenset | :heavy_check_mark:
 Immutability of variables | :negative_squared_cross_mark:   | :heavy_check_mark:
 Function arguments immutability | Depending on type         | Immutable
-Formatted string literals | :heavy_check_mark: f-strings    | :heavy_check_mark: strformat
+Formatted string literals | :heavy_check_mark: f-strings    | :heavy_check_mark: [strformat](https://nim-lang.github.io/Nim/strformat.html)
 FFI                  | :heavy_check_mark: ctypes, C extension API (Cython via pip) | :heavy_check_mark: C, C++, Objective C, JS (depending on used backend)
 Async                | :heavy_check_mark:                   | :heavy_check_mark:
 Threads              | :heavy_check_mark: Global Interpreter Lock | :heavy_check_mark:
