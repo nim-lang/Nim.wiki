@@ -1952,6 +1952,7 @@ Practical "best practice" random suggestion guide. TLDR style, arbitrary order, 
 - Do NOT use `try` blocks with lots of `except` branches, use explicit control flow instead.
 - Do NOT repeat `&` too much to concatenate strings, use `add` instead.
 - Do NOT repeat `&` too much to format strings, use `strformat` instead.
+- Do NOT hardcode `randomize()` when coding API libs with `random`, let users call it, to avoid repeated calls to `randomize`.
 
 See also:
 - https://nim-lang.github.io/Nim/nep1.html
