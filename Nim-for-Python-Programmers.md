@@ -1932,13 +1932,12 @@ Practical "best practice" random suggestion guide. TLDR style, arbitrary order, 
 - Use `self` instead of `this`.
 - Use `const` and `let` if possible.
 - Use `testament` instead of `unittest`.
-- Use `tuple` to return multiple values of different types.
 - Use `runnableExamples` for documentation.
-- Use `Natural` or `Positive` as argument or input type for non-negative integers.
-- Use `int` or `uint` as return type for integers.
+- Use `tuple` to return multiple values of different types.
 - Use standard library imports prefixed `std/`, like `std/os`, etc.
 - Design your code to work in-place, then out-place if needed using `sugar.dup`.
 - Use `options` for optional types and optional returns, `Option` is lightweight.
+- Use `Natural` or `Positive` as argument or input type for non-negative integers.
 - For Debugging mark your code with `{.deprecated.}` **temporarily** to find where a function is used.
 - For Debugging `echo`, `repr`, `astToStr`, `assert`, `expandMacros` are useful.
 - For Macros use `quote do:` instead of `parseStmt` and string ops.
@@ -1946,7 +1945,7 @@ Practical "best practice" random suggestion guide. TLDR style, arbitrary order, 
 - Do NOT use `distinct tuple`.
 - Do NOT use `float` for money.
 - Do NOT use `discard` on a `Future`.
-- Do NOT use `Natural` nor `Positive` as return type.
+- Do NOT use `Natural` nor `Positive` as return type for integers, use `int` or `uint` as return type instead.
 - Do NOT use `try` blocks with lots of `except` branches, use explicit control flow instead.
 - Do NOT repeat `&` too much to concatenate strings, use `add` instead.
 - Do NOT repeat `&` too much to format strings, use `strformat` instead.
