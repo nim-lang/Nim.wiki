@@ -1430,6 +1430,21 @@ var anon = func (x: int): bool =
 assert anon(9)
 ```
 
+Python anonymous functions can not use `return`, but just works in Nim: 
+
+```python
+example = lambda: return 42
+assert example() == 42
+```
+
+Complains `SyntaxError: invalid syntax`.
+
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+let example = func: int = return 42
+assert example() == 42
+```
+
 [Anonymous Functions in Nim](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs) is basically a function without a name.
 
 
