@@ -1445,6 +1445,24 @@ let example = func: int = return 42
 assert example() == 42
 ```
 
+Python anonymous functions can not use `yield`, but just works in Nim: 
+
+```python
+example = lambda: for i in range(0, 9): yield i
+
+for _ in example(): pass
+```
+
+Complains `SyntaxError: invalid syntax`.
+
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+let example = iterator: int = 
+  for i in 0..9: yield i
+
+for _ in example(): discard
+```
+
 [Anonymous Functions in Nim](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs) is basically a function without a name.
 
 
