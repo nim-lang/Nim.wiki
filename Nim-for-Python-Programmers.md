@@ -32,7 +32,7 @@ Execution model      | Virtual Machine (Interpreter)        | Machine code via C
 Written using        | C (CPython)                          | Nim
 License              | Python Software Foundation License   | [MIT](https://tldrlegal.com/license/mit-license)
 Version (Major)      | `3.x`                                | `1.x`
-Metaprogramming      | :heavy_check_mark: metaclass, exec, eval, [ast](https://docs.python.org/3/library/ast.html) (Run-time code expansion) | :heavy_check_mark: template, macros (Compile-time code expansion)
+Metaprogramming      | :heavy_check_mark: metaclass, exec, eval, [ast](https://docs.python.org/3/library/ast.html) (Run-time code expansion) | :heavy_check_mark: [template, macros](https://nim-lang.github.io/Nim/manual.html#macros) (Compile-time code expansion)
 Memory management    | Garbage collector                    | [Multi-paradigm memory management](https://nim-lang.github.io/Nim/gc.html) (garbage collectors, [ARC/ORC](https://www.youtube.com/watch?v=aUJcYTnPWCg), manual)
 Typing               | Dynamic, Duck Typing                 | Static
 Dependent types      | :negative_squared_cross_mark:        | :heavy_check_mark: Partial support
