@@ -17,7 +17,7 @@
 | [Templates](#Templates) | [Nim running Interpreted](https://nim-lang.org/docs/nims.html) | [Nim on the browser](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | [Standard Library Equivalents](#Standard-Library-Equivalents) |
 | [Async](#Async) | [Install Nim from PIP](https://github.com/juancarlospaco/choosenim_install#use) | [Cheatsheet PDF](https://www.overleaf.com/read/svnxffsjvscy) | [Arrow Functions](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#Arrow-Functions) |
 | [How to share variables between functions?](#How-to-share-variables-between-functions) | [Change File Permissions](#Change-File-Permissions) | [Temporarily Change Folder](#Temporarily-Change-Folder) | [Pattern Matching](https://github.com/nim-lang/fusion/blob/master/src/fusion/matching.rst) |
-| [Best Practices](#best-practices) |  |  |  |
+| [Best Practices](#best-practices) | [In-Place Vs Out-Place](#in-Place-vs-out-place) |  |  |
 | [Arduino, MicroPython, ESP32, FreeRTOS](#MicroPython) | [LiveCoding, FoxDot, SuperCollider](#SuperCollider) | [PIP-installable Nim embedded inside Python](https://github.com/juancarlospaco/nim4py#nim4python) | [Install Nim packages from PIP](https://github.com/juancarlospaco/nimble_install#use) |
 
 * [English Version](https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers#table-of-contents)
@@ -1954,6 +1954,44 @@ assert food.object_attribute == 9
 ```
 
 You can pass functions as argument of functions like in Python.
+
+
+### In-Place Vs Out-Place
+
+If you are migrating from an interpreted language, like Python or JavaScript,
+you may find strange mentions of "In-Place" and "Out-Place" somewhere in Nim,
+if you dont know what it means then Nim looks like having duplicated functions.
+
+Python allocates a new string or object when something on it changes somehow,
+lets say you have a huge string on a variable and change 1 character of it,
+it duplicates the string on memory but the new copy has 1 character changed,
+thats working on a new copy, thats named "Out-Place", most Python works like this,
+on the example of the big string, Nim only changes the character you want to change,
+not duplicating the string in memory, has some functions that work in-place,
+some functions work on a new copy, documentation usually explains it,
+using `macro` Nim can turn from an in-place function to out-place one.
+
+Nim stdlib modules designed for the JavaScript target usually work on a new copy,
+because how the JavaScript target is, no in-place API or no benefits on using it.
+
+Some Nim stdlib modules that work on a new copy may or may not be changed to work in-place in the future.
+
+Examples:
+
+```nim
+import sugar  # sugar.dup
+
+func inplace_function(s: var string) =  # Does not use "string" but "var string"
+  s = "CHANGED"
+
+# In-Place algo.
+var bar = "in-place"
+inplace_function(bar)  ## Variable mutated in-place.
+assert bar == "CHANGED"
+
+# Out-Place algo.
+assert "out-place".dup(inplace_function) == "CHANGED"  ## Variable mutated on a new copy.
+```
 
 
 ### Best Practices
