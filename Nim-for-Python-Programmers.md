@@ -1969,7 +1969,7 @@ thats working on a new copy, thats named "Out-Place", most Python works like thi
 on the example of the big string, Nim only changes the character you want to change,
 not duplicating the string in memory, has some functions that work in-place,
 some functions work on a new copy, documentation usually explains it,
-using `macro` Nim can turn from an in-place function to out-place one.
+[using `macro` Nim can turn from an in-place function to out-place one.](https://nim-lang.github.io/Nim/sugar.html#dup.m%2CT%2Cvarargs%5Buntyped%5D)
 
 Nim stdlib modules designed for the JavaScript target usually work on a new copy,
 because how the JavaScript target is, no in-place API or no benefits on using it.
