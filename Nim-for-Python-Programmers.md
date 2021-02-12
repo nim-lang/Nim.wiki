@@ -1977,6 +1977,8 @@ Practical "best practice" random suggestion guide. TLDR style, arbitrary order, 
 - For Debugging `echo`, `repr`, `astToStr`, `assert`, `expandMacros` are useful.
 - For Macros use `quote do:` instead of `parseStmt` and string ops.
 - For designing new Macros, write the code you want to generate inside a `dumpAstGen` block and check the macro printed.
+- Use `string` to represent strings, ASCII or Unicode, that are not raw binary blobs.
+- Use `seq[byte]` to represent raw binary blobs, that are not strings ASCII or Unicode.
 - Use `func` and `proc` even for OOP, do not use `method` because most code can be done without `method`.
 - Do NOT use `distinct tuple`.
 - Do NOT use `float` for money.
