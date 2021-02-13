@@ -658,6 +658,7 @@ scaling with size, the more you use it the slower it goes,
 `dataclass`, `metaclass`, Decorators, etc can be more than 25 ~ 50x slower than a normal `class`,
 [`pathlib.Path` and its methods can be more than 25 ~ 50x slower than a normal `str`](https://youtu.be/tFrh9hKMS6Y),
 and defeats any optimization, including a `.pyc` file.
+Cython does not have CTFE, so it does not help with this specifically.
 
 - Nim code expansion is done at compile-time, making its code generation zero cost at run-time.
 
