@@ -555,12 +555,6 @@ Is best practice to put all your types near the top of the file, but not mandato
 Imagine it like **functions get "glued" to the objects at compile-time**,
 then you can use it at run-time as if it was Python class and methods.
 
-Python objects that internally use code generation are very very slow, scaling with size,
-`dataclass`, `metaclass`, Decorators, etc can be more than 25 ~ 50x slower than a normal `class`,
-`pathlib.Path` and its methods can be more than 25 ~ 50x slower than a normal `str`,
-and defeats any optimization, including a `.pyc` file,
-Nim code expansion is done at compile-time, making its code generation zero cost at run-time.
-
 From Python to Nim *as minimum as possible* example:
 
 ```python
@@ -655,6 +649,17 @@ func initCat(): Cat =
   result.playfulness = 9.0 # Set default value to 9.0
   result.sleeping = true   # Set default value to true
 ```
+
+
+## Run-Time Code Expansion
+
+Python objects that *internally* use code generation are very very slow, 
+scaling with size, the more you use it the slower it goes,
+`dataclass`, `metaclass`, Decorators, etc can be more than 25 ~ 50x slower than a normal `class`,
+[`pathlib.Path` and its methods can be more than 25 ~ 50x slower than a normal `str`](https://youtu.be/tFrh9hKMS6Y),
+and defeats any optimization, including a `.pyc` file.
+
+- Nim code expansion is done at compile-time, making its code generation zero cost at run-time.
 
 
 ## Ranges
