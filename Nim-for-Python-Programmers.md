@@ -556,8 +556,8 @@ Imagine it like **functions get "glued" to the objects at compile-time**,
 then you can use it at run-time as if it was Python class and methods.
 
 Python objects that internally use code generation are very very slow, scaling with size,
-`dataclass`, `metaclass`, Decorators, etc can be more than 25~50x slower than a normal `class`,
-`pathlib.Path` and its methods can be more than 25~50x slower than a normal `str`,
+`dataclass`, `metaclass`, Decorators, etc can be more than 25 ~ 50x slower than a normal `class`,
+`pathlib.Path` and its methods can be more than 25 ~ 50x slower than a normal `str`,
 and defeats any optimization, including a `.pyc` file,
 Nim code expansion is done at compile-time, making its code generation zero cost at run-time.
 
