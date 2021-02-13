@@ -661,6 +661,9 @@ and defeats any optimization, including a `.pyc` file.
 
 - Nim code expansion is done at compile-time, making its code generation zero cost at run-time.
 
+See also:
+- [`macros.expandMacros` shows you the code expansion on the terminal during compilation](https://nim-lang.github.io/Nim/macros.html#expandMacros.m%2Ctyped)
+
 
 ## Ranges
 
