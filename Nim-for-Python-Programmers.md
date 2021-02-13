@@ -17,7 +17,7 @@
 | [Templates](#Templates) | [Nim running Interpreted](https://nim-lang.org/docs/nims.html) | [Nim on the browser](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | [Standard Library Equivalents](#Standard-Library-Equivalents) |
 | [Async](#Async) | [Install Nim from PIP](https://github.com/juancarlospaco/choosenim_install#use) | [Cheatsheet PDF](https://www.overleaf.com/read/svnxffsjvscy) | [Arrow Functions](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#Arrow-Functions) |
 | [How to share variables between functions?](#How-to-share-variables-between-functions) | [Change File Permissions](#Change-File-Permissions) | [Temporarily Change Folder](#Temporarily-Change-Folder) | [Pattern Matching](https://github.com/nim-lang/fusion/blob/master/src/fusion/matching.rst) |
-| [Best Practices](#best-practices) | [In-Place Vs Out-Place](#in-Place-vs-out-place) | [Run in NodeJS](#nodejs-compatibility) |  |
+| [Best Practices](#best-practices) | [In-Place Vs Out-Place](#in-Place-vs-out-place) | [Run in NodeJS](#nodejs-compatibility) | [Code Expansion](#run-time-code-expansion) |
 | [Arduino, MicroPython, ESP32, FreeRTOS](#MicroPython) | [LiveCoding, FoxDot, SuperCollider](#SuperCollider) | [PIP-installable Nim embedded inside Python](https://github.com/juancarlospaco/nim4py#nim4python) | [Install Nim packages from PIP](https://github.com/juancarlospaco/nimble_install#use) |
 
 * [English Version](https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers#table-of-contents)
