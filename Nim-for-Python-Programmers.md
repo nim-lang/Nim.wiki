@@ -2012,6 +2012,8 @@ Practical "best practice" random suggestion guide. TLDR style, arbitrary order, 
 - [Use `auto` instead of `any`.](https://github.com/nim-lang/RFCs/issues/281#issue-737225894)
 - [Use `self` instead of `this`.](https://github.com/nim-lang/Nim/pull/16927#issue-567131544)
 - Use `const` and `let` if possible.
+- Use `import` for **public** code, instead of `include`.
+- Use `include` for **unittesting private code**, instead of `import`.
 - [Use Testament](https://nim-lang.github.io/Nim/testament.html) instead of `unittest`.
 - [Use `runnableExamples` for documentation.](https://nim-lang.github.io/Nim/system.html#runnableExamples%2Cstring%2Cuntyped)
 - Use `tuple` to return multiple values of different types.
