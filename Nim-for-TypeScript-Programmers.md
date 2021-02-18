@@ -197,13 +197,21 @@ they get compiled into normal Nim code, providing excellent performance.
 
 [Karax](https://github.com/pragmagic/karax) does Client-Side Render in Nim, it can do Server-Side render too, includes local dev server, among other really cool things.
 
-**Hello World:**
+**Hello World, Client-Side**
 
 ```nim
 include karax/prelude
 setRenderer (func(): auto = buildHtml(tdiv): text"Hello World")
 ```
 
+**Hello World, Server-Side:**
+
+```nim
+import karax/[karaxdsl,vdom]
+writeFile "app.html", $(block: buildHtml(tdiv):
+  h1: text"Hello World"
+  p: text"Compile:  nim r file.nim ")
+```
 
 ![Karax Clien Side Render](https://raw.githubusercontent.com/juancarlospaco/nim-presentation-slides/master/karax.png)
 
