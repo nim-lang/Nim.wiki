@@ -542,6 +542,41 @@ See also:
 - [Views](https://nim-lang.github.io/Nim/manual_experimental.html#view-types)
 
 
+## Data Type Sizes
+
+- Whats the size of the different data types?.
+
+```nim
+import json
+
+type Foo = object            
+type Bar = enum true, false  
+
+# (Weird spacing intended)
+assert sizeOf( Foo )        == 1
+assert sizeOf( Bar )        == 1
+assert sizeOf( bool )       == 1
+assert sizeOf( {true} )     == 1
+assert sizeOf( [true] )     == 1
+assert sizeOf( (true) )     == 1
+assert sizeOf( int8 )       == 1
+
+assert sizeOf( {'k': 'v'} ) == 2
+assert sizeOf( int16 )      == 2
+
+assert sizeOf( int32 )      == 4
+assert sizeOf( float32 )    == 4
+
+assert sizeOf( int )        == 8
+assert sizeOf( float )      == 8
+assert sizeOf( @[true] )    == 8
+assert sizeOf( %*{} )       == 8
+assert sizeOf( pointer )    == 8
+```
+
+This is only approximation for the empty primitives on 64Bit.
+
+
 ## Objects
 
 Objects in Nim behave quite differently from classes in Python.
