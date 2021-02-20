@@ -2059,7 +2059,7 @@ Practical "best practice" random suggestion guide. TLDR style, arbitrary order, 
 - Use `Natural` or `Positive` as argument or input type for non-negative integers.
 - Use `char` overload to operate on single letters, example `"foo" & '\n'` instead of `"foo" & "\n"`.
 - For Debugging mark your code with `{.deprecated.}` **Temporarily** to find where a function is used.
-- For Debugging `echo`, `repr`, `astToStr`, `assert`, `expandMacros` are useful.
+- For Debugging `echo`, `repr`, `astToStr`, `assert`, `expandMacros`, `expandArc` are useful.
 - For Macros use `quote do:` instead of `parseStmt` and string ops.
 - For designing new Macros, write the code you want to generate inside a `dumpAstGen` block and check the macro printed.
 - Use `string` to represent strings, ASCII or Unicode, that are not raw binary blobs.
