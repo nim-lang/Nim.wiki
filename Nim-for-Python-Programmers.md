@@ -615,7 +615,7 @@ type Kitten = object of Animal
 assert Kitten is Animal
 ```
 
-Python-like object orientation example:
+Python-like object orientation examples:
 
 ``` Nim
 type Animal = ref object of RootObj ## Animal base object.
@@ -633,6 +633,33 @@ kitten.increase_age()               # Cat object function used.
 
 assert kitten.name == "Tom"         # Assert on Cat object.
 assert kitten.age == 1
+```
+
+Deep inheritance example:
+
+```nim
+type
+  LUCA        = ref object of RootObj
+  Archea      = ref object of LUCA
+  Prokaryota  = ref object of Archea
+  Eukaryota   = ref object of Prokaryota
+  Animalia    = ref object of Eukaryota
+  Chordata    = ref object of Animalia
+  Mammalia    = ref object of Chordata
+  Primates    = ref object of Mammalia
+  Haplorhini  = ref object of Primates
+  Simiiformes = ref object of Haplorhini
+  Hominidae   = ref object of Simiiformes
+  Homininae   = ref object of Hominidae
+  Hominini    = ref object of Homininae
+  Homo        = ref object of Hominini
+  Homosapiens = ref object of Homo
+
+assert Homosapiens() is LUCA
+assert LUCA() isnot Homosapiens
+assert sizeOf(Homosapiens) == sizeOf(LUCA)
+let human = Homosapiens()
+assert human is Homosapiens
 ```
 
 See also:
