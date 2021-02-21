@@ -122,7 +122,7 @@ assert variable == 18297
 
 This works with function calls too:
 ```nim
-import strutils
+import std/strutils
 
 var variable = "  12345  "
   .strip
@@ -323,20 +323,20 @@ proc add[T](x: var seq[T]; y: sink T)
 
 Import                                      | :snake: Python                  | :crown: Nim
 --------------------------------------------|---------------------------------|-----------------------------
-Only one symbol, use unqualified            | `from math import sin`          | `from math import sin`
-All symbols, use unqualified                | `from math import *`            | **`import math` (recommended)**
-All symbols, use fully qualified            | **`import math` (recommended)** | `from math import nil`
-"import as" another name                    | `import math as potato`         | `import math as potato`
-Both of the above at the same time          | :negative_squared_cross_mark:   | `from math as m import nil`
-All symbols except one, use unqualified     | :negative_squared_cross_mark:   | `import math except sin`
-All symbols except several, use unqualified | :negative_squared_cross_mark:   | `import math except sin, tan, PI`
+Only one symbol, use unqualified            | `from math import sin`          | `from std/math import sin`
+All symbols, use unqualified                | `from math import *`            | **`import std/math` (recommended)**
+All symbols, use fully qualified            | **`import math` (recommended)** | `from std/math import nil`
+"import as" another name                    | `import math as potato`         | `import std/math as potato`
+Both of the above at the same time          | :negative_squared_cross_mark:   | `from std/math as m import nil`
+All symbols except one, use unqualified     | :negative_squared_cross_mark:   | `import std/math except sin`
+All symbols except several, use unqualified | :negative_squared_cross_mark:   | `import std/math except sin, tan, PI`
 Include another module in this module       | :negative_squared_cross_mark:   | `include somemodule`
 
 **Your modules and types are not going to collide!, even if you have types named like modules, just chill and keep coding...**
 
-In Nim, ``import math`` imports all the symbols from the ``math`` module (``sin``, ``cos``, etc) so that they can be used unqualified. The Python equivalent is ``from math import *``.
+In Nim, ``import std/math`` imports all the symbols from the ``math`` module (``sin``, ``cos``, etc) so that they can be used unqualified. The Python equivalent is ``from math import *``.
 
-If you prefer to not import all the symbols, and always use qualified names instead, the Nim code is ``from math import nil``. Then you can call ``math.sin()``, ``math.cos()``, etc. The Python equivalent is ``import math``.
+If you prefer to not import all the symbols, and always use qualified names instead, the Nim code is ``from std/math import nil``. Then you can call ``math.sin()``, ``math.cos()``, etc. The Python equivalent is ``import math``.
 
 It is generally safe to import all names in Nim because the compiler will not actually compile any unused functions (so there's no overhead), and since Nim is statically typed, it can usually distinguish between the two imported functions with the same names based on the types of the arguments they are called with. In the rare cases where the types are the same, you can still fully qualify the name to disambiguate.
 
@@ -384,9 +384,9 @@ More examples:
 ## This is documentation for the module.
 #  This is a comment.
 include prelude
-import sugar as stevia
-from math import nil
-from with as what import nil
+import std/sugar as stevia
+from std/math import nil
+from std/with as what import nil
 ```
 
 
@@ -459,7 +459,7 @@ Nim comes built-in with [NimSuggest](https://nim-lang.org/docs/nimsuggest.html) 
 Contrary to Python, Nim type system has all the info about all the symbols:
 
 ```nim
-import macros
+import std/macros
 macro findSym(thing: typed) = echo thing.getType.lineInfo
 
 findSym:
@@ -547,7 +547,7 @@ See also:
 - Whats the size of the different data types?.
 
 ```nim
-import json
+import std/json
 
 type Foo = object            
 type Bar = enum true, false  
@@ -924,7 +924,7 @@ For "With Context Manager" in Nim you have the following options:
 | Formatted String Literals | `f"foo {1 + 2} bar {variable}"` | [`fmt"foo {1 + 2} bar {variable}"`](https://nim-lang.org/docs/strformat.html) |
 | Levenshtein distance | :negative_squared_cross_mark: | [`editDistance("Kitten", "Bitten")`](https://nim-lang.org/docs/editdistance.html) |
 
-- **Nim string operations require [`import strutils`.](https://nim-lang.org/docs/strutils.html)**
+- **Nim string operations require [`import std/strutils`.](https://nim-lang.org/docs/strutils.html)**
 - A [very detailed comparison.](https://scripter.co/notes/string-functions-nim-vs-python/)
 
 #### String Efficiency
@@ -995,7 +995,7 @@ ope
 You can choose a custom character pair to open and close the formatting inside the string just passing the `char` as argument:
 
 ```nim
-import strformat
+import std/strformat
 let variable = 42
 assert fmt("( variable ) { variable }", '(', ')') == "42 { variable }"
 assert fmt("< variable > { variable }", '<', '>') == "42 { variable }"
@@ -1004,7 +1004,7 @@ assert fmt("< variable > { variable }", '<', '>') == "42 { variable }"
 Using characters like Backtick and Space `' '` works:
 
 ```nim
-import strformat
+import std/strformat
 let variable = 42
 assert fmt(" variable`{variable}", ' ', '`') == "42{variable}"
 ```
@@ -1097,7 +1097,7 @@ can be anonymous or named, named tuple has no extra overhead over anonymous tupl
 
 #### Named Tuple
 
-- Keys named, no Tuple name. Python NamedTuple requires `import collections`.
+- Keys named, no Tuple name. Python NamedTuple requires `import std/collections`.
 
 ```python
 collections.namedtuple("_", "key0 key1")("foo", 42)
@@ -1109,7 +1109,7 @@ collections.namedtuple("_", "key0 key1")("foo", 42)
 
 #### Named Tuple
 
-- Keys named, Tuple named. Python NamedTuple requires `import collections`.
+- Keys named, Tuple named. Python NamedTuple requires `import std/collections`.
 
 ```python
 collections.namedtuple("NameHere", "key0 key1")("foo", 42)
@@ -1169,7 +1169,7 @@ let variable =
 The comprehensions can be nested, multi-line, multi-expression, zero overhead:
 
 ```nim
-import sugar
+import std/sugar
 
 let values = collect(newSeq):
   for val in [1, 2]:
@@ -1195,7 +1195,7 @@ Python Comprehensions convert the code to a Generator,
 but Nim Comprehensions do not convert the code to an Iterator:
 
 ```nim
-import sugar
+import std/sugar
 
 func example() =
   discard collect(newSeq):
@@ -1238,7 +1238,7 @@ let variable = collect(initTable(4)):
   for key, value in @[-9, 1, 42, 0, -1, 9]: {key: value}
 ```
 
-- `collect()` requires [`import sugar`.](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped)
+- `collect()` requires [`import std/sugar`.](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped)
 
 
 ## Set Comprehensions
@@ -1252,7 +1252,7 @@ let variable = collect(initHashSet):
   for item in @[-9, 1, 42, 0, -1, 9]: {item}
 ```
 
-- `collect()` requires [`import sugar`.](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped)
+- `collect()` requires [`import std/sugar`.](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped)
 
 
 ## Sets
@@ -1260,7 +1260,7 @@ let variable = collect(initHashSet):
 | Lang                      | Set        | Ordered Set                   | Bitset                        | [Bit Fields](https://en.wikipedia.org/wiki/Bit_field) | Imports       | 
 |---------------------------|------------|-------------------------------|-------------------------------|---------------|---------------|
 :snake: Python              | `set()`    | :negative_squared_cross_mark: | :negative_squared_cross_mark: | :negative_squared_cross_mark: |               | 
-:crown: Nim                 | [`HashSet()`](https://nim-lang.github.io/Nim/sets.html#HashSet) | [`OrderedSet()`](https://nim-lang.github.io/Nim/sets.html#OrderedSet)       | [`set`](http://nim-lang.org/docs/manual.html#types-set-type) | [Bit Fields](https://nim-lang.org/docs/manual.html#set-type-bit-fields) | `import sets` |   
+:crown: Nim                 | [`HashSet()`](https://nim-lang.github.io/Nim/sets.html#HashSet) | [`OrderedSet()`](https://nim-lang.github.io/Nim/sets.html#OrderedSet)       | [`set`](http://nim-lang.org/docs/manual.html#types-set-type) | [Bit Fields](https://nim-lang.org/docs/manual.html#set-type-bit-fields) | `import std/sets` |   
 
 - **Python Set can be replaced with [HashSet](http://nim-lang.org/docs/sets.html).**
 
@@ -1294,8 +1294,8 @@ Use [Tables](http://nim-lang.org/docs/tables.html) for Python dicts.
 
 | Lang                      | Dictionary | Ordered Dictionary          | Counter        | Imports              | 
 |---------------------------|------------|-----------------------------|----------------|----------------------|
-:snake: Python              | `dict()`   | `OrderedDict()`             | `Counter()`    | `import collections` | 
-:crown: Nim                 | [`Table()`](https://nim-lang.org/docs/tables.html#basic-usage-table) |  [`OrderedTable()`](https://nim-lang.org/docs/tables.html#basic-usage-orderedtable) | [`CountTable()`](https://nim-lang.org/docs/tables.html#basic-usage-counttable) | `import tables`      |   
+:snake: Python              | `dict()`   | `OrderedDict()`             | `Counter()`    | `import std/collections` | 
+:crown: Nim                 | [`Table()`](https://nim-lang.org/docs/tables.html#basic-usage-table) |  [`OrderedTable()`](https://nim-lang.org/docs/tables.html#basic-usage-orderedtable) | [`CountTable()`](https://nim-lang.org/docs/tables.html#basic-usage-counttable) | `import std/tables`      |   
 
 #### Table Constructors
 ```python
@@ -1326,7 +1326,7 @@ to_count_table("abcabb")
 
 **Examples:**
 ``` Nim
-import tables
+import std/tables
 
 var dictionary = to_table({"hi": 1, "there": 2})
 
@@ -1403,12 +1403,12 @@ const constant = static_read("yourfile.txt")  # Returns a string at compile-time
 ## Change File Permissions
 
 ```python
-import os
+import std/os
 os.chmod("file.txt", 0o777)
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-import filepermissions
+import fusion/filepermissions
 chmod "file.txt", 0o777
 ```
 
@@ -1422,7 +1422,7 @@ See https://nim-lang.github.io/fusion/src/fusion/filepermissions.html
 ## Temporarily Change Folder
 
 ```python
-import os
+import std/os
 
 class withDir:
     # Unsafe without a __del__()
@@ -1444,7 +1444,7 @@ print("Go back outside subfolder")
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-import scripting
+import fusion/scripting
 
 withDir "subfolder":
   echo "Inside subfolder"
@@ -1477,7 +1477,7 @@ echo map([1, 2,-3, 5, -9], isPositive)
 echo filter([1, 2,-3, 5, -9], isPositive)
 ```
 
-- Map and Filter operations requires [`import sequtils`.](https://nim-lang.org/docs/sequtils.html)
+- Map and Filter operations requires [`import std/sequtils`.](https://nim-lang.org/docs/sequtils.html)
 
 
 ## Lambdas
@@ -1590,7 +1590,7 @@ is a function that converts from `array` to `seq`.
 Python uses multi-line strings with JSON inside, Nim uses literal JSON directly on the code.
 
 ```python
-import json
+import std/json
 
 variable = """{
     "key": "value",
@@ -1637,7 +1637,7 @@ when is_main_module:
 ## Unittests
 
 ```python
-import unittest
+import std/unittest
 
 
 def setUpModule():
@@ -1669,7 +1669,7 @@ if __name__ == "__main__":
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-import unittest
+import std/unittest
 
 suite "Test Name":
 
@@ -2051,7 +2051,7 @@ Some Nim stdlib modules that work on a new copy may or may not be changed to wor
 Examples:
 
 ```nim
-import sugar  # sugar.dup
+import std/sugar  # sugar.dup
 
 func inplace_function(s: var string) =  # Does not use "string" but "var string"
   s = "CHANGED"
