@@ -635,7 +635,7 @@ assert kitten.name == "Tom"         # Assert on Cat object.
 assert kitten.age == 1
 ```
 
-Deep inheritance example:
+Inheritance example:
 
 ```nim
 type
