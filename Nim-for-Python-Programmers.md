@@ -760,6 +760,15 @@ for i in countdown(9, 0, 2):
   echo i  # Prints 9, 7, 5, 3, 1
 ```
 
+Convert from `range` to `seq`:
+```nim
+import sequtils
+
+const subrange = 0..9
+const seqrange = toSeq(subrange)
+assert seqrange is seq[int]
+```
+
 See also:
 - [enumerate](https://nim-lang.github.io/Nim/enumerate.html#enumerate.m%2CForLoopStmt)
 
