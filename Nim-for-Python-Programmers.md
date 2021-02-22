@@ -2074,12 +2074,14 @@ Practical "best practice" random suggestion guide. TLDR style, arbitrary order, 
 - [Use `auto` instead of `any`.](https://github.com/nim-lang/RFCs/issues/281#issue-737225894)
 - [Use `self` instead of `this`.](https://github.com/nim-lang/Nim/pull/16927#issue-567131544)
 - Use `const` and `let` if possible.
+- Put your types near the top of the file.
 - Use `import` for **public** code, instead of `include`.
 - Use `include` for **unittesting private code**, instead of `import`.
 - [Use Testament](https://nim-lang.github.io/Nim/testament.html) instead of `unittest`.
 - [Use `runnableExamples` for documentation.](https://nim-lang.github.io/Nim/system.html#runnableExamples%2Cstring%2Cuntyped)
 - Use `tuple` to return multiple values of different types.
 - Use standard library imports prefixed with `std/`, like `std/os`, etc.
+- Use `when isMainModule:` so the code works as library and executable.
 - Design your code to work in-place, then [out-place if needed using `sugar.dup`.](https://nim-lang.github.io/Nim/sugar.html#dup.m%2CT%2Cvarargs%5Buntyped%5D)
 - Prefer in-place functions, example `sort` instead of `sorted` if appropriate.
 - [Use `options` for optional types and optional returns, `Option` is lightweight.](https://nim-lang.github.io/Nim/options.html#basic-usage)
@@ -2096,6 +2098,7 @@ Practical "best practice" random suggestion guide. TLDR style, arbitrary order, 
 - Do NOT use `float` for money.
 - Do NOT use `discard` on a `Future`.
 - Do NOT add **unused** label names to `block`.
+- Do NOT use variable names on all uppercase, unless it is for FFI purposes.
 - Do NOT use `Natural` nor `Positive` as return type for integers, use `int` or `uint` as return type instead.
 - Do NOT use `try` blocks with lots of `except` branches, use explicit control flow instead.
 - Do NOT repeat `&` too much to concatenate strings, use `add` instead.
