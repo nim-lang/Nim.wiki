@@ -724,6 +724,11 @@ Cython does not have CTFE, so it does not help with this specifically.
 
 - Nim code expansion is done at compile-time, making its code generation zero cost at run-time.
 
+Example of ARC code expansion during compilation using `--expandArc`,
+this is how Nim does compile-time memory management (approximation):
+
+![](https://raw.githubusercontent.com/juancarlospaco/nim-presentation-slides/master/Nim_ARC.png)
+
 See also:
 - [`macros.expandMacros` shows you the code expansion on the terminal during compilation](https://nim-lang.github.io/Nim/macros.html#expandMacros.m%2Ctyped)
 
