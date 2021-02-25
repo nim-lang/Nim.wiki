@@ -171,6 +171,8 @@ function_name(argument0, argument1: int) {.noSideEffect.} => argument0 + argumen
 let variab = (argument0, argument1: int) {.noSideEffect.} => argument0 + argument1
 ```
 
+- [Note that `.then()` and `.catch()` works for Async code.](https://github.com/nim-lang/Nim/pull/16871#issue-564361569)
+
 
 ## Server-Side Render
 
