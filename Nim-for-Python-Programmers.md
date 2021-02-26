@@ -201,6 +201,11 @@ Output:
 Error: undeclared identifier: 'x'
 ```
 
+Note that in the example we use a simple `int`,
+but imagine if `x` was a few Gigabytes of RAM in size,
+it may "leak" out of the `for` loop, to the rest of the outer or main scope.
+
+
 Another example:
 
 ```python
