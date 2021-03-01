@@ -5,7 +5,7 @@
 | [Standard Library](#standard-library) | [Nim Distribution](#nim-distribution) | [Packages Security](#packages-security) | [MetaPackages](#metapackages) |
 | [Algorithms & data structures](#algorithms--data-structures) | [Text](#text) | [Languages](#language) | [Development](#development) |
 | [System](#system) | [Database](#database) | [Multimedia](#multimedia) | [Web](#web) |
-| [Internet](#internet) | [Specific targets](#specific-targets) | [IoT](#iot) | [Cloud](#cloud) |
+| [Internet](#internet) | [Specific targets](#specific-targets) | [IoT & Embedded](#iot) | [Cloud](#cloud) |
 | [GUI](#gui) | [Games](#games) | [Science](#science) | [Vertical Domains](#vertical-domains) |
 
 See also: [Nimble web](http://nimble.directory) 
@@ -43,6 +43,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - murmurhash: https://github.com/cwpearson/nim-murmurhash
     - NiMPC: https://github.com/markspanbroek/nimpc
     - shimsham: https://github.com/apense/shimsham
+    - Constantine: https://github.com/mratsim/constantine
   * Random
     - drand: https://github.com/JeffersonLab/drand48
     - random: https://github.com/oprypin/nim-random
@@ -53,7 +54,9 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     * Numerical methods
       - numericalnim: https://github.com/HugoGranstrom/numericalnim/
     * Tensors, matrix
+      - Arraymancer: https://github.com/mratsim/Arraymancer
       - neo: https://unicredit.github.io/neo/
+      - Flambeau: https://github.com/SciNim/flambeau
     * Statistics
       - alea: https://github.com/unicredit/alea
     * Sets
@@ -412,10 +415,14 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     * Websockets
 
 
-## IoT
+## IoT & Embedded
   * Hardware
     - boneIO: https://github.com/xyz32/boneIO
-
+  * Microcontrollers
+    - MSP430f5510 (6kB): https://gitlab.com/jalexander8717/msp430f5510-nim
+    - STM32F3 (16 kB): https://github.com/mwbrown/nim_stm32f3
+    - Arduino + Mediatek LinkIt ONE SDK: https://github.com/gokr/ardunimo
+    - Arduino ESP8266 + Flashing Nim into Arduino: https://gitlab.com/NetaLabTek/Arduimesp
 
 ## Cloud
   * Distributed systems
