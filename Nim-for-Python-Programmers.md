@@ -2186,6 +2186,10 @@ Nim binaries are small when built for Release and it can fit the hardware tiny s
 - https://github.com/cfvescovo/Arduino-Nim#arduino-nim
 - https://gitlab.com/nimbed/nimbed#nimbed
 - https://gitlab.com/endes123321/led-controller-frontend#led-controller-frontend
+- https://gitlab.com/jalexander8717/msp430f5510-nim
+- https://github.com/mwbrown/nim_stm32f3
+- https://github.com/gokr/ardunimo
+- https://gitlab.com/NetaLabTek/Arduimesp
 - https://ftp.heanet.ie/mirrors/fosdem-video/2020/AW1.125/nimoneverything.webm
 
 
