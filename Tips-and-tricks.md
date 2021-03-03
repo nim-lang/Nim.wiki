@@ -199,12 +199,12 @@ You have defined a `dsl:` and you want to define an `options:` template that can
 ```nim
 template dsl*(body: untyped) =
   block:
-    let inDsl {. inject, used .} = true
+    const inDsl {.inject, used.} = true
     # Here define the dsl code...
 
 template options(body: untyped) =
   when not declaredInScope(inDsl):
-    {. fatal: "`options` can be used only in `dsl` block" .}
+    {.fatal: "`options` can be used only in `dsl` block".}
     # Here define the options code...
 ```
 
