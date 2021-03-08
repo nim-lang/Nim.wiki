@@ -392,6 +392,9 @@ func functionName(argument: SomeNumber) {.importjs: """ console.log(#) """.}
 - https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-importjs-pragma
 - If the function has no arguments, then `@` generates nothing (empty).
 - If the function has no arguments, then `#` produces an error.
+- Note that with `@` commas are automatically inserted, with `#` you must add the commas.
+- You can use multi-line strings for the patterns.
+- You can use `strformat` for the patterns, but you must import `strformat`.
 
 Lets compile this tiny example to JavaScript target:
 
