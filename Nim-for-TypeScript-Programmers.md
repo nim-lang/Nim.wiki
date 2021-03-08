@@ -390,6 +390,8 @@ func functionName(argument: SomeNumber) {.importjs: """ console.log(#) """.}
 - [Ensure that DOM is ready](https://developer.mozilla.org/en-US/docs/Web/API/Document/readyState#Examples) using vanilla JavaScript `(function(){  ...  })();`.
 - [Enforce Strict Mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode) using vanilla JavaScript `"use strict";`.
 - https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-importjs-pragma
+- If the function has no arguments, then `@` generates nothing (empty).
+- If the function has no arguments, then `#` produces an error.
 
 Lets compile this tiny example to JavaScript target:
 
