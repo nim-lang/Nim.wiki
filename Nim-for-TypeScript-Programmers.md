@@ -194,19 +194,7 @@ they get compiled into normal Nim code, providing excellent performance.
 </xml>
 ```
 
-
-## Client-Side Render
-
-[Karax](https://github.com/pragmagic/karax) does Client-Side Render in Nim, it can do Server-Side render too, includes local dev server, among other really cool things.
-
-**Hello World, Client-Side**
-
-```nim
-include karax/prelude
-setRenderer (func(): auto = buildHtml(tdiv): text"Hello World")
-```
-
-**Hello World, Server-Side:**
+**Hello World, Server-Side, with Karax:**
 
 ```nim
 import karax/[karaxdsl,vdom]
@@ -215,7 +203,7 @@ writeFile "app.html", $(block: buildHtml(tdiv):
   p: text"Compile:  nim r file.nim ")
 ```
 
-**Hello World, Server-Side with Bulma CSS:**
+**Hello World, Server-Side with Bulma CSS and Karax:**
 
 ```nim
 include prelude
@@ -238,6 +226,18 @@ writeFile "example.html", $(block: buildHtml(tdiv):
 
       code(class="code"): text"""echo "Hello World" """
 )
+```
+
+
+## Client-Side Render
+
+[Karax](https://github.com/pragmagic/karax) does Client-Side Render in Nim, it can do Server-Side render too, includes local dev server, among other really cool things.
+
+**Hello World, Client-Side**
+
+```nim
+include karax/prelude
+setRenderer (func(): auto = buildHtml(tdiv): text"Hello World")
 ```
 
 ![Karax Clien Side Render](https://raw.githubusercontent.com/juancarlospaco/nim-presentation-slides/master/karax.png)
