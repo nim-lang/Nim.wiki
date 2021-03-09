@@ -215,6 +215,31 @@ writeFile "app.html", $(block: buildHtml(tdiv):
   p: text"Compile:  nim r file.nim ")
 ```
 
+**Hello World, Server-Side with Bulma CSS:**
+
+```nim
+include prelude
+import karax / [karaxdsl, vdom]
+
+writeFile "example.html", $(block: buildHtml(tdiv):
+
+  link(href="https://cdn.jsdelivr.net/npm/bulma@0.9.1/css/bulma.min.css", rel="stylesheet")
+
+  section(class="section"):
+    tdiv(class="container"):
+      h1(class="title"):
+        text"Welcome"
+
+      button(class="button is-success"): text"Example"
+
+      ol(class="ol"):
+        li: text"Item 0"
+        li: text"Item 1"
+
+      code(class="code"): text"""echo "Hello World" """
+)
+```
+
 ![Karax Clien Side Render](https://raw.githubusercontent.com/juancarlospaco/nim-presentation-slides/master/karax.png)
 
 - https://github.com/pragmagic/karax
