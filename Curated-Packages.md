@@ -16,7 +16,7 @@ See also: [Nimble web](http://nimble.directory)
 A common problem with Nim is finding packages as the search feature in Nimble is limited and package authors don't always make their package descriptors easily searchable. Here is a classified list of packages. The taxonomy can be improved: you can use it to find packages in some categories, but also to find categories without packages. This list favours *pure* Nim packages. Bindings and wrappers for external libraries or services could be added in another page eventually. Another limitation is that is does not specify with which version of Nim these packages can be used. This list has been curated to include *quality* packages well written and with supporting documentation.
 
 ## Standard library
-  * [The standard library](https://nim-lang.org/docs/lib.html) already include many optimized algorithms.
+  * [The standard library](https://nim-lang.org/docs/lib.html) already includes many optimized algorithms.
 
 ## Nim distribution
   * [Fusion are new modules that help evolve the stdlib.](https://github.com/nim-lang/fusion).
