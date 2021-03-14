@@ -2117,6 +2117,7 @@ Practical "best practice" random suggestion guide. TLDR style, arbitrary order, 
 - Do NOT use `float` for money.
 - Do NOT use `discard` on a `Future`.
 - Do NOT add **unused** label names to `block`.
+- Do NOT use exclamation marks on error messages.
 - Do NOT use variable names on all uppercase, unless it is for FFI purposes.
 - Do NOT use `Natural` nor `Positive` as return type for integers, use `int` or `uint` as return type instead.
 - Do NOT use `try` blocks with lots of `except` branches, use explicit control flow instead.
