@@ -717,6 +717,44 @@ func initCat(): Cat =
   result.sleeping = true   # Set default value to true
 ```
 
+A more complete structure for a basic program can be something like:
+
+```nim
+## Simple application to  do Foo with the Bar.
+
+type
+  Animal = ref object of RootObj 
+    age: int                          
+    name: string                     
+
+  Cat = ref object of Animal
+    playfulness: float   
+
+
+func initCat(age = 2): Cat =   
+  result.age = age            
+  result.name = "adopt_me"     
+
+func increase_age(self: Cat) =
+  self.age.inc()               
+
+proc main() =
+  var kitten = Cat(name: "Tom")  
+  kitten.increase_age()           
+
+  assert kitten.name == "Tom"      
+  assert kitten.age == 1
+
+
+when isMainModule:
+  main()
+
+runnableExamples:
+  echo "Optionally some documentation code examples here"
+  assert 42 == 42
+
+```
+
 
 ## Run-Time Code Expansion
 
