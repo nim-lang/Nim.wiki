@@ -10,7 +10,6 @@ This list is a community-maintained guide for some "best practice" suggestions. 
 - Put your types near the top of the file.
 - Use `import` for **public** code instead of `include`.
 - Use `include` for **unittesting private code** instead of `import`.
-- [Use testament](https://nim-lang.github.io/Nim/testament.html) instead of `unittest`.
 - [Use `runnableExamples` for code examples in the documentation.](https://nim-lang.github.io/Nim/system.html#runnableExamples%2Cstring%2Cuntyped)
 - Use `tuple` to return multiple values of different types.
 - Standard library imports should be prefixed with `std/`, like `std/os`, `std/[strutils, sequtils]`, etc.
