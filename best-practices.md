@@ -30,6 +30,7 @@ Community maintained "best practice" random suggestion guide. TLDR style, arbitr
 - Use `nimble init` or a "repo template" to start a new project.
 - Use code comments with `FIXME`, `NOTE`, `OPTIMIZE`, `TODO` so IDE, editors and [GitHub Actions can read them.](https://github.com/marketplace/actions/todo-to-issue)
 - For documentation it is generally advised to use descriptive third person present tense with proper punctuation.
+- For documentation the first paragraph of a doc comment must be a Summary, it must concisely define purpose and functionality.
 - Do NOT use `distinct tuple`.
 - Do NOT use `float` for money.
 - Do NOT use `discard` on a `Future`.
