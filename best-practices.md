@@ -28,7 +28,7 @@ Community maintained "best practice" random suggestion guide. TLDR style, arbitr
 - Use `seq[byte]` to represent raw binary blobs, that are not strings ASCII or Unicode.
 - Use `func` and `proc` even for OOP, do not use `method` because most code can be done without `method`.
 - Use `nimble init` or a "repo template" to start a new project.
-- Use code comments with `FIXME`, `NOTE`, `OPTIMIZE`, `TODO` so IDE, editors and [GitHub Actions can read them.](https://github.com/marketplace/actions/todo-to-issue)
+- Use code comments with `FIXME`, `NOTE`, `OPTIMIZE`, `TODO` so IDE, [editors](https://marketplace.visualstudio.com/items?itemName=ExodiusStudios.comment-anchors) and [GitHub Actions can read them.](https://github.com/marketplace/actions/todo-to-issue)
 - For documentation it is generally advised to use descriptive third person present tense with proper punctuation.
 - For documentation the first paragraph of a doc comment must be a Summary, it must concisely define purpose and functionality.
 - Do NOT use `distinct tuple`.
