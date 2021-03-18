@@ -2,7 +2,7 @@
 
 This list is a community-maintained guide for some "best practice" suggestions. Written in the TLDR style, suggestions are in no particular order, should be beneficial to users with any level of Nim proficiency.
 
-- Use 2 spaces indentation.
+- Use 2-spaces indentation.
 - [Use `func` where possible.](https://nim-lang.github.io/Nim/manual.html#procedures-func)
 - [Use `auto` instead of `any`.](https://github.com/nim-lang/RFCs/issues/281#issue-737225894)
 - [Use `self` instead of `this` for specifying the main object argument in routines.](https://github.com/nim-lang/Nim/pull/16927#issue-567131544)
@@ -31,18 +31,19 @@ This list is a community-maintained guide for some "best practice" suggestions. 
 - Use code comments with `FIXME`, `NOTE`, `OPTIMIZE`, `TODO` so IDE, [editors](https://marketplace.visualstudio.com/items?itemName=ExodiusStudios.comment-anchors) and [GitHub Actions can read them.](https://github.com/marketplace/actions/todo-to-issue)
 - For documentation it is generally advised to use descriptive third person present tense with proper punctuation.
 - For documentation the first paragraph of a doc comment must be a Summary, it must concisely define purpose and functionality.
-- Do NOT use `distinct tuple`.
-- Do NOT use `float` for money.
-- Do NOT use `discard` on a `Future`.
-- Do NOT use all caps on error messages.
-- Do NOT add **unused** label names to `block`.
-- Do NOT use exclamation marks on error messages.
-- Do NOT use variable names on all uppercase, unless it is for FFI purposes.
-- Do NOT use `Natural` nor `Positive` as return type for integers, use `int` or `uint` as return type instead.
-- Do NOT use `try` blocks with lots of `except` branches, use explicit control flow instead.
-- Do NOT repeat `&` too much to concatenate strings, use `add` instead.
-- Do NOT repeat `&` too much to format strings, use `strformat` instead.
-- Do NOT hardcode `randomize()` when coding API libs with `random`, let users call it, to avoid repeated calls to `randomize()`.
+- **Do NOT** use `distinct tuple`.
+- **Do NOT** use `float` for things that need to be precise (like money), instead consider using decimal.
+- **Do NOT** use `discard` on a `Future`.
+- **Do NOT** add label names to the `block` statement if you don't use them.
+- **Do NOT** write error messages in ALL_CAPS.
+- **Do NOT** use exclamation marks in error messages.
+- **Do NOT** name your variables in ALL_CAPS unless it's required for FFI purposes.
+- **Do NOT** use `Natural` or `Positive` as a return type for integers, use `int` or `uint` instead.
+- **Do NOT** use `try` blocks with a lot of `except` branches, use explicit control flow instead.
+- **Do NOT** repeat `&` too much for string concatenation, use `add` instead.
+- **Do NOT** repeat `&` too much to string formatting, use `std/strformat` instead.
+- **Do NOT** call `randomize()` in your libraries that use `std/random`, users should call it themselves.
 
 See also:
 - https://nim-lang.github.io/Nim/nep1.html
+- https://status-im.github.io/nim-style-guide
