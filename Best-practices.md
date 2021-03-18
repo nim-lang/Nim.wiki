@@ -1,28 +1,28 @@
 # Best Practices
 
-Community maintained "best practice" random suggestion guide. TLDR style, arbitrary order, for any level of skills.
+This list is a community-maintained guide for some "best practice" suggestions. Written in the TLDR style, suggestions are in no particular order, should be beneficial to users with any level of Nim proficiency.
 
-- Use 2 spaces indent.
-- [Use `func` if possible.](https://nim-lang.github.io/Nim/manual.html#procedures-func)
+- Use 2 spaces indentation.
+- [Use `func` where possible.](https://nim-lang.github.io/Nim/manual.html#procedures-func)
 - [Use `auto` instead of `any`.](https://github.com/nim-lang/RFCs/issues/281#issue-737225894)
-- [Use `self` instead of `this`.](https://github.com/nim-lang/Nim/pull/16927#issue-567131544)
-- Use `const` and `let` if possible.
+- [Use `self` instead of `this` for specifying the main object argument in routines.](https://github.com/nim-lang/Nim/pull/16927#issue-567131544)
+- Use `const` and `let` where possible.
 - Put your types near the top of the file.
-- Use `import` for **public** code, instead of `include`.
-- Use `include` for **unittesting private code**, instead of `import`.
-- [Use Testament](https://nim-lang.github.io/Nim/testament.html) instead of `unittest`.
-- [Use `runnableExamples` for documentation.](https://nim-lang.github.io/Nim/system.html#runnableExamples%2Cstring%2Cuntyped)
+- Use `import` for **public** code instead of `include`.
+- Use `include` for **unittesting private code** instead of `import`.
+- [Use testament](https://nim-lang.github.io/Nim/testament.html) instead of `unittest`.
+- [Use `runnableExamples` for code examples in the documentation.](https://nim-lang.github.io/Nim/system.html#runnableExamples%2Cstring%2Cuntyped)
 - Use `tuple` to return multiple values of different types.
-- Use standard library imports prefixed with `std/`, like `std/os`, etc.
-- Use `when isMainModule:` so the code works as library and executable.
-- Design your code to work in-place, then [out-place if needed using `sugar.dup`.](https://nim-lang.github.io/Nim/sugar.html#dup.m%2CT%2Cvarargs%5Buntyped%5D)
-- Prefer in-place functions, example `sort` instead of `sorted` if appropriate.
+- Standard library imports should be prefixed with `std/`, like `std/os`, `std/[strutils, sequtils]`, etc.
+- Use `when isMainModule:` to specify code that'll only run if the source file is the main one.
+- Design your code to work in-place, then [use `sugar.dup` if you need to call it out-of-place.](https://nim-lang.github.io/Nim/sugar.html#dup.m%2CT%2Cvarargs%5Buntyped%5D)
+- Prefer in-place functions, for example, `sort` instead of `sorted` where appropriate.
 - [Use `options` for optional types and optional returns, `Option` is lightweight.](https://nim-lang.github.io/Nim/options.html#basic-usage)
-- Use `Natural` or `Positive` as argument or input type for non-negative integers.
-- Use `char` overload to operate on single letters, example `"foo" & '\n'` instead of `"foo" & "\n"`.
-- For Debugging mark your code with `{.deprecated.}` **Temporarily** to find where a function is used.
-- For Debugging `echo`, `repr`, `astToStr`, `assert`, `expandMacros`, `expandArc` are useful.
-- For Macros use `quote do:` instead of `parseStmt` and string ops.
+- Use `Natural` or `Positive` as an argument or input type for non-negative integers.
+- Use `char` to operate on single characters, for example `"foo" & '\n'` instead of `"foo" & "\n"`.
+- Annotating routines with `{.deprecated.}` will make the compiler print out all places where that routine is called.
+- Procedures like `echo`, `repr`, `astToStr`, `assert`, `expandMacros` and the compiler switch `--expandArc` can be useful for debugging.
+- In macros prefer to operate on the AST instead of using `parseStmt` and string operations.
 - For designing new Macros, write the code you want to generate inside a `dumpAstGen` block and check the macro printed.
 - Use `string` to represent strings, ASCII or Unicode, that are not raw binary blobs.
 - Use `seq[byte]` to represent raw binary blobs, that are not strings ASCII or Unicode.
