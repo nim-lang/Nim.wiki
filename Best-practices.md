@@ -17,7 +17,7 @@ This list is a community-maintained guide for some "best practice" suggestions. 
 - Use `when isMainModule:` to specify code that'll only run if the source file is the main one.
 - Design your code to work in-place, then [use `sugar.dup` if you need to call it out-of-place.](https://nim-lang.github.io/Nim/sugar.html#dup.m%2CT%2Cvarargs%5Buntyped%5D)
 - Prefer in-place functions, for example, `sort` instead of `sorted` where appropriate.
-- [Use `options` for optional types and optional returns, `Option` is lightweight.](https://nim-lang.github.io/Nim/options.html#basic-usage)
+- [Use `options` for optional types and optional returns.](https://nim-lang.github.io/Nim/options.html#basic-usage)
 - Use `Natural` or `Positive` as an argument or input type for non-negative integers.
 - Use `char` to operate on single characters, for example `"foo" & '\n'` instead of `"foo" & "\n"`.
 - Annotating routines with `{.deprecated.}` will make the compiler print out all places where that routine is called.
