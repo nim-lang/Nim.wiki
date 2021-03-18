@@ -9,6 +9,7 @@
 | [Minification](#Minification)       | [Obfuscation](#Obfuscation)  | [Compile-Time Function Execution](#Compile-Time-Function-Execution) | [JavaScript Interoperability](#JavaScript-Interoperability) |
 | [Interoperability Template](#Interoperability-Template) | [Regular Expressions](https://nim-lang.github.io/Nim/jsre.html) | [Pragmas for Interoperability](#useful-pragmas-for-interoperability) | [HTML/CSS WYSYWIG Editor for Nim](#htmlcss-wysywig-editor-for-nim) |
 | [Cheatsheet PDF](https://www.overleaf.com/read/svnxffsjvscy) | [Run in NodeJS](#nodejs-compatibility) | [BigInt](https://nim-lang.github.io/Nim/jsbigints.html) | [Fetch](https://nim-lang.github.io/Nim/jsfetch.html) |
+| [Best Practices](https://github.com/nim-lang/Nim/wiki/best-practices#best-practices) | | | |
 
 <details>
   <summary>DISCLAIMER!</summary>
