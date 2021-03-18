@@ -23,14 +23,14 @@ This list is a community-maintained guide for some "best practice" suggestions. 
 - Annotating routines with `{.deprecated.}` will make the compiler print out all places where that routine is called.
 - Procedures like `echo`, `repr`, `astToStr`, `assert`, `expandMacros` and the compiler switch `--expandArc` can be useful for debugging.
 - In macros prefer to operate on the AST instead of using `parseStmt` and string operations.
-- For designing new Macros, write the code you want to generate inside a `dumpAstGen` block and check the macro printed.
-- Use `string` to represent strings, ASCII or Unicode, that are not raw binary blobs.
-- Use `seq[byte]` to represent raw binary blobs, that are not strings ASCII or Unicode.
-- Use `func` and `proc` even for OOP, do not use `method` because most code can be done without `method`.
-- Use `nimble init` or a "repo template" to start a new project.
-- Use code comments with `FIXME`, `NOTE`, `OPTIMIZE`, `TODO` so IDE, [editors](https://marketplace.visualstudio.com/items?itemName=ExodiusStudios.comment-anchors) and [GitHub Actions can read them.](https://github.com/marketplace/actions/todo-to-issue)
-- For documentation it is generally advised to use descriptive third person present tense with proper punctuation.
-- For documentation the first paragraph of a doc comment must be a Summary, it must concisely define purpose and functionality.
+- For designing new macros write the desired result manually and then use `dumpAstGen` to get macro code that will generate the same code. 
+- Use `string` to represent strings of any kind (Nim strings are not encoded in any way) - **NOT** for binary blobs.
+- Use `seq[byte]` to represent raw binary blobs.
+- Prefer to use `func` and/or `proc` even for OOP, use interface-like libraries (for example [iface](https://github.com/yglukhov/iface) instead of `method` unless there's no way around it.
+- Use `nimble init` or a "repo template" like [nimtemplate](https://github.com/treeform/nimtemplate) to start a new project.
+- Try to use `FIXME`, `NOTE`, `OPTIMIZE`, `TODO` in relevant code comments so that [editors](https://marketplace.visualstudio.com/items?itemName=ExodiusStudios.comment-anchors) and [GitHub Actions can read them.](https://github.com/marketplace/actions/todo-to-issue)
+- For documentation it is generally preferred to use descriptive third person present tense with proper punctuation.
+- For documentation the first paragraph of a doc comment must be a summary, it should concisely define the purpose and functionality of the module/library.
 - **Do NOT** use `distinct tuple`.
 - **Do NOT** use `float` for things that need to be precise (like money), instead consider using decimal.
 - **Do NOT** use `discard` on a `Future`.
