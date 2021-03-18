@@ -28,6 +28,7 @@ Community maintained "best practice" random suggestion guide. TLDR style, arbitr
 - Use `seq[byte]` to represent raw binary blobs, that are not strings ASCII or Unicode.
 - Use `func` and `proc` even for OOP, do not use `method` because most code can be done without `method`.
 - Use `nimble init` or a "repo template" to start a new project.
+- Use code comments with `FIXME`, `NOTE`, `OPTIMIZE`, `TODO` so IDE, editors and [GitHub Actions can read them.](https://github.com/marketplace/actions/todo-to-issue)
 - Do NOT use `distinct tuple`.
 - Do NOT use `float` for money.
 - Do NOT use `discard` on a `Future`.
