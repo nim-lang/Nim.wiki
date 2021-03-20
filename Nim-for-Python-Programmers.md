@@ -908,6 +908,37 @@ $
 
 Nim checks at compile-time that `must_be_positive` is not `Positive` because `1 > -9`, wont compile nor run.
 
+Another example:
+
+```nim
+var variable0: 5..8 = 5
+variable0 = 8
+variable0 = 7
+assert not compiles(variable0 = 4)
+assert not compiles(variable0 = 9)
+assert not compiles(variable0 = 0)
+assert not compiles(variable0 = -1)
+assert not compiles(variable0 = -9)
+
+var variable1: 3.3..7.5 = 3.3
+variable1 = 7.5
+variable1 = 5.5
+assert not compiles(variable1 = 3.2)
+assert not compiles(variable1 = 7.6)
+assert not compiles(variable1 = 0.0)
+assert not compiles(variable1 = -1.0)
+assert not compiles(variable1 = -9.0)
+
+var variable2: 'b'..'f' = 'b'
+variable2 = 'f'
+variable2 = 'c'
+assert not compiles(variable2 = 'g')
+assert not compiles(variable2 = 'a')
+assert not compiles(variable2 = 'z')
+assert not compiles(variable2 = '0')
+assert not compiles(variable2 = '9')
+```
+
 You can control this with `--staticBoundChecks:on` or `--staticBoundChecks:off`.
 
 With `--staticBoundChecks:off` it may raise error at run-time like Python.
