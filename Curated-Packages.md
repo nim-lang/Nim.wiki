@@ -108,7 +108,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
 
 ## Text
   * Text algorithms
-    - cello: https://unicredit.github.io/cello/
+    - cello: https://unicredit.github.io/cello/ (_note: the original link does not work, is it [this one](https://andreaferretti.github.io/cello/)?_)
     - porter: https://github.com/iourinski/porter
     - strslice: https://github.com/PMunch/strslice
     - alignment: https://github.com/jiro4989/alignment
