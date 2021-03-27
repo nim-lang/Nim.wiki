@@ -1,36 +1,45 @@
-# Table Of Contents
+# Table of contents
 
-|                                     |                              |                                           |                                             |      
-|:-----------------------------------:|:----------------------------:|:-----------------------------------------:|:-------------------------------------------:|
-| [Comparison](#Comparison)           | [Variables](#Variables)      | [Ternary operators](#Ternary-operators)   | [Anonymous Functions](#Anonymous-Functions) |
-| [Arrow Functions](#Arrow-Functions) | [This](#this)                | [Server-Side Render](#Server-Side-Render) | [Client-Side Render](#Client-Side-Render)   |
-| [Svelte](#Svelte)                   | [Parcel](#Parcel)            | [CommonJS](#CommonJS)                     | [WebGL GUI](#WebGL-GUI)                     |
-| [Electron](#Electron)               | [React](#React)              | [WebAssembly](#WebAssembly)               | [Build Modes](#Build-Modes)                 |
-| [Minification](#Minification)       | [Obfuscation](#Obfuscation)  | [Compile-Time Function Execution](#Compile-Time-Function-Execution) | [JavaScript Interoperability](#JavaScript-Interoperability) |
-| [Interoperability Template](#Interoperability-Template) | [Regular Expressions](https://nim-lang.github.io/Nim/jsre.html) | [Pragmas for Interoperability](#useful-pragmas-for-interoperability) | [HTML/CSS WYSYWIG Editor for Nim](#htmlcss-wysywig-editor-for-nim) |
-| [Cheatsheet PDF](https://www.overleaf.com/read/svnxffsjvscy) | [Run in NodeJS](#nodejs-compatibility) | [BigInt](https://nim-lang.github.io/Nim/jsbigints.html) | [Fetch](https://nim-lang.github.io/Nim/jsfetch.html) |
-| [Best Practices](https://github.com/nim-lang/Nim/wiki/best-practices#best-practices) | | | |
+|||||
+|:---:|:---:|:---:|:---:|
+| [Comparison](#comparison) | [Variables](#variables) | [Ternary operators](#ternary-operators) | [Anonymous functions](#anonymous-functions) |
+| [This](#this) | [Arrow functions](#arrow-functions) | [Compile-Time Function Execution](#compile-time-function-execution) | [Server-side rendering](#server-side-rendering) |
+| [Client-side rendering](#client-side-rendering) | [Svelte](#svelte) | [Parcel](#parcel) | [CommonJS](#commonjs) |
+| [WebGL GUI](#webgl-gui) | [Electron](#electron) | [Webview](#webview) | [React](#react) |
+| [More GUI frameworks](#more-gui-frameworks) | [WebAssembly](#webassembly) | [Build modes](#build-modes) | [Minification](#minification) |
+| [Obfuscation](#obfuscation) | [JavaScript interoperability](#javascript-interoperability) | [Pragmas for Interoperability](#useful-pragmas-for-interoperability) | [Interoperability template](#interoperability-template) |
+| [Regular expressions](https://nim-lang.github.io/Nim/jsre.html) | [HTML/CSS WYSYWIG editor for Nim](#htmlcss-wysywig-editor-for-nim) | [Run on NodeJS](#nodejs-compatibility) | [BigInt](https://nim-lang.github.io/Nim/jsbigints.html) |
+| [Fetch](https://nim-lang.github.io/Nim/jsfetch.html) | [Best Practices](https://github.com/nim-lang/Nim/wiki/best-practices#best-practices) | [More](#more)||
+
+
+<!-- [Cheatsheet PDF](https://www.overleaf.com/read/svnxffsjvscy) | (deactivated, requires login) -->
 
 <details>
+
   <summary>DISCLAIMER!</summary>
 
-Unofficial, work in progress! This is still a stub. Please help extending it.
-There may be inaccuracies in this guide. 
-The guide assumes some intermediate knowledge. 
+Unofficial, work in progress! This is still a stub. Please help to extend it.
+There may be inaccuracies in this guide.
+The guide assumes some intermediate knowledge.
 
+The official tutorials can be found here:  
 
-The general tutorials can be found here:  
-http://nim-lang.org/docs/tut1.html  
-http://nim-lang.org/docs/tut2.html
+* [Nim Tutorial (Part I)](http://nim-lang.org/docs/tut1.html)
+* [Nim Tutorial (Part II)](https://nim-lang.org/docs/tut2.html)
+* [Nim Tutorial (Part II)](https://nim-lang.org/docs/tut3.html)
 
+The official manual provides an overview of the language:
 
-The manual provides an overview of the language:
-http://nim-lang.org/docs/manual.html  
+* [Nim Manual](http://nim-lang.org/docs/manual.html)
+
+The official library docs document Nim's standard library:
+
+* [Nim Standard Library](https://nim-lang.org/docs/lib.html)
 
 </details>
 
 
-## Comparison
+# Comparison
 
 Feature              |  TypeScript                          | Nim
 ---------------------|--------------------------------------|-----------------------------------------
@@ -48,13 +57,13 @@ JSON types           | :negative_squared_cross_mark: [#issue-56296923](https://g
 Regex types          | :negative_squared_cross_mark: [#issue-128264906](https://github.com/Microsoft/TypeScript/issues/6579#issue-128264906) | :heavy_check_mark:
 Option types         | :negative_squared_cross_mark:        | :heavy_check_mark:
 Dependent types      | :negative_squared_cross_mark:        | :heavy_check_mark:
-Operator Overloading | :negative_squared_cross_mark:        | :heavy_check_mark:
-Custom Operators     | :negative_squared_cross_mark:        | :heavy_check_mark:
-Run-time Checks      | :negative_squared_cross_mark:        | :heavy_check_mark:
-Side Effects Tracking | :negative_squared_cross_mark:       | :heavy_check_mark:
+Operator overloading | :negative_squared_cross_mark:        | :heavy_check_mark:
+Custom operators     | :negative_squared_cross_mark:        | :heavy_check_mark:
+Run-time checks      | :negative_squared_cross_mark:        | :heavy_check_mark:
+Side effects tracking | :negative_squared_cross_mark:       | :heavy_check_mark:
 Enum types           | :heavy_check_mark:                   | :heavy_check_mark:
 Immutability         | Limited, `readonly` keyword          | :heavy_check_mark:
-Function Arguments Immutability | Mutable                   | Immutable
+Function arguments immutability | Mutable                   | Immutable
 Full DOM API         | :heavy_check_mark:                   | :heavy_check_mark:
 `console.log()` anywhere | :question: Compiler complains | :heavy_check_mark:
 `console.assert()` anywhere | :question: Compiler complains | :heavy_check_mark:
@@ -62,31 +71,31 @@ NodeJS integration   | :heavy_check_mark:                   | :heavy_check_mark:
 Generics             | :heavy_check_mark:                   | :heavy_check_mark:
 Type inference       | :heavy_check_mark:                   | :heavy_check_mark: 
 Closures             | :heavy_check_mark:                   | :heavy_check_mark:
-Object-Oriented      | :heavy_check_mark:                   | :heavy_check_mark:
+Object-oriented      | :heavy_check_mark:                   | :heavy_check_mark:
 Methods              | :heavy_check_mark:                   | :heavy_check_mark:
 Exceptions           | :heavy_check_mark:                   | :heavy_check_mark:
-Anonymous Functions  | :heavy_check_mark:                   | :heavy_check_mark: 
-Arrow Functions      | :heavy_check_mark:                   | :heavy_check_mark:
-Array Comprehensions  | :heavy_check_mark:                  | :heavy_check_mark:
-Formatted String Literals | :heavy_check_mark:              | :heavy_check_mark: 
+Anonymous functions  | :heavy_check_mark:                   | :heavy_check_mark: 
+Arrow functions      | :heavy_check_mark:                   | :heavy_check_mark:
+Array comprehensions  | :heavy_check_mark:                  | :heavy_check_mark:
+Formatted string literals | :heavy_check_mark:              | :heavy_check_mark: 
 FFI                  | :heavy_check_mark: JS only           | :heavy_check_mark: C/C++/JS
 Async                | :heavy_check_mark:                   | :heavy_check_mark:
 Regex                | :heavy_check_mark:                   | :heavy_check_mark:
-Self-Documentation comments | :heavy_check_mark:            | :heavy_check_mark: 
-Package Publishing   | :heavy_check_mark:                   | :heavy_check_mark: 
-Package Manager      | :heavy_check_mark:                   | :heavy_check_mark: 
-Code AutoFormatter   | :heavy_check_mark: via NPM           | :heavy_check_mark: Nimpretty
+Self-documentation comments | :heavy_check_mark:            | :heavy_check_mark: 
+Package publishing   | :heavy_check_mark:                   | :heavy_check_mark: 
+Package manager      | :heavy_check_mark:                   | :heavy_check_mark: 
+Code auto formatter   | :heavy_check_mark: via NPM           | :heavy_check_mark: Nimpretty
 File extensions      | .ts, .tsx                            | .nim, .nims
 
 
-## Variables
+# Variables
 
-Creating a new variable uses `var` or `let` or `const`.
+Creating a new variable uses `var`, `let` or `const`.
 Nim has immutability and compile-time function execution.
 You can assign functions to variables.
 `const` is different from TypeScript by being truly immutable.
 
-| Declaration | Compile-Time | Run-Time | Immutable | Requires Assignment | AutoInitialized |
+| Declaration | Compile-Time | Run-Time | Immutable | Requires Assignment | Auto Initialized |
 |-------------|--------------|----------|-----------|---------------------|-----------------|
 `var`         | :negative_squared_cross_mark: | :heavy_check_mark: | :negative_squared_cross_mark: |  :negative_squared_cross_mark: | :heavy_check_mark: |
 `let`         | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
@@ -95,12 +104,16 @@ You can assign functions to variables.
 If you are just starting from scratch, you can use `var` while learning, it will not produce an error for doing so, until you learn more.
 
 
-### Ternary operators
+# Ternary operators
+
+<div align="right"><em>TypeScript</em></div>
 
 ```javascript
 conditional ? "result0" : "result1"
 ```
-:arrow_up: TypeScript :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+
+<div align="right"><em>Nim</em></div>
+
 ```nim
 if conditional: "result0" else: "result1"
 ```
@@ -108,103 +121,172 @@ if conditional: "result0" else: "result1"
 You probably notice that the *Ternary Operator* is just an `if..else` inline.
 
 
-## Anonymous Functions
+# Anonymous functions
+
+<div align="right"><em>TypeScript</em></div>
 
 ```typescript
-var variable = ((var1: number, var2: number) => {
-    return var1 + var2
+var myfunc = ((argument1: number, argument2: number) => {
+    return argument1 + argument2
 })();
-```
-:arrow_up: TypeScript :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
-```nim
-var variable = (proc (var1, var2: int): int = var1 + var2)
+
+console.log( myfunc(1, 2) )
 ```
 
-[Anonymous Functions in Nim](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs) are basically a function without a name and surrounded by parens.
-
-
-## This
-
-`this` in Nim does not have a fixed or hardcoded naming, so you may see some code using `self`, 
-Nim only cares about it being the first argument. `this` or `self` is immutable by default.
+<div align="right"><em>Nim</em></div>
 
 ```nim
-type Kitten = object
-proc purr(this: Kitten) = echo "Purr Purr" # this
-proc meow(self: Kitten) = echo "Meow Meow" # self
+var myfunc = ( proc (argument1, argument2: int): int = argument1 + argument2 )
+
+echo myfunc(1, 2)
+```
+
+In Nim an [anonymous function](https://nim-lang.org/docs/manual.html#procedures-anonymous-procs) is a function without a name and surrounded by brackets.
+
+
+# This
+
+`this` in Nim does not have a fixed or hard coded naming,
+so you may see some code using `self` instead.
+Nim only cares about it being the first argument.
+`this` or `self` is immutable by default.
+
+```nim
+type Cat = object
+
+proc purr(this: Cat) = echo "Purr Purr"         # using 'this'
+proc dance(self: Cat) = echo "Tappity Tappity"  # using 'self'
+
+let garfield = Cat()
+
+garfield.purr()   # Purr Purr
+garfield.dance()  # Tappity Tappity
+
+# yep, this/self is the instance
+proc himself(self: Cat): Cat = return self
+echo garfield == garfield.himself()  # true
 ```
 
 
-## Arrow Functions
+# Arrow functions
 
-Nim has Arrow Functions, they are syntax sugar for normal functions. Using Arrow Functions requires `import sugar`.
+Nim has [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), they are [syntactic sugar](https://en.wikipedia.org/wiki/Syntactic_sugar) for normal functions.
+Using arrow functions requires to `import sugar`.
 
-Lets convert the Kitten example to use Arrow Functions.
+Let's convert the above cat example to use arrow functions:
 
 ```nim
 import sugar
-type Kitten = object
-let purr = (this: Kitten) => echo "Purr Purr" # this
-let meow = (self: Kitten) => echo "Meow Meow" # self
+
+type Cat = object
+
+let purr = (this: Cat) => echo "Purr Purr"         # using `this`
+let dance = (self: Cat) => echo "Tappity Tappity"  # using `self`
+
+# The call syntax is identical
 ```
 
-If you do not need to pass any argument, just do not pass anything.
+If you do not need to pass any arguments, don't:
+
 ```nim
 import sugar
-let purr = () => echo "Purr Purr" # No arguments
+
+let purr = () => echo "Purr Purr"  # No arguments
+
+purr()  # Purr Purr
 ```
 
-You can use function names with your Arrow Functions:
+You can use function names with your arrow functions:
+
+<!-- What is the sense of doing this? -->
+
 ```nim
 functionName(argument0, argument1: int) => argument0 + argument1
 another_name(argument0, argument1: int) => argument0 + argument1
 ```
 
-You can use Pragmas on your Arrow Functions:
+You can use pragmas on your arrow functions:
+
 ```nim
 let functionName = () {.inline.} => 42
 let another_name = () {.inline.} => 42
 ```
 
-You can use function names *and* Pragmas on your Arrow Functions:
+<div align="right"><em>See also <a href="https://nim-lang.org/docs/manual.html#inline_1">inline pragma</a></em></div>
+
+You can use function names *and* pragmas on your arrow functions:
+
 ```nim
 function_name(argument0, argument1: int) {.noSideEffect.} => argument0 + argument1
 let variab = (argument0, argument1: int) {.noSideEffect.} => argument0 + argument1
 ```
 
-- [Note that `.then()` and `.catch()` works for Async code.](https://github.com/nim-lang/Nim/pull/16871#issue-564361569)
+<div align="right"><em>See also <a href="https://nim-lang.org/docs/manual.html#pragmas-nosideeffect-pragma">noSideEffect pragma</a></em></div>
+
+<!-- How is this related to the above ? -->
+
+Note that [`.then()` and `.catch()` works for asynchronous code.](https://github.com/nim-lang/Nim/pull/16871#issue-564361569)
 
 
-## Server-Side Render
+# Compile-time function execution
 
-Nim Source Code Filters NimF does server-side rendering of templates, 
-a powerful templating engine on standard library.
+Nim has compile-time function execution that allows you to run *backend-like* code at compile-time and use it on frontend at run-time.
+Compile-time [FFI](https://en.wikipedia.org/wiki/Foreign_function_interface) is also possible. Most code that works at compile-time and NimScript also tends to work for frontend.
 
-Nim Source Code Filters use a header like a SheBang `#?stdtmpl` and the file extension `*.nimf`,
-then everything inside is just normal Nim code with the prefix `#`,
-they are usually functions that return a string,
-functions can use normal string operations and formatting,
-they get compiled into normal Nim code, providing excellent performance.
+Example: [Compile-time recursive file system walk module.](https://nim-lang.github.io/Nim/oswalkdir.html)<!-- this links to a depreaced module -->
+
+
+# Server-side rendering
+
+## With SCFs
+
+Nim [Source Code Filters](https://nim-lang.github.io/Nim/filters.html) (SCF)
+are a standard library templating mechanism to do server-side rendering of templates.
+
+SCFs have the file extension `*.nimf` and start with the [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) `#?stdtmpl`. <!-- Why is both necessary? --> Inside, the logic is normal Nim code, but with the prefix `#`, while the template is written as-is (no `#`).
+
+SCFs are usually functions that return a string. Those functions can use normal string operations and formatting. They get compiled into normal Nim code, providing excellent performance.
+
+<div align="right"><em>serverside.nimf</em></div>
 
 ```nim
 #?stdtmpl
 #func generateXML(name, age: string): string =
 <xml>
-  <name> $name </name>
-  <age>  $age  </age>
+    <name>$name</name>
+    <age>$age</age>
 </xml>
 ```
 
-**Hello World, Server-Side, with Karax:**
+<div align="right"><em>serverside_includer.nim</em></div>
+
+```nim
+include "serverside.nimf"
+
+echo generateXML("Nim", "16 (in 2021)")
+
+# prints:
+# <xml>
+#     <name>Nim</name>
+#     <age>16 (in 2021)</age>
+# </xml>
+```
+
+## With Karax
+
+The [Karax framework](https://github.com/pragmagic/karax) also does server-side rendering (install with `nimble install karax`):
+
+<div align="right"><em>karax_helloworld_serverside.nim</em></div>
 
 ```nim
 import karax/[karaxdsl,vdom]
+
 writeFile "app.html", $(block: buildHtml(tdiv):
   h1: text"Hello World"
   p: text"Compile:  nim r file.nim ")
 ```
 
-**Hello World, Server-Side with Bulma CSS and Karax:**
+<div align="right"><em>karax_helloworld_serverside_<a href="https://bulma.io/">bulma</a>.nim</em></div>
 
 ```nim
 include prelude
@@ -229,12 +311,13 @@ writeFile "example.html", $(block: buildHtml(tdiv):
 )
 ```
 
+# Client-Side Rendering
 
-## Client-Side Render
+Karax can also do client-side rendering, it includes a local dev server among other really cool things.
 
-[Karax](https://github.com/pragmagic/karax) does Client-Side Render in Nim, it can do Server-Side render too, includes local dev server, among other really cool things.
+<!-- how to start this server? -->
 
-**Hello World, Client-Side**
+<div align="right"><em>karax_helloworld_clientside.nim</em></div>
 
 ```nim
 include karax/prelude
@@ -243,100 +326,82 @@ setRenderer (func(): auto = buildHtml(tdiv): text"Hello World")
 
 ![Karax Clien Side Render](https://raw.githubusercontent.com/juancarlospaco/nim-presentation-slides/master/karax.png)
 
-- https://github.com/pragmagic/karax
+<!-- Todo: transform to code -->
+
+# Svelte
+
+[nclearseam](https://mildred.github.io/nclearseam) is a Nim frontend inspired by [Svelte](https://svelte.dev/).
 
 
-## Compile-Time Function Execution
+# Parcel
 
-Nim has Compile-Time Function Execution that allows you to run *Backend-like* code at compile-time and use it on Frontend at run-time.
-Compile-time FFI is also possible. Most code that works at compile-time and NimScript also tends to work for Frontend.
-
-Example: [Compile-time recursive file system walk module.](https://nim-lang.github.io/Nim/oswalkdir.html)
+[parcel-plugin-nim](https://github.com/nepeckman/parcel-plugin-nim#parcel-plugin-nim) is a Nim module for [Parcel](https://parceljs.org/) support.
 
 
-## Svelte
+# CommonJS
 
-Nim has some similarities with Svelte for Frontend, but at the time of writing Svelte does not fully supports TypeScript.
-You can think of Nim like a Svelte but with TypeScript like static typing and a whole Backend ecosystem.
-Svelte can not do Backend (is not designed to).
-
-- Svelte inspired Nim Frontend https://mildred.github.io/nclearseam
-
-Note: [Svelte added TypeScript](https://svelte.dev/blog/svelte-and-typescript)
+[jsExport.nim](https://github.com/nepeckman/jsExport.nim#jsexportnim) is a Nim module for [CommonJS](https://en.wikipedia.org/wiki/CommonJS) support.
 
 
-## Parcel
+# WebGL GUI
 
-Theres a Nim module for ParcelJS support: 
-
-https://github.com/nepeckman/parcel-plugin-nim#parcel-plugin-nim
-
-## CommonJS
-
-Theres a Nim module for CommonJS support: 
-
-https://github.com/nepeckman/jsExport.nim#jsexportnim
+[nimx](https://github.com/yglukhov/nimx#nimx--) is a cross-platform GUI framework with [WebGL](https://get.webgl.org/) target, compiles your GUI to WebGL.
 
 
-## WebGL GUI
+# Electron
 
-Cross-platform GUI framework with WebGL target, compiles your GUI to WebGL:
-
-https://github.com/yglukhov/nimx#nimx--
+You can run Nim inside [Electron](https://www.electronjs.org/).
 
 
-## Electron
+# Webview
 
-You can run Nim inside Electron.
+You can also use a cross-platform tiny (1 `.h` file) and fast (C code) [webview](https://github.com/webview/webview):
+- [WebGui](https://github.com/juancarlospaco/webgui#buit-in-dark-mode)
+- [Webview for nim](https://github.com/oskca/webview#webview-for-nim)
 
-You can also use cross-platform tiny (1 `.h` file) and fast (C code) WebView:
-- https://github.com/juancarlospaco/webgui#buit-in-dark-mode
-- https://github.com/oskca/webview#webview-for-nim
+[WIISH](https://github.com/iffy/wiish#features) also provides a similar cross-platform WebView, with other targets too.
 
-WIISH also provides a similar cross-platform WebView, with other targets too:
-https://github.com/iffy/wiish#features
+
+# React 
+
+[React.nim](https://github.com/andreaferretti/react.nim#reactnim) provides ReactJS bindings for Nim.
+
+
+# More GUI frameworks
 
 If it is not mandatory to be a JavaScript-only GUI, 
 and you just need a GUI that works on Windows/Linux/Mac,
 then you have even more alternatives to try:
-- https://github.com/yglukhov/nimx#nimx--
-- https://github.com/filcuc/nimqml#nimqml
-- https://github.com/ba0f3/uibuilder.nim#uibuildernim
-- https://github.com/khchen/wNim#wnim
-- https://github.com/trustable-code/NiGui#nigui
-- https://github.com/johnnovak/illwill#main-features
-- https://github.com/stefansalewski/gintro
-- https://github.com/nim-lang/ui#ui
-- https://github.com/zacharycarter/nimgui#nimgui
+- [nimx](https://github.com/yglukhov/nimx#nimx--)
+- [NimQL](https://github.com/filcuc/nimqml#nimqml)
+- [uibuilder.nim](https://github.com/ba0f3/uibuilder.nim#uibuildernim)
+- [wNim](https://github.com/khchen/wNim#wnim)
+- [NiGui](https://github.com/trustable-code/NiGui#nigui)
+- [illwill](https://github.com/johnnovak/illwill#main-features)
+- [gintro](https://github.com/stefansalewski/gintro)
+- [UI](https://github.com/nim-lang/ui#ui)
+- [nimgui](https://github.com/zacharycarter/nimgui#nimgui)
 
 
-## React 
+# WebAssembly
 
-ReactJS for Nim:
-
-https://github.com/andreaferretti/react.nim#reactnim
-
-
-## WebAssembly
-
-You can compile your Nim code to WebAssembly using:
+You can compile your Nim code to [WebAssembly](https://webassembly.org/) using:
 
 - [Clang WASM target](https://clang.llvm.org) OR 
 [Emscripten](https://emscripten.org) OR 
 [NLVM](https://github.com/arnetheduck/nlvm#introduction).
 
-For compiling your project to WebAssembly see:
+More about compiling your project to WebAssembly:
 
-- https://github.com/def-/nimes#nimes-nes-emulator-in-nim-
-- https://github.com/arnetheduck/nlvm#introduction
-- https://github.com/2vg/nim-wasm-example
-- https://github.com/yglukhov/nimwasmrt#wasmrt-
+- [NimES](https://github.com/def-/nimes#nimes-nes-emulator-in-nim-)
+- [nlvm](https://github.com/arnetheduck/nlvm#introduction)
+- [Nim WebAssembly Example](https://github.com/2vg/nim-wasm-example)
+- [wasmrt](https://github.com/yglukhov/nimwasmrt#wasmrt-)
 
 
-## Build Modes
+# Build modes
 
-When your code is ready for production you should use a Release build,
-you can add to the compile command ` -d:release -d:danger `.
+When your code is ready for production you can create a release build by adding the compile commands ` -d:release` and `-d:danger`.
 
 Feature    | Release Build                 | Debug Build                   |
 -----------|-------------------------------|-------------------------------|
@@ -350,22 +415,22 @@ Compile-time checks | :heavy_check_mark:   | :heavy_check_mark:
 [`doAssert`](https://nim-lang.org/docs/assertions.html#doAssert.t%2Cuntyped%2Cstring) | :heavy_check_mark:  | :heavy_check_mark: 
 
 
-## Minification
+# Minification
 
-Nim does *not* Minify the compiled JavaScript by default.
+Nim does *not* minify the compiled JavaScript by default.
 
-Nim typically compiles to very small file sizes when builds for release, 
-thanks to Dead Code Elimination only the used symbols of each Nim module gets compiled and is present on the output file,
-if you import a module and is unused it will not exist on the output file 
-(and a Hint shows on the terminal about unused import).
+Nim typically compiles to very small file sizes when it builds for release. 
+Thanks to [dead code elimination](https://en.wikipedia.org/wiki/Dead_code_elimination) only the used symbols get compiled, others are not present in the release build. E.g. if you import a module but do not use it, it will not exist in the release build (and a hint in the terminal will notify you about the unused import).
 
 Nim uses spaces as indentation.
 Basically you are good to go with the JavaScript file that Nim compiles.
 
 Alternatively you can use any other minifier software to do that kind of post-processing of JavaScript.
 
+<!-- How to do this? -->
 
-## Obfuscation
+
+# Obfuscation
 
 Nim does *not* obfuscate the compiled JavaScript by default.
 
@@ -378,6 +443,7 @@ proc funct() {.exportc: "kl34jgo9liw35e4atr8i30q2rk1fipkpfrsdofir93o2qujfoks".} 
 ```
 
 Compiles to:
+
 ```javascript
 var lkfnjmgkw3du4905r3q2ep8n4urfp34w2efltgvepotik132qm0 = false;
 
@@ -392,17 +458,19 @@ Nim will not lose track of the names, you can generate the obfuscated names with
 
 Alternatively you can use any other obfuscator software to do that kind of post-processing of JavaScript.
 
+<!-- How to do this? (Not that i care about doing such a mean thing) -->
 
-# JavaScript Interoperability
 
-Nim can directly interoperate with JavaScript, here is how you can create your own libs.
+# JavaScript interoperability
+
+Nim can directly interoperate with JavaScript. Here is how you can create your own libs.
 
 There is no additional performance cost, the compiler will just emit the code you want.
 
-As minimal as possible example, not too useful but explains as simple as possible:
+As minimal as possible example, not too useful, but explains it as simple as possible:
 
 ```nim
-func functionName(argument: SomeNumber) {.importjs: """ console.log(#) """.}
+func log(arg, arg2: SomeNumber) {.importjs: """console.log(#, #)""".}
 ```
 
 - `#` is replaced by arguments by index, starting at index 0, if any.
@@ -415,29 +483,60 @@ func functionName(argument: SomeNumber) {.importjs: """ console.log(#) """.}
 - Print to console using vanilla JavaScript `console.log()` and similar.
 - [Ensure that DOM is ready](https://developer.mozilla.org/en-US/docs/Web/API/Document/readyState#Examples) using vanilla JavaScript `(function(){  ...  })();`.
 - [Enforce Strict Mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode) using vanilla JavaScript `"use strict";`.
-- https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-importjs-pragma
+- [ImportJs pragma](https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-importjs-pragma)
 - If the function has no arguments, then `@` generates nothing (empty).
 - If the function has no arguments, then `#` produces an error.
 - Note that with `@` commas are automatically inserted, with `#` you must add the commas.
 - You can use multi-line strings for the patterns.
 - You can use `strformat` for the patterns, but you must import `strformat`.
 
-Lets compile this tiny example to JavaScript target:
+Let's compile this tiny example to JavaScript target:
+
+<div align="right"><em>lognumbers.nim</em></div>
 
 ```nim
-func functionName(argument0, argument1: SomeNumber) {.importjs: """ console.log(#, #) """.}
+func log(arg, arg2: SomeNumber) {.importjs: """console.log(#, #)""".}
 
-functionName(42, 9)
+log(42, 9)
 ```
-:arrow_up: Nim :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: JavaScript :arrow_down:
+
+<div align="right"><em>run in console</em></div>
+
+```
+nim js -d:release lognumbers.nim
+```
+
+<div align="right"><em>generates lognumbers.js</em></div>
+
 ```javascript
 console.log(42, 9);
 ```
 
-If you need to use *named* arguments you can use `{.emit.}` pragma:
+<!--
+
+Actually generates:
+
+/* Generated by the Nim Compiler v1.4.4 */
+var framePtr = null;
+var excHandler = 0;
+var lastJSError = null;
+if (!Math.trunc) {
+  Math.trunc = function(v) {
+    v = +v;
+    if (!isFinite(v)) return v;
+    return (v - v % 1) || (v < 0 ? -0 : v === 0 ? v : 0);
+  };
+}
+
+console.log(42, 9);
+
+-->
+
+
+If you need to use *named* arguments you can use the `{.emit.}` pragma:
 
 ```nim
-func functionName(namedArgument: int) = {.emit: """ console.log( `namedArgument` ); """.}
+func functionName(namedArgument: int) = {.emit: """console.log( `namedArgument`);""".}
 ```
 
 - ``` `namedArgument` ``` is replaced by arguments *by name*.
@@ -449,42 +548,78 @@ func functionName(namedArgument: int) = {.emit: """ console.log( `namedArgument`
 - The rest is similar to `importjs`, as explained above.
 - https://nim-lang.org/docs/manual.html#implementation-specific-pragmas-emit-pragma
 
-Lets compile this tiny example to JavaScript target:
+Let's compile this tiny example to JavaScript target:
+
+<div align="right"><em>lognamed.nim</em></div>
 
 ```nim
+func log(mynum: int) = {.emit: """console.log(`mynum`);""".}
 
-func functionName(namedArgument, otherArgument: int) = {.emit: """
-  console.log( `namedArgument`, `otherArgument` );
-""".}
-
-functionName(42, 99)
+log(42)
 ```
-:arrow_up: Nim :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: JavaScript :arrow_down:
+
+<div align="right"><em>lognamed.js</em></div>
+
 ```javascript
-function function_name(named_argument, other_argument) {
-  console.log( named_argument, other_argument );
+function log(mynum) {
+  console.log(mynum);
 }
 
-function_name(42, 99);
+log(42);
 ```
+
+<!--
+
+Actually generates:
+
+/* Generated by the Nim Compiler v1.4.4 */
+var framePtr = null;
+var excHandler = 0;
+var lastJSError = null;
+if (!Math.trunc) {
+  Math.trunc = function(v) {
+    v = +v;
+    if (!isFinite(v)) return v;
+    return (v - v % 1) || (v < 0 ? -0 : v === 0 ? v : 0);
+  };
+}
+
+function log_1872002(mynum_1872004) {
+    console.log(mynum_1872004);
+
+  
+}
+log_1872002(42);
+
+-->
+
 
 More Examples:
 
 ```nim
+func log(foo, bar, baz: SomeNumber) = {.emit:
+"""
+console.log('foo = ' + `foo`, 'bar = ' + `bar`, 'baz = ' + `baz`);
+"""
+.}
 
-func example0(argument0, argument1, argument2: SomeNumber | string) {.importjs: """
+func encapsulated_log(foo, bar, baz: SomeNumber | string) {.importjs:
+"""
 (function () {
-  "use strict";
-  console.log('Argument0 = ' + #, 'Argument1 = ' + #, 'Argument2 = ' + #);
-})(); """.}
+    "use strict";
+    console.log('foo = ' + #, 'bar = ' + #, 'baz = ' + #);
+})()
+"""
+.}
 
-func example1(foo, bar, baz: SomeNumber) = {.emit: """
-  console.log('foo = ' + `foo`, 'bar = ' + `bar`, 'baz = ' + `baz`);
-""".}
+log(42, 19, 0)
+encapsulated_log(42, "hi", 19)
 
 ```
 
-## Useful Pragmas for Interoperability
+<!-- i noticed that this does not compile if i call it with floats, despite using `SomeNumber` -->
+
+# Useful pragmas for interoperability
 
 - [`{.importjs.}` import JavaScript.](https://nim-lang.github.io/Nim/manual.html#implementation-specific-pragmas-importjs-pragma)
 - [`{.compiletime.}` Force code to run at compile-time.](https://nim-lang.github.io/Nim/manual.html#pragmas-compiletime-pragma)
@@ -509,7 +644,7 @@ func example1(foo, bar, baz: SomeNumber) = {.emit: """
 - [`jsconsole` module for an example of actual code.](https://github.com/nim-lang/Nim/blob/devel/lib/js/jsconsole.nim)
 
 
-# Interoperability Template
+# Interoperability template
 
 - Nim "code template" pseudocode that you can *Edit* to create your own JavaScript libs:
 
@@ -538,7 +673,7 @@ func functionName2(namedArgument: SomeNumber | string | bool): SomeNumber = {.em
 ```
 
 
-# HTML/CSS WYSYWIG Editor for Nim
+# HTML/CSS WYSYWIG editor for Nim
 
 This is a community maintained open source project thats a HTML/CSS WYSYWIG Editor with Nim Support without JavaScript required,
 for creating [Source Code Filter starter templates](https://nim-lang.org/docs/filters.html) (similar to Pug templating, etc),
@@ -549,7 +684,7 @@ Ideas to make it more useful welcome. Pull Requests welcome.
 - Documentation of each component clicking on the "?" link.
 - Ready-made full-page templates on the "Templates" category.
 
-### Spectre CSS
+## Spectre CSS
 
 Uses [Spectre CSS because it wont need third-party JavaScript libraries, is 9 Kilobytes, pure CSS, JavaScript framework agnostic.](https://picturepan2.github.io/spectre/experimentals/viewer-360.html#viewer-360) 
 
@@ -557,7 +692,7 @@ Uses [Spectre CSS because it wont need third-party JavaScript libraries, is 9 Ki
 
 - https://juancarlospaco.github.io/grapespectre
 
-### Bulma CSS
+## Bulma CSS
 
 Uses [Bulma CSS because it wont need third-party JavaScript libraries, pure CSS, JavaScript framework agnostic.](https://bulma.io/documentation) 
 
@@ -566,7 +701,7 @@ Uses [Bulma CSS because it wont need third-party JavaScript libraries, pure CSS,
 - https://juancarlospaco.github.io/grabulma
 
 
-## NodeJS Compatibility
+# NodeJS compatibility
 
 - [NodeJS Standard Library for Nim](https://github.com/juancarlospaco/nodejs#nodejs-standard-library-for-nim)
 
