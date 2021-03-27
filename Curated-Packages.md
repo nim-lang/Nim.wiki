@@ -185,6 +185,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - lilt: https://github.com/quelklef/lilt
     - binaryparse: https://github.com/PMunch/binaryparse
     - argparse: https://github.com/iffy/nim-argparse
+    - binarylang: https://github.com/sealmove/binarylang
   * Lex, Yacc:
     - nimly: https://github.com/loloiccl/nimly
   * AST tools
