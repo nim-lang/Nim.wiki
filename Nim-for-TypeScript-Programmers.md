@@ -106,14 +106,10 @@ If you are just starting from scratch, you can use `var` while learning, it will
 
 # Ternary operators
 
-<div><em>TypeScript</em></div>
-
 ```javascript
 conditional ? "result0" : "result1"
 ```
-
-<div><em>Nim</em></div>
-
+:arrow_up: TypeScript :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
 if conditional: "result0" else: "result1"
 ```
@@ -123,8 +119,6 @@ You probably notice that the *Ternary Operator* is just an `if..else` inline.
 
 # Anonymous functions
 
-<div><em>TypeScript</em></div>
-
 ```typescript
 var myfunc = ((argument1: number, argument2: number) => {
     return argument1 + argument2
@@ -132,9 +126,7 @@ var myfunc = ((argument1: number, argument2: number) => {
 
 console.log( myfunc(1, 2) )
 ```
-
-<div><em>Nim</em></div>
-
+:arrow_up: TypeScript :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
 var myfunc = ( proc (argument1, argument2: int): int = argument1 + argument2 )
 
