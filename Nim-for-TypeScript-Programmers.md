@@ -106,13 +106,13 @@ If you are just starting from scratch, you can use `var` while learning, it will
 
 # Ternary operators
 
-<div align="right"><em>TypeScript</em></div>
+<div><em>TypeScript</em></div>
 
 ```javascript
 conditional ? "result0" : "result1"
 ```
 
-<div align="right"><em>Nim</em></div>
+<div><em>Nim</em></div>
 
 ```nim
 if conditional: "result0" else: "result1"
@@ -123,7 +123,7 @@ You probably notice that the *Ternary Operator* is just an `if..else` inline.
 
 # Anonymous functions
 
-<div align="right"><em>TypeScript</em></div>
+<div><em>TypeScript</em></div>
 
 ```typescript
 var myfunc = ((argument1: number, argument2: number) => {
@@ -133,7 +133,7 @@ var myfunc = ((argument1: number, argument2: number) => {
 console.log( myfunc(1, 2) )
 ```
 
-<div align="right"><em>Nim</em></div>
+<div><em>Nim</em></div>
 
 ```nim
 var myfunc = ( proc (argument1, argument2: int): int = argument1 + argument2 )
@@ -212,7 +212,7 @@ let functionName = () {.inline.} => 42
 let another_name = () {.inline.} => 42
 ```
 
-<div align="right"><em>See also <a href="https://nim-lang.org/docs/manual.html#inline_1">inline pragma</a></em></div>
+<div><em>See also <a href="https://nim-lang.org/docs/manual.html#inline_1">inline pragma</a></em></div>
 
 You can use function names *and* pragmas on your arrow functions:
 
@@ -221,7 +221,7 @@ function_name(argument0, argument1: int) {.noSideEffect.} => argument0 + argumen
 let variab = (argument0, argument1: int) {.noSideEffect.} => argument0 + argument1
 ```
 
-<div align="right"><em>See also <a href="https://nim-lang.org/docs/manual.html#pragmas-nosideeffect-pragma">noSideEffect pragma</a></em></div>
+<div><em>See also <a href="https://nim-lang.org/docs/manual.html#pragmas-nosideeffect-pragma">noSideEffect pragma</a></em></div>
 
 <!-- How is this related to the above ? -->
 
@@ -247,7 +247,7 @@ SCFs have the file extension `*.nimf` and start with the [shebang](https://en.wi
 
 SCFs are usually functions that return a string. Those functions can use normal string operations and formatting. They get compiled into normal Nim code, providing excellent performance.
 
-<div align="right"><em>serverside.nimf</em></div>
+<div><em>serverside.nimf</em></div>
 
 ```nim
 #?stdtmpl
@@ -258,7 +258,7 @@ SCFs are usually functions that return a string. Those functions can use normal 
 </xml>
 ```
 
-<div align="right"><em>serverside_includer.nim</em></div>
+<div><em>serverside_includer.nim</em></div>
 
 ```nim
 include "serverside.nimf"
@@ -276,7 +276,7 @@ echo generateXML("Nim", "16 (in 2021)")
 
 The [Karax framework](https://github.com/pragmagic/karax) also does server-side rendering (install with `nimble install karax`):
 
-<div align="right"><em>karax_helloworld_serverside.nim</em></div>
+<div><em>karax_helloworld_serverside.nim</em></div>
 
 ```nim
 import karax/[karaxdsl,vdom]
@@ -286,7 +286,7 @@ writeFile "app.html", $(block: buildHtml(tdiv):
   p: text"Compile:  nim r file.nim ")
 ```
 
-<div align="right"><em>karax_helloworld_serverside_<a href="https://bulma.io/">bulma</a>.nim</em></div>
+<div><em>karax_helloworld_serverside_<a href="https://bulma.io/">bulma</a>.nim</em></div>
 
 ```nim
 include prelude
@@ -317,7 +317,7 @@ Karax can also do client-side rendering, it includes a local dev server among ot
 
 <!-- how to start this server? -->
 
-<div align="right"><em>karax_helloworld_clientside.nim</em></div>
+<div><em>karax_helloworld_clientside.nim</em></div>
 
 ```nim
 include karax/prelude
@@ -492,7 +492,7 @@ func log(arg, arg2: SomeNumber) {.importjs: """console.log(#, #)""".}
 
 Let's compile this tiny example to JavaScript target:
 
-<div align="right"><em>lognumbers.nim</em></div>
+<div><em>lognumbers.nim</em></div>
 
 ```nim
 func log(arg, arg2: SomeNumber) {.importjs: """console.log(#, #)""".}
@@ -500,13 +500,13 @@ func log(arg, arg2: SomeNumber) {.importjs: """console.log(#, #)""".}
 log(42, 9)
 ```
 
-<div align="right"><em>run in console</em></div>
+<div><em>run in console</em></div>
 
 ```
 nim js -d:release lognumbers.nim
 ```
 
-<div align="right"><em>generates lognumbers.js</em></div>
+<div><em>generates lognumbers.js</em></div>
 
 ```javascript
 console.log(42, 9);
@@ -550,7 +550,7 @@ func functionName(namedArgument: int) = {.emit: """console.log( `namedArgument`)
 
 Let's compile this tiny example to JavaScript target:
 
-<div align="right"><em>lognamed.nim</em></div>
+<div><em>lognamed.nim</em></div>
 
 ```nim
 func log(mynum: int) = {.emit: """console.log(`mynum`);""".}
@@ -558,7 +558,7 @@ func log(mynum: int) = {.emit: """console.log(`mynum`);""".}
 log(42)
 ```
 
-<div align="right"><em>lognamed.js</em></div>
+<div><em>lognamed.js</em></div>
 
 ```javascript
 function log(mynum) {
