@@ -204,7 +204,7 @@ let functionName = () {.inline.} => 42
 let another_name = () {.inline.} => 42
 ```
 
-<div><em>See also <a href="https://nim-lang.org/docs/manual.html#inline_1">inline pragma</a></em></div>
+(*See also [inline pragma](https://nim-lang.org/docs/manual.html#inline_1)*)
 
 You can use function names *and* pragmas on your arrow functions:
 
@@ -212,10 +212,9 @@ You can use function names *and* pragmas on your arrow functions:
 function_name(argument0, argument1: int) {.noSideEffect.} => argument0 + argument1
 let variab = (argument0, argument1: int) {.noSideEffect.} => argument0 + argument1
 ```
+(*See also [noSideEffect pragma](https://nim-lang.org/docs/manual.html#pragmas-nosideeffect-pragma)*)
 
-<div><em>See also <a href="https://nim-lang.org/docs/manual.html#pragmas-nosideeffect-pragma">noSideEffect pragma</a></em></div>
-
-<!-- How is this related to the above ? -->
+<!-- How is the below related to the above ? -->
 
 Note that [`.then()` and `.catch()` works for asynchronous code.](https://github.com/nim-lang/Nim/pull/16871#issue-564361569)
 
