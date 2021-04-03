@@ -75,6 +75,17 @@ const other: array[Pet, string] = [
 ]
 ```
 
+### Changing start index for arrays
+It is possible to have Nim arrays with indexes that don't start at 0:
+
+```nim
+let data: array[3 .. 5, int] = [1, 2, 3]
+echo data[4] # 2
+
+let other: array[-5 .. -2, int] = [3, 5, 7, 9]
+echo other[-3] # 7
+```
+
 ### One interesting example of command invocation syntax:
 
 
@@ -89,7 +100,7 @@ else:
 (echo)5 # Same as echo 5 or echo(5)
 ```
 
-### Try / except expressions
+#### Try / except expressions
 
 You can use try / except as an expression:
 
@@ -105,7 +116,7 @@ let myint =
 
 Documented at https://nim-lang.org/docs/manual.html#exception-handling-try-expression
 
-### Overloading based on the named argument
+#### Overloading based on the named argument
 
 ```nim
 proc foo(a: int) =
@@ -119,7 +130,7 @@ foo(b=2)
 foo(1)  # compilation error: ambiguous call
 ```
 
-### (Ab)using statement list expressions to allow using parenthesis like braces in Nim:
+#### (Ab)using statement list expressions to allow using parenthesis like braces in Nim:
 
 ```nim
 proc square(inSeq: seq[float]): seq[float] = (
@@ -133,7 +144,7 @@ echo square(@[1.0, 2, 3])
 ```
 See https://nim-lang.org/docs/manual.html#statements-and-expressions-statement-list-expression
 
-### Using complex expressions based on other arguments as default arguments in procedures:
+#### Using complex expressions based on other arguments as default arguments in procedures:
 
 ```nim
 proc mytest(a: string, b = "hello " & $(len(a) + 5)) =  
@@ -153,11 +164,11 @@ type
     idx: int
 
 func `[]`(l: Lexer, idx: static[int]): string = 
-  ## Get token relative to current position - only works with literal integers
+  ### Get token relative to current position - only works with literal integers
   l.buf[l.idx + idx]
 
 func `[]`(l: Lexer, idx: int = l.idx): string = 
-  ## Get current token by default but can get one at specific index if parameter is provided
+  ### Get current token by default but can get one at specific index if parameter is provided
   l.buf[idx]
 
 func next(l: var Lexer) = inc l.idx
@@ -187,7 +198,7 @@ proc tmp(a = 12, b = a + 2, c = ((
 tmp(b = 122)
 ```
 
-### [`using` statement](https://nim-lang.org/docs/manual.html#statements-and-expressions-using-statement)
+#### [`using` statement](https://nim-lang.org/docs/manual.html#statements-and-expressions-using-statement)
 
 For modules where some kind of common state object is being passed around as argument to all procs it quickly becomes annoying to write it over and over again, especially if it has name that is longer than several characters. One possible workaround is to use type alias like `type Ps = ProcessingState` or try to use shorter names, but `using` statement is a better solution.
 
@@ -232,7 +243,7 @@ Output:
 3 int
 ```
 
-## Python-style indexing operators with commas
+### Python-style indexing operators with commas
 Code speaks for itself:
 ```nim
 type
@@ -250,7 +261,7 @@ b[0, 3] = 5
 echo b[0, 3]
 ``` 
 
-## Iteration over `static` values
+### Iteration over `static` values
 
 Iterate over collection of `static` values:
 
@@ -268,7 +279,7 @@ but with `fields` iterator loop is unrolled, so `ch` is a `static[string]`,
 making it possible to use with `scanf()` which accepts compile-time
 constant as it's second argument.
 
-## Wrapping C #define macro
+### Wrapping C #define macro
 
 C defines macros can be wrapped like any procedure.
 
