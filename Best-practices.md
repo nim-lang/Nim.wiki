@@ -46,3 +46,4 @@ This list is a community-maintained guide for some "best practice" suggestions. 
 See also:
 - https://nim-lang.github.io/Nim/nep1.html
 - https://status-im.github.io/nim-style-guide
+- https://community.kde.org/Policies/Commit_Policy#Guidelines
