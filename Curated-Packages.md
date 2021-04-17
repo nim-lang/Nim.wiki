@@ -481,6 +481,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - tinamou: https://github.com/Double-oxygeN/tinamou
       - rod: https://github.com/yglukhov/rod
     * Framework
+      - nico: https://github.com/ftsf/nico
       - c4: https://github.com/c0ntribut0r/cat-400
     * Games
       - nim-chess4: https://github.com/StefanSalewski/nim-chess4
