@@ -89,11 +89,15 @@ Creating a new variable uses `var` or `let` or `const`.
 Nim has immutability and compile-time function execution.
 You can assign functions to variables.
 
-| Declaration | Compile-Time | Run-Time | Immutable | Requires Assignment | AutoInitialized |
-|-------------|--------------|----------|-----------|---------------------|-----------------|
-`var`         | :negative_squared_cross_mark: | :heavy_check_mark: | :negative_squared_cross_mark: |  :negative_squared_cross_mark: | :heavy_check_mark: |
-`let`         | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-`const`       | :heavy_check_mark: | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Feature             | `const`                | `let`                  | `var`                  |
+|---------------------|------------------------|------------------------|------------------------|
+| Run-Time            | NO                     | :heavy_check_mark: YES | :heavy_check_mark: YES |
+| Compile-Time        | :heavy_check_mark: YES | NO                     | NO                     |
+| Immutable           | :heavy_check_mark: YES | :heavy_check_mark: YES | NO                     |
+| AutoInitialized     | :heavy_check_mark: YES | :heavy_check_mark: YES | :heavy_check_mark: YES |
+| Reassignable        | NO                     | NO                     | :heavy_check_mark: YES |
+| Requires Assignment | :heavy_check_mark: YES | :heavy_check_mark: YES | NO                     |
+| Can be Global       | :heavy_check_mark: YES | :heavy_check_mark: YES | :heavy_check_mark: YES |
 
 [For advanced users, is possible to skip variable Auto-Initialization.](https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-var-statement)
 
