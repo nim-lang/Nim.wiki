@@ -95,11 +95,15 @@ Nim has immutability and compile-time function execution.
 You can assign functions to variables.
 `const` is different from TypeScript by being truly immutable.
 
-| Declaration | Compile-Time | Run-Time | Immutable | Requires Assignment | Auto Initialized |
-|-------------|--------------|----------|-----------|---------------------|-----------------|
-`var`         | :negative_squared_cross_mark: | :heavy_check_mark: | :negative_squared_cross_mark: |  :negative_squared_cross_mark: | :heavy_check_mark: |
-`let`         | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-`const`       | :heavy_check_mark: | :negative_squared_cross_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Feature             | `const`                | `let`                  | `var`                  |
+|---------------------|------------------------|------------------------|------------------------|
+| Run-Time            | NO                     | :heavy_check_mark: YES | :heavy_check_mark: YES |
+| Compile-Time        | :heavy_check_mark: YES | NO                     | NO                     |
+| Immutable           | :heavy_check_mark: YES | :heavy_check_mark: YES | NO                     |
+| AutoInitialized     | :heavy_check_mark: YES | :heavy_check_mark: YES | :heavy_check_mark: YES |
+| Reassignable        | NO                     | NO                     | :heavy_check_mark: YES |
+| Requires Assignment | :heavy_check_mark: YES | :heavy_check_mark: YES | NO                     |
+| Can be Global       | :heavy_check_mark: YES | :heavy_check_mark: YES | :heavy_check_mark: YES |
 
 If you are just starting from scratch, you can use `var` while learning, it will not produce an error for doing so, until you learn more.
 
