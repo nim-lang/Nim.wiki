@@ -361,7 +361,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
 ## Web
   * Single page applications
     - react: https://github.com/andreaferretti/react.nim
-    - karax: https://github.com/pragmagic/karax
+    - karax: https://github.com/karaxnim/karax
   * HTML and CSS helpers
     - random_font_color: https://github.com/juancarlospaco/nim-random-font-color
     * Parsing
