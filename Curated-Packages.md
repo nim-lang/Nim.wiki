@@ -505,6 +505,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - chebyshev: https://github.com/jxy/chebyshev
     - mathexpr: https://github.com/Yardanico/nim-mathexpr
     - [Constants](https://github.com/juancarlospaco/nim-constants#constants) Mathematical named static constants useful for different disciplines
+    - linear algebra: https://github.com/planetis-m/manu
   * Biology
     - falas: https://brentp.github.io/falas/falas.html
     - nimna: https://github.com/mjendrusch/nimna
