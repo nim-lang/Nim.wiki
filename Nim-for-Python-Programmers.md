@@ -915,7 +915,7 @@ Nim checks at compile-time that `must_be_positive` is not `Positive` because `1 
 Another example:
 
 ```nim
-var variable0: 5..8 = 5
+var variable0: 5..8 = 5        # int range type, value must be between '5' and '8'.
 variable0 = 8
 variable0 = 7
 assert not compiles(variable0 = 4)
@@ -924,7 +924,8 @@ assert not compiles(variable0 = 0)
 assert not compiles(variable0 = -1)
 assert not compiles(variable0 = -9)
 
-var variable1: 3.3..7.5 = 3.3
+
+var variable1: 3.3..7.5 = 3.3  # float range type, value must be between '3.3' and '7.5'.
 variable1 = 7.5
 variable1 = 5.5
 assert not compiles(variable1 = 3.2)
@@ -933,7 +934,8 @@ assert not compiles(variable1 = 0.0)
 assert not compiles(variable1 = -1.0)
 assert not compiles(variable1 = -9.0)
 
-var variable2: 'b'..'f' = 'b'
+
+var variable2: 'b'..'f' = 'b'  # char range type, value must be between 'b' and 'f'.
 variable2 = 'f'
 variable2 = 'c'
 assert not compiles(variable2 = 'g')
@@ -941,6 +943,21 @@ assert not compiles(variable2 = 'a')
 assert not compiles(variable2 = 'z')
 assert not compiles(variable2 = '0')
 assert not compiles(variable2 = '9')
+
+
+var variable3: Positive = 1    # Positive type, value must be > 0.
+variable3 = 1
+variable3 = 999
+assert not compiles(variable3 = 0)
+assert not compiles(variable2 = -1)
+assert not compiles(variable2 = -9)
+
+
+var variable4: Natural = 0     # Natural type, value must be >= 0.
+variable4 = 1
+variable4 = 999
+assert not compiles(variable4 = -1)
+assert not compiles(variable4 = -9)
 ```
 
 You can control this with `--staticBoundChecks:on` or `--staticBoundChecks:off`.
