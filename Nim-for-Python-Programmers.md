@@ -794,15 +794,12 @@ Declaration           | Value or Reference? | Implicit or Explicit? | Managed or
 `symbol: var ptr int` | By reference        | Implicit              | Unmanaged             |
 `symbol: pointer`     | By reference        | Explicit              | Unmanaged Raw Pointer |
 
-Iff a "by value" symbol is big, then it is passed "by reference" automatically.
-
-[You can disable this optimization using `{.bycopy.}` pragma on the symbol.](https://nim-lang.github.io/Nim/manual.html#foreign-function-interface-bycopy-pragma)
-
-[The `{.byref.}` forces passing "by reference", the reverse of `{.bycopy.}`.](https://nim-lang.github.io/Nim/manual.html#foreign-function-interface-byref-pragma)
-
-Nim `seq` is passed around "by reference" by default.
-
-Nim `string` is [Copy-On-Write](https://en.wikipedia.org/wiki/Copy-on-write) (using ARC/ORC).
+- Iff a "by value" symbol is big, then it is passed "by reference" automatically.
+- [You can disable this optimization using `{.bycopy.}` pragma on the symbol.](https://nim-lang.github.io/Nim/manual.html#foreign-function-interface-bycopy-pragma)
+- [The `{.byref.}` forces passing "by reference", the reverse of `{.bycopy.}`.](https://nim-lang.github.io/Nim/manual.html#foreign-function-interface-byref-pragma)
+- Nim `seq` is passed around "by reference" by default.
+- Nim `string` is [Copy-On-Write](https://en.wikipedia.org/wiki/Copy-on-write) COW (ARC/ORC).
+- [Pointer Arithmetic can be performed with pointer.](https://en.wikipedia.org/wiki/Pointer%20arithmetic)
 
 
 ## Ranges
