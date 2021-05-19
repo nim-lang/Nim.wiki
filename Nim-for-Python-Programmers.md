@@ -786,12 +786,13 @@ See also:
 
 Declaration           | Value or Reference? | Implicit or Explicit? | Managed or Unmanaged? |
 ----------------------|---------------------|-----------------------|-----------------------|
-`symbol: int`         | By value            | Implicit              |   Managed             |
-`symbol: var int`     | By reference        | Implicit              |   Managed             |
-`symbol: ref int`     | By reference        | Explicit              |   Managed             |
-`symbol: ptr int`     | By reference        | Explicit              |   Unmanaged           |
-`symbol: var ref int` | By reference        | Implicit              |   Managed             |
-`symbol: var ptr int` | By reference        | Implicit              |   Unmanaged           |
+`symbol: int`         | By value            | Implicit              | Managed               |
+`symbol: var int`     | By reference        | Implicit              | Managed               |
+`symbol: ref int`     | By reference        | Explicit              | Managed               |
+`symbol: ptr int`     | By reference        | Explicit              | Unmanaged             |
+`symbol: var ref int` | By reference        | Implicit              | Managed               |
+`symbol: var ptr int` | By reference        | Implicit              | Unmanaged             |
+`symbol: pointer`     | By reference        | Explicit              | Unmanaged Raw Pointer |
 
 Iff a "by value" symbol is big, then it is passed "by reference" automatically.
 
