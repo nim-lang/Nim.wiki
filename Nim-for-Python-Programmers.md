@@ -784,15 +784,15 @@ See also:
 
 - Nim passes data around "By Value" or "By Reference" ?.
 
-Declaration           | Value or Reference? | Implicit or Explicit? | Managed or Unmanaged? |
-----------------------|---------------------|-----------------------|-----------------------|
-`symbol: int`         | By value            | Implicit              | Managed               |
-`symbol: var int`     | By reference        | Implicit              | Managed               |
-`symbol: ref int`     | By reference        | Explicit              | Managed               |
-`symbol: ptr int`     | By reference        | Explicit              | Unmanaged             |
-`symbol: var ref int` | By reference        | Implicit              | Managed               |
-`symbol: var ptr int` | By reference        | Implicit              | Unmanaged             |
-`symbol: pointer`     | By reference        | Explicit              | Unmanaged Raw Pointer |
+Declaration           | Value or Reference? | Implicit or Explicit? | Managed or Unmanaged? | Observations    |
+----------------------|---------------------|-----------------------|-----------------------|-----------------|
+`symbol: int`         | By value            | Implicit              | Managed               | Frequently used |
+`symbol: var int`     | By reference        | Implicit              | Managed               | Frequently used |
+`symbol: ref int`     | By reference        | Explicit              | Managed               | Frequently used |
+`symbol: ptr int`     | By reference        | Explicit              | Unmanaged             | Rare, C/C++ FFI |
+`symbol: var ref int` | By reference        | Implicit              | Managed               | Rare            |
+`symbol: var ptr int` | By reference        | Implicit              | Unmanaged             | Rare            |  
+`symbol: pointer`     | By reference        | Explicit              | Unmanaged Raw Pointer | Rare, C/C++ FFI |  
 
 - Iff a "by value" symbol is big, then it is passed "by reference" automatically.
 - [You can disable this optimization using `{.bycopy.}` pragma on the symbol.](https://nim-lang.github.io/Nim/manual.html#foreign-function-interface-bycopy-pragma)
