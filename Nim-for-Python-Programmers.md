@@ -786,9 +786,9 @@ See also:
 
 Declaration           | Value or Reference? | Implicit or Explicit? | Managed or Unmanaged? | Observations    |
 ----------------------|---------------------|-----------------------|-----------------------|-----------------|
-`symbol: int`         | By value            | Implicit              | Managed               | Frequently used |
-`symbol: var int`     | By reference        | Implicit              | Managed               | Frequently used |
-`symbol: ref int`     | By reference        | Explicit              | Managed               | Frequently used |
+`symbol: int`         | By value            | Implicit              | Managed               | Frequent use    |
+`symbol: var int`     | By reference        | Implicit              | Managed               | Frequent use    |
+`symbol: ref int`     | By reference        | Explicit              | Managed               | Frequent use    |
 `symbol: ptr int`     | By reference        | Explicit              | Unmanaged             | C/C++ FFI       |
 `symbol: var ref int` | By reference        | Implicit              | Managed               | Rare            |
 `symbol: var ptr int` | By reference        | Implicit              | Unmanaged             | Rare            |  
