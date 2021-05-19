@@ -800,6 +800,10 @@ Iff a "by value" symbol is big, then it is passed "by reference" automatically.
 
 [The `{.byref.}` forces passing "by reference", the reverse of `{.bycopy.}`.](https://nim-lang.github.io/Nim/manual.html#foreign-function-interface-byref-pragma)
 
+Nim `seq` is passed around "by reference" by default.
+
+Nim `string` is [Copy-On-Write](https://en.wikipedia.org/wiki/Copy-on-write) (using ARC/ORC).
+
 
 ## Ranges
 
