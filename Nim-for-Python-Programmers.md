@@ -792,7 +792,7 @@ Declaration           | Value or Reference? | Implicit or Explicit? | Managed or
 `symbol: ptr int`     | By reference        | Explicit              | Unmanaged             | C/C++ FFI       |
 `symbol: var ref int` | By reference        | Implicit              | Managed               | Rare            |
 `symbol: var ptr int` | By reference        | Implicit              | Unmanaged             | Rare            |  
-`symbol: pointer`     | By reference        | Explicit              | Unmanaged Raw Pointer | C/C++ FFI       |  
+`symbol: pointer`     | By reference        | Explicit              | Unmanaged Pointer     | C/C++ FFI       |  
 
 - Iff a "by value" symbol is big, then it is passed "by reference" automatically.
 - [You can disable this optimization using `{.bycopy.}` pragma on the symbol.](https://nim-lang.github.io/Nim/manual.html#foreign-function-interface-bycopy-pragma)
