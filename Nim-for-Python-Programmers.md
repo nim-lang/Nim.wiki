@@ -780,6 +780,26 @@ See also:
 - [`macros.expandMacros` shows you the code expansion on the terminal during compilation](https://nim-lang.github.io/Nim/macros.html#expandMacros.m%2Ctyped)
 
 
+# By-Value Vs By-Reference
+
+- Nim passes data around "By Value" or "By Reference" ?.
+
+Declaration           | Value or Reference? | Implicit or Explicit? | Managed or Unmanaged? |
+----------------------|---------------------|-----------------------|-----------------------|
+`symbol: int`         | By value            | Implicit              |   Managed             |
+`symbol: var int`     | By reference        | Implicit              |   Managed             |
+`symbol: ref int`     | By reference        | Explicit              |   Managed             |
+`symbol: ptr int`     | By reference        | Explicit              |   Unmanaged           |
+`symbol: var ref int` | By reference        | Implicit              |   Managed             |
+`symbol: var ptr int` | By reference        | Implicit              |   Unmanaged           |
+
+Iff a "by value" symbol is big, then it is passed "by reference" automatically.
+
+[You can disable this optimization using `{.bycopy.}` pragma on the symbol.](https://nim-lang.github.io/Nim/manual.html#foreign-function-interface-bycopy-pragma)
+
+[The `{.byref.}` forces passing "by reference", the reverse of `{.bycopy.}`.](https://nim-lang.github.io/Nim/manual.html#foreign-function-interface-byref-pragma)
+
+
 ## Ranges
 
 In Python, simple integer for loops use the `range` generator function. For the 1- and 2- argument forms of this function, nim's [`..` iterator](https://nim-lang.org/docs/system.html#...i%2CT%2CT) works almost the same way:
