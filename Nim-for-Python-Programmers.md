@@ -594,7 +594,7 @@ Functions are free floating functions, not bound to objects
 (however, you can use them in a very similar way to Python),
 you can call a function on objects with the `Object.function()`.
 Nim does not have an implicit `self` nor `this`.
-Is best practice to put all your types near the top of the file, but not mandatory.
+It is best practice to put all your types near the top of the file, but not mandatory.
 
 Imagine it like **functions get "glued" to the objects at compile-time**,
 then you can use it at run-time as if it was Python class and methods.
