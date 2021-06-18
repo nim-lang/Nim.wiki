@@ -34,7 +34,7 @@ echo "Welcome to the Nim programming language wiki!"
   - Primary: #main, #offtopic, #nimble, #internals, #nimconf
   - Community: #gamedev, #webdev, #langdev, #science, #embedded
 - [Gitter](https://gitter.im/nim-lang/Nim) - bridged to IRC using https://github.com/oprypin/critter
-- [Matrix](https://matrix.to/#/+nim:asra.gr)
+- [Matrix](https://matrix.to/#/#nim:envs.net)
 - [IRC](irc://freenode.net/nim) #nim on Freenode - also all Primary and Community channels from Discord:
    - Primary: #nim-offtopic, #nimble, #nim-internals, #nimconf
    - Community: #nim-gamedev, #nim-webdev, #nim-langdev, #nim-science, #nim-embedded
