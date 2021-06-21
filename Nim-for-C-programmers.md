@@ -247,7 +247,7 @@ echo "byte ", $int(a),
 -9 %% 8  # 7
 </pre>
 </td>
-<td><b>Modulo operator</b>. <i>%% treats its argument as unsigned numbers. <a href="http://nim-lang.org/manual.html#pre-defined-integer-types">See</a></i></i>
+<td><b>Modulo operator</b>. <i>%% treats its argument as unsigned numbers. <a href="https://nim-lang.org/docs/manual.html#types-preminusdefined-integer-types">See</a></i></i>
 </td>
   </tr>
 
