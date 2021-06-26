@@ -780,6 +780,38 @@ See also:
 - [`macros.expandMacros` shows you the code expansion on the terminal during compilation](https://nim-lang.github.io/Nim/macros.html#expandMacros.m%2Ctyped)
 
 
+# Unsafe Type Hints
+
+Python "Type Hints" can be almost anything and are implicitly executed at run-time, it can be very unsafe:
+
+```console
+$ cat example.py
+class X: _: "print('PWNED')"  # os.system("rm -rf /folder ")
+__import__("typing").get_type_hints(X)
+
+$ python3 example.py
+
+'PWNED'
+
+$
+```
+
+Nim types must be a valid Nim type, types are type checked at compile-time:
+
+```console
+$ cat example.nim
+type X = object
+  a: "echo('PWNED')"
+echo X()
+
+$ nim r example.nim    # Will not compile.
+
+Error: type expected, but got: "echo('PWNED')"
+
+$
+```
+
+
 # By-Value Vs By-Reference
 
 - Nim passes data around "By Value" or "By Reference" ?.
