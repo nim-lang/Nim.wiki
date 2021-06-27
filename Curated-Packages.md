@@ -519,6 +519,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - arraymancer: https://mratsim.github.io/Arraymancer/
     - NimData: https://github.com/bluenote10/NimData
     - nimdataframe: https://github.com/qqtop/nimdataframe
+    - Datamancer: https://github.com/SciNim/Datamancer
     - laser: https://github.com/numforge/laser
     - nimhdf5: https://github.com/Vindaar/nimhdf5
     - pipelines: https://github.com/calebwin/pipelines
@@ -529,6 +530,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - arraymancer_vision: https://github.com/edubart/arraymancer-vision
     - nlopt: https://github.com/Vindaar/nimnlopt
     - torch: https://github.com/fragcolor-xyz/nimtorch
+    - flambeau: https://github.com/SciNim/flambeau
     - nimfastText: https://github.com/genotrance/nimfastText
     - lda: https://github.com/unicredit/lda
     - libsvm: https://github.com/genotrance/libsvm
