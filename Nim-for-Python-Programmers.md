@@ -811,6 +811,20 @@ Error: type expected, but got: "echo('PWNED')"
 $
 ```
 
+Another example
+
+```console
+$ cat example.nim
+var example: "echo('PWNED')"
+echo example
+
+$ nim r example.nim    # Will not compile.
+
+Error: type expected, but got: "echo('PWNED')"
+
+$
+```
+
 
 # By-Value Vs By-Reference
 
