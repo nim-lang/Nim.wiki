@@ -283,6 +283,69 @@ example()
 ```
 
 
+# block
+
+`block` explicitly creates a new scope, without the overhead of a function,
+can have a "name" without the name polluting the local namespace,
+and can be interrupted anywhere without requiring `return`.
+`block` can be used with `var`, `let` and `const` too.
+
+Imagine that you need to get out of a nested `if`,
+without executing any other code on other `if` nor `else`, example:
+
+```python
+print("Before")
+
+# it is a Function, has overhead, pollutes namespace, must return to interrupt, etc.
+def example():
+  if True:
+    print("Inside if true")
+    if 42 > 0:
+      print("Inside if 42 > 0")
+      if 'z' > 'a':
+        print("Inside if z > a")
+        return  # Must return to interrupt
+        if 3.14 > 0.0:
+          print("Inside if 3.14 > 0.0")
+      else:
+        print("else of z > a")
+    else:
+      print("else of 42 > 0")
+  else:
+    print("else of true")
+
+example()  # example in namespace
+print("After")
+```
+
+```nim
+echo "Before"
+
+block example:  # Create a new explicit named scope, that is not a function, no overhead.
+  if true:
+    echo "Inside if true"
+    if 42 > 0:
+      echo "Inside if 42 > 0"
+      if 'z' > 'a':
+        echo "Inside if z > a"
+        break example  # Gets out of block example.
+        if 3.14 > 0.0:
+          echo "Inside if 3.14 > 0.0"
+      else:
+        echo "else of z > a"
+    else:
+      echo "else of 42 > 0"
+  else:
+    echo "else of true"
+
+# No function call. "example" is not polluting the local namespace.
+echo "After"
+```
+
+- https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-block-statement
+- https://nim-lang.github.io/Nim/manual.html#statements-and-expressions-block-expression
+
+
 ## Mutable arguments 
 
 ```python
