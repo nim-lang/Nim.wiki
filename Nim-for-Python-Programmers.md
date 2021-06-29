@@ -318,6 +318,8 @@ example()  # example in namespace
 print("After")
 ```
 
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+
 ```nim
 echo "Before"
 
