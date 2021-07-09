@@ -241,6 +241,12 @@ http://kakoune.org/
 
 Has built-in Nim syntax highlighting and external linting support using Nim check with this [hook](https://gist.github.com/Clyybber/8861110a55f63ef1c255b26dbabfec1c)
 
+### CudaText
+
+Nim lexer is present in addons. To install it, use menu item "Plugins / Addons Manager / Install".
+
+Plugin "LSP Client" supports Nim LSP server good: https://wiki.freepascal.org/CudaText_plugins#LSP_server_for_Nim
+
 ### Language Server Protocol (LSP)
 
 https://github.com/PMunch/nimlsp
