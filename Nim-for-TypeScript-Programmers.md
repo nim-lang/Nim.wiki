@@ -124,9 +124,9 @@ You probably notice that the *Ternary Operator* is just an `if..else` inline.
 # Anonymous functions
 
 ```typescript
-var myfunc = ((argument1: number, argument2: number) => {
+var myfunc = (argument1: number, argument2: number) => {
     return argument1 + argument2
-})();
+};
 
 console.log( myfunc(1, 2) )
 ```
