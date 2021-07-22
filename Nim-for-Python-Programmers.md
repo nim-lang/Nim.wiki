@@ -612,6 +612,8 @@ Nim `string` is compatible with `openArray[char]` to avoid unneeded copies for o
 `char` is compatible with `int`, therefore `string` manipulation can be done with math in-place transparently,
 so a function that takes `openArray[char]` accepts `"abcd"` *and* `['a', 'b', 'c', 'd']`.
 
+Array contents are always contiguous in memory, Array of Array too.
+
 See also:
 - [Views](https://nim-lang.github.io/Nim/manual_experimental.html#view-types)
 
