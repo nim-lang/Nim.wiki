@@ -1258,6 +1258,8 @@ assert fmt(" variable`{variable}", ' ', '`') == "42{variable}"
 
 ## Standard Library Equivalents
 
+- [Python Standard Library for Nim.](https://github.com/juancarlospaco/cpython#alternative-stdlib-for-nim-for-python-targets)
+
 Use                          | :snake: Python   | :crown: Nim
 -----------------------------|------------------|------------------------------
 Operating System             | os               | [os](https://nim-lang.org/docs/os.html)
