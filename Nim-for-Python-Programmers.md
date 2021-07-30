@@ -417,6 +417,7 @@ It is generally safe to import all names in Nim because the compiler will not ac
 The prefix `std/` enforces the module to be imported from the standard library,
 if a Nimble package has a module with the same name, 
 the compiler can dissabiguate and it is explicit in the code.
+Local modules and Nimble modules do not need `std/` prefix.
 
 Python and Nim share these import statements:
 ```
