@@ -414,6 +414,10 @@ If you prefer to not import all the symbols, and always use qualified names inst
 
 It is generally safe to import all names in Nim because the compiler will not actually compile any unused functions (so there's no overhead), and since Nim is statically typed, it can usually distinguish between the two imported functions with the same names based on the types of the arguments they are called with. In the rare cases where the types are the same, you can still fully qualify the name to disambiguate.
 
+The prefix `std/` enforces the module to be imported from the standard library,
+if a Nimble package has a module with the same name, 
+the compiler can dissabiguate and it is explicit in the code.
+
 Python and Nim share these import statements:
 ```
 # Python and Nim
