@@ -56,7 +56,6 @@ Subrange types       | :negative_squared_cross_mark: [#issue-225324972](https://
 JSON types           | :negative_squared_cross_mark: [#issue-56296923](https://github.com/microsoft/TypeScript/issues/1897#issue-56296923) | :heavy_check_mark:
 Regex types          | :negative_squared_cross_mark: [#issue-128264906](https://github.com/Microsoft/TypeScript/issues/6579#issue-128264906) | :heavy_check_mark:
 Option types         | :negative_squared_cross_mark:        | :heavy_check_mark:
-Dependent types      | :negative_squared_cross_mark:        | :heavy_check_mark:
 Operator overloading | :negative_squared_cross_mark:        | :heavy_check_mark:
 Custom operators     | :negative_squared_cross_mark:        | :heavy_check_mark:
 Run-time checks      | :negative_squared_cross_mark:        | :heavy_check_mark:
