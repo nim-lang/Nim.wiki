@@ -27,7 +27,7 @@ Feel free to add your industry if it's missing as well.
 
 [Beamdog](https://www.beamdog.com) - nim is used for prototyping/testing, [development/production library and tools](https://github.com/niv/neverwinter.nim), [user-facing content downloader related utilities](https://github.com/Beamdog/nwsync), and the full multiplayer services of Neverwinter Nights: Enhanced Edition. See https://news.ycombinator.com/item?id=24802836 for more info
 
-[Gearage](https://www.frayhem.com) - two games made with godot-nim - [Frayhem](https://frayhem.com/) and [Summon Age](https://summonage.com/).
+[Gearage](https://www.frayhem.com) - two games made with [godot-nim](https://github.com/pragmagic/godot-nim) - [Frayhem](https://frayhem.com/) and [Summon Age](https://summonage.com/).
 
 [Often Games](https://oftengames.com/) - game client/server/tools are all in Nim
 
