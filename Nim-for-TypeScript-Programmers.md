@@ -13,6 +13,8 @@
 
 
 <!-- [Cheatsheet PDF](https://www.overleaf.com/read/svnxffsjvscy) | (deactivated, requires login) -->
+<!-- It does not require Login to read and download, needs login to edit and write. -->
+
 
 <details>
 
@@ -191,15 +193,6 @@ let purr = () => echo "Purr Purr"  # No arguments
 purr()  # Purr Purr
 ```
 
-You can use function names with your arrow functions:
-
-<!-- What is the sense of doing this? -->
-
-```nim
-functionName(argument0, argument1: int) => argument0 + argument1
-another_name(argument0, argument1: int) => argument0 + argument1
-```
-
 You can use pragmas on your arrow functions:
 
 ```nim
@@ -217,17 +210,11 @@ let variab = (argument0, argument1: int) {.noSideEffect.} => argument0 + argumen
 ```
 (*See also [noSideEffect pragma](https://nim-lang.org/docs/manual.html#pragmas-nosideeffect-pragma)*)
 
-<!-- How is the below related to the above ? -->
-
-Note that [`.then()` and `.catch()` works for asynchronous code.](https://github.com/nim-lang/Nim/pull/16871#issue-564361569)
-
 
 # Compile-time function execution
 
 Nim has compile-time function execution that allows you to run *backend-like* code at compile-time and use it on frontend at run-time.
 Compile-time [FFI](https://en.wikipedia.org/wiki/Foreign_function_interface) is also possible. Most code that works at compile-time and NimScript also tends to work for frontend.
-
-Example: [Compile-time recursive file system walk module.](https://nim-lang.github.io/Nim/oswalkdir.html)<!-- this links to a depreaced module -->
 
 
 # Server-side rendering
@@ -309,7 +296,7 @@ writeFile "example.html", $(block: buildHtml(tdiv):
 
 Karax can also do client-side rendering, it includes a local dev server among other really cool things.
 
-<!-- how to start this server? -->
+You can compile and run this example in web browser using Karax `karun` tool.
 
 <div><em>karax_helloworld_clientside.nim</em></div>
 
@@ -497,7 +484,7 @@ log(42, 9)
 <div><em>run in console</em></div>
 
 ```
-nim js -d:release lognumbers.nim
+nim js -d:danger lognumbers.nim
 ```
 
 <div><em>generates lognumbers.js</em></div>
