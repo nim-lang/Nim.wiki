@@ -16,7 +16,7 @@
 
 **Developing**
 * [Build](https://github.com/nim-lang/Nim#compiling)  
-* [Contribute](https://github.com/nim-lang/Nim#contribute)  
+* [Contribute](https://github.com/nim-lang/Nim#Contributing)  
 * [[Creating a release]]
 * [[Compiler module reference]]
 * [[Consts defined by the compiler]]
