@@ -1376,6 +1376,8 @@ var variable: NameHere = (key0: "foo", key1: 42)
 
 Nim Tuples are a lot like Python NamedTuple in that the tuple members have names.
 
+Do NOT use named Tuples to "mimic" proper Objects (the compiler re-uses generic instantiations for "identical" Tuples).
+
 See [manual](http://nim-lang.org/docs/manual.html#types-tuples-and-object-types) for a more in depth look at tuples.
 
 
