@@ -283,6 +283,51 @@ example()
 ```
 
 
+# Boolean conditionals
+
+- Boolean comparisons "bugs", "glitches", etc.
+
+```python
+assert True == not False
+```
+
+Fails complaining:
+
+```
+SyntaxError: invalid syntax.
+```
+
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+
+Nim example compiles and runs Ok, the operator precedence is resolved correctly:
+
+```nim
+assert true == not false
+```
+
+Another example:
+
+```python
+assert False + 1
+assert not True - 1
+```
+
+Runs but it should not, because you can do math operations to Booleans in Python.
+
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+
+```nim
+assert false + 1
+assert not true - 1
+```
+
+Does not Compile:
+
+```
+Error: type mismatch: got <bool, int>
+```
+
+
 # block
 
 `block` explicitly creates a new scope, without the overhead of a function,
