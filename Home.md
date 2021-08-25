@@ -2,6 +2,11 @@
 echo "Welcome to the Nim programming language wiki!"
 ```
 
+## :warning: Disclaimer
+- Everything you see on this wiki is unofficial unless stated otherwise.
+- Do not open issues about the wiki content.
+
+
 ## Getting Started
 
 |   |   |   |   |
@@ -94,9 +99,5 @@ echo "Welcome to the Nim programming language wiki!"
 * [[Coding Guidelines|Style Guide for Nim Code]]
 
 
-## Disclaimer
-
-- **Everything on this wiki is unofficial.**
-- Do NOT open issues on the Nim repo for the Wiki.
 
 [ :arrow_up: Go to the top](#getting-started)
