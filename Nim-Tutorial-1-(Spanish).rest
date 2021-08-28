@@ -33,7 +33,7 @@ Veamos los elementos léxicos de Nim con más detalle:
 al igual que otros lenguajes de programación, Nim consta de literales (de cadena),
 identificadores, palabras clave, comentarios, operadores y otros signos de puntuación.
 
-**Literales de cuerdas y personajes**
+**Literales de cadena y caracteres**
 
 * Los literales de cadena están encerrados entre comillas dobles;
 Literales de caracteres en comillas simples.
@@ -46,17 +46,17 @@ También hay literales de cadena en bruto.
   r"C:\program files\nim""
 
 
-* En literales crudos, la barra invertida no es un personaje de escape.
+* En literales sin formato, la barra invertida no es un caracter de escape.
 
 La tercera y última forma de escribir literales de cadena son literales de cadena larga.
 Están escritos con tres citas: ``"""..."""``;
-Pueden abarcar varias líneas y el``\`` no es un carácter de escape tampoco.
+Pueden abarcar varias líneas y el``\`` no es un caracter de escape tampoco.
 Son muy útiles para incrustar plantillas de código HTML, por ejemplo.
 
 
 **Comentarios**
 
-Los comentarios comienzan en cualquier lugar fuera de una cadena o literal de caracteres con el ``#`` de carácter de hash.
+Los comentarios comienzan en cualquier lugar fuera de una cadena o literal de caracteres con el ``#`` de caracter de hash.
 Los comentarios de documentación comienzan con ``##``:
 
 .. code-block:: nim
@@ -711,7 +711,7 @@ Se permiten operadores definidos por el usuario.
 Nada le impide definir su propio operador ``@!? + ~``,
 Pero hacerlo puede reducir la legibilidad.
 
-La precedencia del operador está determinada por su primer carácter.
+La precedencia del operador está determinada por su primer caracter.
 Los detalles se pueden encontrar en el manual.
 
 Para definir un nuevo operador, encierre el operador en backticks:
@@ -759,11 +759,11 @@ admita la programación meta tan ampliamente como lo hace Nim).
 
 Aquí lo ``odd`` depende de ``even`` y viceversa.
 Por lo tanto, ``even`` es necesario introducirlo en el compilador antes de que esté completamente definido.
-La sintaxis para tal declaración de reenvío es simple:
+La sintaxis para tal declaración anticipada es simple:
 Simplemente omita el ``=`` y el cuerpo del procedimiento.
 El ``assert`` solo agrega condiciones de borde y se cubrirá más adelante en la sección Módulos .
 
-Las versiones posteriores del lenguaje debilitarán los requisitos para las declaraciones a plazo.
+Las futuras versiones del lenguaje reducirán los requisitos para las declaraciones anticipadas.
 
 El ejemplo también muestra que el cuerpo de un proceso puede consistir en una
 sola expresión cuyo valor se devuelve implícitamente.
@@ -1303,7 +1303,7 @@ Las instrucciones de nivel superior de un módulo se ejecutan al inicio del prog
 Esto se puede usar para inicializar estructuras de datos complejas, por ejemplo.
 
 Cada módulo tiene una constante mágica especial ``isMainModule``,
-que es verdadera si el módulo se compila como el archivo principal.
+que es verdadero si el módulo se compila como el archivo principal.
 Esto es muy útil para incrustar pruebas dentro de el módulo como se muestra en el ejemplo anterior.
 
 Excluding symbols
