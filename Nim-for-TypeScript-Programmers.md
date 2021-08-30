@@ -302,7 +302,7 @@ You can compile and run this example in web browser using Karax `karun` tool.
 
 ```nim
 include karax/prelude
-setRenderer (func(): auto = buildHtml(tdiv): text"Hello World")
+setRenderer func: auto = buildHtml(h1): text"Hello World"
 ```
 
 ![Karax Clien Side Render](https://raw.githubusercontent.com/juancarlospaco/nim-presentation-slides/master/karax.png)
