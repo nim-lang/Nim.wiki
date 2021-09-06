@@ -947,6 +947,10 @@ $
 
 - Nim passes data around "By Value" or "By Reference" ?.
 
+**Nim passes objects larger than `3 * sizeOf(int)` by reference for performance**,
+but it is architecture and implementation defined.
+So the following information is just an approximation for `x86_64`:
+
 Declaration           | Value or Reference? | Implicit or Explicit? | Managed or Unmanaged? | Observations    |
 ----------------------|---------------------|-----------------------|-----------------------|-----------------|
 `symbol: int`         | By value            | Implicit              | Managed               | Frequent use    |
