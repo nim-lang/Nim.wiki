@@ -592,7 +592,7 @@ When learning Nim, or for quick prototyping, it is okay to use the symbols fully
 
 ### Exports
 
-In Python all symbols in the module are visible and mutable from modules that imports it, including symbols that should not be used or mutated outside the module.
+In Python all symbols in the module are visible and mutable from modules that import it, including symbols that should not be used or mutated outside the module.
 
 In Nim everything is private by default and therefore is not visible from other modules. To make symbols public and visible in other modules, you have to use the asterisk `*`:
 
@@ -616,7 +616,7 @@ For more information, read: https://narimiran.github.io/2019/07/01/nim-import.ht
 
 ## try/import/except
 
-In Python, imports are a runtime operation and can fail. It is a fairly common pattern that platform-dependent imports are placed inside a try block, and an alternative or falback inside the except:
+In Python, imports are a runtime operation and can fail. It is a fairly common pattern that platform-dependent imports are placed inside a try block, and an alternative or fallback inside the except:
 
 ```python
 try:
