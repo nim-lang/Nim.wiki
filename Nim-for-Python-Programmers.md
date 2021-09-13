@@ -645,7 +645,7 @@ You can use an [`openarray`](https://nim-lang.github.io/Nim/manual.html#types-op
 to accept an array of any size on the function arguments,
 and you can use `low(your_array)` and `high(your_array)` to query the bounds of the array.
 
-Nim `string` is compatible with `openArray[char]` to avoid unneeded copies for optimization, and char` is compatible with `int`. Therefore `string` manipulation can be done with math in-place transparently. A function that takes `openArray[char]` accepts `"abcd"` *and* `['a', 'b', 'c', 'd']`.
+Nim `string` is compatible with `openArray[char]` to avoid unneeded copies for optimization, and `char` is compatible with `int`. Therefore `string` manipulation can be done with math in-place transparently. A function that takes `openArray[char]` accepts `"abcd"` *and* `['a', 'b', 'c', 'd']`.
 
 Array contents are always contiguous in memory, as are arrays of arrays.
 
