@@ -927,9 +927,14 @@ $
 
 - Does Nim passes data around "by value" or "by reference"? It depends ...
 
+The Nim compiler automatically determines whether a parameter is passed by-value or by-reference based on the parameter type's size. 
+
+If a parameter must be passed by-value or by-reference (such as when interfacing with a C library), 
+then use the `{.bycopy.}` or `{.byref.}` pragmas.
+
 **Nim passes objects larger than `3 * sizeOf(int)` by reference for performance**,
 but this is architecture and implementation defined.
-So the following information is just an approximation for `x86_64`:
+So the following information is just an *approximation* for `x86_64`:
 
 Declaration           | Value or Reference? | Implicit or Explicit? | Managed or Unmanaged? | Observations    |
 ----------------------|---------------------|-----------------------|-----------------------|-----------------|
