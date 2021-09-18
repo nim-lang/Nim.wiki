@@ -940,7 +940,7 @@ Declaration           | Value or Reference? | Implicit or Explicit? | Managed or
 ----------------------|---------------------|-----------------------|-----------------------|-----------------|
 `symbol: int`         | By value            | Implicit              | Managed               | Frequent use    |
 `symbol: var int`     | By reference        | Implicit              | Managed               | Frequent use    |
-`symbol: ref int`     | By reference        | Explicit              | Managed               | Frequent use    |
+`symbol: ref int`     | By reference        | Explicit              | Managed               | Rare            |
 `symbol: ptr int`     | By reference        | Explicit              | Unmanaged             | C/C++ FFI       |
 `symbol: var ref int` | By reference        | Implicit              | Managed               | Rare            |
 `symbol: var ptr int` | By reference        | Implicit              | Unmanaged             | Rare            |  
