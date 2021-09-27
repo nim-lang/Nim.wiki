@@ -38,8 +38,8 @@ echo "Welcome to the Nim programming language wiki!"
 - [Discord](https://discord.gg/nim) - bridged to IRC using https://github.com/Yardanico/ircord
   - Primary: #main, #offtopic, #nimble, #internals, #nimconf
   - Community: #gamedev, #webdev, #langdev, #science, #embedded
-- [Gitter](https://gitter.im/nim-lang/Nim) - bridged to IRC using https://github.com/oprypin/critter
-- [Matrix](https://matrix.to/#/#nim:envs.net)
+- [Gitter](https://gitter.im/nim-lang/Nim) - bridged to Discord through the [t2bot.io](https://t2bot.io) bridge
+- [Matrix](https://matrix.to/#/#nim:envs.net) - bridged to Discord through the [t2bot.io](https://t2bot.io) bridge
 - [IRC](irc://irc.libera.chat) #nim on libera.chat - also all Primary and Community channels from Discord:
    - Primary: #nim-offtopic, #nimble, #nim-internals, #nimconf
    - Community: #nim-gamedev, #nim-webdev, #nim-langdev, #nim-science, #nim-embedded
@@ -62,7 +62,7 @@ echo "Welcome to the Nim programming language wiki!"
 - [Chinese :cn:](https://nim-cn.com)
 
 ###### Chats
-
+- [Japanese :japan: Discord server](https://discord.gg/3umT33kQhS)
 - [Spanish :argentina: Telegram "Nim Argentina"](https://t.me/NimArgentina)
 - [Spanish :paraguay: Telegram "Nim Paraguay"](https://t.me/NimParaguay)
 - [Portuguese :brazil: Telegram "Nim Brasil"](https://t.me/nimbrasil)
@@ -70,7 +70,7 @@ echo "Welcome to the Nim programming language wiki!"
 - [Indonesian :indonesia: Telegram "Nim Language Indonesia"](https://t.me/nimindonesia "Telegram")
 - [Russian :ru: Telegram "ru.nim.talks"](https://t.me/ru_nim_talks)
 
-> Most likely an incomplete list, feel free to add missing communities :)
+> Most likely an incomplete list, feel free to add missing communities!
 
 
 ## Social & Web
