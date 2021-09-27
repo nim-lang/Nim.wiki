@@ -62,7 +62,7 @@ echo "Welcome to the Nim programming language wiki!"
 - [Chinese :cn:](https://nim-cn.com)
 
 ###### Chats
-- [Japanese :japan: Discord server](https://discord.gg/3umT33kQhS)
+- [Japanese :jp: Discord server](https://discord.gg/3umT33kQhS)
 - [Spanish :argentina: Telegram "Nim Argentina"](https://t.me/NimArgentina)
 - [Spanish :paraguay: Telegram "Nim Paraguay"](https://t.me/NimParaguay)
 - [Portuguese :brazil: Telegram "Nim Brasil"](https://t.me/nimbrasil)
