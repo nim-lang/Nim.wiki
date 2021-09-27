@@ -59,7 +59,7 @@ echo "Welcome to the Nim programming language wiki!"
 ###### Websites
 
 - [Japanese :jp:](http://nim-lang-081.osdn.jp/)
-- [Chinese :cn:](https://nim-cn.com)
+- [Chinese :cn:](https://nim-lang-cn.org)
 
 ###### Chats
 - [Japanese :jp: Discord server "ゆるいNimサーバー"](https://discord.gg/3umT33kQhS)
