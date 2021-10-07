@@ -3,7 +3,7 @@
 |                |                |                |                |
 | :------------: | :------------: | :------------: | :------------: |
 | [Standard Library](#standard-library) | [Nim Distribution](#nim-distribution) | [Packages Security](#packages-security) | [MetaPackages](#metapackages) |
-| [Algorithms & data structures](#algorithms--data-structures) | [Text](#text) | [Languages](#language) | [Development](#development) |
+| [Algorithms & data structures](#algorithms--data-structures) | [Text](#text) | [Language](#language) | [Development](#development) |
 | [System](#system) | [Database](#database) | [Multimedia](#multimedia) | [Web](#web) |
 | [Internet](#internet) | [Specific targets](#specific-targets) | [IoT & Embedded](#iot--embedded) | [Cloud](#cloud) |
 | [GUI](#gui) | [Games](#games) | [Science](#science) | [Vertical Domains](#vertical-domains) |
@@ -171,6 +171,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - ad: https://github.com/subsetpark/ad
     - awk: https://github.com/greencardamom/awk
     - brainfuck: https://github.com/def-/nim-brainfuck
+    - nim0: https://gitlab.com/pmetras/nim0
   * Compiler
     - nlvm: https://github.com/arnetheduck/nlvm
   * Miscellaneous
