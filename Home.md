@@ -63,7 +63,7 @@ echo "Welcome to the Nim programming language wiki!"
 
 ###### Chats
 - [Japanese :jp: Discord server "ゆるいNimサーバー"](https://discord.gg/3umT33kQhS)
-- [Spanish :argentina: Telegram "Nim Argentina"](https://t.me/NimArgentina)
+- [Spanish :argentina: Telegram "Nim en Español"](https://t.me/NimArgentina)
 - [Spanish :paraguay: Telegram "Nim Paraguay"](https://t.me/NimParaguay)
 - [Portuguese :brazil: Telegram "Nim Brasil"](https://t.me/nimbrasil)
 - [Italian :it: Telegram "Nim Italia (programmazione in linguaggio Nimlang)"](https://t.me/nimitalia)
