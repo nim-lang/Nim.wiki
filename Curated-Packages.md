@@ -13,17 +13,13 @@ See also: [Nimble web](http://nimble.directory)
 
 # Curated list of Nim packages
 
-A common problem with Nim is finding packages as the search feature in Nimble is limited and package authors don't always make their package descriptors easily searchable. Here is a classified list of packages. The taxonomy can be improved: you can use it to find packages in some categories, but also to find categories without packages. This list favours *pure* Nim packages. Bindings and wrappers for external libraries or services could be added in another page eventually. Another limitation is that is does not specify with which version of Nim these packages can be used. This list has been curated to include *quality* packages well written and with supporting documentation.
+A common problem with Nim is finding packages as the search feature in Nimble is limited and package authors don't always make their package descriptors easily searchable. Here is a classified list of packages. The taxonomy can be improved: you can use it to find packages in some categories, but also to find categories without packages. This list favours *pure* Nim packages. Bindings and wrappers for external libraries or services could be added to another page eventually. Another limitation is that it does not specify with which version of Nim these packages can be used. This list has been curated to include *quality* packages well written and with supporting documentation.
 
 ## Standard library
   * [The standard library](https://nim-lang.org/docs/lib.html) already includes many optimized algorithms.
 
 ## Nim distribution
-  * [Fusion are new modules that help evolve the stdlib.](https://github.com/nim-lang/fusion).
-
-## Packages Security 
-  * [Fully Automated Nim Packages Security Audit](https://github.com/juancarlospaco/nim_packages_security_audit#fully-automated-nim-packages-security-audit "Security Audit on all Nim packages")
-    Not a package, but a Bot, [PTrace based](https://en.wikipedia.org/wiki/Ptrace), everyday generates new audit logs for all Nim packages.
+  * [Fusion has modules that aren't part of the standard library but are bundled with Nim.](https://github.com/nim-lang/fusion).
 
 <!--
 ## Metapackages
