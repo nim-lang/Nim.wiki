@@ -1288,6 +1288,22 @@ assert fmt(" variable`{variable}", ' ', '`') == "42{variable}"
 - [It is recommended to read the full documentation of `strformat`.](https://nim-lang.github.io/Nim/strformat.html)
 
 
+## Raw String
+
+Python raw string can not end in `"\"`, but Nim raw string works just fine:
+
+```python
+>>> print(r"\")  # Run-time error.
+SyntaxError: EOL while scanning string literal.
+```
+:arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
+```nim
+nim> echo r"\"
+"\"
+
+```
+
+
 ## Standard Library Equivalents
 
 - [Python Standard Library for Nim.](https://github.com/juancarlospaco/cpython#alternative-stdlib-for-nim-for-python-targets)
