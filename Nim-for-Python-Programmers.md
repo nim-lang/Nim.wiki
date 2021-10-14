@@ -1303,6 +1303,8 @@ nim> echo r"\"
 
 ```
 
+This may be relevant when working with strings that use `"\"`, like filesystems paths ` r"C:\mypath\" `, etc.
+
 
 ## Standard Library Equivalents
 
