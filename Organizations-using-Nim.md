@@ -18,6 +18,7 @@ Feel free to add your industry if it's missing as well.
 ### Finance
 
 [Sesco](https://sescollc.com/) - Proprietary energy trading
+
 [One Part Rain](https://onepartrain.com/) - Budgeting software and tools
 
 ### Cloud
