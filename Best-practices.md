@@ -47,3 +47,4 @@ See also:
 - https://nim-lang.github.io/Nim/nep1.html
 - https://status-im.github.io/nim-style-guide
 - https://community.kde.org/Policies/Commit_Policy#Guidelines
+- [Naming things cheatsheet, language agnostic](https://github.com/kettanaito/naming-cheatsheet#naming-cheatsheet)
