@@ -31,6 +31,8 @@ Feel free to add your industry if it's missing as well.
 
 [Gearage](https://www.frayhem.com) - two games made with [godot-nim](https://github.com/pragmagic/godot-nim) - [Frayhem](https://frayhem.com/) and [Summon Age](https://summonage.com/).
 
+[LevelHead](https://store.steampowered.com/search/?developer=LevelHead) - [Turing Complete](https://store.steampowered.com/app/1444480/Turing_Complete/) is made in Godot and uses godot-nim.
+
 [Often Games](https://oftengames.com/) - game client/server/tools are all in Nim
 
 ### Healthcare
