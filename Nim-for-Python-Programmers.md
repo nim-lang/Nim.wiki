@@ -2144,7 +2144,7 @@ proc main() {.async.} =
 wait_for main()
 ```
 
-InternallyaAsync is implemented using metaprogramming (macros, templates, pragmas, etc).
+Internally async is implemented using metaprogramming (macros, templates, pragmas, etc).
 
 | Description                      | [asyncCheck](https://nim-lang.org/docs/asyncfutures.html#asyncCheck%2CFuture%5BT%5D) | [waitFor](https://nim-lang.org/docs/asyncdispatch.html#waitFor%2CFuture%5BT%5D) | [await](https://nim-lang.org/docs/asyncdispatch.html#await%2CT) |
 |----------------------------------|------------|---------|-------|
