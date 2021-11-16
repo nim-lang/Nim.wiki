@@ -172,6 +172,17 @@ Alternatively, there's a native tags generator specifically for Nim: https://bit
 https://github.com/exhu/nimrod-misc/tree/master/jedit
 
 ### Sublime
+* https://github.com/vanyle/SublimeNim
+
+  **SublimeNim** is a Sublime Text 4 plugin for Nim. Some features:
+    * Syntax highlighting
+    * Highlight errors (Using `nim check`)
+    * Show tooltips with type information
+    * Goto Definition (link inside tooltip)
+    * Autocompletion (based on `nimsuggest`)
+    * Shows your documentation
+    * Keyshortcuts for building and generation documentation
+
 * https://github.com/Varriount/NimLime
 
   **NimLime** is a Sublime Text plugin that supports:
