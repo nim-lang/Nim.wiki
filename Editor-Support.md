@@ -238,7 +238,7 @@ https://github.com/zyedidia/micro
 Has built-in Nim syntax highlighting
 
 ### Notepad++
-Support Nim syntax highlighting and code folding via a plugin written entirely in Nim!.
+Support Nim syntax highlighting and code folding via a plugin written entirely in Nim.
 
 * Download available [here](https://github.com/jangko/nppnim/releases)
 * Source code available [here](https://github.com/jangko/nppnim)
