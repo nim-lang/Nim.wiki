@@ -104,7 +104,7 @@ You can assign functions to variables.
 
 ### Variable Naming
 
-Variables can be multi-line without "escaping" them. This is useful for long lines and long ternary operators. Minimal example:
+Variables can be multi-line without "escaping" them or using parentheses. This is useful for long lines and long ternary operators. Minimal example:
 
 ```python
 variable = 666 +  \
