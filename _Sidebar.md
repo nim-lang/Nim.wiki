@@ -13,6 +13,7 @@
 * [Nim for TypeScript programmers](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents)
 * [[Nim for D programmers|https://github.com/timotheecour/D_vs_nim]]
 * [[Nim for Java programmers]]
+* [Nim for Haskell programmers](https://github.com/nim-lang/Nim/wiki/Nim-for-Haskell-Programmers)
 
 **Developing**
 * [Build](https://github.com/nim-lang/Nim#compiling)  
