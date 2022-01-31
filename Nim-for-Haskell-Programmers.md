@@ -39,6 +39,7 @@ pure function | IO Monad | `func` keyword or `noSideEffect` pragma
 #### Haskell
 
 Haskell is pure functional language, variables are immutable
+
 However, you can use [State Monad](https://wiki.haskell.org/State_Monad) or [IORef](https://hackage.haskell.org/package/base-4.16.0.0/docs/Data-IORef.html) to behave like mutable
 
 `let` behaves like create new immutable variable
@@ -66,7 +67,9 @@ quicksort (x:xs) = smaller ++ [x] ++ bigger
 #### Nim
 
 `var` for mutable
+
 `let` for immutable
+
 `const` for compile-time symbol
 
 ```nim
@@ -398,7 +401,7 @@ nim
 template curry(a, b, c) = 
   a (b, c)
 
-acurry(echo, 1, 2)
+curry(echo, 1, 2)
 ```
 
 #### macros
@@ -417,8 +420,8 @@ import Language.Haskell.TH
 import Language.Haskell.TH.Syntax
 
 duplicate :: String -> Q Exp
-duplicate path = do
-  [| fromString path++path |]
+duplicate s = do
+  [| fromString s++s |]
 ```
 
 Main.hs
