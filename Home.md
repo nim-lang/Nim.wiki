@@ -23,7 +23,8 @@ echo "Welcome to the Nim programming language wiki!"
 | | | |
 | :------------: | :------------: | :------------: |
 | [[Nim for Python programmers]] | [Nim for TypeScript programmers](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | [[Nim for C programmers]] |
-| [[Nim for Java programmers]]  | [Nim for D programmers](https://github.com/timotheecour/D_vs_nim)  | [Nim for Kids, Newbies and Non-professionals](http://ssalewski.de/nimprogramming.html) |
+| [[Nim for Java programmers]]  | [Nim for D programmers](https://github.com/timotheecour/D_vs_nim)  | [Nim for Kids, Newbies and Non-professionals](http://ssalewski.de/nimprogramming.html) | 
+[Nim for Haskell programmers](https://github.com/nim-lang/Nim/wiki/Nim-for-Haskell-Programmers)
 
 
 ## Get Help
