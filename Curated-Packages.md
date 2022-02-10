@@ -97,7 +97,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - nimobserver: https://github.com/Tangdongle/nimobserver
   * Graphics algorithms
     - delaunay: https://github.com/Nycto/DelaunayNim
-    - ract_packer: https://github.com/yglukhov/rect_packer
+    - rect_packer: https://github.com/yglukhov/rect_packer
   * States machine and automata
     - Synthesis: https://github.com/mratsim/Synthesis
 
