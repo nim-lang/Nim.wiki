@@ -1198,7 +1198,7 @@ There is no direct built-in equivalent to Python's `with` construct. In Nim ther
 | Normalize | [`unicodedata.normalize("NFC", "Foo")`](https://docs.python.org/3/library/unicodedata.html#unicodedata.normalize "str().lower() is not the recommended way") | `"Foo".normalize()`
 | Count Lines | `len("1\n2\n3".splitlines())` | `"1\n2\n3".countLines()` |
 | Repeat | `"foo" * 9` | `"foo".repeat(9)` |
-| Indent | `textwrap.indent("foo", " " * 9)` | `"a".indent(9)` |
+| Indent | `textwrap.indent("foo", " " * 9)` | `"foo".indent(9)` |
 | Unindent | [`textwrap.dedent("foo")`](https://docs.python.org/3/library/textwrap.html#textwrap.dedent "textwrap.dedent() Removes ALL indentation!") | `"foo".unindent(9)` | 
 | Parse Bool | [`bool(distutils.util.strtobool("fALse"))`](https://stackoverflow.com/q/715417 "bool('fALse') == True") :question: | `parseBool("fALse")` |
 | Parse Int | `int("42")` | `parseInt("42")` |
