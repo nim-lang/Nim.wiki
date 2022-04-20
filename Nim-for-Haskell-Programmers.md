@@ -197,6 +197,55 @@ for i in 0..5:
   arr.add i
 echo $arr
 ```
+
+### Lazyness
+
+In Haskell, you can pass expression to function, and it's un-evaluted.
+
+Or you have a infinate list, you can just take first five elements, calcuate the result.
+
+```haskell
+main = do
+    let a = [0..]::[Int]
+    print $ take 5 a
+```
+
+In Nim, expression will be evaluted and pass to function, so do pass large data to function, you can pass by a pointer
+
+List example
+
+```nim
+type List[T] = object
+   data: T
+   next: ref List[T]
+
+func fromArray[T](a: openarray[T]): ref List[T] = 
+   new(result)
+   var tmp = result
+   tmp[].data = a[0]
+   for i in 1..<len(a):
+      new(tmp[].next)
+      tmp = tmp.next
+      tmp[].data = a[i]
+   tmp.next = nil
+   return result
+
+proc `$`[T](a: ref List[T]): string = 
+   result = "["
+   var tmp = a
+   while true:
+     result.add($ tmp.data)
+     if tmp.next==nil:
+        break
+     result.add ", "
+     tmp = tmp.next
+   result.add "]"
+
+let a = fromArray [12, 45, 27, 64, 1024, 4096]
+
+echo a
+```
+
 ### Documentation, libraries & popular tooling
 
 Feature | Haskell | Nim
