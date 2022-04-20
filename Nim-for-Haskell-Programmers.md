@@ -91,6 +91,8 @@ Word8 | uint8
 Word16 | uint16
 Word32 | uint32
 Word64 | uint64
+Double | float or float64 (same meaning)
+Float | float32
 Ptr | pointer
 Bool | bool
 
@@ -99,8 +101,6 @@ Only Haskell
 Haskell | meaning
 ------- | -------
 Integer | Arbitrary precision integers
-Double | Double-precision floating point numbers
-Float | Single-precision floating point numbers
 Ratio a | numerator and denominator in type a
 Rational | aka Ratio Integer
 Char | represent Unicode code points
@@ -115,9 +115,6 @@ Nim  | meaning
 char | 1 byte character
 string | mutable chars
 cstring | pointer to memory, `const char*`
-float | float number
-float32 | 32 bit float
-float64 | 64 bit float
 `ptr[T]` |  untraced pointer
 `ref[T]` |  traced pointer
 byte | aka uint8
