@@ -432,13 +432,14 @@ A common problem with Nim is finding packages as the search feature in Nimble is
 
 ## GUI
   - nimx: https://github.com/yglukhov/nimx
-  - wnim: https://github.com/khchen/wNim
-  - winim: https://github.com/khchen/winim
   - nigui: https://github.com/trustable-code/NiGui
-  - gintro: https://github.com/StefanSalewski/gintro
-  - imgui: https://github.com/nimgl/imgui
+  - libui: https://github.com/nim-lang/ui
   - fidget: https://github.com/treeform/fidget
-  - NimQML: https://github.com/filcuc/nimqml
+  - gintro (GTK): https://github.com/StefanSalewski/gintro
+  - nimqml (QT): https://github.com/filcuc/nimqml
+  - wnim (Windows): https://github.com/khchen/wNim
+  - winim (Windows): https://github.com/khchen/winim
+  - imgui: https://github.com/nimgl/imgui
   - webgui: https://github.com/juancarlospaco/webgui
   * Console/Terminal
     - progress: https://github.com/euantorano/progress.nim
