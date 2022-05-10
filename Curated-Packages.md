@@ -51,7 +51,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - numericalnim: https://github.com/HugoGranstrom/numericalnim/
     * Tensors, matrix
       - Arraymancer: https://github.com/mratsim/Arraymancer
-      - neo: https://unicredit.github.io/neo/
+      - neo: https://github.com/andreaferretti/neo
       - Flambeau: https://github.com/SciNim/flambeau
     * Statistics
       - alea: https://github.com/unicredit/alea
