@@ -104,7 +104,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
 
 ## Text
   * Text algorithms
-    - cello: https://unicredit.github.io/cello/ (_note: the original link does not work, is it [this one](https://andreaferretti.github.io/cello/)?_)
+    - cello: https://github.com/andreaferretti/cello
     - porter: https://github.com/iourinski/porter
     - strslice: https://github.com/PMunch/strslice
     - alignment: https://github.com/jiro4989/alignment
@@ -124,6 +124,14 @@ A common problem with Nim is finding packages as the search feature in Nimble is
 
 
 ## Language
+  * C/C++ interop
+    - c2nim: https://github.com/nim-lang/c2nim
+    - nimterop: https://github.com/nimterop/nimterop
+    - futhark: https://github.com/PMunch/futhark
+  * Python interop
+    - nimpy: https://github.com/yglukhov/nimpy
+  * Java interop
+    - jnim: https://github.com/yglukhov/jnim
   * Regular Expression
     - regex: https://github.com/nitely/nim-regex
   * Pattern matching
@@ -182,14 +190,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - vscode-nim: https://github.com/saem/vscode-nim
   * REPL
     - inim: https://github.com/inim-repl/INim
-  * C/C++ interop
-    - c2nim: https://github.com/nim-lang/c2nim
-    - nimterop: https://github.com/nimterop/nimterop
-    - futhark: https://github.com/PMunch/futhark
-  * Python interop
-    - nimpy: https://github.com/yglukhov/nimpy
-  * Java interop
-    - jnim: https://github.com/yglukhov/jnim
   * Parser:
     - lilt: https://github.com/quelklef/lilt
     - binaryparse: https://github.com/PMunch/binaryparse
