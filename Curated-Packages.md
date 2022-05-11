@@ -182,6 +182,14 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - vscode-nim: https://github.com/saem/vscode-nim
   * REPL
     - inim: https://github.com/inim-repl/INim
+  * C/C++ interop
+    - c2nim: https://github.com/nim-lang/c2nim
+    - nimterop: https://github.com/nimterop/nimterop
+    - futhark: https://github.com/PMunch/futhark
+  * Python interop
+    - nimpy: https://github.com/yglukhov/nimpy
+  * Java interop
+    - jnim: https://github.com/yglukhov/jnim
   * Parser:
     - lilt: https://github.com/quelklef/lilt
     - binaryparse: https://github.com/PMunch/binaryparse
@@ -223,9 +231,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Installer
   * Resource bundler
   * Build system
-    - c2nim: https://github.com/nim-lang/c2nim
     - nake: https://github.com/fowlmouth/nake
-    - nimterop: https://github.com/nimterop/nimterop
   * Package management
     - nifty: https://github.com/h3rald/nifty
     - plz: https://github.com/juancarlospaco/nim-pypi
