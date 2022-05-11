@@ -176,6 +176,10 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   
 
 ## Development
+  * Editor, IDE, & plugins
+    - nimlsp: https://github.com/PMunch/nimlsp
+    - nim.nvim: https://github.com/alaviss/nim.nvim
+    - vscode-nim: https://github.com/saem/vscode-nim
   * REPL
     - inim: https://github.com/inim-repl/INim
   * Parser:
@@ -236,8 +240,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - validateip: https://github.com/Akito13/nim-validateip
   * Code analysis
     - coco: https://github.com/samuelroy/coco
-  * Editor, IDE & plugins
-    - nimlsp: https://github.com/PMunch/nimlsp
   * Scripting
     - nimr: https://github.com/Jeff-Ciesielski/nimr
     - nimcr: https://github.com/PMunch/nimcr
