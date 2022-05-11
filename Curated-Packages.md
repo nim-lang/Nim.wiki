@@ -439,16 +439,22 @@ A common problem with Nim is finding packages as the search feature in Nimble is
 
 
 ## GUI
-  - nimx: https://github.com/yglukhov/nimx
-  - nigui: https://github.com/trustable-code/NiGui
-  - libui: https://github.com/nim-lang/ui
-  - fidget: https://github.com/treeform/fidget
-  - gintro (GTK): https://github.com/StefanSalewski/gintro
-  - nimqml (QT): https://github.com/filcuc/nimqml
-  - wnim (Windows): https://github.com/khchen/wNim
-  - winim (Windows): https://github.com/khchen/winim
-  - imgui: https://github.com/nimgl/imgui
-  - webgui: https://github.com/juancarlospaco/webgui
+  * Cross-platform
+    - nimx: https://github.com/yglukhov/nimx
+    - nigui: https://github.com/trustable-code/NiGui
+    - libui: https://github.com/nim-lang/ui
+    - imgui: https://github.com/nimgl/imgui
+  * MacOS
+  * Windows
+    - wnim: https://github.com/khchen/wNim
+    - winim: https://github.com/khchen/winim
+  * GTK
+    - gintro (GTK): https://github.com/StefanSalewski/gintro
+  * QT
+    - nimqml: https://github.com/filcuc/nimqml
+  * Web
+    - fidget: https://github.com/treeform/fidget
+    - webgui: https://github.com/juancarlospaco/webgui
   * Console/Terminal
     - progress: https://github.com/euantorano/progress.nim
     - NimCx: https://github.com/qqtop/NimCx
@@ -460,43 +466,42 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - foliant: https://github.com/foliant-docs/foliant-nim
     - nimtomd: https://github.com/ThomasTJdev/nimtomd
     - pager: https://git.sr.ht/~reesmichael1/nim-pager
-    * Tabular
-      - terminaltables: https://github.com/xmonader/nim-terminaltables
-    * Plots
-      - nimgraphviz: https://github.com/QuinnFreedman/nimgraphviz
-      - ggplotnim: https://github.com/Vindaar/ggplotnim
-      - nim-plotly: https://github.com/brentp/nim-plotly
-      - matplotnim: https://github.com/ruivieira/matplotnim
-      - gnuplotnim: https://github.com/dvolk/gnuplot.nim
-      - graph: https://github.com/stisa/graph
-      - nimetry: https://github.com/benjif/nimetry
-      - gr.nim: https://github.com/mantielero/gr.nim
-    * Formats: PDF, Tex, RST, ePub...
-      - nimPDF: https://github.com/jangko/nimpdf
+  * Tabular
+    - terminaltables: https://github.com/xmonader/nim-terminaltables
+  * Plots
+    - nimgraphviz: https://github.com/QuinnFreedman/nimgraphviz
+    - ggplotnim: https://github.com/Vindaar/ggplotnim
+    - nim-plotly: https://github.com/brentp/nim-plotly
+    - matplotnim: https://github.com/ruivieira/matplotnim
+    - gnuplotnim: https://github.com/dvolk/gnuplot.nim
+    - graph: https://github.com/stisa/graph
+    - nimetry: https://github.com/benjif/nimetry
+    - gr.nim: https://github.com/mantielero/gr.nim
+  * Formats: PDF, Tex, RST, ePub...
+    - nimPDF: https://github.com/jangko/nimpdf
   * Editor
     - NEd: https://github.com/StefanSalewski/NEd
 
 
 ## Games
-  * Games development
-    - turn_based_game: https://github.com/JohnAD/turn_based_game/wiki
-    * Game engine
-      - nimgame2: https://github.com/Vladar4/nimgame2
-      - nimgl: https://github.com/lmariscal/nimgl
-      - rapid: https://github.com/liquid600pgm/rapid
-      - tinamou: https://github.com/Double-oxygeN/tinamou
-      - rod: https://github.com/yglukhov/rod
-    * Framework
-      - nico: https://github.com/ftsf/nico
-      - c4: https://github.com/c0ntribut0r/cat-400
-    * Games
-      - nim-chess4: https://github.com/StefanSalewski/nim-chess4
-      - tetris: https://github.com/Joco223/Tetris-In-Nim
-    * Emulation
-      - nimes: https://github.com/def-/nimes
-    * Miscellaneous games
-      - nasher: https://github.com/squattingmonk/nasher.nim
-      - neverwinter: https://github.com/niv/neverwinter.nim
+  * Games
+    - nim-chess4: https://github.com/StefanSalewski/nim-chess4
+    - tetris: https://github.com/Joco223/Tetris-In-Nim
+  * Engines
+    - nimgame2: https://github.com/Vladar4/nimgame2
+    - nimgl: https://github.com/lmariscal/nimgl
+    - rapid: https://github.com/liquid600pgm/rapid
+    - tinamou: https://github.com/Double-oxygeN/tinamou
+    - rod: https://github.com/yglukhov/rod
+  * Frameworks
+    - nico: https://github.com/ftsf/nico
+    - c4: https://github.com/c0ntribut0r/cat-400
+    - turn_based_game: https://github.com/JohnAD/turn_based_game
+  * Emulation
+    - nimes: https://github.com/def-/nimes
+  * Miscellaneous
+    - nasher: https://github.com/squattingmonk/nasher.nim
+    - neverwinter: https://github.com/niv/neverwinter.nim
 
 ## Science
   * Science
