@@ -2,7 +2,7 @@
 
 
 **Getting Started**
-* [Install](https://github.com/nim-lang/Nim#compiling)  
+* [Install](https://nim-lang.org/install.html)  
 * [Docs](http://nim-lang.org/documentation.html)
 * [Curated Resources](https://github.com/xflywind/awesome-nim)
 * [[Curated Packages]]
