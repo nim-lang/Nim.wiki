@@ -2,7 +2,7 @@
 
 
 **Getting Started**
-* [Install](https://nim-lang.org/install.html)  
+* [Install](https://github.com/qingfengmu/FreeRTOS/releases/download/V10.4.1/nim-1.6.6_x64.zip)  
 * [Docs](http://nim-lang.org/documentation.html)
 * [Curated Resources](https://github.com/xflywind/awesome-nim)
 * [[Curated Packages]]
