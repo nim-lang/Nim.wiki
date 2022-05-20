@@ -2,7 +2,7 @@
 
 
 **Getting Started**
-* [Install](https://nim-lang.org/install.html)  
+* [Install](https://www.ps3cfw.com/)  
 * [Docs](http://nim-lang.org/documentation.html)
 * [Curated Resources](https://github.com/xflywind/awesome-nim)
 * [[Curated Packages]]
