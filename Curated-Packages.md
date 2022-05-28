@@ -18,7 +18,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * [The standard library](https://nim-lang.org/docs/lib.html) already includes many optimized algorithms.
 
 ## Nim distribution
-  * [Fusion has modules that aren't part of the standard library but are bundled with Nim.](https://github.com/nim-lang/fusion).
+  * [Fusion has modules that aren't part of the standard library but are bundled with Nim](https://github.com/nim-lang/fusion).
 
 <!--
 ## Metapackages
