@@ -4,8 +4,7 @@
 **Getting Started**
 * [Install](https://nim-lang.org/install.html)  
 * [Docs](https://nim-lang.org/documentation.html)
-* [Curated Resources](https://github.com/xflywind/awesome-nim)
-* [[Curated Packages]]
+* [Curated Packages](https://github.com/xflywind/awesome-nim)
 * [[Editor Support]]
 * [[Unofficial FAQ]]
 * [[Nim for C programmers]]
