@@ -1,4 +1,4 @@
-If you are looking for the official FAQ then you can find it [here](http://nim-lang.org/question.html)
+If you are looking for the official FAQ then you can find it [here](https://nim-lang.org/question.html).
 
 # How can I help?
 
@@ -18,19 +18,20 @@ Versions with a trailing odd number are considered to be "in-development", these
 
 *  Identifiers which only differ in case are bad style. If the programming language treats them the same the programmer needs to come up with different names for different things.
 * Case insensitivity is widely considered to be more user friendly. This holds for file systems, configuration files, and programming languages.
-* Many programming languages are case insensitive: Lisp, Basic, Pascal, Ada, Eiffel, Fortran. Since software for aircrafts and power plants has been written in Ada, it seems reasonable to assume that case insensitivity will not destroy civilization.
+* It allows for using a consistent style in your own codebase, regardless of whether upstream libraries use camelCase, snake_case, or a mix.
 * Note that most people confuse case sensitivity with case consistency (which is indeed good style). However, case consistency is easier to achieve with case insensitivity and a properly configured IDE than with case sensitivity.
+* Many programming languages are case insensitive: Lisp, Basic, Pascal, Ada, Eiffel, Fortran. Since software for aircrafts and power plants has been written in Ada, it seems reasonable to assume that case insensitivity will not destroy civilization.
 * It prevents bugs: in large applications in other languages it's not uncommon to see bugs introduced by an incorrect completion, e.g. updatePlayerstatus / updatePlayerStatus / update_player_status. With case/underscore insensitivity you know in advance that there can be only one "updateplayerstatus" in your code (and write it in a consistent manner, e.g. always update_player_status)
 
 # Where can I find code examples?
 
-You can find examples in the [examples/](https://github.com/Araq/Nim/tree/master/examples) directory. There are also many other examples available on [Rosetta Code](http://rosettacode.org/wiki/Nim) and [Nim by Example](http://nim-by-example.github.io)
+You can find examples in the [examples/](https://github.com/Araq/Nim/tree/master/examples) directory. There are also many other examples available on [Rosetta Code](http://rosettacode.org/wiki/Nim) and [Nim by Example](http://nim-by-example.github.io).
 
 # Why are unsigned types discouraged?
 
-* http://critical.eschertech.com/2010/04/07/danger-unsigned-types-used-here/
-* http://forum.nim-lang.org/t/313#1631
-* http://forum.nim-lang.org/t/892#5303
+* https://critical.eschertech.com/2010/04/07/danger-unsigned-types-used-here/
+* https://forum.nim-lang.org/t/313#1631
+* https://forum.nim-lang.org/t/892#5303
 
 # Why are tabs forbidden?
 
@@ -75,12 +76,12 @@ You should also keep in mind these 5 points:
   4. It's furthermore entirely deterministic in debug mode. It's nothing like a data race which you can never effectively test against.
   5. Nim already encourages you to give the type a name and then 'not nil' can be part of the type definition easily
 
-# What is Zen of Nim?
+# What is the Zen of Nim?
 
 * https://nim-lang.org/blog/2021/11/15/zen-of-nim.html
 * https://forum.nim-lang.org/t/8630
 
-# Why Nim generate C/C++ code?
+# Why does Nim generate C/C++ code?
 
 - C language is supported in many platforms
 - A lot of effort has been spent to C compilers for long time to generate optimized executable file. Nim can use that optimizer to generate fast code.
@@ -104,15 +105,15 @@ No. If you say Nim is a transpiler, is GCC a transpiler from C to assembler?
 
 # Is Nim/nimble virus or malware?
 
-Nim and tools distributed with Nim are neither virus nor malwares. They are safe to use.
+Nim and tools distributed with Nim are neither viruses nor malware. They are safe to use.
 Many people reported Nim was detected by antivirus softwares but they are false positive.
 
 - https://forum.nim-lang.org/t/7885
 - https://github.com/nim-lang/Nim/issues/17820
 
-It seems Nim was used to write malware and it might related to false detections by many Antivirus softwares:
+It seems Nim was used to write malware and it might related to false detections by antivirus software:
 https://thehackernews.com/2021/03/researchers-spotted-malware-written-in.html
 
-And it seems antivirus softwares don't analyze the program carefully, but just alarm when they spot a bit pattern that has been seem in other malware.
+And it seems some antivirus software doesn't analyze the program carefully, but just alarms when they spot a bit pattern that has been seen in other malware.
 
 Please do not write malware in Nim.
