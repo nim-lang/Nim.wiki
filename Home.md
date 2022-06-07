@@ -11,7 +11,7 @@ echo "Welcome to the Nim programming language wiki!"
 
 |   |   |   |   |
 | :------------: | :------------: | :------------: | :------------: |
-| [Bootstrapping](https://github.com/Araq/Nim#compiling) | [[Curated Packages]] | [[Editor support]] | [FAQ](https://github.com/nim-lang/Nim/wiki/Unofficial-FAQ)  |   
+| [Bootstrapping](https://github.com/nim-lang/Nim#compiling) | [Curated Packages](https://github.com/xflywind/awesome-nim) | [[Editor Support]] | [FAQ](https://github.com/nim-lang/Nim/wiki/Unofficial-FAQ)  |   
 | [Tutorial 1](http://nim-lang.org/docs/tut1.html) | [Tutorial 2](http://nim-lang.org/docs/tut2.html) | [Tutorial 3](http://nim-lang.org/docs/tut3.html) | [User Manual](https://nim-lang.org/docs/manual.html) | 
 
 
@@ -22,9 +22,9 @@ echo "Welcome to the Nim programming language wiki!"
 ###### Nim for X programmers
 | | | |
 | :------------: | :------------: | :------------: |
-| [[Nim for Python programmers]] | [Nim for TypeScript programmers](https://github.com/nim-lang/Nim/wiki/Nim-for-TypeScript-Programmers#table-of-contents) | [[Nim for C programmers]] |
-| [[Nim for Java programmers]]  | [Nim for D programmers](https://github.com/timotheecour/D_vs_nim)  | [Nim for Kids, Newbies and Non-professionals](http://ssalewski.de/nimprogramming.html) | 
-[Nim for Haskell programmers](https://github.com/nim-lang/Nim/wiki/Nim-for-Haskell-Programmers)
+| [[Nim for C programmers]] | [[Nim for Python programmers]] | [[Nim for TypeScript programmers]] | 
+| [Nim for D programmers](https://github.com/timotheecour/D_vs_nim) | [[Nim for Java programmers]] | [Nim for Haskell programmers](https://github.com/nim-lang/Nim/wiki/Nim-for-Haskell-Programmers) |
+| | [Nim for Kids, Newbies and Non-professionals](http://ssalewski.de/nimprogramming.html) | |
 
 
 ## Get Help
@@ -35,15 +35,14 @@ echo "Welcome to the Nim programming language wiki!"
 
 ###### Bridged real-time chats
 
-
-- [Discord](https://discord.gg/nim) - bridged to IRC using https://github.com/Yardanico/ircord
+- [IRC](irc://irc.libera.chat) - #nim on libera.chat
+   - Primary: #nim, #nim-offtopic, #nimble, #nim-internals, #nimconf
+   - Community: #nim-gamedev, #nim-webdev, #nim-langdev, #nim-science, #nim-embedded
+- [Discord](https://discord.gg/nim) - bridged to IRC using [ircord](https://github.com/Yardanico/ircord)
   - Primary: #main, #offtopic, #nimble, #internals, #nimconf
-  - Community: #gamedev, #webdev, #langdev, #science, #embedded
+  - Community: #appdev, #gamedev, #webdev, #langdev, #science, #security, #embedded
 - [Gitter](https://gitter.im/nim-lang/Nim) - bridged to Discord through the [t2bot.io](https://t2bot.io) bridge
 - [Matrix](https://matrix.to/#/#nim:envs.net) - bridged to Discord through the [t2bot.io](https://t2bot.io) bridge
-- [IRC](irc://irc.libera.chat) #nim on libera.chat - also all Primary and Community channels from Discord:
-   - Primary: #nim-offtopic, #nimble, #nim-internals, #nimconf
-   - Community: #nim-gamedev, #nim-webdev, #nim-langdev, #nim-science, #nim-embedded
 
 > Since they're all bridged they have more people online -> you're more likely to get an answer to your question.
 
@@ -51,7 +50,6 @@ echo "Welcome to the Nim programming language wiki!"
 
 - [Telegram](https://t.me/nim_lang)
 - [Discord](https://discord.gg/nim)
-  - Primary: #nimble
   - Language-Specific: #русский, #deutsch, #français, #español, #polski, #ελληνικά, #官话
 
 #### Other unofficial communities
@@ -59,7 +57,7 @@ echo "Welcome to the Nim programming language wiki!"
 
 ###### Websites
 
-- [Japanese :jp:](http://nim-lang-081.osdn.jp/)
+- [Japanese :jp:](https://nim-lang-081.osdn.jp/)
 - [Chinese :cn:](https://nim-lang-cn.org)
 
 ###### Chats
