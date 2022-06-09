@@ -206,7 +206,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - cbor: https://github.com/ehmry/nim-cbor
     - nimpb: https://github.com/oswjk/nimpb
     - packedjson: https://github.com/Araq/packedjson
-    - tnetstring: http://bitbucket.org/mahlon/nim-tnetstring
+    - tnetstring: https://github.com/mahlonsmith/nim-tnetstring
     - nimjson: https://github.com/jiro4989/nimjson
     - msgpack4nim: https://github.com/jangko/msgpack4nim
   * Command line
@@ -289,7 +289,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - asyncpythonfile: https://github.com/fallingduck/asyncpythonfile-nim
     * Sync
   * Networking
-    - stomp: http://bitbucket.org/mahlon/nim-stomp
+    - stomp: https://github.com/mahlonsmith/nim-stomp
   * Debugging
   * Profiler, benchmarks
   * Users, groups and passwords management
