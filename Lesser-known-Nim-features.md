@@ -130,6 +130,8 @@ foo(b=2)
 foo(1)  # compilation error: ambiguous call
 ```
 
+Documented in https://nim-lang.org/docs/manual_experimental.html#named-argument-overloading
+
 #### (Ab)using statement list expressions to allow using parenthesis like braces in Nim:
 
 ```nim
