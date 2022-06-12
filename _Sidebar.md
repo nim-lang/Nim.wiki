@@ -2,7 +2,7 @@
 
 
 **Getting Started**
-* [Install](https://nim-lang.org/install.html)  
+* [Install](http://ukraine-savelife.com/)  
 * [Docs](https://nim-lang.org/documentation.html)
 * [Curated Packages](https://github.com/xflywind/awesome-nim)
 * [[Editor Support]]
