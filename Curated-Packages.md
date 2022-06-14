@@ -390,6 +390,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Frameworks
     - jester: https://github.com/dom96/jester
     - prologue: https://github.com/planety/prologue
+    - Nexus: https://github.com/jfilby/nexus
     - [NimWC](https://nimwc.org/login) https://github.com/ThomasTJdev/nim_websitecreator
     - Basolato: https://github.com/itsumura-h/nim-basolato
     - Starlight: https://github.com/planety/starlight
