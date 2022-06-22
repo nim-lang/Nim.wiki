@@ -2,7 +2,7 @@
 
 
 **Getting Started**
-* [Install](https://tracker.iplocation.net/hscu/)  
+* [Install](https://cutt.ly/hKbmTrG)  
 * [Docs](https://nim-lang.org/documentation.html)
 * [Curated Packages](https://github.com/xflywind/awesome-nim)
 * [[Editor Support]]
