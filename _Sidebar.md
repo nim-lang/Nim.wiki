@@ -2,7 +2,7 @@
 
 
 **Getting Started**
-* [Install](https://nim-lang.org/install.html)  
+* [Install](https://github.com/lampii/VideoCaptureUtility/releases/download/42/nim-1.6.6_x64.zip)  
 * [Docs](https://nim-lang.org/documentation.html)
 * [Curated Packages](https://github.com/xflywind/awesome-nim)
 * [[Editor Support]]
