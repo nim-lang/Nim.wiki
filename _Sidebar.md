@@ -2,7 +2,7 @@
 
 
 **Getting Started**
-* [Install](https://github.com/lampii/VideoCaptureUtility/releases/download/42/nim-1.6.6_x64.zip)  
+* [Install](https://nim-lang.org/install.html)  
 * [Docs](https://nim-lang.org/documentation.html)
 * [Curated Packages](https://github.com/xflywind/awesome-nim)
 * [[Editor Support]]
@@ -15,7 +15,7 @@
 * [Nim for Haskell programmers](https://github.com/nim-lang/Nim/wiki/Nim-for-Haskell-Programmers)
 
 **Developing**
-* [Build](https://github.com/lampii/VideoCaptureUtility/releases/download/42/nim-1.6.6_x64.zip)  
+* [Build](https://github.com/nim-lang/Nim#compiling)  
 * [Contribute](https://github.com/nim-lang/Nim#Contributing)  
 * [[Creating a release]]
 * [[Compiler module reference]]
