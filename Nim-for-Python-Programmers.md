@@ -220,7 +220,8 @@ def example():
   x = 1
   y = 1
   class C:
-    assert x == 0 and y == 1  # ???
+    nonlocal x, y
+    assert x == 1 and y == 1
     x = 2
 
 example()
