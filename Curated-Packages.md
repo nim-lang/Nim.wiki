@@ -429,6 +429,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - STM32F3 (16 kB): https://github.com/mwbrown/nim_stm32f3
     - Arduino + Mediatek LinkIt ONE SDK: https://github.com/gokr/ardunimo
     - Arduino ESP8266 + Flashing Nim into Arduino: https://gitlab.com/NetaLabTek/Arduimesp
+  * Frameworks
+    - Ratel: https://github.com/pmunch/ratel and https://ratel.peterme.net/
 
 ## Cloud
   * Distributed systems
