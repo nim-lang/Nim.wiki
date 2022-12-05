@@ -74,7 +74,7 @@ Code autoformatter   | :heavy_check_mark: `black` and others via pip   | :heavy_
 File extensions      | .py, .pyw, .pyc, .pyd, .so | .nim, .nims
 Temporary intermediate representation (IR) format | .pyc (CPython VM bytecode) | C, C++, Objective C (LLVM IR via nlvm)
 Uses #!shebang on files | :heavy_check_mark:                  | :heavy_check_mark:  `nimr`, `nimcr`
-REPL                 | :heavy_check_mark:                   | [inim](https://github.com/inim-repl/INim#inim-interactive-nim-shell--), [Nim4Colab](https://github.com/demotomohiro/nim4colab)
+REPL                 | :heavy_check_mark:                   | [inim](https://github.com/inim-repl/INim#inim-interactive-nim-shell--), [Nim4Colab](https://github.com/demotomohiro/nim4colab), [JupyterNim](https://github.com/stisa/jupyternim)
 Indentation          | Tabs and spaces, uniform per code block, 4 spaces by convention | Spaces only, uniform per code block, 2 spaces by convention
 
 Notes:
