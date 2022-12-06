@@ -25,7 +25,7 @@ Calling procedure | `func a b`, or `a \`func\` b` | `foo(a, b)`, `foo a, b`, `a.
 Calling method | None | `foo(obj, a, b)`, `foo obj, a, b`, `obj.foo(a, b)`, `obj.foo a, b`
 Method/procedure declarations are order-agnostic | Yes | No, can use forward declarations, experimental [code reordering](https://nim-lang.org/docs/manual.html#scope-rules-code-reordering)
 String literals | `"str"` | `"str"`, `"""str"""`, `foo"str"` ([raw string literals](https://nim-lang.org/docs/manual.html#lexical-analysis-raw-string-literals))
-Collection literals |  [list comprehension](https://wiki.haskell.org/List_comprehension) `[(a, b) | b <- ['a'..'z']`, a <- [1..50], even a], [Overloaded string and list](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/exts/overloaded_strings.html) | array `[1, 2, 3]`, seq `@[1, 2, 3]`, set `{1, 2, 3}`, tuple `(1, 2, 3)`, [table constructor](https://nim-lang.org/docs/manual.html#statements-and-expressions-table-constructor)
+Collection literals |  [list comprehension](https://wiki.haskell.org/List_comprehension) `[(a, b) \| b <- ['a'..'z']`, a <- [1..50], even a], [Overloaded string and list](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/exts/overloaded_strings.html) | array `[1, 2, 3]`, seq `@[1, 2, 3]`, set `{1, 2, 3}`, tuple `(1, 2, 3)`, [table constructor](https://nim-lang.org/docs/manual.html#statements-and-expressions-table-constructor)
 compiler output | `hi` interface file, native assembly or llvm | translate to C, C++, Objective C , JavaScript
 major compiler | ghc | nim
 major REPL | ghci | `nim secret`
