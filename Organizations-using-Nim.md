@@ -42,6 +42,7 @@ Feel free to add your industry if it's missing as well.
 ### Logistics
 
 [Dematic](https://dematic.com) - the world's second-largest materials handling systems supplier with a revenue of 3.2 billion USD (2021)
+
 [MakeSpace](https://makespace.com) - On-demand storage service operating in New York, New Jersey, Los Angeles, Chicago and Washington, DC.
 
 ### Search Engine
