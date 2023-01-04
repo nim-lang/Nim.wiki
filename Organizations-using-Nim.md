@@ -5,6 +5,7 @@ Feel free to add your industry if it's missing as well.
 ### Electronics / hardware
 
 [Ingchips](http://www.ingchips.com/) - Wireless chips fab
+[MaxLinear](https://www.maxlinear.com/) - Analog and mixed-signal semiconductor company
 
 ### Blockchain
 
