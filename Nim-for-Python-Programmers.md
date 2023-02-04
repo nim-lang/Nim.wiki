@@ -22,6 +22,7 @@
 
 * [English Version](https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers#table-of-contents)
 * [Spanish Version](https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers-ES#tabla-de-contenidos)
+* [Brazilian Portuguese Version](https://github.com/nim-lang/Nim/wiki/Nim-for-Python-Programmers-PT_BR#índice)
 
 
 ## Comparison
