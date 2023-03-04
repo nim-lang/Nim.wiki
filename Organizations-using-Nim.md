@@ -46,6 +46,8 @@ Feel free to add your industry if it's missing as well.
 
 [MakeSpace](https://makespace.com) - On-demand storage service operating in New York, New Jersey, Los Angeles, Chicago and Washington, DC.
 
+[LoadMan](https://www.loadman.in) - LoadMan has pioneered a way to optimally combine shipments thereby giving lower cost to shippers and better margins per km for drivers.
+
 ### Search Engine
 
 [finddit](https://finddit.com) - A personal search engine, deployed anywhere on any device.
