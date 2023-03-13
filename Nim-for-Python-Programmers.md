@@ -839,7 +839,8 @@ type
     playfulness: float   
 
 
-func initCat(age = 2): Cat =   
+func initCat(age = 2): Cat =
+  result = new Cat # must initialize a ref object
   result.age = age            
   result.name = "adopt_me"     
 
@@ -852,6 +853,10 @@ proc main() =
 
   assert kitten.name == "Tom"      
   assert kitten.age == 1
+
+  var kitten2 = initCat()  # new kitten
+  assert kitten2.age == 2
+  assert kitten2.name == "adopt_me"
 
 
 when isMainModule:
