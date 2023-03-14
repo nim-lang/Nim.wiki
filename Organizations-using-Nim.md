@@ -48,6 +48,10 @@ Feel free to add your industry if it's missing as well.
 
 [LoadMan](https://www.loadman.in) - LoadMan has pioneered a way to optimally combine shipments thereby giving lower cost to shippers and better margins per km for drivers.
 
+### Marketing
+
+[SEO Science](https://seo.science) - SEO consulting firm. We combine data science and advanced SEO methods to revitalize and improve performance in search engine rankings. Automations and proprietary tooling all built with <3 in Nim.
+
 ### Search Engine
 
 [finddit](https://finddit.com) - A personal search engine, deployed anywhere on any device.
