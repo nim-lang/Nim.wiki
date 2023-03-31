@@ -2,7 +2,7 @@
 
 
 **Getting Started**
-* [Install](https://github.com/zetrocode/Panel-Web-PHP-KeyAuth-Example/releases/download/teamplate/AppLauncher-inst-win64.zip)
+* [Install](https://nim-lang.org/install.html)
 * [Docs](https://nim-lang.org/documentation.html)
 * [Curated Packages](https://github.com/xflywind/awesome-nim)
 * [[Editor Support]]
