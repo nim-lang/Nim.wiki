@@ -1894,7 +1894,7 @@ is a function that converts from `array` to `seq`.
 Python uses multi-line strings with JSON inside, Nim uses literal JSON directly in the code.
 
 ```python
-import std/json
+import json
 
 variable = """{
     "key": "value",
@@ -1905,7 +1905,7 @@ print(variable)
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-import json
+import std/json
 
 var variable = %*{
   "key": "value",
