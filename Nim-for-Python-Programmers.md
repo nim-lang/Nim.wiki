@@ -1933,7 +1933,7 @@ if __name__ == "__main__":
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-when is_main_module:
+when isMainModule:
   main()
 ```
 
