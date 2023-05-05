@@ -2072,7 +2072,7 @@ macro baz() = echo "Macro"
 var i = 0
 while i < 9: i += 1
 
-when is_main_module: echo 42
+when isMainModule: echo 42
 ```
 
 
