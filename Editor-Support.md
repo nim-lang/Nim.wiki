@@ -62,6 +62,13 @@ The following editors have some Nim support:
 * https://github.com/jameshfisher/nimrod-mode (works with emacs 23 too, as of 2014-02-15)
 
 ### Vim
+
+* https://github.com/jayli/vim-easycomplete
+  * vimrc: ```Plug 'jayli/vim-easycomplete'``` 
+  * vim: ```PlugInstall```
+  * cmd: ```nimble install nimlsp```  
+  * Vim can auto completion, display and go to definition, ... now :)
+
 * https://github.com/zah/nim.vim/
 
   * Syntax Highlighting
@@ -94,7 +101,7 @@ The following editors have some Nim support:
 * https://github.com/baabelfish/nvim-nim
 
   A plugin for Vim and Neovim, not updated in a few years.
-
+  
 ### Textadept
 * https://github.com/xomachine/textadept-nim
 
