@@ -67,7 +67,7 @@ The following editors have some Nim support:
   * vimrc: ```Plug 'jayli/vim-easycomplete'``` 
   * vim: ```PlugInstall```
   * cmd: ```nimble install nimlsp```  
-  * Vim can auto completion, display and go to definition, ... now :)
+  * Vim can auto completion, display and go to definition, ... for nim now :)
 
 * https://github.com/zah/nim.vim/
 
