@@ -1941,7 +1941,7 @@ when isMainModule:
 ## Unittests
 
 ```python
-import std/unittest
+import unittest
 
 
 def setUpModule():
