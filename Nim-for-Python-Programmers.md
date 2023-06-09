@@ -1708,7 +1708,7 @@ const constant = static_read("yourfile.txt")  # Returns a string at compile-time
 ## Change File Permissions
 
 ```python
-import std/os
+import os
 os.chmod("file.txt", 0o777)
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
@@ -1727,7 +1727,7 @@ See https://nim-lang.github.io/fusion/src/fusion/filepermissions.html
 ## Temporarily Change Folder
 
 ```python
-import std/os
+import os
 
 class withDir:
     # Unsafe without a __del__()
@@ -2445,3 +2445,4 @@ You can do a lot of the DSLs possible with Python decorators/metaprogramming wit
 
 
 [ :arrow_up: :arrow_up: :arrow_up: :arrow_up: ](#table-of-contents "Go to top")
+[Nim-for-Python-Programmers.md](https://github.com/nim-lang/Nim/files/11702385/Nim-for-Python-Programmers.md)
