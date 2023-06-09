@@ -21,7 +21,7 @@ case expression | `case t of m1 -> a`<br/>`    otherwise -> b` | `case t`<br/>`o
 Exception | [many ways](https://wiki.haskell.org/Exception), use `Control.Monad`,   | `try: foo() except Exception as ex: bar() finally: bar()` - can omit `as ex` or `Exception as ex`
 Procedure definition | `id a = a`, `id::a->a` for declare | `proc foo(a: U, b: S): T = discard` in module
 Method definition | None | `method foo(obj: Obj, a: U, b: S): T = discard` in module
-Calling procedure | `func a b`, or `a \`func\` b` | `foo(a, b)`, `foo a, b`, `a.foo(b)`, `a.foo b`
+Calling procedure | `func a b`, or a \`func\` b | `foo(a, b)`, `foo a, b`, `a.foo(b)`, `a.foo b`
 Calling method | None | `foo(obj, a, b)`, `foo obj, a, b`, `obj.foo(a, b)`, `obj.foo a, b`
 Method/procedure declarations are order-agnostic | Yes | No, can use forward declarations, experimental [code reordering](https://nim-lang.org/docs/manual.html#scope-rules-code-reordering)
 String literals | `"str"` | `"str"`, `"""str"""`, `foo"str"` ([raw string literals](https://nim-lang.org/docs/manual.html#lexical-analysis-raw-string-literals))
