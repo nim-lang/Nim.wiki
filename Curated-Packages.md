@@ -366,6 +366,9 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Single page applications
     - react: https://github.com/andreaferretti/react.nim
     - karax: https://github.com/karaxnim/karax
+    - Happyx:
+ 
+   https://github.com/Hapticx/happyx
   * HTML and CSS helpers
     - random_font_color: https://github.com/juancarlospaco/nim-random-font-color
     * Parsing
@@ -394,7 +397,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - [NimWC](https://nimwc.org/login) https://github.com/ThomasTJdev/nim_websitecreator
     - Basolato: https://github.com/itsumura-h/nim-basolato
     - Starlight: https://github.com/planety/starlight
-    - Akane: https://github.com/Ethosa/akane
+    - HappyX: https://github.com/HapticX/happyx
 
 
 ## Internet
