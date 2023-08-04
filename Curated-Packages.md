@@ -320,7 +320,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * ORM
     - norm: https://github.com/moigagoo/norm
     - allographer: https://github.com/itsumura-h/nim-allographer
-    - [Gatabase](https://github.com/juancarlospaco/nim-gatabase#gatabase)
+    - Gatabase: https://github.com/juancarlospaco/nim-gatabase#gatabase
   * NoSQL
     - litestore: https://h3rald.com/litestore
     - nimongo: https://github.com/SSPkrolik/nimongo
@@ -334,7 +334,12 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - imghdr: https://github.com/achesak/nim-imghdr/blob/master/imghdr.nim
   * Audio and music
     * Files/stream formats
-    * Midi
+      - parasound: https://github.com/paranim/parasound
+    * Midi:
+      - rtmidi: https://github.com/johnnovak/nim-rtmidi
+      - nim_midi: https://github.com/jerous86/nim_midi
+      - paramidi: https://github.com/paranim/paramidi
+      - paramidib: https://github.com/pietroppeter/paramidib
     * WAV:
       - wave: https://github.com/jiro4989/wave
   * Image
