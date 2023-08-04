@@ -455,6 +455,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - libui: https://github.com/nim-lang/ui
     - imgui: https://github.com/nimgl/imgui
     - uing: https://github.com/neroist/uing
+    - wiish: https://github.com/iffy/wiish
     - koi: https://github.com/johnnovak/koi
   * MacOS
     - Cocoa: https://github.com/Airr/nim-cocoa
