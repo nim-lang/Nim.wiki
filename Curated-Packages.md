@@ -449,17 +449,23 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - nigui: https://github.com/trustable-code/NiGui
     - libui: https://github.com/nim-lang/ui
     - imgui: https://github.com/nimgl/imgui
+    - uing: https://github.com/neroist/uing
+    - koi: https://github.com/johnnovak/koi
   * MacOS
+    - Cocoa: https://github.com/Airr/nim-cocoa
   * Windows
     - wnim: https://github.com/khchen/wNim
     - winim: https://github.com/khchen/winim
   * GTK
     - gintro (GTK): https://github.com/StefanSalewski/gintro
+    - owlkettle: https://github.com/can-lehmann/owlkettle
   * QT
     - nimqml: https://github.com/filcuc/nimqml
+    - nimqt: https://github.com/jerous86/nimqt
   * Web
     - fidget: https://github.com/treeform/fidget
     - webgui: https://github.com/juancarlospaco/webgui
+    - mono: https://github.com/al6x/nim/tree/main/mono
   * Console/Terminal
     - progress: https://github.com/euantorano/progress.nim
     - NimCx: https://github.com/qqtop/NimCx
@@ -486,6 +492,11 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - nimPDF: https://github.com/jangko/nimpdf
   * Editor
     - NEd: https://github.com/StefanSalewski/NEd
+  * Windowing/Window Creation
+    - windy: https://github.com/treeform/windy
+    - siwin: https://github.com/levovix0/siwin
+  * Fonts
+    - freetype: https://github.com/jangko/freetype
 
 
 ## Games
