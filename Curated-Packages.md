@@ -371,14 +371,12 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Single page applications
     - react: https://github.com/andreaferretti/react.nim
     - karax: https://github.com/karaxnim/karax
-    - Happyx:
- 
-   https://github.com/Hapticx/happyx
+    - Happyx: https://github.com/Hapticx/happyx
   * HTML and CSS helpers
     - random_font_color: https://github.com/juancarlospaco/nim-random-font-color
     * Parsing
       - nimquery: https://github.com/GULPF/nimquery
-      - [Q](https://github.com/OpenSystemsLab/q.nim)
+      - q.nim: https://github.com/OpenSystemsLab/q.nim
     * Generator
       - Gen: https://github.com/Adeohluwa/gen
     * Generating
