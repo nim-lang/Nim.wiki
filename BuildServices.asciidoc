@@ -47,7 +47,7 @@ jobs:
       - run: nimble test -y
 ----
 
-### Github Actions using a container
+### GitHub Actions using a container
 
 [source,yaml]
 ----
@@ -71,7 +71,7 @@ jobs:
         path: artifacts
 ----
 
-### Github Actions using choosenim
+### GitHub Actions using choosenim
 
 [source,yaml]
 ----
