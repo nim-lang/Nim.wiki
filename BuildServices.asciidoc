@@ -18,15 +18,15 @@ There are 3 most common ways to install Nim:
 |Service |Linux |OSX | Android |Windows 
 |TravisCI |✅ |✅ |❌ |✅ 
 |CircleCI |✅ |"coming soon"? |❌ |✅ 
-|github action |✅ |✅ |"ARM"? |✅ 
+|GitHub actions |✅ |✅ |"ARM"? |✅ 
 |===
 
 
-## Github Actions
+## GitHub Actions
 
 For building a nimble application with an executable named `hello_world`.  The built executable will be available in the `release` artifact.  See https://github.com/hiteshjasani/nim-hello-world[nim-hello-world] for an example project.
 
-### Github Actions using jiro4989/setup-nim-action
+### GitHub Actions using jiro4989/setup-nim-action
 
 [source,yaml]
 ----
