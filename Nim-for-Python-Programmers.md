@@ -1690,7 +1690,7 @@ for line in lines("yourfile.txt"):
   echo line
 ```
 
-- `lines()` Documentation https://nim-lang.org/docs/io.html#lines.i%2Cstring
+- `lines()` Documentation https://nim-lang.org/docs/syncio.html#lines.i%2Cstring
 
 **Reading and writing files:**
 
