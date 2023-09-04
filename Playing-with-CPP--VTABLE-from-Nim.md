@@ -1,3 +1,9 @@
+### Update:
+For everyone looking for implementing virtual functions in Nim there is a built-in way now with the `virtual` pragma:
+https://nim-lang.github.io/Nim/manual_experimental.html#virtual-pragma
+
+That said, the content of this page is still relevant from a learning perspective. 
+
 ### Precautions
 This method has been tested to be interoperable between MS-VCC and GCC (MINGW) on Windows, and should be compatible with LLVM-clang too. But for other C++ compilers, there is no guarantee this method will work. So use it with caution. Generally this is a really unsafe assumption about how C++ compilers work. Don't rely on this explanation if you are not sure what really happened under the hood. It is better to wrap the virtual function call in an extern "C" function and call that from Nim if you want to be sure the compiler generated a correct virtual function call.
 
