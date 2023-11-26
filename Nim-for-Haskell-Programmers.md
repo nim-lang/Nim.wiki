@@ -38,9 +38,9 @@ pure function | IO Monad | `func` keyword or `noSideEffect` pragma
 
 #### Haskell
 
-Haskell is pure functional language, variables are immutable
+Haskell is a pure functional language, variables are immutable.
 
-However, you can use [State Monad](https://wiki.haskell.org/State_Monad) or [IORef](https://hackage.haskell.org/package/base-4.16.0.0/docs/Data-IORef.html) to behave like mutable
+However, you can use [State Monad](https://wiki.haskell.org/State_Monad) or [IORef](https://hackage.haskell.org/package/base-4.16.0.0/docs/Data-IORef.html) to get a mutable-like behaviour.
 
 `let` behaves like create new immutable variable
 
@@ -79,7 +79,7 @@ let shadow_copy = mutable
 const flags = ["--run", "--hints:off"]
 ```
 
-Haskell and Nim
+Basic types present in Haskell and Nim:
 
 Haskell | Nim
 ----- | -----
@@ -96,7 +96,7 @@ Float | float32
 Ptr | pointer
 Bool | bool
 
-Only Haskell
+Available only in Haskell:
 
 Haskell | meaning
 ------- | -------
@@ -108,7 +108,7 @@ Complex a | real and image number in type a
 [a] | List with element in type a
 String | aka [Char]
 
-Only Nim
+Only in Nim:
 
 Nim  | meaning
 ---  | ---
@@ -119,7 +119,7 @@ cstring | pointer to memory, `const char*`
 `ref[T]` |  traced pointer
 byte | aka uint8
 
-Nim has many type to interfacing with C
+Nim has many additional types that enable the programmer to interface with C.
 
 for Example: `csize_t`, `cint`, `cshort`
 
@@ -129,7 +129,7 @@ Both Haskell and Nim is static typed
 
 Haskell's most widely used compiler (GHC) has strong type inference to determine what expression's type is
 
-for Example
+For example
 
 ```haskell
 Prelude> :t 25
@@ -151,9 +151,9 @@ Prelude> (add 1 2)::Double
 3.0
 ```
 
-the `+` function' signature is `Num a => a -> a -> a`, so `add`'s parameter *a* and *b* must instance of Num
-Int, Integer ,Float, Double are instances of Num type class
-use `::Type` to explicit tell the compiler the type of expression
+The `+` function' signature is `Num a => a -> a -> a`, so `add`'s parameter *a* and *b* must instance of Num.
+Int, Integer, Float, Double are instances of Num type classes.
+Use `::Type` to tell explicitly the compiler the type of an expression.
 
 ```haskell
 Prelude> :{
@@ -172,7 +172,7 @@ Prelude> repr (return ()::IO ())
       In an equation for `it': it = repr (return () :: IO ())
 ```
 
-`show`'s signature is `Show a->String`, we can say repr's parameter *a* must instance of Show typeclass
+`show`'s signature is `Show a->String`, we can say repr's parameter *a* must be an instance of the Show typeclass.
 
 ```Haskell
 Prelude> a = []
@@ -186,7 +186,7 @@ Prelude> a ++ [1..5]
 
 `a :: [a]` means a can be any type
 
-Nim don't accept any type, 
+Nim doesn't accept any type, 
 
 ```nim
 var arr: seq[int]
@@ -197,9 +197,9 @@ echo $arr
 
 ### Lazyness
 
-In Haskell, you can pass expression to function, and it's un-evaluted.
+In Haskell, you can pass an expression to a function, and it's un-evaluated.
 
-Or you have a infinate list, you can just take first five elements, calcuate the result.
+If you have an infinite list, you can take the first five elements, and calculate the result.
 
 ```haskell
 main = do
@@ -207,7 +207,7 @@ main = do
     print $ take 5 a
 ```
 
-In Nim, expression will be evaluted and pass to function, so do pass large data to function, you can pass by a pointer
+In Nim, an expression will be evaluated and passed to a function, so to pass large data to a function, you can pass by a pointer.
 
 List example
 
@@ -343,7 +343,7 @@ data Expr
   deriving (Eq, Show)
 ```
 
-nim
+Nim
 
 ```nim
 type 
@@ -378,14 +378,14 @@ import Data.ByteString hiding (putStrLn) -- readFile is not visible
 import Data.Semigroup ((<>), Semigroup) -- import (<>) function and Semigroup typeclass
 
 hello::String -- hello is type String, aka [Char]
-{-# INLINABLE hello #-} -- tell ghc hello is inlineable
+{-# INLINABLE hello #-} -- tell ghc hello is inlinable
 hello = "Hello "<>"world" -- the function body
 
-main::IO () -- main is entry point of program, main is a empty tuple inside the IO Monad
+main::IO () -- main is the entry point of the program, main is an empty tuple inside the IO Monad
 main = putStrLn hello -- call putStrLn
 {-
   {-
-    multi line comment
+    multi-line comment
   -}
 -}
 ```
@@ -393,7 +393,7 @@ main = putStrLn hello -- call putStrLn
 Nim
 
 ```nim
-import System # expose all symbols
+import System # exposes all symbols
 import System as S # S W is the new name
 from System import create # import create
 import System except int # import all symbols except int
@@ -410,7 +410,7 @@ echo(hello())
 
 #[
   #[
-       multi line comment
+       multi-line comment
   ]#
 ]#
 var mutable = "Win32"
