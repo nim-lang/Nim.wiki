@@ -28,7 +28,7 @@ String literals | `"str"` | `"str"`, `"""str"""`, `foo"str"` ([raw string litera
 Collection literals |  [list comprehension](https://wiki.haskell.org/List_comprehension) `[(a, b) \| b <- ['a'..'z'], a <- [1..50], even a]`, [Overloaded string and list](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/exts/overloaded_strings.html) | array `[1, 2, 3]`, seq `@[1, 2, 3]`, set `{1, 2, 3}`, tuple `(1, 2, 3)`, [table constructor](https://nim-lang.org/docs/manual.html#statements-and-expressions-table-constructor)
 compiler output | `hi` interface file, native assembly or llvm | translate to C, C++, Objective C , JavaScript
 major compiler | ghc | nim
-major REPL | ghci | `nim secret`
+major REPL | ghci | `inim`
 stability | old | young
 meta-programming | template-haskell | `macro` keyword
 template | use `{-# LANGUAGE CPP #-}` | `template` keyword
