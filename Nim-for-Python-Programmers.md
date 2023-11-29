@@ -32,7 +32,7 @@ Feature              | :snake: Python                       | :crown: Nim
 Execution model      | Virtual Machine (Interpreter)        | Machine code via C/C++ (Compiler)
 Written using        | C (CPython)                          | Nim
 License              | Python Software Foundation License   | [MIT](https://tldrlegal.com/license/mit-license)
-Version (Major)      | `3.x`                                | `1.x`
+Version (Major)      | `3.x`                                | `2.x`
 Metaprogramming      | :heavy_check_mark: metaclass, exec, eval, [ast](https://docs.python.org/3/library/ast.html) (Run-time code expansion) | :heavy_check_mark: [template, macros](https://nim-lang.github.io/Nim/manual.html#macros) (Compile-time code expansion)
 Memory management    | Garbage collector                    | [Multi-paradigm memory management](https://nim-lang.github.io/Nim/mm.html) (garbage collectors, [ARC/ORC](https://www.youtube.com/watch?v=aUJcYTnPWCg), manual)
 Typing               | Dynamic, Duck Typing                 | Static
