@@ -77,7 +77,7 @@ au filetype nim call LspAddServer([#{
             \    args: []
             \  }])
 ```
-  > * vim plug: ```PlugInstall```
+  > * vim: ```PlugInstall```
   > * cmd: ```nimble install nimlsp```
   > * Very good autocompletion plugin for nim :)
 
