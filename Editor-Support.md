@@ -69,6 +69,10 @@ plug 'girishji/vimcomplete'
 plug 'girishji/lsp-complete.vim'
 plug 'yegappan/lsp'
 
+" for nim plugins
+plug 'Angluca/nim.vim'
+plug 'Angluca/auto-pairs'
+
 " lsp config
 au filetype nim call LspAddServer([#{
             \    name: 'nimlsp',
@@ -79,7 +83,7 @@ au filetype nim call LspAddServer([#{
 ```
   > * vim: ```PlugInstall```
   > * cmd: ```nimble install nimlsp```
-  > * Very good autocompletion plugin for nim :)
+  > * Very good plugins for nim :)
 
 * https://github.com/jayli/vim-easycomplete
   * vimrc: ```Plug 'jayli/vim-easycomplete'``` 
