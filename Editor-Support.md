@@ -62,6 +62,24 @@ The following editors have some Nim support:
 * https://github.com/jameshfisher/nimrod-mode (works with emacs 23 too, as of 2014-02-15)
 
 ### Vim
+* [girishji/vimcomplete](https://github.com/girishji/vimcomplete)
+```vim
+" acp plugins
+plug 'girishji/vimcomplete'
+plug 'girishji/lsp-complete.vim'
+plug 'yegappan/lsp'
+
+" lsp config
+au filetype nim call LspAddServer([#{
+            \    name: 'nimlsp',
+            \    filetype: ['nim'],
+            \    path: 'nimlsp',
+            \    args: []
+            \  }])
+```
+  > * vim plug: ```PlugInstall```
+  > * cmd: ```nimble install nimlsp```
+  > * Very good autocompletion plugin for nim :)
 
 * https://github.com/jayli/vim-easycomplete
   * vimrc: ```Plug 'jayli/vim-easycomplete'``` 
