@@ -65,7 +65,7 @@ The following editors have some Nim support:
 * [girishji/vimcomplete](https://github.com/girishji/vimcomplete)
 ```vim
 " acp plugins
-plug 'Angluca/vimcomplete'
+plug 'girishji/vimcomplete'
 plug 'girishji/lsp-complete.vim'
 plug 'yegappan/lsp'
 
