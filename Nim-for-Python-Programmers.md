@@ -1152,10 +1152,10 @@ With `--staticBoundChecks:off` it may raise an error at run-time like Python doe
 
 Python does not have a [null-coalescing operator](https://en.wikipedia.org/wiki/Null_coalescing_operator) (at the time of writing).
 
-Python programmers use the ternary conditional operator instead:
+Python programmers use the `or` operator instead:
 
 ```python
-other = bar if bar is not None else "default value"  # "bar" may be null?, or not ?.
+other = bar or "default value"
 ```
 
 Nim has a [wrapnils module](https://nim-lang.github.io/Nim/wrapnils.html) with a `?.` null-coalescing operator,
