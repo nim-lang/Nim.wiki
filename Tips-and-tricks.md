@@ -266,7 +266,7 @@ type
 
 #### Enumerate the fields of a tuple or object.
 
-[fields](https://nim-lang.org/docs/iterators.html#fields.i%2CS%2CT) and [fieldPairs](https://nim-lang.org/docs/iterators.html#fieldPairs.i%2CT) will help you discover the fields and values of a tuple or object. But as Nim is strongly type, you can't build a result mixing types. Either use conditional compilation for different code paths or use overloading.
+[fields](https://nim-lang.org/docs/iterators.html#fields.i%2CS%2CT) and [fieldPairs](https://nim-lang.org/docs/iterators.html#fieldPairs.i%2CT) will help you discover the fields and values of a tuple or object. But as Nim is strongly typed, you can't build a result mixing types. Either use conditional compilation for different code paths or use overloading.
 
 ```nim
 type
