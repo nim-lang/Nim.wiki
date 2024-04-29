@@ -1272,7 +1272,7 @@ assert fmt"{x=}" == "x=hello"
 assert fmt"{x   =  }" == "x   =  hello"
 ```
 
-Nim `strformat` supports backslash, while Python's f-strings do not:
+Nim `strformat` supports backslash, while Python's f-strings do not till Python3.12:
 
 ```python
 >>> print( f"""{ "yep\nope" }""" ) # Run-time error.
