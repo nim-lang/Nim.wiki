@@ -438,6 +438,9 @@ proc add[T](x: var seq[T]; y: sink T)
   but expression 'argument' is immutable, not 'var'
 ```
 
+- When it comes to default values of function's parameters, there's an important different point to note:
+
+  Python's default values will only initialize once, while Nim's will initialize each time being called.
 
 ## Imports
 
