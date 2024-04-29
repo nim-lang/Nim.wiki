@@ -1190,11 +1190,21 @@ There is no direct built-in equivalent to Python's `with` construct. In Nim ther
 
 #### String Ops
 
+**Nim string operations require `import`**:
+
+- [`import std/strutils`.](https://nim-lang.org/docs/strutils.html) for ASCII.
+- [`import std/unicode`.](https://nim-lang.org/docs/unicode.html) for Unicode.
+
+
+For the table below, in ' :crown: Nim' column:
+  - if there are two items, written as `A/B`, where `B` being `~` means it's the same as `A`,
+    it means the left one is from `std/strutils` and the right from `std/unicode`.
+
 | Ops   | :snake: Python   | :crown: Nim             |
 |-------|------------------|-------------------------|
-| Lower | `"ABCD".lower()` | `"ABCD".toLowerAscii()` |       
-| Strip | `" ab ".strip()` | `" ab ".strip()`        |
-| Split | `"a,b,c".split(",")` | `"a,b,c".split(",")` |
+| Lower | `"ABCD".lower()` | `"ABCD".toLowerAscii()`/`"ABCD".tolower()` |       
+| Strip | `" ab ".strip()` | `" ab ".strip()`/~       |
+| Split | `"a,b,c".split(",")` | `"a,b,c".split(",")`/~ |
 | Concatenation | `"a" + "b"` | `"a" & "b"` |
 | Find     | `"abcd".find("c")` | `"abcd".find("c")` |
 | Starts With | `"abc".startswith("ab")` | `"abc".startswith("ab")` |
@@ -1214,7 +1224,7 @@ There is no direct built-in equivalent to Python's `with` construct. In Nim ther
 | Formatted String Literals | `f"foo {1 + 2} bar {variable}"` | [`fmt"foo {1 + 2} bar {variable}"`](https://nim-lang.org/docs/strformat.html) |
 | Levenshtein distance | :negative_squared_cross_mark: | [`editDistance("Kitten", "Bitten")`](https://nim-lang.org/docs/editdistance.html) |
 
-- **Nim string operations require [`import std/strutils`.](https://nim-lang.org/docs/strutils.html)**
+- The string ops in `std/strutils` is in fact more like Python's bytes methods
 - A [very detailed comparison.](https://scripter.co/notes/string-functions-nim-vs-python/)
 
 #### String Efficiency
