@@ -1436,8 +1436,8 @@ type NameHere = tuple[key0: string, key1: int]
 var variable: NameHere = (key0: "foo", key1: 42)
 ```
 
-`tuple[key0: string, key1: int]` is the `typedesc` for Declarations.
-`(key0: "foo", key1: 42)` is the Literal for Assigns.
+`tuple[key0: string, key1: int]` is the `typedesc` for declarations.
+`(key0: "foo", key1: 42)` is the literal for assignements.
 
 Nim tuples are a lot like Python NamedTuple in that the tuple members have names.
 
