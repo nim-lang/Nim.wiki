@@ -1380,7 +1380,6 @@ Set file permissions         | os, stat         | [os](https://nim-lang.github.i
 Recursive walk of filesystem | os.walk          | [os.walkDirRec](https://nim-lang.github.io/Nim/os.html#walkDirRec.i%2Cstring), [globs.walkDirRecFilter](https://nim-lang.github.io/Nim/globs.html#walkDirRecFilter.i%2Cstring%2Cproc%28PathEntry%29)
 Templating engine            | string.Template  | [Source Code Filters](https://nim-lang.github.io/Nim/filters.html)
 Deques                       | collections.deque | [deques](https://nim-lang.github.io/Nim/deques.html)
-B-Tree based ordered Dictionary | :negative_squared_cross_mark: | [btreetables](https://nim-lang.github.io/Nim/btreetables.html)
 Critical Bit Tree Dict/Set   | :negative_squared_cross_mark: | [critbits](https://nim-lang.github.io/Nim/critbits.html)
 Parse JSON                   | json             | [parsejson](https://nim-lang.org/docs/parsejson.html), [json](https://nim-lang.org/docs/json.html)
 Parse INI                    | configparser     | [parsecfg](https://nim-lang.org/docs/parsecfg.html)
@@ -1653,7 +1652,7 @@ for key, value in dictionary:
 
 #### B-Tree Tables
 
-[B-Tree based generic sorted Tables](https://nim-lang.github.io/Nim/btreetables.html) using the same API.
+[B-Tree based generic sorted Tables](https://nim-lang.github.io/fusion/src/fusion/btreetables.html) using the same API.
 
 See also:
 - [Whats B-Tree ? (Wikipedia).](https://en.wikipedia.org/wiki/B-tree)
