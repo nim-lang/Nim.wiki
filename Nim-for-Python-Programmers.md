@@ -1216,7 +1216,6 @@ For the table below, in ' :crown: Nim' column:
 | Slicing | `"abcd"[0:2]` | `"abcd"[0 ..< 2]` |
 | Slicing 1 char | `"abcd"[2]` | `"abcd"[2]`  |
 | Reverse Slicing | `"abcd"[-1]` |  `"abcd"[^1]` |
-| Normalize | [`unicodedata.normalize("NFC", "Foo")`](https://docs.python.org/3/library/unicodedata.html#unicodedata.normalize "str().lower() is not the recommended way") | `"Foo".normalize()`
 | Count Lines | `len("1\n2\n3".splitlines())` | `"1\n2\n3".countLines()` |
 | Repeat | `"foo" * 9` | `"foo".repeat(9)` |
 | Indent | `textwrap.indent("foo", " " * 9)` | `"foo".indent(9)` |
@@ -1227,7 +1226,7 @@ For the table below, in ' :crown: Nim' column:
 | Formatted String Literals | `f"foo {1 + 2} bar {variable}"` | [`fmt"foo {1 + 2} bar {variable}"`](https://nim-lang.org/docs/strformat.html) |
 | Levenshtein distance | :negative_squared_cross_mark: | [`editDistance("Kitten", "Bitten")`](https://nim-lang.org/docs/editdistance.html) |
 
-- The string ops in `std/strutils` is in fact more like Python's bytes methods
+- The string ops in `std/strutils` is in fact more like Python's bytes methods, while those in `std/unicode` is for Python's `str` methods.
 - A [very detailed comparison.](https://scripter.co/notes/string-functions-nim-vs-python/)
 
 #### String Efficiency
