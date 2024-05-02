@@ -2387,18 +2387,18 @@ The compiler help is long. To make it more user friendly only the most frequent 
 ## Build Modes
 
 When your code is ready for production you should use a Release build,
-you can add to the compile command ` -d:release `.
+you can add to the compile command ` -d:release ` or `-d:danger`(dangerous!).
 
-Feature    | Release Build                 | Debug Build                   |
------------|-------------------------------|-------------------------------|
-Speed      | Fast                          | Slow                          
-File Size  | Small                         | Big                           
-Optimized  | :heavy_check_mark:            | :negative_squared_cross_mark: 
-Tracebacks | :negative_squared_cross_mark: | :heavy_check_mark: 
-Run-time checks | :heavy_check_mark:       | :heavy_check_mark: 
-Compile-time checks | :heavy_check_mark:   | :heavy_check_mark: 
-`assert`   | :negative_squared_cross_mark: | :heavy_check_mark: 
-[`doAssert`](https://nim-lang.org/docs/assertions.html#doAssert.t%2Cuntyped%2Cstring) | :heavy_check_mark:  | :heavy_check_mark: 
+Feature    | Debug Build                   |Release Build                  |Danger Build
+-----------|-------------------------------|-------------------------------|------------
+Speed      | Slow                          | Fast                          | Faster
+File Size  | Big                           | Small                         | Smaller                 
+Optimized  | :negative_squared_cross_mark: | :heavy_check_mark:            | :heavy_check_mark:
+Tracebacks | :heavy_check_mark:            | :negative_squared_cross_mark: | :negative_squared_cross_mark:
+Run-time checks | :heavy_check_mark:       | :heavy_check_mark:            | :negative_squared_cross_mark:
+Compile-time checks | :heavy_check_mark:   | :heavy_check_mark:            | :heavy_check_mark:
+`assert`   | :heavy_check_mark:            | :heavy_check_mark:            | :negative_squared_cross_mark: 
+[`doAssert`](https://nim-lang.org/docs/assertions.html#doAssert.t%2Cuntyped%2Cstring) | :heavy_check_mark:  | :heavy_check_mark: |  :heavy_check_mark: 
 
 
 # MicroPython
