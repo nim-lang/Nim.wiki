@@ -1186,10 +1186,10 @@ There is no direct built-in equivalent to Python's `with` construct. In Nim ther
 
 ## Strings
 
-| Lang                      | String  | Multi-line string | Raw String  | Multi-line Raw string | Formatted Literals | Quote   |  
+| Lang                      | String  | Multi-line string | Raw String  | Multi-line Raw string | Formatted Raw Literals | Quote   |  
 |---------------------------|---------|-------------------|-------------|-----------------------|--------------------|---------|
-| :snake: Python            | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `f"""{1 + 2}"""`   | `"` `'` |  
-| :crown: Nim               | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `fmt"""{1 + 2}"""` | `"`     |  
+| :snake: Python            | `"foo"` | `"""foo"""`       | `r"foo"`    | `r"""foo"""`          | `fr"""{1 + 2}"""`   | `"` `'` |  
+| :crown: Nim               | `"foo"` | -       | `r"foo"`    | `"""foo"""`/`r"""foo"""`          | `fmt"""{1 + 2}"""` | `"`     |  
 
 #### String Ops
 
