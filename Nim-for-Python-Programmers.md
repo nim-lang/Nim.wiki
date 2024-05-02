@@ -1305,6 +1305,7 @@ let variable = 42
 assert fmt(" variable`{variable}", ' ', '`') == "42{variable}"
 ```
 
+- `fmt"xxx"` is almostly equal to `fr"xxx"`, while `fmt "xxx"` or `&"xxx" is equal to `f"xxx"`. ([why?](https://nim-lang.github.io/Nim/strformat.html#nimfmt-vsdot-nimamp))
 - [It is recommended to read the full documentation of `strformat`.](https://nim-lang.github.io/Nim/strformat.html)
 
 
