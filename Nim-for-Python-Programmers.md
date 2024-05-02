@@ -465,7 +465,13 @@ It is generally safe to import all names in Nim because the compiler will not ac
 
 The prefix `std/` enforces that the module is imported from the standard library. If a Nimble package has a module with the same name, the compiler can resolve the ambiguity and it is explicit in the code.
 
-Local modules and Nimble modules do not need `std/` prefix.
+There is also another pseudo-prefix, `pkg/`, which indices such modules are installed via `nimble`.
+
+In addition, other path-relative prefix is supported, such as `./`, `../`, etc. What's more, if quoted by `"`, any path can be given, fox example, you may see `import "C:\\User\\xxx\\nimcache\\xxx_d\x.nim"` in some cases.
+
+Prefixes for Stdlib, Local modules and Nimble modules are not necessary, however, they are recommended to add `std/`, `./`, `pkg/` prefixes.
+
+Python's lack of such mechanism sometimes leads to confusion. For example, considering you occasionally create a local module named `types.py`, then the stdlib of such a name is shallowed, which is annoying, especially if you do not know such a stdlib. Thus you just have to be very careful not to name the same with any stdlib. When is comes to Nim, just write `import ./types` and then everything works fine.
 
 Python and Nim share these import statements:
 ```
