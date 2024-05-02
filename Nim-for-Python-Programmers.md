@@ -1331,6 +1331,8 @@ This may be relevant when working with strings that use `"\"`, like filesystems 
 
 - [Python Standard Library for Nim.](https://github.com/juancarlospaco/cpython#alternative-stdlib-for-nim-for-python-targets)
 
+> In column of ' :crown: Nim', if one item has a prefix, like `db_connector/db_sqlite`, it means such lib has been removed from Nim's stdlib since version 2.0, thus requiring being installed via `nimble` before used.
+
 Use                          | :snake: Python   | :crown: Nim
 -----------------------------|------------------|------------------------------
 Operating System             | os               | [os](https://nim-lang.org/docs/os.html)
@@ -1342,11 +1344,11 @@ Regular expressions (Frontend) | :negative_squared_cross_mark: | [jsre](https://
 HTTP                         | urllib           | [httpclient](https://nim-lang.org/docs/httpclient.html)
 Logging                      | logging          | [logging](https://nim-lang.org/docs/logging.html)
 Run external commands        | subprocess       | [osproc](https://nim-lang.org/docs/osproc.html)
-Path manipulation            | pathlib, os.path | [os](https://nim-lang.org/docs/os.html)
-Mathematic                   | math, cmath      | [math](https://nim-lang.org/docs/math.html)
+Path manipulation            | pathlib, os.path | [os](https://nim-lang.org/docs/os.html), [files](https://nim-lang.org/docs/files.html), [paths](https://nim-lang.org/docs/paths.html)
+Mathematic                   | math, cmath      | [math](https://nim-lang.org/docs/math.html), [complex](https://nim-lang.org/docs/complex.html)
 MIME Types                   | mimetypes        | [mimetypes](https://nim-lang.org/docs/mimetypes.html)
-SQLite SQL                   | sqlite3          | [db_sqlite](https://nim-lang.org/docs/db_sqlite.html)
-Postgres SQL                 | :negative_squared_cross_mark: | [db_postgres](https://nim-lang.org/docs/db_postgres.html)
+SQLite SQL                   | sqlite3          | [db_connector/db_sqlite](https://nim-lang.org/docs/db_sqlite.html)
+Postgres SQL                 | :negative_squared_cross_mark: | [db_connector/db_postgres](https://nim-lang.org/docs/db_postgres.html)
 Levenshtein Distance         | :negative_squared_cross_mark: | [editdistance](https://nim-lang.github.io/Nim/editdistance.html)
 Serialization                | pickle           | [json](https://nim-lang.org/docs/json.html), [jsonutils](https://nim-lang.github.io/Nim/jsonutils.html), [marshal](https://nim-lang.org/docs/marshal.html)
 Base64                       | base64           | [base64](https://nim-lang.org/docs/base64.html)
@@ -1355,8 +1357,8 @@ Async                        | asyncio          | [asyncdispatch](https://nim-la
 Unittests                    | unittest         | [unittest](https://nim-lang.org/docs/unittest.html)
 Diff                         | difflib          | [diff](https://nim-lang.org/docs/diff.html)
 Colors                       | colorsys         | [colors](https://nim-lang.org/docs/colors.html)
-MD5                          | hashlib.md5      | [md5](https://nim-lang.org/docs/md5.html)
-SHA1                         | hashlib.sha1     | [sha1](https://nim-lang.org/docs/sha1.html)
+MD5                          | hashlib.md5      | [checksums/md5](https://nim-lang.org/docs/md5.html)
+SHA1                         | hashlib.sha1     | [checksums/sha1](https://nim-lang.org/docs/sha1.html)
 HTTP Server                  | http.server      | [asynchttpserver](https://nim-lang.org/docs/asynchttpserver.html)
 Lexer                        | shlex            | [lexbase](https://nim-lang.org/docs/lexbase.html)
 Multi-Threading              | threading        | [threadpool](https://nim-lang.org/docs/threadpool.html)
