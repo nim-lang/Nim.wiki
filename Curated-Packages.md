@@ -66,6 +66,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - zip: https://github.com/nim-lang/zip
       - zippy: https://github.com/guzba/zippy
     * Tar
+    * Snappy
+      - supersnappy: https://github.com/guzba/supersnappy
   * Data structures
     - rbtree: https://github.com/Nycto/RBTreeNim
     - BipBuffer: https://marcazar.github.io/BipBuffer
@@ -158,7 +160,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - ur: https://github.com/JohnAD/ur
   * Control structures
     - itertools: https://github.com/narimiran/itertools
-    - loopfusion: https://github.com/numforge/loopfusion
+    - loopfusion: https://github.com/numforge/loopfusiontha
     - looper: https://github.com/b3liever/looper
   * Metaprogramming
     - nesm: https://xomachine.gitlab.io/NESM/
@@ -270,11 +272,13 @@ A common problem with Nim is finding packages as the search feature in Nimble is
       - weave: https://github.com/mratsim/weave
       - shared: https://github.com/genotrance/shared
       - timerpool: https://github.com/mikra01/timerpool
+      - malebogia: https://github.com/Araq/malebolgia
     * Process
     * Multiplexing
     * Routines
     * Scheduler
       - nim-schedules: https://github.com/soasme/nim-schedules
+      - at: https://github.com/capocasa/at
     * Message passing
   * Publisher/Consumer
     - cittadino: https://github.com/makingspace/cittadino
@@ -309,6 +313,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
   * Drivers
     * SQLite
       - SQLiteral: https://github.com/olliNiinivaara/SQLiteral
+      - tiny_sqlite: https://github.com/GULPF/tiny_sqlite
     * MySQL
       - asyncmysql: https://github.com/tulayang/asyncmysql
     * PostgreSQL
@@ -321,10 +326,12 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - norm: https://github.com/moigagoo/norm
     - allographer: https://github.com/itsumura-h/nim-allographer
     - Gatabase: https://github.com/juancarlospaco/nim-gatabase#gatabase
+    - Debby: https://github.com/treeform/debby
   * NoSQL
     - litestore: https://h3rald.com/litestore
     - nimongo: https://github.com/SSPkrolik/nimongo
     - redis: https://github.com/nim-lang/redis
+    - limdb: https://github.com/capocasa/limdb
   * Search
     - sonic: https://github.com/xmonader/nim-sonic-client
 
@@ -401,7 +408,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - Basolato: https://github.com/itsumura-h/nim-basolato
     - Starlight: https://github.com/planety/starlight
     - HappyX: https://github.com/HapticX/happyx
-
+    - Mummy: https://github.com/guzba/mummy
 
 ## Internet
   * URI, URL
@@ -445,7 +452,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - mangle: https://github.com/baabelfish/mangle
   * HyperLogLog and family
 
-
 ## GUI
   * Cross-platform
     - nimx: https://github.com/yglukhov/nimx
@@ -455,6 +461,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - uing: https://github.com/neroist/uing
     - wiish: https://github.com/iffy/wiish
     - koi: https://github.com/johnnovak/koi
+    - uing: https://github.com/neroist/uing
   * MacOS
     - Cocoa: https://github.com/Airr/nim-cocoa
   * Windows
