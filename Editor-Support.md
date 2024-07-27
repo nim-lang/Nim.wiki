@@ -123,7 +123,17 @@ au filetype nim call LspAddServer([#{
 * https://github.com/baabelfish/nvim-nim
 
   A plugin for Vim and Neovim, not updated in a few years.
-  
+
+### Helix
+- For current Helix versions (24.7) just run `nimble install nimlangserver` (no need to edit `languages.toml`)
+- For older Helix versions you also need to edit `~/.config/helix/languages.toml`:
+
+```toml
+[[language]]
+name = "nim"
+language-servers = [ "nimlangserver" ]
+```
+
 ### Textadept
 * https://github.com/xomachine/textadept-nim
 
