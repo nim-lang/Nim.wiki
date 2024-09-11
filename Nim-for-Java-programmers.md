@@ -20,7 +20,7 @@ Feature | Java | Nim
 Compilation | JVM bytecode | C/C++/Obj-C/JS source
 Paradigms | class-based, object-oriented | procedural, compile-time
 Metaprogramming | reflection, annotations | macros, templates, generics
-Memory management | Garbage collected | [Multiple strategies: garbage collected, manual, automatic](https://nim-lang.org/docs/gc.html), [traced and untraced pointers](https://nim-lang.org/docs/manual.html#types-reference-and-pointer-types)
+Memory management | Garbage collected | [Multiple strategies: garbage collected, manual, automatic](https://nim-lang.org/docs/mm.html), [traced and untraced pointers](https://nim-lang.org/docs/manual.html#types-reference-and-pointer-types)
 
 ### Syntax
 
