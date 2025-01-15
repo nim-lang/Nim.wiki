@@ -8,7 +8,7 @@
 | [Internet](#internet) | [Specific targets](#specific-targets) | [IoT & Embedded](#iot--embedded) | [Cloud](#cloud) |
 | [GUI](#gui) | [Games](#games) | [Science](#science) | [Vertical Domains](#vertical-domains) |
 
-This list is fairly outdated. See instead: [Awesome Nim](https://github.com/xflywind/awesome-nim) and the [Nimble package directory](https://nimble.directory/) 
+This list is fairly outdated. See instead: [Awesome Nim](https://github.com/ringabout/awesome-nim) and the [Nimble package directory](https://nimble.directory/) 
 
 # Curated list of Nim packages
 
