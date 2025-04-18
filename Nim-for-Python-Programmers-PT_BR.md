@@ -2638,7 +2638,7 @@ assert "out-place".dup(inplace_function) == "CHANGED"  ## Variable mutated on a 
 
 ## Sintaxe Python para Nim
 
-- https://github.com/Yardanico/nimpylib#nimpylib
+- https://github.com/nimpylib/pylib
 
 ## Publicar no PYPI
 
