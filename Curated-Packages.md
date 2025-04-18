@@ -181,7 +181,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - nlvm: https://github.com/arnetheduck/nlvm
   * Miscellaneous
     - pykot: https://github.com/jabbalaci/nimpykot
-    - pylib: https://github.com/Yardanico/nimpylib
+    - pylib: https://github.com/nimpylib/pylib
   
 
 ## Development
@@ -541,7 +541,7 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - @see Algorithms & data structures > Maths
     - ski: https://github.com/jiro4989/ski
     - chebyshev: https://github.com/jxy/chebyshev
-    - mathexpr: https://github.com/Yardanico/nim-mathexpr
+    - mathexpr: https://github.com/nimbackup/nim-mathexpr
     - [Constants](https://github.com/juancarlospaco/nim-constants#constants) Mathematical named static constants useful for different disciplines
     - linear algebra: https://github.com/planetis-m/manu
   * Biology
