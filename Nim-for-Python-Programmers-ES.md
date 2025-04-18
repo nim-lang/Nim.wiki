@@ -1874,7 +1874,7 @@ Podes pasar funciones como argumento de funciones como en Python tambien.
 
 ## Python Syntax for Nim
 
-- https://github.com/Yardanico/nimpylib#nimpylib
+- https://github.com/nimpylib/pylib
 
 
 ## Publish to PYPI
