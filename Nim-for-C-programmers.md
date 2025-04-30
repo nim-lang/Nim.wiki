@@ -125,12 +125,14 @@ See [c2nim](https://github.com/nim-lang/c2nim/blob/master/doc/c2nim.rst).
 
   <tr>
 <td>
-<pre>
+
+```C
 /* A single-line comment */
 int x = 3;  // more comment
 // So is this
-</pre>
-<pre>
+```
+
+```C
 /*
 a multi-line comment
 */
@@ -142,14 +144,16 @@ a multi-line comment
     including comments 
     to be ignored
 #endif
-</pre>
+```
 </td>
 <td>
-<pre>
+
+```Nim
 # A single-line comment
 var x = 3  # more comment
-</pre>
-<pre>
+```
+
+```Nim
 #[
 a multi-line comment. #[ may be nested ]#
 ]#
@@ -160,7 +164,7 @@ when false:
   a multi-line comment 
   (but must be indented 
   to be included)
-</pre>
+```
 </td>
 <td>
 <b>Single line comments</b>. Use the hash char (#).
@@ -171,18 +175,20 @@ when false:
   </tr>
   <tr>
 <td>
-<pre>
+
+```C
 int x;
 int y = 2;
-</pre>
+```
 </td>
 <td>
-<pre>
+
+```Nim
 var x : int
 var y1 : int = 2
 var y2 = 2
 let z = 2
-</pre>
+```
 </td>
 <td><b>Define variable</b>. y2 uses type inference. z is single-assignment. In Nim, uninitialized variables are initialized to 0/nil or similar defaults.</i>
 </td>
@@ -190,23 +196,25 @@ let z = 2
 
   <tr>
 <td>
-<pre>
+
+```C
 char s[] = "Hello World.";
 char s0 = s[0]; // 'H'
 char *t = s; // Ptr to s
 s[11] = '!';
 // s, t == "Hello World!"
-</pre>
+```
 </td>
 <td>
-<pre>
+
+```Nim
 var s = "Hello World."
 var s0: char = s[0] # 'H'
 var t = s # Copy of s
 s[11] = '!'
 # s is "Hello World!"
 # t is "Hello World."
-</pre>
+```
 </td>
 <td><b>Strings and char</b>. Strings are pass-by-value (copied on assignment) and strictly bounds-checked on access.</i>
 </td>
@@ -214,18 +222,20 @@ s[11] = '!'
 
   <tr>
 <td>
-<pre>
+
+```C
 char a = '\n';
 printf("byte %d\nA%cB\n", 
         a, a);
-</pre>
+```
 </td>
 <td>
-<pre>
+
+```Nim
 let a = '\L'
 echo "byte ", $int(a), 
      "\nA" & $a & "B"
-</pre>
+```
 </td>
 <td><b>Newlines and chars</b>. In Nim, you can't use ``\n`` as a character literal, because on Windows, it expands to CR+LF. Thus, you need to specify which char to use.</i>
 </td>
@@ -233,19 +243,21 @@ echo "byte ", $int(a),
 
   <tr>
 <td>
-<pre>
+
+```C
 9 % 8  // 1
 -9 % 8 // -1
 (unsigned)(-9) % 
    (unsigned)(8) // 7
-</pre>
+```
 </td>
 <td>
-<pre>
+
+```Nim
 9 mod 8  # 1
 -9 mod 8 # -1
 -9 %% 8  # 7
-</pre>
+```
 </td>
 <td><b>Modulo operator</b>. <i>%% treats its argument as unsigned numbers. <a href="https://nim-lang.org/docs/manual.html#types-preminusdefined-integer-types">See</a></i></i>
 </td>
@@ -254,15 +266,17 @@ echo "byte ", $int(a),
 
   <tr>
 <td>
-<pre>
+
+```C
 int x = foobar() ? 42 : 0;
-</pre>
+```
 </td>
 <td>
-<pre>
+
+```Nim
 var x = if foobar(): 42 
                else: 0
-</pre>
+```
 </td>
 <td>
 <i>if statements return the value of the expression they evaluate to, so Nim doesn't need a </i><b>ternary operator</b>.</i>
@@ -272,7 +286,8 @@ var x = if foobar(): 42
 
   <tr>
 <td>
-<pre>
+
+```C
 void foo() {
   printf("Hello World\n");
 }
@@ -286,10 +301,11 @@ int foobar(int *x) {
   return (++*x)*2;
 }
 
-</pre>
+```
 </td>
 <td>
-<pre>
+
+```Nim
 proc foo() =
   echo "Hello World"
 
@@ -302,79 +318,87 @@ proc baz(x: int): int =
 proc foobar(x: var int): int =
   inc(x)
   result = x*2
-</pre>
+```
 </td>
 <td><b>Function/Procedure.</b>  </td>
   </tr>
 
   <tr>
 <td>
-<pre>
+
+```C
 int a = 3
 int *b = &a;
-</pre>
+```
 </td>
 <td>
-<pre>
+
+```Nim
 var a = 3
 var b = addr(a)
-</pre>
+```
 </td>
 <td><b>Getting an address.</b> <i></i> </td>
   </tr>
 
   <tr>
 <td>
-<pre>
+
+```C
 void foobar(person_t *a) {
   person_t b;
   b = *a;
   b.name = "Bob";
   *a = b;
 }
-</pre>
+```
 </td>
 <td>
-<pre>
+
+```Nim
 proc foobar(a: ref Person) =
   var b: Person
   b = a[]
   b.name = "Bob"
   a[] = b
-</pre>
+```
 </td>
 <td><b>Dereference.</b> <i>In C, only the pointer to the strings in the struct is copied. In Nim, the string is also copied, but refs are not deep-copied.</i> </td>
   </tr>
 
   <tr>
 <td>
-<pre>
+
+```C
 double d = 3.1415926;
 int i = (int) d;
 d = (double) i;
 printf("%d, %g\n", i, d);
-</pre>
-<pre>
+```
+
+```Nim
 int x = 42;
 void *p = &x;
 int y = (int) *p;
 printf("%d, %d, %p\n", x, y, p);
-</pre>
+```
 </td>
 <td>
-<pre>
+
+```Nim
 var d = 3.1415926
 var i = d.int
 d = i.float
 echo i, " ",d
-</pre>
-<pre>
+```
+
+```Nim
 var 
   x = 42
   p: pointer = x.addr
   y = cast[ptr int](p)[]
 echo x, " ", y, " ", repr(p)
-</pre>
+```
 </td>
 <td>
 <b>Simple casting</b> Considered unsafe in Nim (and that you know what you are doing).
