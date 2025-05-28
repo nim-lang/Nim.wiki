@@ -50,15 +50,10 @@ echo "Welcome to the Nim programming language wiki!"
 
 - [Telegram](https://t.me/nim_lang)
 - [Discord](https://discord.gg/nim)
-  - Language-Specific: #русский, #deutsch, #français, #español, #polski, #ελληνικά, #官话
+  - Language-Specific: #русский, #deutsch, #français, #español, #polski, #ελληνικά, #中文
 
 #### Other unofficial communities
 > These communities are unofficial, so they can be inactive or contain outdated info
-
-###### Websites
-
-- [Japanese :jp:](https://nim-lang-081.osdn.jp/)
-- [Chinese :cn:](https://nim-lang-cn.org)
 
 ###### Chats
 - [Japanese :jp: Discord server "ゆるいNimサーバー"](https://discord.gg/3umT33kQhS)
