@@ -891,20 +891,20 @@ Se puede elejir los caracteres delimitadores:
 ```nim
 import strformat
 let variable = 42
-assert fmt("( variable ) { variable }", '(', ')') == "42 { variable }"
-assert fmt("< variable > { variable }", '<', '>') == "42 { variable }"
-```
 
-Caracteres Backtick y Space `' '` tambien funciona:
+assert fmt("(variable) {variable}", '(', ')') == "42 {variable}"
+assert fmt("<variable> {variable}", '<', '>') == "42 {variable}"
 
-```nim
-import strformat
-let variable = 42
+# Caracteres Backtick y Space `' '` tambien funciona:
 assert fmt(" variable`{variable}", ' ', '`') == "42{variable}"
+
+# Usar el mismo carácter para el inicio y el final funciona:
+assert fmt("%variable% {variable}", '%', '%') == "42 {variable}"
 ```
 
+- `fmt"xxx"` es casi igual a `fr"xxx"`, mientras que `fmt "xxx"` o `fmt("xxx")` o `&"xxx"` es igual a `f"xxx"`. ([¿por qué?](https://nim-lang.github.io/Nim/strformat.html#nimfmt-vsdot-nimamp))
 Ver:
-- [`strformat`.](https://nim-lang.github.io/Nim/strformat.html)
+- [Se recomienda leer la documentación completa de `strformat`.](https://nim-lang.github.io/Nim/strformat.html)
 
 
 ## Standard Library Equivalents
@@ -947,6 +947,7 @@ Registro de Windows          | winreg           | [registry](https://nim-lang.or
 POSIX                        | posix            | [posix](https://nim-lang.org/docs/posix.html), [posix_utils](https://nim-lang.org/docs/posix_utils.html)
 SSL                          | ssl              | [openssl](https://nim-lang.org/docs/openssl.html)
 CGI                          | cgi              | [cgi](https://nim-lang.org/docs/cgi.html)
+Motor de plantillas          | string.Template  | [`` strutils.`%` ``](https://nim-lang.org/docs/strutils.html#%25,string,openArray[string]) o [Source Code Filters](https://nim-lang.github.io/Nim/filters.html)
 Parsear JSON                 | json             | [parsejson](https://nim-lang.org/docs/parsejson.html), [json](https://nim-lang.org/docs/json.html)
 Parsear INI                  | configparser     | [parsecfg](https://nim-lang.org/docs/parsecfg.html)
 Parsear XML                  | xml              | [parsexml](https://nim-lang.org/docs/parsexml.html), [xmltree](https://nim-lang.org/docs/xmltree.html)
