@@ -1475,7 +1475,7 @@ variable = [item for item in (-9, 1, 42, 0, -1, 9)]
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-let variable = collect(newSeq):
+let variable = collect:
   for item in @[-9, 1, 42, 0, -1, 9]: item
 ```
 
@@ -1498,9 +1498,9 @@ The comprehensions can be nested, multi-line, multi-expression, all with zero ov
 ```nim
 import std/sugar
 
-let values = collect(newSeq):
+let values = collect:
   for val in [1, 2]:
-    collect(newSeq):
+    collect:
       for val2 in [3, 4]:
         if (val, val2) != (1, 2):
           (val, val2)
@@ -1515,7 +1515,7 @@ print([i for i in range(0, 9)])
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-echo(block: collect newSeq: (for i in 0..9: i))
+echo collect(for i in 0..9: i)
 ```
 
 Python comprehensions convert the code to a generator, but Nim comprehensions do not convert the code to an iterator:
@@ -1524,7 +1524,7 @@ Python comprehensions convert the code to a generator, but Nim comprehensions do
 import std/sugar
 
 func example() =
-  discard collect(newSeq):
+  discard collect:
     for item in @[-9, 1, 42, 0, -1, 9]: 
       if item == 0: return
       item
@@ -1559,11 +1559,12 @@ variable = {key: value for key, value in enumerate((-9, 1, 42, 0, -1, 9))}
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-let variable = collect(initTable(4)):
+let variable = collect:
   for key, value in @[-9, 1, 42, 0, -1, 9]: {key: value}
 ```
 
 - `collect()` requires [`import std/sugar`.](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped)
+- `collect()` with `{k: v}` syntax (for Hash Table) also requires [`import std/tables`.](https://nim-lang.github.io/Nim/tables.html#Table)
 
 
 ## Set Comprehensions
@@ -1573,11 +1574,12 @@ variable = {item for item in (-9, 1, 42, 0, -1, 9)}
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-let variable = collect(initHashSet):
+let variable = collect:
   for item in @[-9, 1, 42, 0, -1, 9]: {item}
 ```
 
 - `collect()` requires [`import std/sugar`.](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped)
+- `collect()` with `{v}` syntax (for HashSet) also requires [`import std/sets`.](https://nim-lang.github.io/Nim/sets.html#HashSet)
 
 
 ## Sets
@@ -1618,7 +1620,7 @@ dict(key="value", other="things")
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-to_table({"key": "value", "other": "things"})
+{"key": "value", "other": "things"}.toTable
 ```
 
 #### Ordered Dictionary
@@ -1627,23 +1629,23 @@ collections.OrderedDict([(8, "hp"), (4, "laser"), (9, "engine")])
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-to_ordered_table({8: "hp", 4: "laser", 9: "engine"})
+{8: "hp", 4: "laser", 9: "engine"}.toOrderedTable
 ```
 
 #### Counters
 ```python
-collections.Counter(["a", "b", "c", "a", "b", "b"])
+collections.Counter("abcabb")
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
 ```nim
-to_count_table("abcabb")
+"abcabb".toCountTable
 ```
 
 **Examples:**
 ``` Nim
 import std/tables
 
-var dictionary = to_table({"hi": 1, "there": 2})
+var dictionary = {"hi": 1, "there": 2}.toTable
 
 assert dictionary["hi"] == 1
 dictionary["hi"] = 42
