@@ -1283,7 +1283,7 @@ assert fmt"{x   =  }" == "x   =  hello"
 Nim `strformat` supports backslash, while Python's f-strings do not till Python3.12:
 
 ```python
->>> print( f"""{ "yep\nope" }""" ) # Run-time error.
+>>> print( f"""{ "yep\nope" }""" ) # Run-time error before Python3.12
 Error: f-string expression part cannot include a backslash.
 ```
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :arrow_down: Nim :arrow_down:
@@ -1299,19 +1299,18 @@ You can choose a custom character pair to open and close the formatting inside t
 ```nim
 import std/strformat
 let variable = 42
-assert fmt("( variable ) { variable }", '(', ')') == "42 { variable }"
-assert fmt("< variable > { variable }", '<', '>') == "42 { variable }"
-```
 
-Using characters like backtick and space `' '` works:
+assert fmt("(variable) {variable}", '(', ')') == "42 {variable}"
+assert fmt("<variable> {variable}", '<', '>') == "42 {variable}"
 
-```nim
-import std/strformat
-let variable = 42
+# Using characters like backtick and space `' '` works:
 assert fmt(" variable`{variable}", ' ', '`') == "42{variable}"
+
+# Using the same character for both start and end works:
+assert fmt("%variable% {variable}", '%', '%') == "42 {variable}"
 ```
 
-- `fmt"xxx"` is almostly equal to `fr"xxx"`, while `fmt "xxx"` or `&"xxx"` is equal to `f"xxx"`. ([why?](https://nim-lang.github.io/Nim/strformat.html#nimfmt-vsdot-nimamp))
+- `fmt"xxx"` is almostly equal to `fr"xxx"`, while `fmt "xxx"` or `fmt("xxx")` or `&"xxx"` is equal to `f"xxx"`. ([why?](https://nim-lang.github.io/Nim/strformat.html#nimfmt-vsdot-nimamp))
 - [It is recommended to read the full documentation of `strformat`.](https://nim-lang.github.io/Nim/strformat.html)
 
 
@@ -1384,7 +1383,7 @@ Monotonic time               | time.monotonic   | [monotimes](https://nim-lang.g
 Run functions at exit        | atexit           | [exitprocs](https://nim-lang.github.io/Nim/exitprocs.html)
 Set file permissions         | os, stat         | [os](https://nim-lang.github.io/Nim/os.html), [filepermissions](https://nim-lang.github.io/Nim/filepermissions.html)
 Recursive walk of filesystem | os.walk          | [os.walkDirRec](https://nim-lang.github.io/Nim/os.html#walkDirRec.i%2Cstring), [globs.walkDirRecFilter](https://nim-lang.github.io/Nim/globs.html#walkDirRecFilter.i%2Cstring%2Cproc%28PathEntry%29)
-Templating engine            | string.Template  | [Source Code Filters](https://nim-lang.github.io/Nim/filters.html)
+Templating engine            | string.Template  | [`` strutils.`%` ``](https://nim-lang.org/docs/strutils.html#%25,string,openArray[string]) or [Source Code Filters](https://nim-lang.github.io/Nim/filters.html)
 Deques                       | collections.deque | [deques](https://nim-lang.github.io/Nim/deques.html)
 Critical Bit Tree Dict/Set   | :negative_squared_cross_mark: | [critbits](https://nim-lang.github.io/Nim/critbits.html)
 Parse JSON                   | json             | [parsejson](https://nim-lang.org/docs/parsejson.html), [json](https://nim-lang.org/docs/json.html)
