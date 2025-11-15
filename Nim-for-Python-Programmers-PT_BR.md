@@ -1395,18 +1395,18 @@ formatação dentro da string passando o `char` como argumento:
 ```nim
 import std/strformat
 let variable = 42
-assert fmt("( variable ) { variable }", '(', ')') == "42 { variable }"
-assert fmt("< variable > { variable }", '<', '>') == "42 { variable }"
-```
 
-Usar caracteres como apóstrofo invertido e espaço `' '`funciona:
+assert fmt("(variable) {variable}", '(', ')') == "42 {variable}"
+assert fmt("<variable> {variable}", '<', '>') == "42 {variable}"
 
-```nim
-import std/strformat
-let variable = 42
+# Usar caracteres como apóstrofo invertido e espaço `' '`funciona:
 assert fmt(" variable`{variable}", ' ', '`') == "42{variable}"
+
+# Usar o mesmo caractere para início e fim funciona:
+assert fmt("%variable% {variable}", '%', '%') == "42 {variable}"
 ```
 
+- `fmt"xxx"` é quase igual a `fr"xxx"`, enquanto `fmt "xxx"` ou `fmt("xxx")` ou `&"xxx"` é igual a `f"xxx"`. ([por quê?](https://nim-lang.github.io/Nim/strformat.html#nimfmt-vsdot-nimamp))
 - [É recomendável ler a documentação completa do `strformat`.](https://nim-lang.github.io/Nim/strformat.html)
 
 ## String Raw
@@ -1482,7 +1482,7 @@ como caminhos de sistemas de arquivos `r” C:\mypath\ "`, etc.
 | Definir permissões de arquivo | os, stat | [os](https://nim-lang.github.io/Nim/os.html), [filepermissions](https://nim-lang.github.io/Nim/filepermissions.html) |
 | Percurso recursivo do sistema de arquivos | os.walk | [os.walkDirRec](https://nim-lang.github.io/Nim/os.html#walkDirRec.i%2Cstring),
 [globs.walkDirRecFilter](https://nim-lang.github.io/Nim/globs.html#walkDirRecFilter.i%2Cstring%2Cproc%28PathEntry%29) |
-| Mecanismo de modelagem | string.Template | [Source Code Filters](https://nim-lang.github.io/Nim/filters.html) |
+| Mecanismo de modelagem | string.Template | [`` strutils.`%` ``](https://nim-lang.org/docs/strutils.html#%25,string,openArray[string]) ou [Source Code Filters](https://nim-lang.github.io/Nim/filters.html) |
 | Deques | collections.deque | [deques](https://nim-lang.github.io/Nim/deques.html) |
 | Dicionário ordenado baseado na árvore B | :negative_squared_cross_mark: | [btreetables](https://nim-lang.github.io/Nim/btreetables.html) |
 | Critical Bit Tree Dict/Set | :negative_squared_cross_mark: | [critbits](https://nim-lang.github.io/Nim/critbits.html) |
