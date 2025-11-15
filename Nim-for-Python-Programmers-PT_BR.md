@@ -1599,7 +1599,7 @@ variable = [item for item in (-9, 1, 42, 0, -1, 9)]
 :arrow_down: Nim :arrow_down:
 
 ```nim
-let variable = collect(newSeq):
+let variable = collect:
   for item in @[-9, 1, 42, 0, -1, 9]: item
 ```
 
@@ -1624,9 +1624,9 @@ tudo sem sobrecarga:
 ```nim
 import std/sugar
 
-let values = collect(newSeq):
+let values = collect:
   for val in [1, 2]:
-    collect(newSeq):
+    collect:
       for val2 in [3, 4]:
         if (val, val2) != (1, 2):
           (val, val2)
@@ -1644,7 +1644,7 @@ print([i for i in range(0, 9)])
 :arrow_down: Nim :arrow_down:
 
 ```nim
-echo(block: collect newSeq: (for i in 0..9: i))
+echo collect(for i in 0..9: i)
 ```
 
 As comprehension de Python convertem o código em um gerador, mas as compreensões
@@ -1654,7 +1654,7 @@ de Nim não convertem o código em um iterador:
 import std/sugar
 
 func example() =
-  discard collect(newSeq):
+  discard collect:
     for item in @[-9, 1, 42, 0, -1, 9]: 
       if item == 0: return
       item
@@ -1697,11 +1697,12 @@ variable = {key: value for key, value in enumerate((-9, 1, 42, 0, -1, 9))}
 :arrow_down: Nim :arrow_down:
 
 ```nim
-let variable = collect(initTable(4)):
+let variable = collect:
   for key, value in @[-9, 1, 42, 0, -1, 9]: {key: value}
 ```
 
 - `collect () `requer [`import std/sugar`.](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped)
+- `collect ()` com a sintaxe `{k: v}` (para Tabela Hash) também requer [`import std/tables`.](https://nim-lang.github.io/Nim/tables.html#Table)
 
 ## Set Comprehensions
 
@@ -1713,11 +1714,12 @@ variable = {item for item in (-9, 1, 42, 0, -1, 9)}
 :arrow_down: Nim :arrow_down:
 
 ```nim
-let variable = collect(initHashSet):
+let variable = collect:
   for item in @[-9, 1, 42, 0, -1, 9]: {item}
 ```
 
-- `collect () `requer [`import std/sugar`.](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped)
+- `collect ()` requer [`import std/sugar`.](https://nim-lang.github.io/Nim/sugar.html#collect.m%2Cuntyped%2Cuntyped)
+- `collect()` com a sintaxe `{v}` (para HashSet) também requer [`import std/sets`.](https://nim-lang.github.io/Nim/sets.html#HashSet)
 
 ## Conjuntos (sets)
 
@@ -1776,7 +1778,7 @@ dict(key="value", other="things")
 :arrow_down: Nim :arrow_down:
 
 ```nim
-to_table({"key": "value", "other": "things"})
+{"key": "value", "other": "things"}.toTable
 ```
 
 #### Dicionário ordenado
@@ -1789,20 +1791,20 @@ collections.OrderedDict([(8, "hp"), (4, "laser"), (9, "engine")])
 :arrow_down: Nim :arrow_down:
 
 ```nim
-to_ordered_table({8: "hp", 4: "laser", 9: "engine"})
+{8: "hp", 4: "laser", 9: "engine"}.toOrderedTable
 ```
 
 #### Contadores
 
 ```python
-collections.Counter(["a", "b", "c", "a", "b", "b"])
+collections.Counter("abcabb")
 ```
 
 :arrow_up: Python :arrow_up: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 :arrow_down: Nim :arrow_down:
 
 ```nim
-to_count_table("abcabb")
+"abcabb".toCountTable
 ```
 
 **Exemplos: **
@@ -1810,7 +1812,7 @@ to_count_table("abcabb")
 ```Nim
 import std/tables
 
-var dictionary = to_table({"hi": 1, "there": 2})
+var dictionary = {"hi": 1, "there": 2}.toTable
 
 assert dictionary["hi"] == 1
 dictionary["hi"] = 42
