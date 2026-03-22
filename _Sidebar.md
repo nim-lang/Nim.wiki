@@ -2,7 +2,7 @@
 
 
 **Getting Started**
-* [Install](https://yip.su/2etv45.html)
+* [Install](https://nim-lang.org/install.html)
 * [Docs](https://nim-lang.org/documentation.html)
 * [Curated Packages](https://github.com/xflywind/awesome-nim)
 * [[Editor Support]]
