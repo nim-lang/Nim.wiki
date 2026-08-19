@@ -512,7 +512,6 @@ A common problem with Nim is finding packages as the search feature in Nimble is
 
 ## Games
   * Games
-    - nim-chess4: https://github.com/StefanSalewski/nim-chess4
     - tetris: https://github.com/Joco223/Tetris-In-Nim
   * Engines
     - nimgame2: https://github.com/Vladar4/nimgame2
@@ -524,6 +523,8 @@ A common problem with Nim is finding packages as the search feature in Nimble is
     - nico: https://github.com/ftsf/nico
     - c4: https://github.com/c0ntribut0r/cat-400
     - turn_based_game: https://github.com/JohnAD/turn_based_game
+  * Wrapper
+    - norx: https://tankfeud.github.io/norx/index.html
   * Emulation
     - nimes: https://github.com/def-/nimes
   * Miscellaneous
