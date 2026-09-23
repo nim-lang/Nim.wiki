@@ -99,7 +99,8 @@ Mozilla's rr is a powerful debugger that allows you to freely move backwards and
 
 ### Using the embedded debugger
 
-Using the Nim's [embedded debugger](https://nim-lang.org/docs/endb.html) is not supported at the moment for debugging nimd, but this may be improved in the future.
+~~Using the Nim's [embedded debugger](https://nim-lang.org/docs/endb.html) is not supported at the moment for debugging nimd, but this may be improved in the future.~~ \
+(unmaintained and discarded)
 
 ### Running the test suite
 
