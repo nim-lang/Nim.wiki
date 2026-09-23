@@ -12,6 +12,8 @@ The build outputs will be stored in the "bin" directory of the repo. If you are 
 
 Executing `koch boot` after every change is unnecessarily slow and sometimes it's useful to keep a stable and fast version of the nim compiler while working on a debug build that may feature changes preventing the compiler from bootstrapping properly. That's why it's preferable to build a separate "nimd" executable and use it while testing your newly developed code.
 
+(Alternatively you can use `choosenim` to use switch between local devel and stable (via `choosenim $NIM_REPO_DIR` where `NIM_REPO_DIR` is Nim git repo, after `koch boot`), which is not to be described here)
+
 To help you with this, we recommend that you add the following helper commands to your shell's profile file:
 
 ``` bash
