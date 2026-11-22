@@ -471,7 +471,7 @@ In addition, other path-relative prefix is supported, such as `./`, `../`, etc. 
 
 Prefixes for Stdlib, Local modules and Nimble modules are not necessary, however, they are recommended to add `std/`, `./`, `pkg/` prefixes.
 
-Python's lack of such mechanism sometimes leads to confusion. For example, considering you occasionally create a local module named `types.py`, then the stdlib of such a name is shallowed, which is annoying, especially if you do not know such a stdlib. Thus you just have to be very careful not to name the same with any stdlib. When is comes to Nim, just write `import ./types` and then everything works fine.
+Python's lack of such mechanism sometimes leads to confusion. For example, considering you occasionally create a local module named `types.py`, then the stdlib of such a name is shadowed, which is annoying, especially if you do not know such a stdlib. Thus you just have to be very careful not to name the same with any stdlib. When is comes to Nim, just write `import ./types` and then everything works fine.
 
 Python and Nim share these import statements:
 ```
